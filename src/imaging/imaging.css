@@ -1,0 +1,29 @@
+/* Imaging viewer page (development only). Reuses the app's brand variables from styles.css. */
+.imaging-main { flex: 1; display: grid; grid-template-columns: 280px 1fr 320px; min-height: 0; }
+.imaging-main > aside { background: var(--panel); overflow: auto; padding: 10px 14px; }
+#controls { border-right: 1px solid var(--line); }
+#info { border-left: 1px solid var(--line); }
+#controls h3, #info h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-soft); margin: 14px 0 6px; }
+#controls input[type="range"] { width: 100%; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 4px; }
+.row { display: flex; align-items: center; gap: 6px; margin: 4px 0; }
+.labels { list-style: none; padding: 0; margin: 8px 0; font-size: .9rem; }
+.labels li { display: flex; align-items: center; gap: 6px; padding: 2px 4px; border-radius: 4px; }
+.labels li.hot { background: #e3eedd; }
+.swatch { width: 12px; height: 12px; border-radius: 2px; border: 1px solid #0003; flex: none; }
+#ct-stage { position: relative; background: #000; min-height: 0; }
+#ct-viewport { position: absolute; inset: 0; }
+.ori { position: absolute; color: #ffd84d; font: 600 14px/1 system-ui, sans-serif; pointer-events: none; text-shadow: 0 0 3px #000; }
+#ori-left { left: 8px; top: 50%; } #ori-right { right: 8px; top: 50%; }
+#ori-top { top: 8px; left: 50%; } #ori-bottom { bottom: 30px; left: 50%; }
+#hover { position: absolute; left: 0; right: 0; bottom: 0; padding: 5px 10px; color: #eee; background: #000a; font-size: .85rem; min-height: 1.6em; }
+#status { position: absolute; top: 40%; left: 10%; right: 10%; text-align: center; color: #ddd; }
+#status code { color: #ffd84d; }
+.warn { background: #fff3cd; color: #5c4400; padding: 8px; border-radius: 6px; font-size: .85rem; }
+#info dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; font-size: .9rem; }
+#info dt { color: var(--ink-soft); }
+#info dd { margin: 0; }
+@media (max-width: 900px) {
+  .imaging-main { grid-template-columns: 1fr; grid-template-rows: 60vh auto auto; }
+  #ct-stage { grid-row: 1; }
+}

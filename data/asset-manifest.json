@@ -202,6 +202,34 @@
       "publication_status": "preview-only"
     },
     {
+      "id": "lib-cornerstone3d",
+      "title": "Cornerstone3D (@cornerstonejs/core, tools, nifti-volume-loader 5.28.0) with vtk.js",
+      "type": "software-library",
+      "role": "dev-only-software",
+      "distributed": false,
+      "author": "Open Health Imaging Foundation / Cornerstone contributors; Kitware (vtk.js)",
+      "copyright_holder": "Open Health Imaging Foundation; Kitware, Inc.",
+      "source_url": "https://github.com/cornerstonejs/cornerstone3D",
+      "repository": "cornerstonejs/cornerstone3D",
+      "version": "5.28.0 (exact; see package-lock.json)",
+      "licence": "MIT",
+      "licence_url": "https://github.com/cornerstonejs/cornerstone3D/blob/main/LICENSE",
+      "copyright_notice": "Copyright (c) Open Health Imaging Foundation. vtk.js: Copyright (c) Kitware, Inc. (BSD-3-Clause)",
+      "required_attribution": "Include the MIT (Cornerstone3D) and BSD-3-Clause (vtk.js) licence notices in any distributed bundle",
+      "permissions": { "commercial": "yes", "redistribution": "yes", "adaptation": "yes" },
+      "obligations": ["Preserve copyright and licence notices (MIT, BSD-3-Clause and those of transitive dependencies)"],
+      "evidence": ["node_modules/@cornerstonejs/core/package.json", "node_modules/@kitware/vtk.js/LICENSE", "package-lock.json"],
+      "files": [],
+      "derived_from": [],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-06",
+        "reviewer": null,
+        "notes": "Used only by the development imaging page (imaging.html), which is not a build input, so it is not in preview or release bundles yet. Change role to bundled-software when the imaging viewer ships. Transitive licences checked in package-lock.json: MIT, BSD-3-Clause, ISC, Apache-2.0, BSL-1.0 (clipper2-ts), 0BSD/Zlib variants. npm audit (2026-12-06): 2 moderate, no fix available - fflate 0.7.x (malformed ZIP64 infinite loop; the viewer does not unzip) and glob/shelljs (build-time only)."
+      },
+      "publication_status": "not-publishable"
+    },
+    {
       "id": "x-dundee-inner-ear",
       "title": "Anatomy of the Inner Ear - University of Dundee School of Medicine (inside Z-Anatomy)",
       "type": "source-3d-model",

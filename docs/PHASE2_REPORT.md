@@ -108,10 +108,40 @@ Details, the checksum method and open findings: [`provenance/sources/README.md`]
   lockfile's pinned versions and hashes without TypeScript. Nothing else depends on it, and vitest does not need it.
   `npm ci` and `npm run typecheck` will fail on this machine until that is resolved.
 
+## Step 5: CT viewer, first version (6 December 2026)
+
+- `scripts/imaging/export_case.py` copies s0197's CT, checked against the registered SHA-256, and builds one uint8
+  label volume from the 21 mapped masks. 584 voxels lie where masks overlap; the later label wins and the count is
+  recorded. The script also writes `case.json` (label table with colours). Output goes to `local/imaging/`, which
+  is git-ignored.
+- `imaging.html` and `src/imaging/` (see [`src/imaging/README.md`](../src/imaging/README.md)): a Cornerstone3D 5.28
+  viewer with:
+  - axial, coronal and sagittal planes
+  - bone, soft-tissue, mediastinum and lung windows, plus drag window/level
+  - wheel and slider slice scrolling, pan and zoom
+  - label overlay with fill opacity, outline and per-structure visibility
+  - hover readout of structure, HU and voxel
+  - "go to structure"
+  - orientation letters computed from the camera
+  - URL state (`dataset`, `plane`, `slice`)
+- Checked in the browser:
+  - CT and overlay load and line up with the bone edges.
+  - The patient's right shows on the screen's left (radiological convention) on axial and coronal views.
+  - Hovering over the right humeral head reports "Humerus (right)".
+  - The right/left upper lobes are coloured on the correct sides.
+- The dev server only serves the case at `/local-imaging/`. `imaging.html` is not a build input: the preview build
+  output is byte-identical to before.
+- Cornerstone3D is recorded as `lib-cornerstone3d`: dev-only, not distributed, Under review. npm audit reports
+  2 moderate findings with no fix available; they are noted in the record.
+- Two problems fixed along the way:
+  - vtk.js loads `xmlbuilder2`, which needs Node's `events`. It is aliased to a small browser shim.
+  - Cornerstone does not draw a separately loaded label volume, so the labels are copied into a labelmap derived
+    from the CT.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 case and the shoulder model.
 2. Resolve the TypeScript 7.0.2 antivirus block: check whether it is a false positive, or pin another version.
-   Then run `npm run typecheck`.
-3. Export s0197 to a web format outside Git. Start the Cornerstone3D viewer under `src/imaging/` with CT
-   window/level, slice scrolling and a mask overlay linked to concept IDs.
+   Then run `npm run typecheck`. The new imaging code has not been type-checked.
+3. Imaging viewer, continued: link to the 3D atlas both ways (needs the shoulder region opened for preview), linked
+   multi-plane views with a crosshair, cine, and then the annotation editor (spec 5.4).
