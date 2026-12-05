@@ -11,32 +11,168 @@
       "coordinate_space": "NIfTI world space (RAS+, mm); masks share the CT grid",
       "review_status": "draft",
       "label_map": {
-        "note": "Shoulder module subset (Phase 2 first region). TotalSegmentator mask name -> Rad-Lad concept + side. Concept IDs follow the repo rule id = slug(Z-Anatomy English name); they are 'proposed' until the shoulder region is extracted from Z-Anatomy and the concepts are generated. TA2 IDs checked against Z-Anatomy TA2.csv (commit 4b9e36c7).",
+        "note": "Shoulder module subset (Phase 2 first region). Each TotalSegmentator mask maps to one or more Z-Anatomy objects (targets). Concept id = slug(Z-Anatomy name without side suffix), the repo rule used by scripts/data/generate-region-records.mjs. TA2 ids use the same name matching as scripts/data/map-ta2.mjs against Z-Anatomy TA2.csv (commit 4b9e36c7). concept_in_model: a structure with that concept id is in assets/models/regions/shoulder-right.glb (provenance/derived/shoulder-right.json); object_in_model: this exact side-specific object is. concept_status: 'extracted' = every target concept is in the model; 'partly-extracted' = some are; 'proposed' = none. Concept records themselves are generated with Node (npm run data:generate), which has not been run yet.",
         "source_labels": "TotalSegmentator v2 'total' task, 117 classes",
         "labels": [
-          { "label": "humerus_left", "concept": "humerus", "side": "left", "ta2": "1180", "concept_status": "proposed" },
-          { "label": "humerus_right", "concept": "humerus", "side": "right", "ta2": "1180", "concept_status": "proposed" },
-          { "label": "scapula_left", "concept": "scapula", "side": "left", "ta2": "1143", "concept_status": "proposed" },
-          { "label": "scapula_right", "concept": "scapula", "side": "right", "ta2": "1143", "concept_status": "proposed" },
-          { "label": "clavicula_left", "concept": "clavicle", "side": "left", "ta2": "1168", "concept_status": "proposed" },
-          { "label": "clavicula_right", "concept": "clavicle", "side": "right", "ta2": "1168", "concept_status": "proposed" },
-          { "label": "sternum", "concept": "sternum", "side": null, "ta2": "1129", "concept_status": "proposed" },
-          { "label": "rib_left_1", "concept": "first-rib", "side": "left", "ta2": "1107", "concept_status": "proposed" },
-          { "label": "rib_right_1", "concept": "first-rib", "side": "right", "ta2": "1107", "concept_status": "proposed" },
-          { "label": "rib_left_2", "concept": "second-rib", "side": "left", "ta2": "1111", "concept_status": "proposed" },
-          { "label": "rib_right_2", "concept": "second-rib", "side": "right", "ta2": "1111", "concept_status": "proposed" },
-          { "label": "rib_left_3", "concept": "third-rib", "side": "left", "ta2": "1106*3", "concept_status": "proposed" },
-          { "label": "rib_right_3", "concept": "third-rib", "side": "right", "ta2": "1106*3", "concept_status": "proposed" },
-          { "label": "costal_cartilages", "concept": "costal-cartilages", "side": null, "ta2": "1139", "concept_status": "proposed", "note": "One mask for all costal cartilages, both sides" },
-          { "label": "subclavian_artery_left", "concept": "subclavian-artery", "side": "left", "ta2": "4537", "concept_status": "proposed" },
-          { "label": "subclavian_artery_right", "concept": "subclavian-artery", "side": "right", "ta2": "4537", "concept_status": "proposed" },
-          { "label": "brachiocephalic_trunk", "concept": "brachiocephalic-trunk", "side": null, "ta2": "4179", "concept_status": "proposed" },
-          { "label": "brachiocephalic_vein_left", "concept": "brachiocephalic-vein", "side": "left", "ta2": "4772", "concept_status": "proposed" },
-          { "label": "brachiocephalic_vein_right", "concept": "brachiocephalic-vein", "side": "right", "ta2": "4772", "concept_status": "proposed" },
-          { "label": "lung_upper_lobe_left", "concept": "superior-lobe-of-left-lung", "side": null, "ta2": "3300", "concept_status": "proposed" },
-          { "label": "lung_upper_lobe_right", "concept": "superior-lobe-of-right-lung", "side": null, "ta2": "3284", "concept_status": "proposed" }
+          {
+            "label": "humerus_left",
+            "side": "left",
+            "targets": [{ "za_object": "Humerus.l", "concept": "humerus", "ta2": "1180", "concept_in_model": true, "object_in_model": false }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "humerus_right",
+            "side": "right",
+            "targets": [{ "za_object": "Humerus.r", "concept": "humerus", "ta2": "1180", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "scapula_left",
+            "side": "left",
+            "targets": [{ "za_object": "Scapula.l", "concept": "scapula", "ta2": "1143", "concept_in_model": true, "object_in_model": false }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "scapula_right",
+            "side": "right",
+            "targets": [{ "za_object": "Scapula.r", "concept": "scapula", "ta2": "1143", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "clavicula_left",
+            "side": "left",
+            "targets": [{ "za_object": "Clavicle.l", "concept": "clavicle", "ta2": "1168", "concept_in_model": true, "object_in_model": false }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "clavicula_right",
+            "side": "right",
+            "targets": [{ "za_object": "Clavicle.r", "concept": "clavicle", "ta2": "1168", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "sternum",
+            "side": null,
+            "targets": [
+              { "za_object": "Manubrium of sternum", "concept": "manubrium-of-sternum", "ta2": "1130", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Body of sternum", "concept": "body-of-sternum", "ta2": "1134", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Xiphoid process", "concept": "xiphoid-process", "ta2": "1135", "concept_in_model": false, "object_in_model": false }
+            ],
+            "concept_status": "partly-extracted"
+          },
+          {
+            "label": "rib_left_1",
+            "side": "left",
+            "targets": [{ "za_object": "First rib.l", "concept": "first-rib", "ta2": "1107", "concept_in_model": true, "object_in_model": false }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_right_1",
+            "side": "right",
+            "targets": [{ "za_object": "First rib.r", "concept": "first-rib", "ta2": "1107", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_left_2",
+            "side": "left",
+            "targets": [{ "za_object": "Second rib.l", "concept": "second-rib", "ta2": "1111", "concept_in_model": true, "object_in_model": false }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_right_2",
+            "side": "right",
+            "targets": [{ "za_object": "Second rib.r", "concept": "second-rib", "ta2": "1111", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_left_3",
+            "side": "left",
+            "targets": [{ "za_object": "Third rib.l", "concept": "third-rib", "ta2": "1106*3", "concept_in_model": true, "object_in_model": false }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_right_3",
+            "side": "right",
+            "targets": [{ "za_object": "Third rib.r", "concept": "third-rib", "ta2": "1106*3", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "costal_cartilages",
+            "side": null,
+            "targets": [
+              { "za_object": "Costal cartilage of first rib.l", "concept": "costal-cartilage-of-first-rib", "ta2": "1140*1", "concept_in_model": true, "object_in_model": false },
+              { "za_object": "Costal cartilage of second rib.l", "concept": "costal-cartilage-of-second-rib", "ta2": "1140*2", "concept_in_model": true, "object_in_model": false },
+              { "za_object": "Costal cartilage of third rib.l", "concept": "costal-cartilage-of-third-rib", "ta2": "1140*3", "concept_in_model": true, "object_in_model": false },
+              { "za_object": "Costal cartilage of fourth rib.l", "concept": "costal-cartilage-of-fourth-rib", "ta2": "1140*4", "concept_in_model": true, "object_in_model": false },
+              { "za_object": "Costal cartilage of fifth rib.l", "concept": "costal-cartilage-of-fifth-rib", "ta2": "1140*5", "concept_in_model": true, "object_in_model": false },
+              { "za_object": "Costal cartilage of sixth rib.l", "concept": "costal-cartilage-of-sixth-rib", "ta2": "1140*6", "concept_in_model": false, "object_in_model": false },
+              { "za_object": "Costal cartilage of seventh rib.l", "concept": "costal-cartilage-of-seventh-rib", "ta2": "1140*7", "concept_in_model": false, "object_in_model": false },
+              { "za_object": "Costal cartilage of eighth rib.l", "concept": "costal-cartilage-of-eighth-rib", "ta2": "1140*8", "concept_in_model": false, "object_in_model": false },
+              { "za_object": "Costal cartilage of ninth rib.l", "concept": "costal-cartilage-of-ninth-rib", "ta2": "1140*9", "concept_in_model": false, "object_in_model": false },
+              { "za_object": "Costal cartilage of tenth rib.l", "concept": "costal-cartilage-of-tenth-rib", "ta2": "1140*10", "concept_in_model": false, "object_in_model": false },
+              { "za_object": "Costal cartilage of first rib.r", "concept": "costal-cartilage-of-first-rib", "ta2": "1140*1", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of second rib.r", "concept": "costal-cartilage-of-second-rib", "ta2": "1140*2", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of third rib.r", "concept": "costal-cartilage-of-third-rib", "ta2": "1140*3", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of fourth rib.r", "concept": "costal-cartilage-of-fourth-rib", "ta2": "1140*4", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of fifth rib.r", "concept": "costal-cartilage-of-fifth-rib", "ta2": "1140*5", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of sixth rib.r", "concept": "costal-cartilage-of-sixth-rib", "ta2": "1140*6", "concept_in_model": false, "object_in_model": false },
+              { "za_object": "Costal cartilage of seventh rib.r", "concept": "costal-cartilage-of-seventh-rib", "ta2": "1140*7", "concept_in_model": false, "object_in_model": false },
+              { "za_object": "Costal cartilage of eighth rib.r", "concept": "costal-cartilage-of-eighth-rib", "ta2": "1140*8", "concept_in_model": false, "object_in_model": false },
+              { "za_object": "Costal cartilage of ninth rib.r", "concept": "costal-cartilage-of-ninth-rib", "ta2": "1140*9", "concept_in_model": false, "object_in_model": false },
+              { "za_object": "Costal cartilage of tenth rib.r", "concept": "costal-cartilage-of-tenth-rib", "ta2": "1140*10", "concept_in_model": false, "object_in_model": false }
+            ],
+            "concept_status": "partly-extracted"
+          },
+          {
+            "label": "subclavian_artery_left",
+            "side": "left",
+            "targets": [{ "za_object": "Left subclavian artery", "concept": "left-subclavian-artery", "ta2": "4184", "concept_in_model": false, "object_in_model": false }],
+            "concept_status": "proposed"
+          },
+          {
+            "label": "subclavian_artery_right",
+            "side": "right",
+            "targets": [{ "za_object": "Right subclavian artery", "concept": "right-subclavian-artery", "ta2": "4182", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "brachiocephalic_trunk",
+            "side": null,
+            "targets": [{ "za_object": "Brachiocephalic trunk", "concept": "brachiocephalic-trunk", "ta2": "4179", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "brachiocephalic_vein_left",
+            "side": "left",
+            "targets": [{ "za_object": "Left brachiocephalic vein", "concept": "left-brachiocephalic-vein", "ta2": "4794", "concept_in_model": false, "object_in_model": false }],
+            "concept_status": "proposed"
+          },
+          {
+            "label": "brachiocephalic_vein_right",
+            "side": "right",
+            "targets": [{ "za_object": "Right brachiocephalic vein", "concept": "right-brachiocephalic-vein", "ta2": "4792", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "lung_upper_lobe_left",
+            "side": null,
+            "targets": [{ "za_object": "Superior lobe of left lung", "concept": "superior-lobe-of-left-lung", "ta2": "3300", "concept_in_model": false, "object_in_model": false }],
+            "concept_status": "proposed"
+          },
+          {
+            "label": "lung_upper_lobe_right",
+            "side": null,
+            "targets": [{ "za_object": "Superior lobe of right lung", "concept": "superior-lobe-of-right-lung", "ta2": "3284", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          }
         ],
-        "not_available": "TotalSegmentator v2 has no rotator cuff, deltoid or other shoulder muscle labels, and no labels for joint capsule, labrum or ligaments."
+        "not_available": "TotalSegmentator v2 has no rotator cuff, deltoid or other shoulder muscle labels, and no labels for joint capsule, labrum or ligaments.",
+        "mapping_notes": [
+          "TotalSegmentator has one 'sternum' mask; Z-Anatomy splits it into manubrium, body and xiphoid process.",
+          "TotalSegmentator has one 'costal_cartilages' mask for both sides; Z-Anatomy has one object per rib and side.",
+          "Z-Anatomy names the subclavian arteries and brachiocephalic veins by side ('Right subclavian artery'), so left and right are separate concepts, not one concept with two sides.",
+          "The model is the right shoulder only (like the right wrist), so left-side objects are not in it."
+        ]
       }
     }
   ],
@@ -48,7 +184,16 @@
       "region": "shoulder",
       "review_status": "draft",
       "selection": "From 177 no_pathology cases whose study type covers the shoulder girdle, 8 have all six shoulder bones complete (> 3 voxels from every face) with laterality and situs checks passing (provenance/imaging/shoulder-case-review.csv). Six of these start at the neck (no face). s0197 has by far the fewest air-like voxels (<= -1015 HU) within 2 voxels of the shoulder-bone masks: 5, all beside the left clavicle (likely thin skin over the clavicle), against 137 to 2047 per worst bone in the other five. This is a sign the bones are not clipped by the reconstructed field of view. It also has little obliquity (0.7 deg). Alternative: s0931 (CT angiography, arms nearer the anatomical position, useful for the vascular labels; 86 years old, 3 deg oblique).",
-      "meta": { "study_type": "ct thorax-neck", "age": 54, "sex": "f", "manufacturer": "siemens", "scanner_model": "emotion 16", "kvp": 130, "pathology": "no_pathology (dataset label, not a radiologist review)", "split": "train" },
+      "meta": {
+        "study_type": "ct thorax-neck",
+        "age": 54,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "emotion 16",
+        "kvp": 130,
+        "pathology": "no_pathology (dataset label, not a radiologist review)",
+        "split": "train"
+      },
       "series": [
         {
           "id": "ct",
@@ -81,7 +226,7 @@
       "outstanding": [
         "Named reviewer: anatomy of the masks (TotalSegmentator output, model-assisted)",
         "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)",
-        "Shoulder concepts and Z-Anatomy shoulder model not yet generated (label_map concept_status 'proposed')",
+        "Shoulder model extracted (assets/models/regions/shoulder-right.glb); concept and instance records still to be generated with Node (npm run data:generate, then map-ta2)",
         "Web-format export (kept outside Git) and viewer integration"
       ]
     }

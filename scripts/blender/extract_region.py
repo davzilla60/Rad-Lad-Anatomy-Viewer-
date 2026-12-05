@@ -100,16 +100,25 @@ def select_objects(cfg: dict) -> list:
     exclude_any = set(cfg.get("exclude_collections_any", []))
     name_ex = re.compile(cfg["exclude_name_regex"]) if cfg.get("exclude_name_regex") else None
     restricted = re.compile(cfg["excluded_restricted_sources_regex"])
+    # Objects named here are taken whatever their collection or side suffix: midline structures
+    # ("Body of sternum") and structures whose side is in the name ("Right subclavian artery").
+    # The bounding-box, centre and restricted-source rules still apply to them.
+    by_name = re.compile(cfg["include_name_regex"]) if cfg.get("include_name_regex") else None
     side = cfg.get("side", "both")
     chosen, rejected_restricted = [], []
     for obj in list(bpy.data.objects):
         if obj.type not in {"MESH", "CURVE"}:
             continue
         cols = {c.name for c in obj.users_collection}
-        if not cols & include or cols & exclude_any:
+        named = bool(by_name and by_name.search(obj.name))
+        if cols & exclude_any:
+            continue
+        if not named and not cols & include:
             continue
         m = SIDE_SUFFIX.search(obj.name)
-        if side in ("l", "r"):
+        if named:
+            pass
+        elif side in ("l", "r"):
             if not m or m.group(1) != side:
                 continue
         elif not m and not cfg.get("allow_unsided", False):
@@ -126,6 +135,13 @@ def select_objects(cfg: dict) -> list:
                 continue
             centre = (lo + hi) / 2
             if "require_center_x_max" in cfg and centre.x > cfg["require_center_x_max"]:
+                continue
+            # Optional tighter rule: the object's centre (not just any part) must lie in this box.
+            # Stops long structures that only clip the region (abdominal wall, lower ribs) from coming in.
+            # Objects taken by name are exempt (e.g. latissimus dorsi, whose centre is below the shoulder).
+            if "center_min" in cfg and not named and not all(
+                cfg["center_min"][i] <= centre[i] <= cfg["center_max"][i] for i in range(3)
+            ):
                 continue
         if restricted.search(obj.name):
             rejected_restricted.append(obj.name)

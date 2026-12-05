@@ -114,6 +114,42 @@
       "publication_status": "preview-only"
     },
     {
+      "id": "rl-model-shoulder-right",
+      "title": "Rad-Lad right shoulder regional model (GLB)",
+      "type": "derived-3d-model",
+      "role": "derived",
+      "distributed": true,
+      "author": "Rad-Lad (derived from Z-Anatomy / BodyParts3D)",
+      "copyright_holder": "Z-Anatomy contributors and DBCLS; Rad-Lad modifications",
+      "source_url": null,
+      "repository": "this repository",
+      "version": "0.1.0",
+      "doi": null,
+      "licence": "CC-BY-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "Derived from Z-Anatomy (CC BY-SA 4.0) and BodyParts3D (DBCLS, CC BY-SA 2.1 JP). Modified by Rad-Lad. Distributed under CC BY-SA 4.0.",
+      "required_attribution": "Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0; BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan; modified by Rad-Lad",
+      "permissions": { "commercial": "yes", "redistribution": "yes", "adaptation": "yes" },
+      "obligations": ["Attribution", "ShareAlike (this file and any adaptation stay CC BY-SA 4.0)", "Indicate changes"],
+      "modifications": [
+        "Selected 191 structures for the right shoulder (scripts/blender/configs/shoulder.json): right-sided structures intersecting the shoulder box whose centre also lies in the shoulder zone, plus named midline/side-named structures (sternum, brachiocephalic trunk, right subclavian and brachiocephalic vessels, superior lobe of right lung) and latissimus dorsi and the long heads of biceps and triceps",
+        "Excluded intercostal muscles, intertransverse ligaments and laryngeal/pharyngeal structures to keep the model to the shoulder and its size down",
+        "Modifiers evaluated (subdivision capped at level 1; curve resolution reduced) and world transforms baked",
+        "Original materials replaced with simple tissue colours",
+        "Exported to GLB (Y-up); no geometric editing"
+      ],
+      "evidence": ["provenance/derived/shoulder-right.json", "scripts/blender/extract_region.py"],
+      "files": [{ "path": "assets/models/regions/shoulder-right.glb", "sha256": "SEE_SIDECAR" }],
+      "derived_from": ["src-zanatomy-template", "src-bodyparts3d"],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-06",
+        "reviewer": null,
+        "notes": "No restricted (Dundee inner ear / Cowley kidney) structures in selection. Anatomy, laterality and naming review pending. Concept and instance records not generated yet (needs Node: npm run data:generate)."
+      },
+      "publication_status": "preview-only"
+    },
+    {
       "id": "rl-model-body-hub",
       "title": "Rad-Lad full-body navigation model (GLB, skin-region patches)",
       "type": "derived-3d-model",

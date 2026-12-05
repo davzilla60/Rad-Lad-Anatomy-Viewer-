@@ -59,11 +59,41 @@ Details, the checksum method and open findings: [`provenance/sources/README.md`]
   Rad-Lad concept ID and side, with its TA2 code.
 - Rationale and method: [`provenance/imaging/README.md`](../provenance/imaging/README.md).
 
+## Step 3: shoulder model from Z-Anatomy (6 December 2026)
+
+- Extracted `assets/models/regions/shoulder-right.glb` with Blender 5.3 from the untouched
+  `Startup.blend` (SHA-256 `9f08a17e…`, the same file Phase 1 used). Config:
+  `scripts/blender/configs/shoulder.json`; sidecar: `provenance/derived/shoulder-right.json`.
+- Result: 191 structures, 394,268 triangles, 8.0 MB. It covers:
+  - bones: humerus, scapula, clavicle, ribs 1–7, sternum
+  - joints: glenohumeral, acromioclavicular and sternoclavicular ligaments and capsules, glenoid labrum
+  - muscles: rotator cuff, deltoid, pectorals, trapezius, latissimus dorsi, serratus anterior, scalenes, arm muscles
+  - vessels and nerves: subclavian, axillary and thoracic vessels; brachial plexus
+  - other: superior lobe of right lung, skin regions
+- Two optional rules were added to `extract_region.py`. Neither applies to the wrist, whose rerun gives the same
+  175 structures and triangle count. The GLB bytes are not identical between runs because Blender's export is not
+  byte-reproducible.
+  - `center_min`/`center_max`: an object's centre must lie in the shoulder zone. This stops long trunk structures
+    that only clip the box, such as the abdominal wall or lumbar muscles.
+  - `include_name_regex`: takes named midline or side-named objects such as "Body of sternum" and
+    "Right subclavian artery".
+- Intercostal muscles, intertransverse ligaments and larynx/pharynx structures are excluded. Without these
+  exclusions the model was 17 MB.
+- Registered as `rl-model-shoulder-right` in the asset manifest: Under review, preview-only.
+- The CT label map now lists, for each TotalSegmentator mask, the Z-Anatomy objects it corresponds to, with
+  their concept ID and TA2 ID. Z-Anatomy's names changed several IDs:
+  - The sternum is split into manubrium, body and xiphoid process.
+  - Costal cartilages are separate objects for each rib.
+  - The subclavian arteries and brachiocephalic veins are named by side, so `subclavian-artery` became
+    `right-subclavian-artery` / `left-subclavian-artery`.
+  - 16 of the 21 labels have every concept in the model and 2 have some. The 3 left-only structures (left subclavian
+    artery, left brachiocephalic vein, superior lobe of left lung) have none.
+- **Not done:** the concept and instance records (`npm run data:generate`, then `map-ta2.mjs`) need Node.js.
+
 ## Next steps
 
-1. Review and approve or restrict the three source records and the s0197 case.
-2. Install Node.js, then run `npm run validate`, `npm test` and `npm run gate`.
-3. Extract the Z-Anatomy shoulder region (Blender config like `scripts/blender/configs/wrist.json`)
-   so the proposed shoulder concepts exist. Then set them to `active` in the label map.
-4. Export s0197 to a web format outside Git. Start the Cornerstone3D viewer under `src/imaging/` with CT
+1. Review and approve or restrict the three source records, the s0197 case and the shoulder model.
+2. Install Node.js, then run `npm run data:generate`, `node scripts/data/map-ta2.mjs <TA2.csv>`,
+   `npm run validate`, `npm test` and `npm run gate`.
+3. Export s0197 to a web format outside Git. Start the Cornerstone3D viewer under `src/imaging/` with CT
    window/level, slice scrolling and a mask overlay linked to concept IDs.
