@@ -69,10 +69,11 @@ async function main() {
   status.textContent = "Loading Cornerstone3D…";
   const { CtViewer } = await import("./ct-viewer");
   const colours = Object.fromEntries(exp.table.map((r) => [r.value, r.colour]));
+  const segmentNames = Object.fromEntries(exp.table.map((r) => [r.value, labelName(r)]));
   let viewer: CtViewer;
   try {
     viewer = await CtViewer.create($("ct-viewport") as HTMLDivElement,
-      { id: rec.id, ctUrl: base + exp.ct.file, labelsUrl: base + exp.labels.file, colours, plane: (state.plane as Plane) ?? "axial" },
+      { id: rec.id, ctUrl: base + exp.ct.file, labelsUrl: base + exp.labels.file, colours, segmentNames, plane: (state.plane as Plane) ?? "axial" },
       (s) => { status.textContent = s; });
   } catch (e) {
     console.error(e);

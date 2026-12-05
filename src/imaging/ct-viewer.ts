@@ -54,6 +54,7 @@ export interface CtViewerOptions {
   ctUrl: string;       // absolute or page-relative URL of a .nii / .nii.gz volume
   labelsUrl?: string;  // optional labelmap on the same grid (uint8, 0 = background)
   colours?: Record<number, [number, number, number]>;
+  segmentNames?: Record<number, string>; // label value -> display name; every value used must appear here or in colours
   plane?: Plane;
 }
 
@@ -122,9 +123,14 @@ export class CtViewer {
       const lab = volumeLoader.createAndCacheDerivedLabelmapVolume(this.ctVolumeId, { volumeId: this.labelVolumeId });
       lab.voxelManager.setCompleteScalarDataArray!(src.voxelManager.getCompleteScalarDataArray() as ArrayLike<number>);
       cache.removeVolumeLoadObject(srcId);
+      // Every label value must be registered as a segment: Cornerstone silently ignores visibility (and other
+      // per-segment) changes for segment indices it does not know about, and by default it only knows segment 1.
+      const values = new Set([...Object.keys(this.opts.colours ?? {}), ...Object.keys(this.opts.segmentNames ?? {})].map(Number));
+      const segments = Object.fromEntries([...values].map((v) => [v, { label: this.opts.segmentNames?.[v] ?? `Label ${v}` }]));
       segmentation.addSegmentations([{
         segmentationId: this.segId,
         representation: { type: ToolEnums.SegmentationRepresentations.Labelmap, data: { volumeId: this.labelVolumeId } },
+        config: { segments },
       }]);
       await segmentation.addLabelmapRepresentationToViewport(this.viewportId, [{ segmentationId: this.segId }]);
       for (const [k, c] of Object.entries(this.opts.colours ?? {})) {
