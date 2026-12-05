@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use the Rad-Lad Anatomy Engine, please cite it and its upstream sources."
+title: "Rad-Lad Anatomy Engine"
+version: 0.1.0
+date-released: 2026-12-05
+authors:
+  - name: "Rad-Lad"
+references:
+  - type: data
+    title: "Z-Anatomy – The libre 3D atlas of anatomy"
+    authors:
+      - family-names: Kervyn
+        given-names: Gauthier
+      - family-names: Zielinski
+        given-names: Marcin
+    url: "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    license: CC-BY-SA-4.0
+  - type: data
+    title: "BodyParts3D"
+    authors:
+      - name: "The Database Center for Life Science"
+      - family-names: Okubo
+        given-names: Kousaku
+    url: "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html"

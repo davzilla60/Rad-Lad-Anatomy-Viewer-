@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "regions"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "regions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "group": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "available",
+              "planned"
+            ]
+          },
+          "hub_collections": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "hub_node_regex": {
+            "type": "string"
+          },
+          "viewer": {
+            "type": "object",
+            "required": [
+              "asset",
+              "sides"
+            ],
+            "properties": {
+              "asset": {
+                "type": "string"
+              },
+              "sides": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "left",
+                    "right"
+                  ]
+                }
+              },
+              "focus": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9-]*$"
+                }
+              },
+              "view": {
+                "type": "string"
+              },
+              "default_systems": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$id": "https://rad-lad.local/schemas/regions.schema.json"
+}

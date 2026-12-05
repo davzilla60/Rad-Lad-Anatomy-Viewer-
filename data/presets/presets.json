@@ -1,0 +1,53 @@
+{
+  "$schema": "../schemas/presets.schema.json",
+  "presets": [
+    {
+      "id": "carpal-bones",
+      "name": "Carpal bones",
+      "region": "wrist",
+      "description": "The eight carpal bones with the distal radius and ulna and metacarpal bases.",
+      "visible_systems": ["skeletal"],
+      "isolate": ["scaphoid-bone", "lunate-bone", "triquetrum-bone", "pisiform-bone", "trapezium-bone", "trapezoid-bone", "capitate-bone", "hamate-bone", "radius", "ulna", "first-metacarpal-bone", "second-metacarpal-bone", "third-metacarpal-bone", "fourth-metacarpal-bone", "fifth-metacarpal-bone"],
+      "labels": true,
+      "view": "anterior",
+      "focus": ["scaphoid-bone", "lunate-bone", "capitate-bone", "hamate-bone", "pisiform-bone", "trapezium-bone"],
+      "review_status": "draft"
+    },
+    {
+      "id": "carpal-tunnel",
+      "name": "Carpal tunnel",
+      "region": "wrist",
+      "description": "Flexor retinaculum, carpal bones, median nerve and the long flexor tendons that pass through the carpal tunnel. Shown with an axial cutting plane viewed from below (radiological convention).",
+      "isolate": ["flexor-retinaculum-of-wrist", "median-nerve", "flexor-digitorum-profundus", "humero-ulnar-head-of-flexor-digitorum-superficialis", "radial-head-of-flexor-digitorum-superficialis", "flexor-pollicis-longus", "scaphoid-bone", "lunate-bone", "triquetrum-bone", "pisiform-bone", "trapezium-bone", "trapezoid-bone", "capitate-bone", "hamate-bone"],
+      "opacity": { "flexor-retinaculum-of-wrist": 0.55 },
+      "labels": true,
+      "selected": "flexor-retinaculum-of-wrist",
+      "view": "inferior",
+      "focus": ["flexor-retinaculum-of-wrist", "capitate-bone", "hamate-bone", "scaphoid-bone", "trapezium-bone", "pisiform-bone"],
+      "label_structures": ["flexor-retinaculum-of-wrist", "median-nerve", "flexor-pollicis-longus", "flexor-digitorum-profundus", "capitate-bone", "hamate-bone", "scaphoid-bone", "trapezium-bone", "pisiform-bone"],
+      "clipping": { "plane": "axial", "position": 0.215, "flip": true },
+      "review_status": "draft"
+    },
+    {
+      "id": "wrist-ligaments",
+      "name": "Wrist ligaments",
+      "region": "wrist",
+      "visible_systems": ["skeletal", "articular"],
+      "labels": false,
+      "view": "anterior",
+      "focus": ["scaphoid-bone", "lunate-bone", "capitate-bone", "hamate-bone"],
+      "review_status": "draft"
+    },
+    {
+      "id": "scaphoid",
+      "name": "Scaphoid in context",
+      "region": "wrist",
+      "visible_systems": ["skeletal"],
+      "selected": "scaphoid-bone",
+      "labels": true,
+      "view": "anterior",
+      "focus": ["scaphoid-bone", "lunate-bone", "trapezium-bone"],
+      "review_status": "draft"
+    }
+  ]
+}

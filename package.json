@@ -1,0 +1,34 @@
+{
+  "name": "rad-lad-anatomy-engine",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Rad-Lad Anatomy Engine: interactive anatomy education viewer (Phase 1).",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "gate": "node scripts/release-gate.mjs",
+    "stage:dev": "node scripts/stage.mjs --mode=preview",
+    "stage:release": "node scripts/stage.mjs --mode=release",
+    "dev": "npm run stage:dev && vite",
+    "build": "npm run validate && npm run gate && npm run stage:release && vite build",
+    "build:preview": "npm run validate && npm run stage:dev && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "data:generate": "node scripts/data/generate-region-records.mjs",
+    "e2e": "node tests/e2e/smoke.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/three": "^0.187.0",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "typescript": "^7.0.2",
+    "vite": "^6.4.6",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}

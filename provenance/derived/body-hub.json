@@ -1,0 +1,5163 @@
+{
+  "asset_output": "assets/models/navigation/body-hub.glb",
+  "config_id": "body-hub",
+  "config": {
+    "id": "body-hub",
+    "description": "Lightweight full-body navigation asset made of Z-Anatomy surface-region (skin) patches.",
+    "side": "both",
+    "include_collections": [
+      "9: Regions of human body"
+    ],
+    "exclude_collections_any": [],
+    "exclude_name_regex": "(?i)(hairs|eyelash|eyebrow$|nail|perionyx|\\.g$)",
+    "excluded_restricted_sources_regex": "(?i)(inner ear|kidney)",
+    "max_subsurf_level": 0,
+    "min_vertices": 5,
+    "output": "assets/models/navigation/body-hub.glb"
+  },
+  "source_file": "Startup.blend",
+  "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+  "blender_version": "5.3.0",
+  "output_sha256": "d389cd08074b6c3dede3cc74104c33c6572a5d65b721ba936dcab62f23b06332",
+  "output_bytes": 3027496,
+  "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
+  "excluded_restricted_matches": [],
+  "node_count": 242,
+  "triangles_total": 100818,
+  "nodes": [
+    {
+      "node": "Anal region.l",
+      "source_object": "Anal region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anal region"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 26,
+      "triangles": 48
+    },
+    {
+      "node": "Anal region.r",
+      "source_object": "Anal region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anal region"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 26,
+      "triangles": 48
+    },
+    {
+      "node": "Angle of mouth.l",
+      "source_object": "Angle of mouth.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Oral region"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 42,
+      "triangles": 80
+    },
+    {
+      "node": "Angle of mouth.r",
+      "source_object": "Angle of mouth.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Oral region"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 42,
+      "triangles": 80
+    },
+    {
+      "node": "Anterior notch of auricle.l",
+      "source_object": "Anterior notch of auricle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 38,
+      "triangles": 49
+    },
+    {
+      "node": "Anterior notch of auricle.r",
+      "source_object": "Anterior notch of auricle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 38,
+      "triangles": 49
+    },
+    {
+      "node": "Anterior region of ankle.l",
+      "source_object": "Anterior region of ankle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Talocrural region"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-3",
+        "Skin-6",
+        "Skin-5",
+        "Skin-in",
+        "Skin-8"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 274,
+      "triangles": 544
+    },
+    {
+      "node": "Anterior region of ankle.r",
+      "source_object": "Anterior region of ankle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Right lower limb",
+        "Talocrural region"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-3",
+        "Skin-6",
+        "Skin-5",
+        "Skin-in",
+        "Skin-8"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 274,
+      "triangles": 544
+    },
+    {
+      "node": "Anterior region of arm.l",
+      "source_object": "Anterior region of arm.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of arm",
+        "Left upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 514,
+      "triangles": 1028
+    },
+    {
+      "node": "Anterior region of arm.r",
+      "source_object": "Anterior region of arm.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of arm",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 514,
+      "triangles": 1028
+    },
+    {
+      "node": "Anterior region of elbow.l",
+      "source_object": "Anterior region of elbow.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of elbow",
+        "Left upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 216,
+      "triangles": 428
+    },
+    {
+      "node": "Anterior region of elbow.r",
+      "source_object": "Anterior region of elbow.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of elbow",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 216,
+      "triangles": 428
+    },
+    {
+      "node": "Anterior region of forearm.l",
+      "source_object": "Anterior region of forearm.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Antebrachial region",
+        "Left upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-2",
+        "Skin-3",
+        "Skin-6",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 586,
+      "triangles": 1168
+    },
+    {
+      "node": "Anterior region of forearm.r",
+      "source_object": "Anterior region of forearm.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Antebrachial region",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-2",
+        "Skin-3",
+        "Skin-6",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 586,
+      "triangles": 1168
+    },
+    {
+      "node": "Anterior region of knee.l",
+      "source_object": "Anterior region of knee.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Knee region",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 376,
+      "triangles": 748
+    },
+    {
+      "node": "Anterior region of knee.r",
+      "source_object": "Anterior region of knee.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Knee region",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 376,
+      "triangles": 748
+    },
+    {
+      "node": "Anterior region of leg.l",
+      "source_object": "Anterior region of leg.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Leg region"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-3",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 628,
+      "triangles": 1252
+    },
+    {
+      "node": "Anterior region of leg.r",
+      "source_object": "Anterior region of leg.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Leg region",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-3",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 628,
+      "triangles": 1252
+    },
+    {
+      "node": "Anterior region of thigh.l",
+      "source_object": "Anterior region of thigh.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of thigh",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-4",
+        "Skin-5",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 946,
+      "triangles": 1888
+    },
+    {
+      "node": "Anterior region of thigh.r",
+      "source_object": "Anterior region of thigh.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of thigh",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-4",
+        "Skin-5",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 946,
+      "triangles": 1888
+    },
+    {
+      "node": "Anterior region of wrist.l",
+      "source_object": "Anterior region of wrist.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Carpal region",
+        "Left upper limb"
+      ],
+      "source_materials": [
+        "Skin-6",
+        "Skin-2",
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 108,
+      "triangles": 212
+    },
+    {
+      "node": "Anterior region of wrist.r",
+      "source_object": "Anterior region of wrist.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Carpal region",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-6",
+        "Skin-2",
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 108,
+      "triangles": 212
+    },
+    {
+      "node": "Antihelix.l",
+      "source_object": "Antihelix.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 64,
+      "triangles": 88
+    },
+    {
+      "node": "Antihelix.r",
+      "source_object": "Antihelix.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 64,
+      "triangles": 88
+    },
+    {
+      "node": "Antitragus.l",
+      "source_object": "Antitragus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 29,
+      "triangles": 39
+    },
+    {
+      "node": "Antitragus.r",
+      "source_object": "Antitragus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 29,
+      "triangles": 39
+    },
+    {
+      "node": "Apex of auricle.l",
+      "source_object": "Apex of auricle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 27,
+      "triangles": 36
+    },
+    {
+      "node": "Apex of auricle.r",
+      "source_object": "Apex of auricle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 27,
+      "triangles": 36
+    },
+    {
+      "node": "Auricular region.l",
+      "source_object": "Auricular region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in",
+        "Skin-5'"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 148,
+      "triangles": 296
+    },
+    {
+      "node": "Auricular region.r",
+      "source_object": "Auricular region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in",
+        "Skin-5'"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 148,
+      "triangles": 296
+    },
+    {
+      "node": "Auricular tubercle.l",
+      "source_object": "Auricular tubercle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 20,
+      "triangles": 26
+    },
+    {
+      "node": "Auricular tubercle.r",
+      "source_object": "Auricular tubercle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 20,
+      "triangles": 26
+    },
+    {
+      "node": "Buccal region.l",
+      "source_object": "Buccal region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of face"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 216,
+      "triangles": 428
+    },
+    {
+      "node": "Buccal region.r",
+      "source_object": "Buccal region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of face"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 216,
+      "triangles": 428
+    },
+    {
+      "node": "Carotid triangle.l",
+      "source_object": "Carotid triangle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Infrahyoid region",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 44,
+      "triangles": 84
+    },
+    {
+      "node": "Carotid triangle.r",
+      "source_object": "Carotid triangle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Infrahyoid region",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 44,
+      "triangles": 84
+    },
+    {
+      "node": "Cavity of concha.l",
+      "source_object": "Cavity of concha.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Concha of auricle",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 122,
+      "triangles": 215
+    },
+    {
+      "node": "Cavity of concha.r",
+      "source_object": "Cavity of concha.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Concha of auricle",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 122,
+      "triangles": 215
+    },
+    {
+      "node": "Concha of auricle.l",
+      "source_object": "Concha of auricle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Concha of auricle",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 51,
+      "triangles": 64
+    },
+    {
+      "node": "Concha of auricle.r",
+      "source_object": "Concha of auricle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Concha of auricle",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 51,
+      "triangles": 64
+    },
+    {
+      "node": "Crura of antihelix.l",
+      "source_object": "Crura of antihelix.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 69,
+      "triangles": 92
+    },
+    {
+      "node": "Crura of antihelix.r",
+      "source_object": "Crura of antihelix.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 69,
+      "triangles": 92
+    },
+    {
+      "node": "Cubital fossa.l",
+      "source_object": "Cubital fossa.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of elbow",
+        "Left upper limb"
+      ],
+      "source_materials": [
+        "Skin-3",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 70,
+      "triangles": 136
+    },
+    {
+      "node": "Cubital fossa.r",
+      "source_object": "Cubital fossa.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of elbow",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-3",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 70,
+      "triangles": 136
+    },
+    {
+      "node": "Cymba conchae.l",
+      "source_object": "Cymba conchae.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Concha of auricle",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 59,
+      "triangles": 89
+    },
+    {
+      "node": "Cymba conchae.r",
+      "source_object": "Cymba conchae.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Concha of auricle",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 59,
+      "triangles": 89
+    },
+    {
+      "node": "Deltoid region.l",
+      "source_object": "Deltoid region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left upper limb",
+        "Regions of upper limb"
+      ],
+      "source_materials": [
+        "Skin-3",
+        "Skin-4",
+        "Skin-5",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 314,
+      "triangles": 624
+    },
+    {
+      "node": "Deltoid region.r",
+      "source_object": "Deltoid region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of upper limb",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-3",
+        "Skin-4",
+        "Skin-5",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 314,
+      "triangles": 624
+    },
+    {
+      "node": "Deltopectoral triangle.l",
+      "source_object": "Deltopectoral triangle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of thorax",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-4",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 46,
+      "triangles": 88
+    },
+    {
+      "node": "Deltopectoral triangle.r",
+      "source_object": "Deltopectoral triangle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of thorax",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-4",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 46,
+      "triangles": 88
+    },
+    {
+      "node": "Distal transverse arch of foot.l",
+      "source_object": "Distal transverse arch of foot.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Sole"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 42,
+      "triangles": 80
+    },
+    {
+      "node": "Distal transverse arch of foot.r",
+      "source_object": "Distal transverse arch of foot.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Right lower limb",
+        "Sole"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 42,
+      "triangles": 80
+    },
+    {
+      "node": "Dorsal surfaces of digits of foot.l",
+      "source_object": "Dorsal surfaces of digits of foot.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Region of digits of foot"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-4",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 648,
+      "triangles": 1157
+    },
+    {
+      "node": "Dorsal surfaces of digits of foot.r",
+      "source_object": "Dorsal surfaces of digits of foot.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Region of digits of foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-4",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 648,
+      "triangles": 1157
+    },
+    {
+      "node": "Dorsal surfaces of digits of hand.l",
+      "source_object": "Dorsal surfaces of digits of hand.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left upper limb",
+        "Region of digits of hand"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-6",
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 2144,
+      "triangles": 4260
+    },
+    {
+      "node": "Dorsal surfaces of digits of hand.r",
+      "source_object": "Dorsal surfaces of digits of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Region of digits of hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-6",
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 2144,
+      "triangles": 4260
+    },
+    {
+      "node": "Dorsum of foot.l",
+      "source_object": "Dorsum of foot.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Regions of foot"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 176,
+      "triangles": 348
+    },
+    {
+      "node": "Dorsum of foot.r",
+      "source_object": "Dorsum of foot.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 176,
+      "triangles": 348
+    },
+    {
+      "node": "Dorsum of hand.l",
+      "source_object": "Dorsum of hand.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left upper limb",
+        "Region of hand"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 358,
+      "triangles": 712
+    },
+    {
+      "node": "Dorsum of hand.r",
+      "source_object": "Dorsum of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Region of hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 358,
+      "triangles": 712
+    },
+    {
+      "node": "Eminentia conchae.l",
+      "source_object": "Eminentia conchae.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 45,
+      "triangles": 61
+    },
+    {
+      "node": "Eminentia conchae.r",
+      "source_object": "Eminentia conchae.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 45,
+      "triangles": 61
+    },
+    {
+      "node": "Eminentia fossae triangularis.l",
+      "source_object": "Eminentia fossae triangularis.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 39,
+      "triangles": 51
+    },
+    {
+      "node": "Eminentia fossae triangularis.r",
+      "source_object": "Eminentia fossae triangularis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 39,
+      "triangles": 51
+    },
+    {
+      "node": "Eminentia scaphae.l",
+      "source_object": "Eminentia scaphae.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 72,
+      "triangles": 103
+    },
+    {
+      "node": "Eminentia scaphae.r",
+      "source_object": "Eminentia scaphae.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 72,
+      "triangles": 103
+    },
+    {
+      "node": "Epigastric region.l",
+      "source_object": "Epigastric region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Epigastric region",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 94,
+      "triangles": 184
+    },
+    {
+      "node": "Epigastric region.r",
+      "source_object": "Epigastric region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Epigastric region",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 94,
+      "triangles": 184
+    },
+    {
+      "node": "Eyebrow.l",
+      "source_object": "Eyebrow.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Frontal region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 28,
+      "triangles": 52
+    },
+    {
+      "node": "Eyebrow.r",
+      "source_object": "Eyebrow.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Frontal region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 28,
+      "triangles": 52
+    },
+    {
+      "node": "Femoral triangle.l",
+      "source_object": "Femoral triangle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of thigh",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-8",
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 108,
+      "triangles": 212
+    },
+    {
+      "node": "Femoral triangle.r",
+      "source_object": "Femoral triangle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of thigh",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-8",
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 108,
+      "triangles": 212
+    },
+    {
+      "node": "Fossa antihelica.l",
+      "source_object": "Fossa antihelica.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 42,
+      "triangles": 61
+    },
+    {
+      "node": "Fossa antihelica.r",
+      "source_object": "Fossa antihelica.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 42,
+      "triangles": 61
+    },
+    {
+      "node": "Frontal region.l",
+      "source_object": "Frontal region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Frontal region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-5",
+        "Skin-5'",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 278,
+      "triangles": 552
+    },
+    {
+      "node": "Frontal region.r",
+      "source_object": "Frontal region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Frontal region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-5",
+        "Skin-5'",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 278,
+      "triangles": 552
+    },
+    {
+      "node": "Gluteal fold.l",
+      "source_object": "Gluteal fold.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Gluteal region",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 28,
+      "triangles": 52
+    },
+    {
+      "node": "Gluteal fold.r",
+      "source_object": "Gluteal fold.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Gluteal region",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 28,
+      "triangles": 52
+    },
+    {
+      "node": "Gluteal region.l",
+      "source_object": "Gluteal region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Gluteal region",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-4",
+        "Skin-5",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 418,
+      "triangles": 832
+    },
+    {
+      "node": "Gluteal region.r",
+      "source_object": "Gluteal region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Gluteal region",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-4",
+        "Skin-5",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 418,
+      "triangles": 832
+    },
+    {
+      "node": "Greater supraclavicular fossa.l",
+      "source_object": "Greater supraclavicular fossa.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Lateral region of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-4",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 200
+    },
+    {
+      "node": "Greater supraclavicular fossa.r",
+      "source_object": "Greater supraclavicular fossa.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Lateral region of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-4",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 200
+    },
+    {
+      "node": "Hallucial eminence.l",
+      "source_object": "Hallucial eminence.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Metatarsal region"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 132,
+      "triangles": 260
+    },
+    {
+      "node": "Hallucial eminence.r",
+      "source_object": "Hallucial eminence.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Metatarsal region",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 132,
+      "triangles": 260
+    },
+    {
+      "node": "Heel region.l",
+      "source_object": "Heel region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Regions of foot"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-6",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 314,
+      "triangles": 624
+    },
+    {
+      "node": "Heel region.r",
+      "source_object": "Heel region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-6",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 314,
+      "triangles": 624
+    },
+    {
+      "node": "Helix.l",
+      "source_object": "Helix.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 289,
+      "triangles": 473
+    },
+    {
+      "node": "Helix.r",
+      "source_object": "Helix.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 289,
+      "triangles": 473
+    },
+    {
+      "node": "Hip region.l",
+      "source_object": "Hip region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Regions of lower limb"
+      ],
+      "source_materials": [
+        "Skin-4",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 84,
+      "triangles": 164
+    },
+    {
+      "node": "Hip region.r",
+      "source_object": "Hip region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of lower limb",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-4",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 84,
+      "triangles": 164
+    },
+    {
+      "node": "Hypochondriac region.l",
+      "source_object": "Hypochondriac region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of abdomen",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 128,
+      "triangles": 252
+    },
+    {
+      "node": "Hypochondriac region.r",
+      "source_object": "Hypochondriac region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of abdomen",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 128,
+      "triangles": 252
+    },
+    {
+      "node": "Hypogastric region.l",
+      "source_object": "Hypogastric region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of abdomen",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-1",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 150,
+      "triangles": 296
+    },
+    {
+      "node": "Hypogastric region.r",
+      "source_object": "Hypogastric region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of abdomen",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-1",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 150,
+      "triangles": 296
+    },
+    {
+      "node": "Infra-orbital region.l",
+      "source_object": "Infra-orbital region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of face"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 74,
+      "triangles": 136
+    },
+    {
+      "node": "Infra-orbital region.r",
+      "source_object": "Infra-orbital region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of face"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 74,
+      "triangles": 136
+    },
+    {
+      "node": "Infraclavicular fossa.l",
+      "source_object": "Infraclavicular fossa.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of thorax",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-4",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 108,
+      "triangles": 212
+    },
+    {
+      "node": "Infraclavicular fossa.r",
+      "source_object": "Infraclavicular fossa.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of thorax",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-4",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 108,
+      "triangles": 212
+    },
+    {
+      "node": "Inframammary region.l",
+      "source_object": "Inframammary region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Pectoral region",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 48,
+      "triangles": 92
+    },
+    {
+      "node": "Inframammary region.r",
+      "source_object": "Inframammary region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Pectoral region",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 48,
+      "triangles": 92
+    },
+    {
+      "node": "Infrascapular region.l",
+      "source_object": "Infrascapular region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 242,
+      "triangles": 480
+    },
+    {
+      "node": "Infrascapular region.r",
+      "source_object": "Infrascapular region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 242,
+      "triangles": 480
+    },
+    {
+      "node": "Inguinal region.l",
+      "source_object": "Inguinal region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of abdomen",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-7",
+        "Skin-1",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 88,
+      "triangles": 172
+    },
+    {
+      "node": "Inguinal region.r",
+      "source_object": "Inguinal region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of abdomen",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-7",
+        "Skin-1",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 88,
+      "triangles": 172
+    },
+    {
+      "node": "Interscapular region.l",
+      "source_object": "Interscapular region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 136,
+      "triangles": 268
+    },
+    {
+      "node": "Interscapular region.r",
+      "source_object": "Interscapular region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 136,
+      "triangles": 268
+    },
+    {
+      "node": "Intertragic incisure.l",
+      "source_object": "Intertragic incisure.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 46,
+      "triangles": 71
+    },
+    {
+      "node": "Intertragic incisure.r",
+      "source_object": "Intertragic incisure.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 46,
+      "triangles": 71
+    },
+    {
+      "node": "Labial commissure.l",
+      "source_object": "Labial commissure.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Oral region"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 72,
+      "triangles": 140
+    },
+    {
+      "node": "Labial commissure.r",
+      "source_object": "Labial commissure.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Oral region"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 72,
+      "triangles": 140
+    },
+    {
+      "node": "Lateral bicipital groove.l",
+      "source_object": "Lateral bicipital groove.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of arm",
+        "Left upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 52,
+      "triangles": 100
+    },
+    {
+      "node": "Lateral bicipital groove.r",
+      "source_object": "Lateral bicipital groove.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of arm",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 52,
+      "triangles": 100
+    },
+    {
+      "node": "Lateral border of foot.l",
+      "source_object": "Lateral border of foot.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Regions of foot"
+      ],
+      "source_materials": [
+        "Skin-6",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 154,
+      "triangles": 304
+    },
+    {
+      "node": "Lateral border of foot.r",
+      "source_object": "Lateral border of foot.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-6",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 154,
+      "triangles": 304
+    },
+    {
+      "node": "Lateral border of forearm.l",
+      "source_object": "Lateral border of forearm.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Antebrachial region",
+        "Left upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 80,
+      "triangles": 156
+    },
+    {
+      "node": "Lateral border of forearm.r",
+      "source_object": "Lateral border of forearm.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Antebrachial region",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 80,
+      "triangles": 156
+    },
+    {
+      "node": "Lateral malleolus.l",
+      "source_object": "Lateral malleolus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Posterior region of ankle"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-3",
+        "Skin-8",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Lateral malleolus.r",
+      "source_object": "Lateral malleolus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Posterior region of ankle",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-3",
+        "Skin-8",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Lateral part of longitudinal arch of foot.l",
+      "source_object": "Lateral part of longitudinal arch of foot.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Longitudinal arch of foot"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 80,
+      "triangles": 156
+    },
+    {
+      "node": "Lateral part of longitudinal arch of foot.r",
+      "source_object": "Lateral part of longitudinal arch of foot.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Longitudinal arch of foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 80,
+      "triangles": 156
+    },
+    {
+      "node": "Lateral region of abdomen.l",
+      "source_object": "Lateral region of abdomen.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of abdomen",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-8",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 182,
+      "triangles": 360
+    },
+    {
+      "node": "Lateral region of abdomen.r",
+      "source_object": "Lateral region of abdomen.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of abdomen",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-8",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 182,
+      "triangles": 360
+    },
+    {
+      "node": "Lateral region of neck.l",
+      "source_object": "Lateral region of neck.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Lateral region of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-4",
+        "Skin-3",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 232,
+      "triangles": 460
+    },
+    {
+      "node": "Lateral region of neck.r",
+      "source_object": "Lateral region of neck.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Lateral region of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-4",
+        "Skin-3",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 232,
+      "triangles": 460
+    },
+    {
+      "node": "Lateral region of thorax.l",
+      "source_object": "Lateral region of thorax.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of thorax",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-8",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 396,
+      "triangles": 788
+    },
+    {
+      "node": "Lateral region of thorax.r",
+      "source_object": "Lateral region of thorax.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of thorax",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-8",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 396,
+      "triangles": 788
+    },
+    {
+      "node": "Lateral retromalleolar region.l",
+      "source_object": "Lateral retromalleolar region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Posterior region of ankle"
+      ],
+      "source_materials": [
+        "Skin-3",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 108,
+      "triangles": 212
+    },
+    {
+      "node": "Lateral retromalleolar region.r",
+      "source_object": "Lateral retromalleolar region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Posterior region of ankle",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-3",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 108,
+      "triangles": 212
+    },
+    {
+      "node": "Lesser supraclavicular fossa.l",
+      "source_object": "Lesser supraclavicular fossa.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Neck",
+        "Sternocleidomastoid region",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-4",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 26,
+      "triangles": 48
+    },
+    {
+      "node": "Lesser supraclavicular fossa.r",
+      "source_object": "Lesser supraclavicular fossa.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Neck",
+        "Sternocleidomastoid region",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-4",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 26,
+      "triangles": 48
+    },
+    {
+      "node": "Lobule of auricle.l",
+      "source_object": "Lobule of auricle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 128,
+      "triangles": 219
+    },
+    {
+      "node": "Lobule of auricle.r",
+      "source_object": "Lobule of auricle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 128,
+      "triangles": 219
+    },
+    {
+      "node": "Lumbar region.l",
+      "source_object": "Lumbar region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-1",
+        "Skin-8",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 194,
+      "triangles": 384
+    },
+    {
+      "node": "Lumbar region.r",
+      "source_object": "Lumbar region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-1",
+        "Skin-8",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 194,
+      "triangles": 384
+    },
+    {
+      "node": "Mammary region.l",
+      "source_object": "Mammary region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Pectoral region",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 162,
+      "triangles": 320
+    },
+    {
+      "node": "Mammary region.r",
+      "source_object": "Mammary region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Pectoral region",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 162,
+      "triangles": 320
+    },
+    {
+      "node": "Mastoid region.l",
+      "source_object": "Mastoid region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of epicranium"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 60,
+      "triangles": 116
+    },
+    {
+      "node": "Mastoid region.r",
+      "source_object": "Mastoid region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of epicranium"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 60,
+      "triangles": 116
+    },
+    {
+      "node": "Medial bicipital groove.l",
+      "source_object": "Medial bicipital groove.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of arm",
+        "Left upper limb"
+      ],
+      "source_materials": [
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 40,
+      "triangles": 76
+    },
+    {
+      "node": "Medial bicipital groove.r",
+      "source_object": "Medial bicipital groove.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of arm",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 40,
+      "triangles": 76
+    },
+    {
+      "node": "Medial border of foot.l",
+      "source_object": "Medial border of foot.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Regions of foot"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-2",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 156,
+      "triangles": 308
+    },
+    {
+      "node": "Medial border of foot.r",
+      "source_object": "Medial border of foot.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-2",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 156,
+      "triangles": 308
+    },
+    {
+      "node": "Medial border of forearm.l",
+      "source_object": "Medial border of forearm.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Antebrachial region",
+        "Left upper limb"
+      ],
+      "source_materials": [
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 80,
+      "triangles": 156
+    },
+    {
+      "node": "Medial border of forearm.r",
+      "source_object": "Medial border of forearm.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Antebrachial region",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 80,
+      "triangles": 156
+    },
+    {
+      "node": "Medial malleolus.l",
+      "source_object": "Medial malleolus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Posterior region of ankle"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 78,
+      "triangles": 152
+    },
+    {
+      "node": "Medial malleolus.r",
+      "source_object": "Medial malleolus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Posterior region of ankle",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 78,
+      "triangles": 152
+    },
+    {
+      "node": "Medial part of longitudinal arch of foot.l",
+      "source_object": "Medial part of longitudinal arch of foot.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Longitudinal arch of foot"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 56,
+      "triangles": 108
+    },
+    {
+      "node": "Medial part of longitudinal arch of foot.r",
+      "source_object": "Medial part of longitudinal arch of foot.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Longitudinal arch of foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 56,
+      "triangles": 108
+    },
+    {
+      "node": "Medial retromalleolar region.l",
+      "source_object": "Medial retromalleolar region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Posterior region of ankle"
+      ],
+      "source_materials": [
+        "Skin-6",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 118,
+      "triangles": 232
+    },
+    {
+      "node": "Medial retromalleolar region.r",
+      "source_object": "Medial retromalleolar region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Posterior region of ankle",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-6",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 118,
+      "triangles": 232
+    },
+    {
+      "node": "Mental region.l",
+      "source_object": "Mental region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of face"
+      ],
+      "source_materials": [
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 106,
+      "triangles": 208
+    },
+    {
+      "node": "Mental region.r",
+      "source_object": "Mental region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of face"
+      ],
+      "source_materials": [
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 106,
+      "triangles": 208
+    },
+    {
+      "node": "Mentolabial sulcus.l",
+      "source_object": "Mentolabial sulcus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of face"
+      ],
+      "source_materials": [
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 56,
+      "triangles": 108
+    },
+    {
+      "node": "Mentolabial sulcus.r",
+      "source_object": "Mentolabial sulcus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of face"
+      ],
+      "source_materials": [
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 56,
+      "triangles": 108
+    },
+    {
+      "node": "Metatarsal region.l",
+      "source_object": "Metatarsal region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Metatarsal region"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 248,
+      "triangles": 492
+    },
+    {
+      "node": "Metatarsal region.r",
+      "source_object": "Metatarsal region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Metatarsal region",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 248,
+      "triangles": 492
+    },
+    {
+      "node": "Muscular triangle.l",
+      "source_object": "Muscular triangle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Infrahyoid region",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-4",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 132,
+      "triangles": 260
+    },
+    {
+      "node": "Muscular triangle.r",
+      "source_object": "Muscular triangle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Infrahyoid region",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-4",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 132,
+      "triangles": 260
+    },
+    {
+      "node": "Nasal region.l",
+      "source_object": "Nasal region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Nasal region"
+      ],
+      "source_materials": [
+        "Skin-5",
+        "Skin-5'",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 304,
+      "triangles": 608
+    },
+    {
+      "node": "Nasal region.r",
+      "source_object": "Nasal region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Nasal region"
+      ],
+      "source_materials": [
+        "Skin-5",
+        "Skin-5'",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 304,
+      "triangles": 608
+    },
+    {
+      "node": "Nasolabial sulcus.l",
+      "source_object": "Nasolabial sulcus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of face"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 50,
+      "triangles": 96
+    },
+    {
+      "node": "Nasolabial sulcus.r",
+      "source_object": "Nasolabial sulcus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of face"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 50,
+      "triangles": 96
+    },
+    {
+      "node": "Occipital region.l",
+      "source_object": "Occipital region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of epicranium"
+      ],
+      "source_materials": [
+        "Skin-3",
+        "Skin-8",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 174,
+      "triangles": 344
+    },
+    {
+      "node": "Occipital region.r",
+      "source_object": "Occipital region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of epicranium"
+      ],
+      "source_materials": [
+        "Skin-3",
+        "Skin-8",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 174,
+      "triangles": 344
+    },
+    {
+      "node": "Oral region.l",
+      "source_object": "Oral region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Oral region"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 338,
+      "triangles": 672
+    },
+    {
+      "node": "Oral region.r",
+      "source_object": "Oral region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Oral region"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 338,
+      "triangles": 672
+    },
+    {
+      "node": "Orbital region.l",
+      "source_object": "Orbital region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Orbital region"
+      ],
+      "source_materials": [
+        "Skin-5",
+        "Skin-5'",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 292,
+      "triangles": 584
+    },
+    {
+      "node": "Orbital region.r",
+      "source_object": "Orbital region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Orbital region"
+      ],
+      "source_materials": [
+        "Skin-5",
+        "Skin-5'",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 292,
+      "triangles": 584
+    },
+    {
+      "node": "Palm.l",
+      "source_object": "Palm.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left upper limb",
+        "Palm"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-6",
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 298,
+      "triangles": 592
+    },
+    {
+      "node": "Palm.r",
+      "source_object": "Palm.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Palm",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-6",
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 298,
+      "triangles": 592
+    },
+    {
+      "node": "Palmar surfaces of digits of hand.l",
+      "source_object": "Palmar surfaces of digits of hand.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left upper limb",
+        "Region of digits of hand"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 1922,
+      "triangles": 3836
+    },
+    {
+      "node": "Palmar surfaces of digits of hand.r",
+      "source_object": "Palmar surfaces of digits of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Region of digits of hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 1922,
+      "triangles": 3836
+    },
+    {
+      "node": "Parietal region.l",
+      "source_object": "Parietal region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of epicranium"
+      ],
+      "source_materials": [
+        "Skin-5",
+        "Skin-5'",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 254,
+      "triangles": 504
+    },
+    {
+      "node": "Parietal region.r",
+      "source_object": "Parietal region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of epicranium"
+      ],
+      "source_materials": [
+        "Skin-5",
+        "Skin-5'",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 254,
+      "triangles": 504
+    },
+    {
+      "node": "Parotideomasseteric region.l",
+      "source_object": "Parotideomasseteric region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of face"
+      ],
+      "source_materials": [
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 118,
+      "triangles": 232
+    },
+    {
+      "node": "Parotideomasseteric region.r",
+      "source_object": "Parotideomasseteric region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of face"
+      ],
+      "source_materials": [
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 118,
+      "triangles": 232
+    },
+    {
+      "node": "Pectoral region.l",
+      "source_object": "Pectoral region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Pectoral region",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 258,
+      "triangles": 516
+    },
+    {
+      "node": "Pectoral region.r",
+      "source_object": "Pectoral region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Pectoral region",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 258,
+      "triangles": 516
+    },
+    {
+      "node": "Philtrum.l",
+      "source_object": "Philtrum.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Oral region"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "node": "Philtrum.r",
+      "source_object": "Philtrum.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Oral region"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "node": "Plantar surfaces of digits of foot.l",
+      "source_object": "Plantar surfaces of digits of foot.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Region of digits of foot"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 1016,
+      "triangles": 2028
+    },
+    {
+      "node": "Plantar surfaces of digits of foot.r",
+      "source_object": "Plantar surfaces of digits of foot.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Region of digits of foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 1016,
+      "triangles": 2028
+    },
+    {
+      "node": "Popliteal fossa.l",
+      "source_object": "Popliteal fossa.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Posterior region of knee"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-2",
+        "Skin-5",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 62,
+      "triangles": 120
+    },
+    {
+      "node": "Popliteal fossa.r",
+      "source_object": "Popliteal fossa.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Posterior region of knee",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-2",
+        "Skin-5",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 62,
+      "triangles": 120
+    },
+    {
+      "node": "Posterior auricular groove.l",
+      "source_object": "Posterior auricular groove.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 94,
+      "triangles": 184
+    },
+    {
+      "node": "Posterior auricular groove.r",
+      "source_object": "Posterior auricular groove.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 94,
+      "triangles": 184
+    },
+    {
+      "node": "Posterior region of arm.l",
+      "source_object": "Posterior region of arm.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Brachial region",
+        "Left upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 458,
+      "triangles": 912
+    },
+    {
+      "node": "Posterior region of arm.r",
+      "source_object": "Posterior region of arm.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Brachial region",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-5",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 458,
+      "triangles": 912
+    },
+    {
+      "node": "Posterior region of elbow.l",
+      "source_object": "Posterior region of elbow.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Cubital region",
+        "Left upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-5",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 242,
+      "triangles": 480
+    },
+    {
+      "node": "Posterior region of elbow.r",
+      "source_object": "Posterior region of elbow.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Cubital region",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-5",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 242,
+      "triangles": 480
+    },
+    {
+      "node": "Posterior region of forearm.l",
+      "source_object": "Posterior region of forearm.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Antebrachial region",
+        "Left upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 668,
+      "triangles": 1332
+    },
+    {
+      "node": "Posterior region of forearm.r",
+      "source_object": "Posterior region of forearm.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Antebrachial region",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 668,
+      "triangles": 1332
+    },
+    {
+      "node": "Posterior region of knee.l",
+      "source_object": "Posterior region of knee.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Posterior region of knee"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-3",
+        "Skin-5",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 324,
+      "triangles": 644
+    },
+    {
+      "node": "Posterior region of knee.r",
+      "source_object": "Posterior region of knee.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Posterior region of knee",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-3",
+        "Skin-5",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 324,
+      "triangles": 644
+    },
+    {
+      "node": "Posterior region of leg.l",
+      "source_object": "Posterior region of leg.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Posterior region of leg"
+      ],
+      "source_materials": [
+        "Skin-3",
+        "Skin-5",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 612,
+      "triangles": 1220
+    },
+    {
+      "node": "Posterior region of leg.r",
+      "source_object": "Posterior region of leg.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Posterior region of leg",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-3",
+        "Skin-5",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 612,
+      "triangles": 1220
+    },
+    {
+      "node": "Posterior region of neck.l",
+      "source_object": "Posterior region of neck.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Neck",
+        "Regions of neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-3",
+        "Skin-4",
+        "Skin-7",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 344,
+      "triangles": 684
+    },
+    {
+      "node": "Posterior region of neck.r",
+      "source_object": "Posterior region of neck.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Neck",
+        "Regions of neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-3",
+        "Skin-4",
+        "Skin-7",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 344,
+      "triangles": 684
+    },
+    {
+      "node": "Posterior region of thigh.l",
+      "source_object": "Posterior region of thigh.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Femoral region",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-3",
+        "Skin-4",
+        "Skin-5",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 502,
+      "triangles": 1000
+    },
+    {
+      "node": "Posterior region of thigh.r",
+      "source_object": "Posterior region of thigh.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Femoral region",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-3",
+        "Skin-4",
+        "Skin-5",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 502,
+      "triangles": 1000
+    },
+    {
+      "node": "Posterior region of wrist.l",
+      "source_object": "Posterior region of wrist.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Carpal region",
+        "Left upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 124,
+      "triangles": 240
+    },
+    {
+      "node": "Posterior region of wrist.r",
+      "source_object": "Posterior region of wrist.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Carpal region",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 124,
+      "triangles": 240
+    },
+    {
+      "node": "Presternal region.l",
+      "source_object": "Presternal region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of thorax",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-4",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 144,
+      "triangles": 284
+    },
+    {
+      "node": "Presternal region.r",
+      "source_object": "Presternal region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Anterior region of thorax",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-4",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 144,
+      "triangles": 284
+    },
+    {
+      "node": "Proximal transverse arch of foot.l",
+      "source_object": "Proximal transverse arch of foot.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Sole"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 46,
+      "triangles": 88
+    },
+    {
+      "node": "Proximal transverse arch of foot.r",
+      "source_object": "Proximal transverse arch of foot.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Right lower limb",
+        "Sole"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 46,
+      "triangles": 88
+    },
+    {
+      "node": "Radial foveola.l",
+      "source_object": "Radial foveola.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Carpal region",
+        "Left upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "node": "Radial foveola.r",
+      "source_object": "Radial foveola.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Carpal region",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "node": "Sacral region.l",
+      "source_object": "Sacral region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 88,
+      "triangles": 172
+    },
+    {
+      "node": "Sacral region.r",
+      "source_object": "Sacral region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 88,
+      "triangles": 172
+    },
+    {
+      "node": "Scapha.l",
+      "source_object": "Scapha.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 47,
+      "triangles": 69
+    },
+    {
+      "node": "Scapha.r",
+      "source_object": "Scapha.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 47,
+      "triangles": 69
+    },
+    {
+      "node": "Scapular region.l",
+      "source_object": "Scapular region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left upper limb",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-3",
+        "Skin-4",
+        "Skin-7",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 344,
+      "triangles": 676
+    },
+    {
+      "node": "Scapular region.r",
+      "source_object": "Scapular region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of trunk",
+        "Right upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-3",
+        "Skin-4",
+        "Skin-7",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 344,
+      "triangles": 676
+    },
+    {
+      "node": "Sole.l",
+      "source_object": "Sole.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Left lower limb",
+        "Sole"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 90,
+      "triangles": 176
+    },
+    {
+      "node": "Sole.r",
+      "source_object": "Sole.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Right lower limb",
+        "Sole"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 90,
+      "triangles": 176
+    },
+    {
+      "node": "Sternocleidomastoid region.l",
+      "source_object": "Sternocleidomastoid region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Neck",
+        "Sternocleidomastoid region",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-4",
+        "Skin-3",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 274,
+      "triangles": 544
+    },
+    {
+      "node": "Sternocleidomastoid region.r",
+      "source_object": "Sternocleidomastoid region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Neck",
+        "Sternocleidomastoid region",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-4",
+        "Skin-3",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 274,
+      "triangles": 544
+    },
+    {
+      "node": "Submandibular triangle.l",
+      "source_object": "Submandibular triangle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Neck",
+        "Suprahyoid region",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 80,
+      "triangles": 156
+    },
+    {
+      "node": "Submandibular triangle.r",
+      "source_object": "Submandibular triangle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Neck",
+        "Suprahyoid region",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 80,
+      "triangles": 156
+    },
+    {
+      "node": "Submental triangle.l",
+      "source_object": "Submental triangle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Neck",
+        "Suprahyoid region",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 64,
+      "triangles": 124
+    },
+    {
+      "node": "Submental triangle.r",
+      "source_object": "Submental triangle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Neck",
+        "Suprahyoid region",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 64,
+      "triangles": 124
+    },
+    {
+      "node": "Temporal region.l",
+      "source_object": "Temporal region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of epicranium"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-5'",
+        "Skin-5''",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 220,
+      "triangles": 436
+    },
+    {
+      "node": "Temporal region.r",
+      "source_object": "Temporal region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of epicranium"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-5'",
+        "Skin-5''",
+        "Skin-8",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 220,
+      "triangles": 436
+    },
+    {
+      "node": "Tragus.l",
+      "source_object": "Tragus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 50,
+      "triangles": 76
+    },
+    {
+      "node": "Tragus.r",
+      "source_object": "Tragus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 50,
+      "triangles": 76
+    },
+    {
+      "node": "Triangle of auscultation.l",
+      "source_object": "Triangle of auscultation.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 12,
+      "triangles": 20
+    },
+    {
+      "node": "Triangle of auscultation.r",
+      "source_object": "Triangle of auscultation.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 12,
+      "triangles": 20
+    },
+    {
+      "node": "Triangular fossa.l",
+      "source_object": "Triangular fossa.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 41,
+      "triangles": 58
+    },
+    {
+      "node": "Triangular fossa.r",
+      "source_object": "Triangular fossa.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Auricular region",
+        "Head"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 41,
+      "triangles": 58
+    },
+    {
+      "node": "Tubercle of upper lip.l",
+      "source_object": "Tubercle of upper lip.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Oral region"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 12,
+      "triangles": 20
+    },
+    {
+      "node": "Tubercle of upper lip.r",
+      "source_object": "Tubercle of upper lip.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Oral region"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 12,
+      "triangles": 20
+    },
+    {
+      "node": "Umbilical region.l",
+      "source_object": "Umbilical region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of trunk",
+        "Trunk",
+        "Umbilical region"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 118,
+      "triangles": 232
+    },
+    {
+      "node": "Umbilical region.r",
+      "source_object": "Umbilical region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of trunk",
+        "Trunk",
+        "Umbilical region"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 118,
+      "triangles": 232
+    },
+    {
+      "node": "Umbilicus.l",
+      "source_object": "Umbilicus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of trunk",
+        "Trunk",
+        "Umbilical region"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 22,
+      "triangles": 40
+    },
+    {
+      "node": "Umbilicus.r",
+      "source_object": "Umbilicus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of trunk",
+        "Trunk",
+        "Umbilical region"
+      ],
+      "source_materials": [
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 22,
+      "triangles": 40
+    },
+    {
+      "node": "Urogenital region.l",
+      "source_object": "Urogenital region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of perineum"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 646,
+      "triangles": 1284
+    },
+    {
+      "node": "Urogenital region.r",
+      "source_object": "Urogenital region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of perineum"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 646,
+      "triangles": 1284
+    },
+    {
+      "node": "Vertebral region.l",
+      "source_object": "Vertebral region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 292,
+      "triangles": 580
+    },
+    {
+      "node": "Vertebral region.r",
+      "source_object": "Vertebral region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Regions of trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-7",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 292,
+      "triangles": 580
+    },
+    {
+      "node": "Zygomatic region.l",
+      "source_object": "Zygomatic region.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of face"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "left",
+      "vertices": 108,
+      "triangles": 212
+    },
+    {
+      "node": "Zygomatic region.r",
+      "source_object": "Zygomatic region.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Head",
+        "Regions of face"
+      ],
+      "source_materials": [
+        "Skin-5'",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 108,
+      "triangles": 212
+    }
+  ]
+}

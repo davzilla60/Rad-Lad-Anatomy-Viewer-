@@ -1,0 +1,21 @@
+{
+  "id": "wrist-hand-right",
+  "description": "Right wrist and hand regional asset (distal forearm to fingertips) for the Phase 1 wrist prototype.",
+  "side": "r",
+  "bbox_min": [-0.36, -0.12, 0.60],
+  "bbox_max": [-0.16, 0.12, 0.90],
+  "require_center_x_max": -0.10,
+  "include_collections": [
+    "1: Skeletal system",
+    "3: Joints",
+    "4: Muscular system",
+    "5: Cardiovascular system",
+    "7: Nervous system & Sense organs",
+    "9: Regions of human body"
+  ],
+  "exclude_collections_any": ["Right lower limb", "Left lower limb", "Trunk", "Lower limb"],
+  "exclude_name_regex": "(?i)(hairs|nail plate|perionyx)",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "max_subsurf_level": 1,
+  "output": "assets/models/regions/wrist-hand-right.glb"
+}

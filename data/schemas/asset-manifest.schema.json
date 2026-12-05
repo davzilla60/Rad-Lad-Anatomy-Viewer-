@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "assets"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "type",
+          "role",
+          "distributed",
+          "author",
+          "licence",
+          "permissions",
+          "evidence",
+          "files",
+          "derived_from",
+          "verification",
+          "publication_status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "licence": {
+            "type": "string"
+          },
+          "distributed": {
+            "type": "boolean"
+          },
+          "permissions": {
+            "type": "object",
+            "required": [
+              "commercial",
+              "redistribution",
+              "adaptation"
+            ],
+            "properties": {
+              "commercial": {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown",
+                  "conditional"
+                ]
+              },
+              "redistribution": {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown",
+                  "conditional"
+                ]
+              },
+              "adaptation": {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown",
+                  "conditional"
+                ]
+              }
+            }
+          },
+          "verification": {
+            "type": "object",
+            "required": [
+              "status",
+              "date",
+              "reviewer"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "Unverified",
+                  "Under review",
+                  "Approved",
+                  "Restricted",
+                  "Rejected"
+                ]
+              },
+              "date": {
+                "type": "string"
+              },
+              "reviewer": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          },
+          "publication_status": {
+            "enum": [
+              "not-publishable",
+              "preview-only",
+              "publishable"
+            ]
+          },
+          "files": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "path"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "$id": "https://rad-lad.local/schemas/asset-manifest.schema.json"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../schemas/systems.schema.json",
+  "systems": [
+    { "id": "integumentary", "name": "Integumentary (skin regions)", "colour": "#e3b8a0", "depth": 0, "status": "available" },
+    { "id": "fascial", "name": "Fascia, retinacula and sheaths", "colour": "#d8cbb5", "depth": 1, "status": "available", "note": "Rad-Lad layer grouping; anatomically part of the muscular system." },
+    { "id": "cardiovascular-venous", "name": "Veins", "colour": "#3550c0", "depth": 2, "status": "available" },
+    { "id": "muscular", "name": "Muscular", "colour": "#b34038", "depth": 3, "status": "available" },
+    { "id": "nervous-peripheral", "name": "Peripheral nervous", "colour": "#f2d540", "depth": 4, "status": "available" },
+    { "id": "cardiovascular-arterial", "name": "Arteries", "colour": "#cc2020", "depth": 4, "status": "available" },
+    { "id": "articular", "name": "Articular (joints and ligaments)", "colour": "#ccc69e", "depth": 5, "status": "available" },
+    { "id": "skeletal", "name": "Skeletal", "colour": "#e3d9c2", "depth": 6, "status": "available" },
+    { "id": "nervous-central", "name": "Central nervous", "colour": "#e8c070", "depth": 6, "status": "planned" },
+    { "id": "respiratory", "name": "Respiratory", "colour": "#e09aa0", "depth": 6, "status": "planned" },
+    { "id": "digestive", "name": "Digestive", "colour": "#d0906a", "depth": 6, "status": "planned" },
+    { "id": "urinary", "name": "Urinary", "colour": "#c8a040", "depth": 6, "status": "planned" },
+    { "id": "endocrine", "name": "Endocrine", "colour": "#a070c0", "depth": 6, "status": "planned" },
+    { "id": "lymphatic", "name": "Lymphatic", "colour": "#70b070", "depth": 6, "status": "planned" },
+    { "id": "reproductive", "name": "Reproductive", "colour": "#c07090", "depth": 6, "status": "planned" },
+    { "id": "sensory", "name": "Sensory organs", "colour": "#60a0c0", "depth": 6, "status": "planned" }
+  ]
+}

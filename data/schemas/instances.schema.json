@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Concept instances on reference bodies",
+  "type": "object",
+  "required": [
+    "instances"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "instances": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "concept",
+          "laterality",
+          "reference_body",
+          "asset",
+          "node",
+          "depth"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+\\.(left|right|unsided)@[a-z0-9-]+$"
+          },
+          "concept": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "laterality": {
+            "enum": [
+              "left",
+              "right",
+              "unsided"
+            ]
+          },
+          "reference_body": {
+            "type": "string"
+          },
+          "asset": {
+            "type": "string"
+          },
+          "node": {
+            "type": "string"
+          },
+          "depth": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10
+          },
+          "triangles": {
+            "type": "integer"
+          }
+        }
+      }
+    }
+  },
+  "$id": "https://rad-lad.local/schemas/instances.schema.json"
+}

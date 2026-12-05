@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "systems"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "systems": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "colour",
+          "depth",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "colour": {
+            "type": "string",
+            "pattern": "^#[0-9a-f]{6}$"
+          },
+          "depth": {
+            "type": "integer"
+          },
+          "status": {
+            "enum": [
+              "available",
+              "planned"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "$id": "https://rad-lad.local/schemas/systems.schema.json"
+}

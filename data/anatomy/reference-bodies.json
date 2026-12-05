@@ -1,0 +1,13 @@
+{
+  "$schema": "../schemas/reference-bodies.schema.json",
+  "reference_bodies": [
+    {
+      "id": "za-adult",
+      "name": "Z-Anatomy adult reference body",
+      "description": "Generic adult reference body of the Z-Anatomy atlas (derived from BodyParts3D). Not patient-specific; dimensions are illustrative.",
+      "source_asset": "src-zanatomy-template",
+      "coordinate_system": "metres; +Y superior, +Z anterior, +X subject's left (glTF)",
+      "status": "available"
+    }
+  ]
+}

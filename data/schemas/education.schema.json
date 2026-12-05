@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Educational content for one concept",
+  "type": "object",
+  "required": [
+    "concept",
+    "status",
+    "fields",
+    "imaging_relevance"
+  ],
+  "$defs": {
+    "text": {
+      "type": "object",
+      "required": [
+        "level",
+        "text",
+        "references",
+        "review_status"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "level": {
+          "enum": [
+            "foundation",
+            "intermediate",
+            "advanced"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "review_status": {
+          "enum": [
+            "draft",
+            "unreviewed",
+            "in_review",
+            "approved",
+            "rejected"
+          ]
+        },
+        "modality": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "concept": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "unreviewed",
+        "in_review",
+        "approved",
+        "rejected"
+      ]
+    },
+    "provenance": {
+      "type": "string"
+    },
+    "disclaimer": {
+      "type": "string"
+    },
+    "fields": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "overview": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "anatomy": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "function": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "relationships": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "blood_supply": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "innervation": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "surface_anatomy": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "clinical_relevance": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "variants": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "biomechanics": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        }
+      }
+    },
+    "imaging_relevance": {
+      "type": "object",
+      "required": [
+        "status",
+        "modalities"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "draft",
+            "unreviewed",
+            "in_review",
+            "approved",
+            "rejected"
+          ]
+        },
+        "modalities": {
+          "type": "array",
+          "items": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/text"
+              },
+              {
+                "required": [
+                  "modality"
+                ],
+                "properties": {
+                  "modality": {
+                    "enum": [
+                      "xray",
+                      "ct",
+                      "mri",
+                      "ultrasound",
+                      "fluoroscopy",
+                      "angiography",
+                      "nuclear-medicine"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "appearance": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "projections_planes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "positioning_protocols": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "clinical_imaging": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "pitfalls": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "related_resources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "$id": "https://rad-lad.local/schemas/education.schema.json"
+}

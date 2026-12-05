@@ -1,0 +1,11 @@
+{
+  "$schema": "../schemas/links.schema.json",
+  "allowed_hosts": [],
+  "links": [
+    { "id": "link-wrist-xray", "title": "Wrist X-ray positioning", "kind": "positioning-guide", "url": null, "targets": ["scaphoid-bone"], "status": "planned" },
+    { "id": "link-wrist-ct", "title": "Wrist CT protocol", "kind": "protocol", "url": null, "targets": ["scaphoid-bone"], "status": "planned" },
+    { "id": "link-wrist-mri", "title": "Wrist MRI protocol", "kind": "protocol", "url": null, "targets": ["scaphoid-bone"], "status": "planned" },
+    { "id": "link-scaphoid-fracture", "title": "Scaphoid fracture", "kind": "pathology", "url": null, "targets": ["scaphoid-bone"], "status": "planned" },
+    { "id": "link-wrist-simulator", "title": "Wrist positioning simulator", "kind": "simulator", "url": null, "targets": ["scaphoid-bone"], "status": "planned" }
+  ]
+}

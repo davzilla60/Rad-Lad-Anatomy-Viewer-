@@ -1,0 +1,91 @@
+#!/usr/bin/env node
+// Schema validation + referential integrity for all data. Exit 1 on any error.
+import Ajv from "ajv/dist/2020.js";
+import addFormats from "ajv-formats";
+import { readdirSync } from "node:fs";
+import { DATA_FILES, educationFiles, loadAll, readJson } from "./lib/data.mjs";
+
+const errors = [];
+const warn = [];
+const ajv = new Ajv({ allErrors: true, strict: false });
+addFormats(ajv);
+for (const f of readdirSync(new URL("../data/schemas/", import.meta.url))) ajv.addSchema(readJson(`data/schemas/${f}`), f.replace(".schema.json", ""));
+
+const check = (path, schema) => {
+  const ok = ajv.validate(schema, readJson(path));
+  if (!ok) for (const e of ajv.errors) errors.push(`${path}${e.instancePath}: ${e.message}`);
+};
+for (const [p, s] of Object.entries(DATA_FILES)) check(p, s);
+for (const p of educationFiles()) check(p, "education");
+
+const all = loadAll();
+const dup = (arr, what) => {
+  const seen = new Set();
+  for (const x of arr) { if (seen.has(x)) errors.push(`duplicate ${what}: ${x}`); seen.add(x); }
+};
+dup(all.concepts.map((c) => c.id), "concept id");
+dup(all.instances.map((i) => i.id), "instance id");
+dup(all.manifest.map((a) => a.id), "asset id");
+dup(all.presets.map((p) => p.id), "preset id");
+dup(all.regions.map((r) => r.id), "region id");
+
+const conceptIds = new Set(all.concepts.map((c) => c.id));
+const aliasOwner = new Map();
+for (const c of all.concepts) for (const a of [...(c.aliases || []), ...(c.redirect_from || [])]) {
+  if (conceptIds.has(a)) errors.push(`alias '${a}' of ${c.id} collides with a concept id`);
+  if (aliasOwner.has(a) && aliasOwner.get(a) !== c.id) errors.push(`alias '${a}' used by ${aliasOwner.get(a)} and ${c.id}`);
+  aliasOwner.set(a, c.id);
+}
+const assetIds = new Set(all.manifest.map((a) => a.id));
+const regionIds = new Set(all.regions.map((r) => r.id));
+const systemIds = new Set(all.systems.map((s) => s.id));
+const bodyIds = new Set(all.bodies.map((b) => b.id));
+const refIds = new Set(all.references.map((r) => r.id));
+const linkIds = new Set(all.links.links.map((l) => l.id));
+const needConcept = (id, where) => { if (!conceptIds.has(id)) errors.push(`${where}: unknown concept '${id}'`); };
+
+for (const c of all.concepts) {
+  c.systems.forEach((s) => systemIds.has(s) || errors.push(`concept ${c.id}: unknown system ${s}`));
+  c.regions.forEach((r) => regionIds.has(r) || errors.push(`concept ${c.id}: unknown region ${r}`));
+}
+for (const i of all.instances) {
+  needConcept(i.concept, `instance ${i.id}`);
+  if (!assetIds.has(i.asset)) errors.push(`instance ${i.id}: unknown asset ${i.asset}`);
+  if (!bodyIds.has(i.reference_body)) errors.push(`instance ${i.id}: unknown reference body`);
+}
+for (const r of all.regions) if (r.viewer && !assetIds.has(r.viewer.asset)) errors.push(`region ${r.id}: unknown asset`);
+for (const r of all.regions) for (const f of r.viewer?.focus || []) needConcept(f, `region ${r.id} focus`);
+for (const p of all.presets) {
+  if (!regionIds.has(p.region)) errors.push(`preset ${p.id}: unknown region`);
+  for (const id of [...(p.isolate || []), ...(p.hidden || []), ...(p.focus || []), ...(p.label_structures || []), ...Object.keys(p.opacity || {}), ...(p.selected ? [p.selected] : [])]) needConcept(id, `preset ${p.id}`);
+  (p.visible_systems || []).forEach((s) => systemIds.has(s) || errors.push(`preset ${p.id}: unknown system ${s}`));
+}
+const relTypes = new Set(all.relationships.types);
+for (const r of all.relationships.relationships) {
+  needConcept(r.from, `relationship ${r.id}`); needConcept(r.to, `relationship ${r.id}`);
+  if (!relTypes.has(r.type)) errors.push(`relationship ${r.id}: unknown type ${r.type}`);
+  r.references.forEach((x) => refIds.has(x) || errors.push(`relationship ${r.id}: unknown reference ${x}`));
+}
+for (const l of all.links.links) {
+  l.targets.forEach((t) => needConcept(t, `link ${l.id}`));
+  if (l.status === "live") {
+    if (!l.url) errors.push(`link ${l.id}: live link without url`);
+    else if (!all.links.allowed_hosts.includes(new URL(l.url).host)) errors.push(`link ${l.id}: host not in allowed_hosts`);
+  }
+}
+for (const { path, doc } of all.education) {
+  needConcept(doc.concept, path);
+  const items = [...Object.values(doc.fields).flat(), ...Object.entries(doc.imaging_relevance).filter(([k, v]) => Array.isArray(v) && k !== "related_resources").flatMap(([, v]) => v)];
+  for (const it of items) {
+    it.references.forEach((x) => refIds.has(x) || errors.push(`${path}: unknown reference ${x}`));
+    if (it.review_status === "approved" && it.references.length === 0) errors.push(`${path}: approved statement without references: "${it.text.slice(0, 50)}"`);
+  }
+  (doc.imaging_relevance.related_resources || []).forEach((x) => linkIds.has(x) || errors.push(`${path}: unknown link ${x}`));
+}
+for (const s of [...(await import("./lib/data.mjs")).dataSources(all)]) if (!assetIds.has(s)) errors.push(`data source '${s}' not in asset manifest`);
+const hubRegions = all.hub.nodes.filter((n) => !n.region);
+if (hubRegions.length) warn.push(`${hubRegions.length} hub nodes without region`);
+
+warn.forEach((w) => console.warn("WARN ", w));
+if (errors.length) { errors.forEach((e) => console.error("ERROR", e)); console.error(`\n${errors.length} validation error(s)`); process.exit(1); }
+console.log(`Data valid: ${all.concepts.length} concepts, ${all.instances.length} instances, ${all.presets.length} presets, ${all.education.length} education records, ${all.manifest.length} manifest assets.`);

@@ -1,0 +1,141 @@
+#!/usr/bin/env node
+// Generate / merge anatomical concept and instance records from extraction sidecars
+// (provenance/derived/*.json written by scripts/blender/extract_region.py).
+//
+// Rules:
+//  - Concept IDs are assigned once and then frozen: an existing concept is matched by its
+//    Z-Anatomy source name, never re-slugged. Renames go into `aliases`.
+//  - Curated fields in existing records are never overwritten; only missing fields are filled.
+//  - Generated records start with every review status set to "unreviewed".
+//
+// Usage: node scripts/data/generate-region-records.mjs
+import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
+import { join } from "node:path";
+
+const ROOT = new URL("../../", import.meta.url).pathname;
+const read = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
+const write = (p, v) => writeFileSync(join(ROOT, p), JSON.stringify(v, null, 2) + "\n");
+
+const SIDE = { left: "left", right: "right" };
+export const baseName = (sourceName) => sourceName.replace(/\.(l|r)$/, "");
+export const slug = (s) =>
+  s.toLowerCase().replace(/\(|\)/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+export function classify(node) {
+  const cols = node.source_collections.join("|");
+  const name = baseName(node.source_object).toLowerCase();
+  const t = node.tissues;
+  if (cols.includes("9: Regions of human body")) return { kind: "surface-region", system: "integumentary" };
+  if (cols.includes("1: Skeletal system")) return { kind: "bone", system: "skeletal" };
+  if (cols.includes("3: Joints")) {
+    if (/membrane/.test(name)) return { kind: "membrane", system: "articular" };
+    if (/capsule/.test(name)) return { kind: "joint-capsule", system: "articular" };
+    if (/disc/.test(name)) return { kind: "articular-disc", system: "articular" };
+    return { kind: "ligament", system: "articular" };
+  }
+  if (cols.includes("5: Cardiovascular system")) {
+    if (t.includes("Vein") || /vein|venous/.test(name)) return { kind: "vein", system: "cardiovascular-venous" };
+    return { kind: "artery", system: "cardiovascular-arterial" };
+  }
+  if (cols.includes("7: Nervous system")) return { kind: "nerve", system: "nervous-peripheral" };
+  if (cols.includes("4: Muscular system")) {
+    if (/fascia|aponeurosis/.test(name)) return { kind: "fascia", system: "fascial" };
+    if (/retinaculum/.test(name)) return { kind: "retinaculum", system: "fascial" };
+    if (/sheath/.test(name)) return { kind: "tendon-sheath", system: "fascial" };
+    if (/ligament/.test(name)) return { kind: "ligament", system: "fascial" };
+    return { kind: "muscle", system: "muscular" };
+  }
+  return { kind: "other", system: "other" };
+}
+
+export function aliasesFor(name) {
+  const a = new Set();
+  const lower = name.toLowerCase();
+  if (/ bone$/.test(lower)) a.add(slug(lower.replace(/ bone$/, "")));
+  if (/ muscle$/.test(lower)) a.add(slug(lower.replace(/ muscle$/, "")));
+  return [...a];
+}
+
+const REVIEW_DEFAULT = { anatomy: "unreviewed", education: "unreviewed", imaging: "unreviewed", rights: "unreviewed", publication: "unpublished" };
+
+function main() {
+  const assets = read("data/asset-manifest.json").assets;
+  const conceptsDoc = existsSync(join(ROOT, "data/anatomy/concepts.json"))
+    ? read("data/anatomy/concepts.json")
+    : { $schema: "../schemas/concepts.schema.json", concepts: [] };
+  const instancesDoc = existsSync(join(ROOT, "data/anatomy/instances.json"))
+    ? read("data/anatomy/instances.json")
+    : { $schema: "../schemas/instances.schema.json", instances: [] };
+  const systems = Object.fromEntries(read("data/systems/systems.json").systems.map((s) => [s.id, s]));
+  const regions = read("data/regions/regions.json").regions;
+
+  const bySource = new Map(conceptsDoc.concepts.map((c) => [c.source_ids?.find((s) => s.source === "z-anatomy")?.id, c]));
+  const usedIds = new Set(conceptsDoc.concepts.map((c) => c.id));
+  const instById = new Map(instancesDoc.instances.map((i) => [i.id, i]));
+  const hubMap = [];
+
+  for (const file of readdirSync(join(ROOT, "provenance/derived")).filter((f) => f.endsWith(".json"))) {
+    const sidecar = read(`provenance/derived/${file}`);
+    const asset = assets.find((a) => a.files?.some((f) => f.path === sidecar.asset_output));
+    if (!asset) throw new Error(`No asset-manifest entry for ${sidecar.asset_output}`);
+
+    if (sidecar.config_id === "body-hub") {
+      for (const n of sidecar.nodes) {
+        const region = regions.find((r) =>
+          (r.hub_node_regex && new RegExp(r.hub_node_regex).test(n.node)) ||
+          (r.hub_collections || []).some((c) => n.source_collections.includes(c)));
+        hubMap.push({ node: n.node, region: region ? region.id : null, laterality: n.laterality });
+      }
+      continue;
+    }
+
+    for (const n of sidecar.nodes) {
+      const name = baseName(n.source_object);
+      let concept = bySource.get(name);
+      const { kind, system } = classify(n);
+      if (!concept) {
+        let id = slug(name);
+        if (usedIds.has(id)) id = `${id}-${kind}`;
+        usedIds.add(id);
+        concept = { id, name, source_ids: [{ source: "z-anatomy", id: name }] };
+        conceptsDoc.concepts.push(concept);
+        bySource.set(name, concept);
+      }
+      concept.kind ??= kind;
+      concept.systems ??= [system];
+      concept.regions ??= [];
+      concept.synonyms ??= [];
+      concept.aliases ??= aliasesFor(name);
+      concept.review ??= { ...REVIEW_DEFAULT };
+      for (const r of regions.filter((r) => r.viewer?.asset === asset.id)) {
+        if (!concept.regions.includes(r.id)) concept.regions.push(r.id);
+      }
+      const side = SIDE[n.laterality] ?? "unsided";
+      const instId = `${concept.id}.${side}@za-adult`;
+      const prev = instById.get(instId);
+      const inst = {
+        id: instId,
+        concept: concept.id,
+        laterality: side,
+        reference_body: "za-adult",
+        asset: asset.id,
+        node: n.node,
+        depth: systems[concept.systems[0]]?.depth ?? 6,
+        triangles: n.triangles,
+      };
+      if (prev) Object.assign(prev, { ...inst, ...Object.fromEntries(Object.entries(prev).filter(([k]) => !["node", "asset", "triangles"].includes(k))) });
+      else { instancesDoc.instances.push(inst); instById.set(instId, inst); }
+    }
+  }
+
+  conceptsDoc.concepts.sort((a, b) => a.id.localeCompare(b.id));
+  instancesDoc.instances.sort((a, b) => a.id.localeCompare(b.id));
+  write("data/anatomy/concepts.json", conceptsDoc);
+  write("data/anatomy/instances.json", instancesDoc);
+  write("data/regions/hub-nodes.json", { $schema: "../schemas/hub-nodes.schema.json", asset: "rl-model-body-hub", nodes: hubMap });
+  const unmapped = hubMap.filter((h) => !h.region).map((h) => h.node);
+  console.log(`concepts: ${conceptsDoc.concepts.length}, instances: ${instancesDoc.instances.length}, hub nodes: ${hubMap.length} (unmapped ${unmapped.length})`);
+  if (unmapped.length) console.log("  unmapped hub nodes:", unmapped.join(", "));
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) main();

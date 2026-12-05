@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "reference_bodies"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "reference_bodies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "source_asset",
+          "status"
+        ]
+      }
+    }
+  },
+  "$id": "https://rad-lad.local/schemas/reference-bodies.schema.json"
+}

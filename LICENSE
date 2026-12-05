@@ -1,0 +1,16 @@
+PLACEHOLDER – RAD-LAD CODE LICENCE NOT YET CHOSEN
+
+Copyright (c) 2026 Rad-Lad. All rights reserved.
+
+Until Rad-Lad chooses a licence for its original code (spec section 7.3), no permission
+is granted to use, copy, modify or distribute the original Rad-Lad source code in this
+repository (src/, scripts/, tests/), except as required to operate it for Rad-Lad.
+
+This notice does NOT apply to third-party material in this repository, which keeps its
+own licence:
+  - assets/models/**  – derived from Z-Anatomy and BodyParts3D, licensed CC BY-SA 4.0
+                        (see ATTRIBUTIONS.md and licenses/z-anatomy/License.txt)
+  - licenses/**       – third-party licence texts, unchanged
+  - bundled libraries – see THIRD_PARTY_NOTICES.md
+
+The release gate (scripts/release-gate.mjs) fails while this file is a placeholder.

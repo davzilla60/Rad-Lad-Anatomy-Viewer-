@@ -1,0 +1,258 @@
+"""Extract a regional or navigation asset from the Z-Anatomy Blender template.
+
+Run with Blender's Python (the `bpy` module, Blender 5.x) -- not with the system Python:
+
+    python scripts/blender/extract_region.py \
+        --source /path/outside/repo/Z-Anatomy/Startup.blend \
+        --config scripts/blender/configs/wrist.json \
+        --repo .
+
+What it does (reproducibly, from the original source file):
+  1. Opens the untouched source .blend (scripts in the file are NOT executed).
+  2. Selects mesh/curve objects by config: top-level collection, side suffix,
+     world-space bounding box, and exclusion rules (incl. licence-restricted sources).
+  3. Evaluates each object (modifiers applied, subdivision capped) into a new mesh,
+     baking the world transform so original scale (metres) and position are preserved.
+  4. Replaces source materials with simple tissue materials (Bone, Cartilage, ...).
+  5. Exports GLB (glTF converts Blender Z-up to Y-up: +Y superior, +Z anterior, +X left).
+  6. Writes a sidecar JSON listing every exported node with its source object name,
+     source collections, tissue, laterality and vertex/triangle counts.
+
+The sidecar is the provenance link between the derived asset and the original atlas.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import re
+import sys
+from pathlib import Path
+
+import bpy
+import mathutils
+
+TISSUE_COLOURS = {
+    "Bone": (0.89, 0.85, 0.76, 1.0),
+    "Cartilage": (0.68, 0.80, 0.86, 1.0),
+    "Ligament": (0.80, 0.78, 0.62, 1.0),
+    "Tendon": (0.86, 0.84, 0.74, 1.0),
+    "Muscle": (0.70, 0.25, 0.22, 1.0),
+    "Fascia": (0.85, 0.80, 0.72, 1.0),
+    "Artery": (0.80, 0.12, 0.12, 1.0),
+    "Vein": (0.20, 0.30, 0.75, 1.0),
+    "Nerve": (0.95, 0.85, 0.25, 1.0),
+    "Skin": (0.90, 0.72, 0.62, 1.0),
+    "Other": (0.70, 0.70, 0.70, 1.0),
+}
+
+TISSUE_RULES = [
+    (r"cartil", "Cartilage"),
+    (r"bone|osse", "Bone"),
+    (r"ligament|capsul|joint", "Ligament"),
+    (r"tendon|sheath|aponeur", "Tendon"),
+    (r"fasci|retinac|bursa", "Fascia"),
+    (r"muscle|insertion", "Muscle"),
+    (r"arter", "Artery"),
+    (r"vein|venous", "Vein"),
+    (r"nerve|neur", "Nerve"),
+    (r"skin|region|integument", "Skin"),
+]
+
+SIDE_SUFFIX = re.compile(r"\.(l|r)$")
+TOP_LEVEL = re.compile(r"^\d+: ")
+
+
+def tissue_for(material_name: str | None, object_cols: list[str]) -> str:
+    probe = (material_name or "").lower()
+    for pattern, tissue in TISSUE_RULES:
+        if re.search(pattern, probe):
+            return tissue
+    joined = " ".join(object_cols).lower()
+    if "regions of human body" in joined:
+        return "Skin"
+    if "skeletal" in joined:
+        return "Bone"
+    if "joints" in joined:
+        return "Ligament"
+    if "muscular" in joined:
+        return "Muscle"
+    if "nervous" in joined:
+        return "Nerve"
+    if "cardiovascular" in joined:
+        return "Artery"
+    return "Other"
+
+
+def world_bbox(obj):
+    pts = [obj.matrix_world @ mathutils.Vector(c) for c in obj.bound_box]
+    lo = mathutils.Vector((min(p.x for p in pts), min(p.y for p in pts), min(p.z for p in pts)))
+    hi = mathutils.Vector((max(p.x for p in pts), max(p.y for p in pts), max(p.z for p in pts)))
+    return lo, hi
+
+
+def intersects(lo, hi, bmin, bmax) -> bool:
+    return all(lo[i] <= bmax[i] and hi[i] >= bmin[i] for i in range(3))
+
+
+def select_objects(cfg: dict) -> list:
+    include = set(cfg["include_collections"])
+    exclude_any = set(cfg.get("exclude_collections_any", []))
+    name_ex = re.compile(cfg["exclude_name_regex"]) if cfg.get("exclude_name_regex") else None
+    restricted = re.compile(cfg["excluded_restricted_sources_regex"])
+    side = cfg.get("side", "both")
+    chosen, rejected_restricted = [], []
+    for obj in list(bpy.data.objects):
+        if obj.type not in {"MESH", "CURVE"}:
+            continue
+        cols = {c.name for c in obj.users_collection}
+        if not cols & include or cols & exclude_any:
+            continue
+        m = SIDE_SUFFIX.search(obj.name)
+        if side in ("l", "r"):
+            if not m or m.group(1) != side:
+                continue
+        elif not m and not cfg.get("allow_unsided", False):
+            continue
+        if name_ex and name_ex.search(obj.name):
+            continue
+        if obj.type == "MESH" and len(obj.data.vertices) < cfg.get("min_vertices", 3):
+            continue
+        if obj.type == "CURVE" and obj.data.bevel_depth == 0 and obj.data.bevel_object is None:
+            continue  # curves without thickness are guide lines, not structures
+        if "bbox_min" in cfg:
+            lo, hi = world_bbox(obj)
+            if not intersects(lo, hi, cfg["bbox_min"], cfg["bbox_max"]):
+                continue
+            centre = (lo + hi) / 2
+            if "require_center_x_max" in cfg and centre.x > cfg["require_center_x_max"]:
+                continue
+        if restricted.search(obj.name):
+            rejected_restricted.append(obj.name)
+            continue
+        chosen.append(obj)
+    return chosen, rejected_restricted
+
+
+def cap_subsurf(objs, max_level: int, curve_resolution: int, curve_bevel_resolution: int):
+    for obj in objs:
+        if obj.type == "CURVE":
+            obj.data.resolution_u = min(obj.data.resolution_u, curve_resolution)
+            obj.data.bevel_resolution = min(obj.data.bevel_resolution, curve_bevel_resolution)
+        for mod in obj.modifiers:
+            if mod.type == "SUBSURF":
+                mod.levels = min(mod.levels, max_level)
+
+
+def main():
+    argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:]
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--source", required=True)
+    ap.add_argument("--config", required=True)
+    ap.add_argument("--repo", default=".")
+    args = ap.parse_args(argv)
+
+    cfg = json.loads(Path(args.config).read_text())
+    repo = Path(args.repo).resolve()
+    source = Path(args.source).resolve()
+    source_sha = hashlib.sha256(source.read_bytes()).hexdigest()
+
+    bpy.ops.wm.open_mainfile(filepath=str(source), load_ui=False)
+    objs, restricted = select_objects(cfg)
+    cap_subsurf(objs, cfg.get("max_subsurf_level", 1), cfg.get("curve_resolution", 4),
+                cfg.get("curve_bevel_resolution", 1))
+    dg = bpy.context.evaluated_depsgraph_get()
+
+    tissue_mats: dict[str, bpy.types.Material] = {}
+
+    def tissue_mat(tissue: str):
+        if tissue not in tissue_mats:
+            mat = bpy.data.materials.new(f"RL_{tissue}")
+            bsdf = mat.node_tree.nodes.get("Principled BSDF")
+            bsdf.inputs["Base Color"].default_value = TISSUE_COLOURS[tissue]
+            bsdf.inputs["Roughness"].default_value = 0.6
+            tissue_mats[tissue] = mat
+        return tissue_mats[tissue]
+
+    export_col = bpy.data.collections.new("RL_EXPORT")
+    bpy.context.scene.collection.children.link(export_col)
+    records = []
+    for obj in sorted(objs, key=lambda o: o.name):
+        cols = sorted(c.name for c in obj.users_collection)
+        src_name = obj.name
+        eo = obj.evaluated_get(dg)
+        mesh = bpy.data.meshes.new_from_object(eo, preserve_all_data_layers=False, depsgraph=dg)
+        if len(mesh.polygons) == 0:
+            bpy.data.meshes.remove(mesh)
+            continue
+        mesh.transform(obj.matrix_world)
+        src_mats = [s.material.name if s.material else None for s in obj.material_slots] or [None]
+        mesh.materials.clear()
+        tissues = []
+        for name in src_mats:
+            t = tissue_for(name, cols)
+            tissues.append(t)
+            mesh.materials.append(tissue_mat(t))
+        obj.name = src_name + ".__source"  # free the name so the export node keeps it exactly
+        new = bpy.data.objects.new(src_name, mesh)
+        export_col.objects.link(new)
+        assert new.name == src_name, new.name
+        side = SIDE_SUFFIX.search(src_name)
+        new["source_object"] = src_name
+        new["source_type"] = obj.type
+        new["laterality"] = {"l": "left", "r": "right"}.get(side.group(1)) if side else "midline_or_unsided"
+        new["tissue"] = tissues[0]
+        tris = sum(len(p.vertices) - 2 for p in mesh.polygons)
+        records.append({
+            "node": new.name,
+            "source_object": src_name,
+            "source_type": obj.type,
+            "source_collections": cols,
+            "source_materials": src_mats,
+            "tissues": sorted(set(tissues)),
+            "laterality": new["laterality"],
+            "vertices": len(mesh.vertices),
+            "triangles": tris,
+        })
+
+    # Remove everything else from the scene so only the export collection remains.
+    for o in list(bpy.context.scene.objects):
+        o.select_set(o.users_collection[0] == export_col if o.users_collection else False)
+
+    out = repo / cfg["output"]
+    out.parent.mkdir(parents=True, exist_ok=True)
+    bpy.ops.export_scene.gltf(
+        filepath=str(out),
+        export_format="GLB",
+        use_selection=True,
+        export_extras=True,
+        export_yup=True,
+        export_apply=False,
+        export_materials="EXPORT",
+        export_normals=True,
+    )
+    glb_sha = hashlib.sha256(out.read_bytes()).hexdigest()
+    sidecar = {
+        "asset_output": cfg["output"],
+        "config_id": cfg["id"],
+        "config": cfg,
+        "source_file": source.name,
+        "source_sha256": source_sha,
+        "blender_version": bpy.app.version_string,
+        "output_sha256": glb_sha,
+        "output_bytes": out.stat().st_size,
+        "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
+        "excluded_restricted_matches": sorted(restricted),
+        "node_count": len(records),
+        "triangles_total": sum(r["triangles"] for r in records),
+        "nodes": records,
+    }
+    side_path = repo / "provenance" / "derived" / f"{cfg['id']}.json"
+    side_path.parent.mkdir(parents=True, exist_ok=True)
+    side_path.write_text(json.dumps(sidecar, indent=2))
+    print(f"[rad-lad] exported {len(records)} nodes, {sidecar['triangles_total']} tris, "
+          f"{sidecar['output_bytes']/1e6:.2f} MB -> {out}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,21 @@
+# Netlify deployment (not yet connected; deploying needs Rad-Lad authorisation).
+# Release builds run the licensing gate and FAIL until every asset is approved.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[context.deploy-preview]
+  command = "npm run build:preview"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    # Allow embedding only from Rad-Lad's Wix site; edit before deploying.
+    Content-Security-Policy = "frame-ancestors 'self' https://*.wixsite.com https://editor.wix.com"
+
+[[headers]]
+  for = "/assets/models/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

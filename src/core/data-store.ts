@@ -1,0 +1,143 @@
+// Runtime access to the central JSON data (served from ./data). Content can be edited in
+// data/ without touching viewer code.
+import type {
+  BuildInfo, Concept, Education, Instance, LinkRecord, ManifestAsset, Preset, Reference,
+  Region, Relationship, System,
+} from "./types";
+
+export interface HubNode { node: string; region: string | null; laterality: string }
+
+export class DataStore {
+  concepts = new Map<string, Concept>();
+  aliases = new Map<string, string>();
+  instances: Instance[] = [];
+  regions = new Map<string, Region>();
+  systems = new Map<string, System>();
+  presets = new Map<string, Preset>();
+  relationships: Relationship[] = [];
+  relationshipTypes: string[] = [];
+  links = new Map<string, LinkRecord>();
+  manifest = new Map<string, ManifestAsset>();
+  references = new Map<string, Reference>();
+  hubNodes: HubNode[] = [];
+  hubAsset = "";
+  build: BuildInfo = { mode: "preview", built: "", blockers: [] };
+  private education = new Map<string, Education | null>();
+
+  constructor(private base = "./data/") {}
+
+  static fromObjects(o: {
+    concepts: Concept[]; instances?: Instance[]; regions?: Region[]; systems?: System[]; presets?: Preset[];
+  }): DataStore {
+    const s = new DataStore();
+    s.ingestConcepts(o.concepts);
+    s.instances = o.instances ?? [];
+    (o.regions ?? []).forEach((r) => s.regions.set(r.id, r));
+    (o.systems ?? []).forEach((x) => s.systems.set(x.id, x));
+    (o.presets ?? []).forEach((p) => s.presets.set(p.id, p));
+    return s;
+  }
+
+  private async json<T>(path: string): Promise<T> {
+    const res = await fetch(this.base + path, { cache: "no-cache" });
+    if (!res.ok) throw new Error(`Failed to load ${path} (${res.status})`);
+    return res.json() as Promise<T>;
+  }
+
+  async load(): Promise<void> {
+    const [c, i, r, s, p, rel, l, m, refs, hub, build] = await Promise.all([
+      this.json<{ concepts: Concept[] }>("anatomy/concepts.json"),
+      this.json<{ instances: Instance[] }>("anatomy/instances.json"),
+      this.json<{ regions: Region[] }>("regions/regions.json"),
+      this.json<{ systems: System[] }>("systems/systems.json"),
+      this.json<{ presets: Preset[] }>("presets/presets.json"),
+      this.json<{ types: string[]; relationships: Relationship[] }>("relationships/relationships.json"),
+      this.json<{ links: LinkRecord[] }>("links/links.json"),
+      this.json<{ assets: ManifestAsset[] }>("asset-manifest.json"),
+      this.json<{ references: Reference[] }>("anatomy/references.json"),
+      this.json<{ asset: string; nodes: HubNode[] }>("regions/hub-nodes.json"),
+      this.json<BuildInfo>("build-info.json").catch(() => this.build),
+    ]);
+    this.ingestConcepts(c.concepts);
+    this.instances = i.instances;
+    r.regions.forEach((x) => this.regions.set(x.id, x));
+    s.systems.forEach((x) => this.systems.set(x.id, x));
+    p.presets.forEach((x) => this.presets.set(x.id, x));
+    this.relationships = rel.relationships;
+    this.relationshipTypes = rel.types;
+    l.links.forEach((x) => this.links.set(x.id, x));
+    m.assets.forEach((x) => this.manifest.set(x.id, x));
+    refs.references.forEach((x) => this.references.set(x.id, x));
+    this.hubNodes = hub.nodes;
+    this.hubAsset = hub.asset;
+    this.build = build;
+  }
+
+  private ingestConcepts(list: Concept[]) {
+    for (const c of list) {
+      this.concepts.set(c.id, c);
+      for (const a of [...(c.aliases ?? []), ...(c.redirect_from ?? [])]) this.aliases.set(a, c.id);
+    }
+  }
+
+  /** Resolve a concept by id, alias or retired id (redirect). */
+  resolveConcept(idOrAlias: string | undefined): Concept | undefined {
+    if (!idOrAlias) return undefined;
+    return this.concepts.get(idOrAlias) ?? this.concepts.get(this.aliases.get(idOrAlias) ?? "");
+  }
+
+  instancesFor(asset: string): Instance[] {
+    return this.instances.filter((i) => i.asset === asset);
+  }
+
+  async educationFor(conceptId: string): Promise<Education | null> {
+    if (!this.education.has(conceptId)) {
+      const e = await this.json<Education>(`anatomy/education/${conceptId}.json`).catch(() => null);
+      this.education.set(conceptId, e);
+    }
+    return this.education.get(conceptId) ?? null;
+  }
+
+  relationshipsFor(conceptId: string): { type: string; other: string; direction: "out" | "in"; rel: Relationship }[] {
+    return this.relationships
+      .filter((r) => r.from === conceptId || r.to === conceptId)
+      .map((r) => ({ type: r.type, other: r.from === conceptId ? r.to : r.from, direction: r.from === conceptId ? "out" : "in", rel: r }));
+  }
+
+  /** Only live links are shown; planned/retired links stay hidden (spec 6.5). */
+  liveLinks(ids: string[] = []): LinkRecord[] {
+    return ids.map((id) => this.links.get(id)).filter((l): l is LinkRecord => !!l && l.status === "live" && !!l.url);
+  }
+
+  /** The asset plus everything it is derived from. */
+  assetClosure(ids: string[]): ManifestAsset[] {
+    const out = new Map<string, ManifestAsset>();
+    const visit = (id: string) => {
+      const a = this.manifest.get(id);
+      if (!a || out.has(id)) return;
+      out.set(id, a);
+      a.derived_from.forEach(visit);
+    };
+    ids.forEach(visit);
+    return [...out.values()];
+  }
+
+  search(query: string, limit = 12, within?: Set<string>): Concept[] {
+    const q = query.trim().toLowerCase();
+    if (q.length < 2) return [];
+    const scored: [number, Concept][] = [];
+    for (const c of this.concepts.values()) {
+      if (within && !within.has(c.id)) continue;
+      const hay = [c.name, ...(c.synonyms ?? []), c.latin?.value ?? "", ...(c.aliases ?? [])].map((s) => s.toLowerCase());
+      let score = -1;
+      for (const h of hay) {
+        if (h === q) score = Math.max(score, 100);
+        else if (h.startsWith(q)) score = Math.max(score, 60);
+        else if (h.split(/[\s-]+/).some((w) => w.startsWith(q))) score = Math.max(score, 40);
+        else if (h.includes(q)) score = Math.max(score, 20);
+      }
+      if (score >= 0) scored.push([score - c.name.length / 100, c]);
+    }
+    return scored.sort((a, b) => b[0] - a[0]).slice(0, limit).map(([, c]) => c);
+  }
+}

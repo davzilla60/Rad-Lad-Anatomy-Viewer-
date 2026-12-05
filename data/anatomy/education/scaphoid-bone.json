@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/education.schema.json",
+  "concept": "scaphoid-bone",
+  "status": "draft",
+  "provenance": "Content taken from the worked example in the Rad-Lad Anatomy Engine Master Specification v1.0 (section 3). Not yet referenced or clinically reviewed.",
+  "disclaimer": "Example educational content, not patient-specific diagnostic or protocol guidance.",
+  "fields": {
+    "overview": [
+      { "level": "foundation", "text": "The scaphoid is a carpal bone on the radial (thumb) side of the proximal carpal row.", "references": [], "review_status": "draft" }
+    ],
+    "anatomy": [
+      { "level": "intermediate", "text": "Articulates with the radius, lunate, capitate, trapezium and trapezoid.", "references": [], "review_status": "draft" }
+    ],
+    "function": [
+      { "level": "foundation", "text": "Contributes to carpal stability and force transmission across the wrist.", "references": [], "review_status": "draft" }
+    ],
+    "clinical_relevance": [
+      { "level": "advanced", "text": "The proximal pole is vulnerable to interrupted blood supply, so fractures carry a risk of non-union.", "references": [], "review_status": "draft" }
+    ]
+  },
+  "imaging_relevance": {
+    "status": "draft",
+    "modalities": [
+      { "modality": "xray", "level": "intermediate", "text": "Dedicated scaphoid radiographs can reduce foreshortening of the bone.", "references": [], "review_status": "draft" },
+      { "modality": "ct", "level": "intermediate", "text": "CT demonstrates cortical fracture lines, displacement and alignment.", "references": [], "review_status": "draft" },
+      { "modality": "mri", "level": "advanced", "text": "MRI is useful for occult fractures and marrow changes.", "references": [], "review_status": "draft" }
+    ],
+    "appearance": [],
+    "projections_planes": [],
+    "positioning_protocols": [],
+    "clinical_imaging": [],
+    "pitfalls": [
+      { "level": "intermediate", "text": "Initial radiographs can miss an acute scaphoid fracture.", "references": [], "review_status": "draft" }
+    ],
+    "related_resources": ["link-wrist-xray", "link-wrist-ct", "link-wrist-mri", "link-scaphoid-fracture", "link-wrist-simulator"]
+  }
+}

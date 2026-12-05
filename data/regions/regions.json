@@ -1,0 +1,32 @@
+{
+  "$schema": "../schemas/regions.schema.json",
+  "regions": [
+    { "id": "head", "name": "Head", "group": "head-neck", "status": "planned", "hub_collections": ["Head", "Auricular region"] },
+    { "id": "neck", "name": "Neck", "group": "head-neck", "status": "planned", "hub_collections": ["Neck"] },
+    { "id": "shoulder", "name": "Shoulder", "group": "upper-limb", "status": "planned", "hub_collections": ["Regions of upper limb"], "hub_node_regex": "^Scapular region" },
+    { "id": "thoracic-spine", "name": "Thoracic spine and back", "group": "thorax", "status": "planned", "hub_node_regex": "^(Interscapular region|Infrascapular region|Vertebral region|Triangle of auscultation)" },
+    { "id": "lumbar-spine", "name": "Lumbar spine", "group": "abdomen-pelvis", "status": "planned", "hub_node_regex": "^Lumbar region" },
+    { "id": "thorax", "name": "Thorax", "group": "thorax", "status": "planned", "hub_collections": ["Anterior region of thorax", "Pectoral region", "Regions of thorax"] },
+    { "id": "abdomen", "name": "Abdomen", "group": "abdomen-pelvis", "status": "planned", "hub_collections": ["Regions of abdomen", "Epigastric region", "Umbilical region"] },
+    { "id": "pelvis", "name": "Pelvis and perineum", "group": "abdomen-pelvis", "status": "planned", "hub_collections": ["Regions of perineum", "Anal region"], "hub_node_regex": "^(Sacral region|Pubic)" },
+    { "id": "upper-arm", "name": "Upper arm", "group": "upper-limb", "status": "planned", "hub_collections": ["Anterior region of arm", "Brachial region"] },
+    { "id": "elbow", "name": "Elbow", "group": "upper-limb", "status": "planned", "hub_collections": ["Anterior region of elbow", "Cubital region"] },
+    { "id": "forearm", "name": "Forearm", "group": "upper-limb", "status": "planned", "hub_collections": ["Antebrachial region"] },
+    {
+      "id": "wrist", "name": "Wrist", "group": "upper-limb", "status": "available",
+      "hub_collections": ["Carpal region"],
+      "viewer": { "asset": "rl-model-wrist-hand-right", "sides": ["right"], "focus": ["scaphoid-bone", "lunate-bone", "capitate-bone", "hamate-bone", "pisiform-bone", "trapezium-bone"], "view": "anterior", "default_systems": ["skeletal"] }
+    },
+    {
+      "id": "hand", "name": "Hand and fingers", "group": "upper-limb", "status": "available",
+      "hub_collections": ["Palm", "Region of hand", "Region of digits of hand", "Nail plate", "Nail"],
+      "viewer": { "asset": "rl-model-wrist-hand-right", "sides": ["right"], "focus": ["third-metacarpal-bone", "proximal-phalanx-of-third-finger-of-hand", "first-metacarpal-bone", "fifth-metacarpal-bone"], "view": "anterior", "default_systems": ["skeletal"] }
+    },
+    { "id": "hip", "name": "Hip and gluteal region", "group": "lower-limb", "status": "planned", "hub_collections": ["Gluteal region"], "hub_node_regex": "^Hip region" },
+    { "id": "thigh", "name": "Thigh", "group": "lower-limb", "status": "planned", "hub_collections": ["Anterior region of thigh", "Femoral region"] },
+    { "id": "knee", "name": "Knee", "group": "lower-limb", "status": "planned", "hub_collections": ["Knee region", "Posterior region of knee"] },
+    { "id": "lower-leg", "name": "Lower leg", "group": "lower-limb", "status": "planned", "hub_collections": ["Leg region", "Posterior region of leg"] },
+    { "id": "ankle", "name": "Ankle", "group": "lower-limb", "status": "planned", "hub_collections": ["Talocrural region", "Posterior region of ankle"] },
+    { "id": "foot", "name": "Foot and toes", "group": "lower-limb", "status": "planned", "hub_collections": ["Regions of foot", "Sole", "Metatarsal region", "Longitudinal arch of foot", "Region of digits of foot"] }
+  ]
+}

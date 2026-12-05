@@ -1,0 +1,3774 @@
+{
+  "asset_output": "assets/models/regions/wrist-hand-right.glb",
+  "config_id": "wrist-hand-right",
+  "config": {
+    "id": "wrist-hand-right",
+    "description": "Right wrist and hand regional asset (distal forearm to fingertips) for the Phase 1 wrist prototype.",
+    "side": "r",
+    "bbox_min": [
+      -0.36,
+      -0.12,
+      0.6
+    ],
+    "bbox_max": [
+      -0.16,
+      0.12,
+      0.9
+    ],
+    "require_center_x_max": -0.1,
+    "include_collections": [
+      "1: Skeletal system",
+      "3: Joints",
+      "4: Muscular system",
+      "5: Cardiovascular system",
+      "7: Nervous system & Sense organs",
+      "9: Regions of human body"
+    ],
+    "exclude_collections_any": [
+      "Right lower limb",
+      "Left lower limb",
+      "Trunk",
+      "Lower limb"
+    ],
+    "exclude_name_regex": "(?i)(hairs|nail plate|perionyx)",
+    "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+    "max_subsurf_level": 1,
+    "output": "assets/models/regions/wrist-hand-right.glb"
+  },
+  "source_file": "Startup.blend",
+  "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+  "blender_version": "5.3.0",
+  "output_sha256": "73a82ba5eff4d60c4443d1f82d416bd6dd5265f046e82bacd59cfd35a16cb265",
+  "output_bytes": 3967888,
+  "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
+  "excluded_restricted_matches": [],
+  "node_count": 175,
+  "triangles_total": 176807,
+  "nodes": [
+    {
+      "node": "(Communicating branch of median nerve with ulnar nerve).r",
+      "source_object": "(Communicating branch of median nerve with ulnar nerve).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Median nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Abductor digiti minimi of hand.r",
+      "source_object": "Abductor digiti minimi of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of hand",
+        "Muscles of upper limb",
+        "Right upper limb",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 336,
+      "triangles": 672
+    },
+    {
+      "node": "Abductor pollicis brevis.r",
+      "source_object": "Abductor pollicis brevis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Median nerve",
+        "Muscles",
+        "Muscles of hand",
+        "Muscles of upper limb",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 312,
+      "triangles": 624
+    },
+    {
+      "node": "Abductor pollicis longus.r",
+      "source_object": "Abductor pollicis longus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of upper limb",
+        "Posterior compartment of forearm",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1233,
+      "triangles": 2462
+    },
+    {
+      "node": "Antebrachial fascia.r",
+      "source_object": "Antebrachial fascia.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Fascia",
+        "Right upper limb",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "right",
+      "vertices": 2270,
+      "triangles": 4460
+    },
+    {
+      "node": "Anterior interosseous nerve of forearm.r",
+      "source_object": "Anterior interosseous nerve of forearm.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Median nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 126,
+      "triangles": 240
+    },
+    {
+      "node": "Anterior region of forearm.r",
+      "source_object": "Anterior region of forearm.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Antebrachial region",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-2",
+        "Skin-3",
+        "Skin-6",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 586,
+      "triangles": 1168
+    },
+    {
+      "node": "Anterior region of wrist.r",
+      "source_object": "Anterior region of wrist.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Carpal region",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-6",
+        "Skin-2",
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 108,
+      "triangles": 212
+    },
+    {
+      "node": "Articular capsule of radiocarpal joint.r",
+      "source_object": "Articular capsule of radiocarpal joint.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Distal radio-ulnar joint",
+        "Joints of hand",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 759,
+      "triangles": 1342
+    },
+    {
+      "node": "Articular capsules of distal interphalangeal joints.r",
+      "source_object": "Articular capsules of distal interphalangeal joints.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Interphalangeal joints of hand",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 846,
+      "triangles": 1504
+    },
+    {
+      "node": "Articular capsules of metacarpophalangeal joints.r",
+      "source_object": "Articular capsules of metacarpophalangeal joints.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Metacarpophalangeal joints",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 880,
+      "triangles": 1568
+    },
+    {
+      "node": "Articular capsules of proximal interphalangeal joints.r",
+      "source_object": "Articular capsules of proximal interphalangeal joints.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Interphalangeal joints of hand",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 778,
+      "triangles": 1392
+    },
+    {
+      "node": "Articular disc of distal radio-ulnar joint.r",
+      "source_object": "Articular disc of distal radio-ulnar joint.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Distal radio-ulnar joint",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 16,
+      "triangles": 28
+    },
+    {
+      "node": "Basilic vein.r",
+      "source_object": "Basilic vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 366,
+      "triangles": 720
+    },
+    {
+      "node": "Brachioradialis muscle.r",
+      "source_object": "Brachioradialis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of upper limb",
+        "Posterior compartment of forearm",
+        "Radial nerve",
+        "Right upper limb",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 3658,
+      "triangles": 7312
+    },
+    {
+      "node": "Capitate bone.r",
+      "source_object": "Capitate bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 238,
+      "triangles": 472
+    },
+    {
+      "node": "Capitohamate interosseous ligament.r",
+      "source_object": "Capitohamate interosseous ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Interosseus intercarpal ligaments",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "node": "Cephalic vein.r",
+      "source_object": "Cephalic vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 582,
+      "triangles": 1152
+    },
+    {
+      "node": "Collateral interphalangeal ligaments of hand.r",
+      "source_object": "Collateral interphalangeal ligaments of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Interphalangeal joints of hand",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 1020,
+      "triangles": 1968
+    },
+    {
+      "node": "Collateral metacarpophalangeal ligaments.r",
+      "source_object": "Collateral metacarpophalangeal ligaments.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Metacarpophalangeal joints",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 540,
+      "triangles": 1040
+    },
+    {
+      "node": "Common flexor tendon sheath.r",
+      "source_object": "Common flexor tendon sheath.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Right upper limb",
+        "Tendon sheaths"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 1800,
+      "triangles": 3492
+    },
+    {
+      "node": "Common palmar digital arteries.r",
+      "source_object": "Common palmar digital arteries.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 288,
+      "triangles": 528
+    },
+    {
+      "node": "Common palmar digital branches of median nerve.r",
+      "source_object": "Common palmar digital branches of median nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Median nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 210,
+      "triangles": 384
+    },
+    {
+      "node": "Common palmar digital branches of ulnar nerve.r",
+      "source_object": "Common palmar digital branches of ulnar nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Superficial branch of ulnar nerve",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 162,
+      "triangles": 288
+    },
+    {
+      "node": "Cruciform part of fibrous sheath of digit of hand.r",
+      "source_object": "Cruciform part of fibrous sheath of digit of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 2382,
+      "triangles": 4728
+    },
+    {
+      "node": "Deep branch of radial nerve.r",
+      "source_object": "Deep branch of radial nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Deep branch of radial nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Radial nerve",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 174,
+      "triangles": 336
+    },
+    {
+      "node": "Deep branch of ulnar nerve.r",
+      "source_object": "Deep branch of ulnar nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 126,
+      "triangles": 240
+    },
+    {
+      "node": "Deep head of flexor pollicis brevis.r",
+      "source_object": "Deep head of flexor pollicis brevis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Median nerve",
+        "Muscles",
+        "Muscles of hand",
+        "Muscles of upper limb",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Flexion fingers",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 371,
+      "triangles": 746
+    },
+    {
+      "node": "Deep palmar arch.r",
+      "source_object": "Deep palmar arch.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 198,
+      "triangles": 384
+    },
+    {
+      "node": "Deep transverse metacarpal ligament.r",
+      "source_object": "Deep transverse metacarpal ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Metacarpophalangeal joints",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 36,
+      "triangles": 60
+    },
+    {
+      "node": "Deep venous palmar arch.r",
+      "source_object": "Deep venous palmar arch.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 414,
+      "triangles": 816
+    },
+    {
+      "node": "Distal phalanx of fifth finger of hand.r",
+      "source_object": "Distal phalanx of fifth finger of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-8",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Distal phalanx of first finger of hand.r",
+      "source_object": "Distal phalanx of first finger of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-8",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 113,
+      "triangles": 222
+    },
+    {
+      "node": "Distal phalanx of fourth finger of hand.r",
+      "source_object": "Distal phalanx of fourth finger of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-8",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 69,
+      "triangles": 134
+    },
+    {
+      "node": "Distal phalanx of second finger of hand.r",
+      "source_object": "Distal phalanx of second finger of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-8",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 127,
+      "triangles": 250
+    },
+    {
+      "node": "Distal phalanx of third finger of hand.r",
+      "source_object": "Distal phalanx of third finger of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-8",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Dorsal branch of ulnar nerve.r",
+      "source_object": "Dorsal branch of ulnar nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Dorsal branch of ulnar nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 132,
+      "triangles": 240
+    },
+    {
+      "node": "Dorsal carpal anastomosis.r",
+      "source_object": "Dorsal carpal anastomosis.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Dorsal carpal branch of ulnar artery.r",
+      "source_object": "Dorsal carpal branch of ulnar artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "node": "Dorsal carpometacarpal ligaments.r",
+      "source_object": "Dorsal carpometacarpal ligaments.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Carpometacarpal joints",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 86,
+      "triangles": 148
+    },
+    {
+      "node": "Dorsal digital arteries of hand.r",
+      "source_object": "Dorsal digital arteries of hand.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 1296,
+      "triangles": 2496
+    },
+    {
+      "node": "Dorsal digital branches of radial nerve.r",
+      "source_object": "Dorsal digital branches of radial nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Peripheral nervous system",
+        "Radial nerve",
+        "Right upper limb",
+        "Superficial branch of radial nerve"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 1170,
+      "triangles": 2256
+    },
+    {
+      "node": "Dorsal digital branches of ulnar nerve.r",
+      "source_object": "Dorsal digital branches of ulnar nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Dorsal branch of ulnar nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 426,
+      "triangles": 816
+    },
+    {
+      "node": "Dorsal digital veins of hand.r",
+      "source_object": "Dorsal digital veins of hand.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 1590,
+      "triangles": 3072
+    },
+    {
+      "node": "Dorsal fascia of hand.r",
+      "source_object": "Dorsal fascia of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Fascia",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "right",
+      "vertices": 819,
+      "triangles": 1445
+    },
+    {
+      "node": "Dorsal intercarpal ligaments.r",
+      "source_object": "Dorsal intercarpal ligaments.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Dorsal intercarpal ligaments",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 222,
+      "triangles": 440
+    },
+    {
+      "node": "Dorsal interossei muscles of hand.r",
+      "source_object": "Dorsal interossei muscles of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of hand",
+        "Muscles of upper limb",
+        "Right upper limb",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 690,
+      "triangles": 1364
+    },
+    {
+      "node": "Dorsal metacarpal arteries.r",
+      "source_object": "Dorsal metacarpal arteries.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 510,
+      "triangles": 960
+    },
+    {
+      "node": "Dorsal metacarpal ligaments.r",
+      "source_object": "Dorsal metacarpal ligaments.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Intermetacarpal joints",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "node": "Dorsal radio-ulnar ligament.r",
+      "source_object": "Dorsal radio-ulnar ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Distal radio-ulnar joint",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "node": "Dorsal radiocarpal ligament.r",
+      "source_object": "Dorsal radiocarpal ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Joints of hand",
+        "Radiocarpal joint",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 126,
+      "triangles": 248
+    },
+    {
+      "node": "Dorsal scaphotriquetral ligament.r",
+      "source_object": "Dorsal scaphotriquetral ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Dorsal intercarpal ligaments",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 104
+    },
+    {
+      "node": "Dorsal surfaces of digits of hand.r",
+      "source_object": "Dorsal surfaces of digits of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Region of digits of hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-6",
+        "Skin-2",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 2144,
+      "triangles": 4260
+    },
+    {
+      "node": "Dorsal ulnocarpal ligament.r",
+      "source_object": "Dorsal ulnocarpal ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Joints of hand",
+        "Radiocarpal joint",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 64,
+      "triangles": 120
+    },
+    {
+      "node": "Dorsal venous network of hand.r",
+      "source_object": "Dorsal venous network of hand.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 222,
+      "triangles": 432
+    },
+    {
+      "node": "Dorsum of hand.r",
+      "source_object": "Dorsum of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Region of hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 358,
+      "triangles": 712
+    },
+    {
+      "node": "Extensor carpi radialis brevis.r",
+      "source_object": "Extensor carpi radialis brevis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of upper limb",
+        "Posterior compartment of forearm",
+        "Radial nerve",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Extension hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1573,
+      "triangles": 3142
+    },
+    {
+      "node": "Extensor carpi radialis longus.r",
+      "source_object": "Extensor carpi radialis longus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of upper limb",
+        "Posterior compartment of forearm",
+        "Radial nerve",
+        "Right upper limb",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Extension hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1857,
+      "triangles": 3706
+    },
+    {
+      "node": "Extensor digiti minimi.r",
+      "source_object": "Extensor digiti minimi.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of upper limb",
+        "Posterior compartment of forearm",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Extensor extremities",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1078,
+      "triangles": 2152
+    },
+    {
+      "node": "Extensor digitorum.r",
+      "source_object": "Extensor digitorum.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of upper limb",
+        "Posterior compartment of forearm",
+        "Right upper limb",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Extensor extremities",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 3201,
+      "triangles": 6410
+    },
+    {
+      "node": "Extensor indicis.r",
+      "source_object": "Extensor indicis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of upper limb",
+        "Posterior compartment of forearm",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Extensor extremities",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 573,
+      "triangles": 1142
+    },
+    {
+      "node": "Extensor pollicis brevis.r",
+      "source_object": "Extensor pollicis brevis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of upper limb",
+        "Posterior compartment of forearm",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Extensor extremities",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 590,
+      "triangles": 1176
+    },
+    {
+      "node": "Extensor pollicis longus.r",
+      "source_object": "Extensor pollicis longus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of upper limb",
+        "Posterior compartment of forearm",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Extensor extremities",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 803,
+      "triangles": 1602
+    },
+    {
+      "node": "Extensor retinaculum of wrist.r",
+      "source_object": "Extensor retinaculum of wrist.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Fascia of upper limb",
+        "Muscles",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 186,
+      "triangles": 368
+    },
+    {
+      "node": "Fifth metacarpal bone.r",
+      "source_object": "Fifth metacarpal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 258,
+      "triangles": 512
+    },
+    {
+      "node": "First metacarpal bone.r",
+      "source_object": "First metacarpal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 343,
+      "triangles": 682
+    },
+    {
+      "node": "Flexor carpi radialis.r",
+      "source_object": "Flexor carpi radialis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of forearm",
+        "Median nerve",
+        "Muscles",
+        "Muscles of upper limb",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Flexion hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 835,
+      "triangles": 1666
+    },
+    {
+      "node": "Flexor digiti minimi of hand.r",
+      "source_object": "Flexor digiti minimi of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of hand",
+        "Muscles of upper limb",
+        "Right upper limb",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Flexion fingers",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 156,
+      "triangles": 308
+    },
+    {
+      "node": "Flexor digitorum profundus.r",
+      "source_object": "Flexor digitorum profundus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of forearm",
+        "Median nerve",
+        "Muscles",
+        "Muscles of upper limb",
+        "Right upper limb",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Flexion fingers",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 3559,
+      "triangles": 7110
+    },
+    {
+      "node": "Flexor pollicis longus.r",
+      "source_object": "Flexor pollicis longus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of forearm",
+        "Median nerve",
+        "Muscles",
+        "Muscles of upper limb",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Flexion fingers",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 833,
+      "triangles": 1666
+    },
+    {
+      "node": "Flexor retinaculum of wrist.r",
+      "source_object": "Flexor retinaculum of wrist.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Fascia of upper limb",
+        "Muscles",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 264,
+      "triangles": 524
+    },
+    {
+      "node": "Fourth metacarpal bone.r",
+      "source_object": "Fourth metacarpal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 323,
+      "triangles": 642
+    },
+    {
+      "node": "Hamate bone.r",
+      "source_object": "Hamate bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 270,
+      "triangles": 536
+    },
+    {
+      "node": "Humeral head of extensor carpi ulnaris.r",
+      "source_object": "Humeral head of extensor carpi ulnaris.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of upper limb",
+        "Posterior compartment of forearm",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Extension hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 411,
+      "triangles": 830
+    },
+    {
+      "node": "Humeral head of flexor carpi ulnaris.r",
+      "source_object": "Humeral head of flexor carpi ulnaris.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of forearm",
+        "Muscles",
+        "Muscles of upper limb",
+        "Right upper limb",
+        "Superficial muscles",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Flexion hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1954,
+      "triangles": 3912
+    },
+    {
+      "node": "Humero-ulnar head of flexor digitorum superficialis.r",
+      "source_object": "Humero-ulnar head of flexor digitorum superficialis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of forearm",
+        "Median nerve",
+        "Muscles",
+        "Muscles of upper limb",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Flexion fingers",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 6401,
+      "triangles": 12798
+    },
+    {
+      "node": "Interosseous membrane of forearm.r",
+      "source_object": "Interosseous membrane of forearm.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 1385,
+      "triangles": 2766
+    },
+    {
+      "node": "Interosseous metacarpal ligaments.r",
+      "source_object": "Interosseous metacarpal ligaments.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Intermetacarpal joints",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "node": "Lateral border of forearm.r",
+      "source_object": "Lateral border of forearm.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Antebrachial region",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 80,
+      "triangles": 156
+    },
+    {
+      "node": "Lumbrical muscles of hand.r",
+      "source_object": "Lumbrical muscles of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Median nerve",
+        "Muscles",
+        "Muscles of hand",
+        "Muscles of upper limb",
+        "Right upper limb",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Flexion fingers",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 692,
+      "triangles": 1368
+    },
+    {
+      "node": "Lunate bone.r",
+      "source_object": "Lunate bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 1046,
+      "triangles": 2088
+    },
+    {
+      "node": "Lunotriquetral interosseous ligament.r",
+      "source_object": "Lunotriquetral interosseous ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Interosseus intercarpal ligaments",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "node": "Medial border of forearm.r",
+      "source_object": "Medial border of forearm.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Antebrachial region",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 80,
+      "triangles": 156
+    },
+    {
+      "node": "Median antebrachial vein.r",
+      "source_object": "Median antebrachial vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 450,
+      "triangles": 864
+    },
+    {
+      "node": "Median nerve.r",
+      "source_object": "Median nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Median nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 438,
+      "triangles": 864
+    },
+    {
+      "node": "Middle phalanx of fifth finger of hand.r",
+      "source_object": "Middle phalanx of fifth finger of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-7",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 148,
+      "triangles": 292
+    },
+    {
+      "node": "Middle phalanx of fourth finger of hand.r",
+      "source_object": "Middle phalanx of fourth finger of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-7",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 225,
+      "triangles": 446
+    },
+    {
+      "node": "Middle phalanx of second finger of hand.r",
+      "source_object": "Middle phalanx of second finger of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-7",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 159,
+      "triangles": 314
+    },
+    {
+      "node": "Middle phalanx of third finger of hand.r",
+      "source_object": "Middle phalanx of third finger of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-7",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 182,
+      "triangles": 360
+    },
+    {
+      "node": "Oblique head of adductor pollicis.r",
+      "source_object": "Oblique head of adductor pollicis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Median nerve",
+        "Muscles",
+        "Muscles of hand",
+        "Muscles of upper limb",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 227,
+      "triangles": 450
+    },
+    {
+      "node": "Opponens digiti minimi muscle of hand.r",
+      "source_object": "Opponens digiti minimi muscle of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of hand",
+        "Muscles of upper limb",
+        "Right upper limb",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 210,
+      "triangles": 420
+    },
+    {
+      "node": "Opponens pollicis muscle.r",
+      "source_object": "Opponens pollicis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Median nerve",
+        "Muscles",
+        "Muscles of hand",
+        "Muscles of upper limb",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 194,
+      "triangles": 384
+    },
+    {
+      "node": "Palm.r",
+      "source_object": "Palm.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Palm",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-6",
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 298,
+      "triangles": 592
+    },
+    {
+      "node": "Palmar aponeurosis.r",
+      "source_object": "Palmar aponeurosis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Fascia",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "right",
+      "vertices": 749,
+      "triangles": 1284
+    },
+    {
+      "node": "Palmar branch of median nerve.r",
+      "source_object": "Palmar branch of median nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Median nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Palmar branch of ulnar nerve.r",
+      "source_object": "Palmar branch of ulnar nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Palmar capitohamate ligament.r",
+      "source_object": "Palmar capitohamate ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Palmar intercarpal ligaments",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "node": "Palmar carpal branch of radial artery.r",
+      "source_object": "Palmar carpal branch of radial artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Palmar carpometacarpal ligaments.r",
+      "source_object": "Palmar carpometacarpal ligaments.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Carpometacarpal joints",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 220,
+      "triangles": 416
+    },
+    {
+      "node": "Palmar digital veins.r",
+      "source_object": "Palmar digital veins.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 2454,
+      "triangles": 4752
+    },
+    {
+      "node": "Palmar interossei muscles.r",
+      "source_object": "Palmar interossei muscles.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of hand",
+        "Muscles of upper limb",
+        "Right upper limb",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 87,
+      "triangles": 174
+    },
+    {
+      "node": "Palmar interphalangeal ligaments.r",
+      "source_object": "Palmar interphalangeal ligaments.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Interphalangeal joints of hand",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 450,
+      "triangles": 864
+    },
+    {
+      "node": "Palmar lunotriquetral ligament.r",
+      "source_object": "Palmar lunotriquetral ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Palmar intercarpal ligaments",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "node": "Palmar metacarpal arteries.r",
+      "source_object": "Palmar metacarpal arteries.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 384,
+      "triangles": 720
+    },
+    {
+      "node": "Palmar metacarpal ligaments.r",
+      "source_object": "Palmar metacarpal ligaments.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Intermetacarpal joints",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "node": "Palmar radio-ulnar ligament.r",
+      "source_object": "Palmar radio-ulnar ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Distal radio-ulnar joint",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 42,
+      "triangles": 80
+    },
+    {
+      "node": "Palmar scaphotriquetral ligament.r",
+      "source_object": "Palmar scaphotriquetral ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Palmar intercarpal ligaments",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 42,
+      "triangles": 80
+    },
+    {
+      "node": "Palmar surfaces of digits of hand.r",
+      "source_object": "Palmar surfaces of digits of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Region of digits of hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-2",
+        "Skin-6",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 1922,
+      "triangles": 3836
+    },
+    {
+      "node": "Palmar trapezoideocapitate ligament.r",
+      "source_object": "Palmar trapezoideocapitate ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Palmar intercarpal ligaments",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "node": "Palmaris longus muscle.r",
+      "source_object": "Palmaris longus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of forearm",
+        "Median nerve",
+        "Muscles",
+        "Muscles of upper limb",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Flexion hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2177,
+      "triangles": 4374
+    },
+    {
+      "node": "Pisiform bone.r",
+      "source_object": "Pisiform bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-8",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 836,
+      "triangles": 1668
+    },
+    {
+      "node": "Pisohamate ligament.r",
+      "source_object": "Pisohamate ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Pisiform joint",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "node": "Pisometacarpal ligament.r",
+      "source_object": "Pisometacarpal ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Pisiform joint",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "node": "Pisotriquetral ligament.r",
+      "source_object": "Pisotriquetral ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Palmar intercarpal ligaments",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 140,
+      "triangles": 264
+    },
+    {
+      "node": "Posterior antebrachial cutaneous nerve.r",
+      "source_object": "Posterior antebrachial cutaneous nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Peripheral nervous system",
+        "Radial nerve",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 222,
+      "triangles": 432
+    },
+    {
+      "node": "Posterior interosseous nerve of forearm.r",
+      "source_object": "Posterior interosseous nerve of forearm.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Deep branch of radial nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Radial nerve",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "node": "Posterior region of forearm.r",
+      "source_object": "Posterior region of forearm.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Antebrachial region",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-3",
+        "Skin-5''",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 668,
+      "triangles": 1332
+    },
+    {
+      "node": "Posterior region of wrist.r",
+      "source_object": "Posterior region of wrist.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Carpal region",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 124,
+      "triangles": 240
+    },
+    {
+      "node": "Pronator quadratus.r",
+      "source_object": "Pronator quadratus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of forearm",
+        "Median nerve",
+        "Muscles",
+        "Muscles of upper limb",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 512,
+      "triangles": 1020
+    },
+    {
+      "node": "Proper palmar digital arteries.r",
+      "source_object": "Proper palmar digital arteries.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 2652,
+      "triangles": 5184
+    },
+    {
+      "node": "Proper palmar digital branches of median nerve.r",
+      "source_object": "Proper palmar digital branches of median nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Common palmar digital branches of median nerve",
+        "Median nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 954,
+      "triangles": 1824
+    },
+    {
+      "node": "Proper palmar digital branches of ulnar nerve.r",
+      "source_object": "Proper palmar digital branches of ulnar nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Common palmar digital branches of ulnar nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 498,
+      "triangles": 960
+    },
+    {
+      "node": "Proximal phalanx of fifth finger of hand.r",
+      "source_object": "Proximal phalanx of fifth finger of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 282,
+      "triangles": 560
+    },
+    {
+      "node": "Proximal phalanx of first finger of hand.r",
+      "source_object": "Proximal phalanx of first finger of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 166,
+      "triangles": 328
+    },
+    {
+      "node": "Proximal phalanx of fourth finger of hand.r",
+      "source_object": "Proximal phalanx of fourth finger of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 186,
+      "triangles": 368
+    },
+    {
+      "node": "Proximal phalanx of second finger of hand.r",
+      "source_object": "Proximal phalanx of second finger of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 209,
+      "triangles": 414
+    },
+    {
+      "node": "Proximal phalanx of third finger of hand.r",
+      "source_object": "Proximal phalanx of third finger of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 222,
+      "triangles": 440
+    },
+    {
+      "node": "Radial artery.r",
+      "source_object": "Radial artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 270,
+      "triangles": 528
+    },
+    {
+      "node": "Radial collateral ligament of wrist joint.r",
+      "source_object": "Radial collateral ligament of wrist joint.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Joints of hand",
+        "Radiocarpal joint",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 70,
+      "triangles": 144
+    },
+    {
+      "node": "Radial foveola.r",
+      "source_object": "Radial foveola.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "9: Regions of human body",
+        "Carpal region",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Skin-1",
+        "Skin-in"
+      ],
+      "tissues": [
+        "Skin"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "node": "Radial head of flexor digitorum superficialis.r",
+      "source_object": "Radial head of flexor digitorum superficialis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of forearm",
+        "Muscles",
+        "Muscles of upper limb",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Flexion fingers",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 640,
+      "triangles": 1276
+    },
+    {
+      "node": "Radial veins.r",
+      "source_object": "Radial veins.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 198,
+      "triangles": 384
+    },
+    {
+      "node": "Radiate carpal ligament.r",
+      "source_object": "Radiate carpal ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Intercarpal joints",
+        "Joints of hand",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 206,
+      "triangles": 408
+    },
+    {
+      "node": "Radiocapitate ligament.r",
+      "source_object": "Radiocapitate ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Joints of hand",
+        "Palmar radiocarpal ligament",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "node": "Radioscaphocapitate ligament.r",
+      "source_object": "Radioscaphocapitate ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Joints of hand",
+        "Palmar radiocarpal ligament",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 12,
+      "triangles": 20
+    },
+    {
+      "node": "Radius.r",
+      "source_object": "Radius.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of upper limb",
+        "Bonus collection",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 394,
+      "triangles": 784
+    },
+    {
+      "node": "Scaphocapitate ligament.r",
+      "source_object": "Scaphocapitate ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Palmar intercarpal ligaments",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "node": "Scaphoid bone.r",
+      "source_object": "Scaphoid bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 197,
+      "triangles": 390
+    },
+    {
+      "node": "Scapholunate interosseous ligament.r",
+      "source_object": "Scapholunate interosseous ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Interosseus intercarpal ligaments",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "node": "Scaphotrapeziotrapezoidal ligament.r",
+      "source_object": "Scaphotrapeziotrapezoidal ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Palmar intercarpal ligaments",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 74,
+      "triangles": 144
+    },
+    {
+      "node": "Second metacarpal bone.r",
+      "source_object": "Second metacarpal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 384,
+      "triangles": 764
+    },
+    {
+      "node": "Superficial branch of radial nerve.r",
+      "source_object": "Superficial branch of radial nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Peripheral nervous system",
+        "Radial nerve",
+        "Right upper limb",
+        "Superficial branch of radial nerve"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 384,
+      "triangles": 720
+    },
+    {
+      "node": "Superficial branch of ulnar nerve.r",
+      "source_object": "Superficial branch of ulnar nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Superficial branch of ulnar nerve",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Superficial head of flexor pollicis brevis.r",
+      "source_object": "Superficial head of flexor pollicis brevis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Median nerve",
+        "Muscles",
+        "Muscles of hand",
+        "Muscles of upper limb",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Flexion fingers",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 136,
+      "triangles": 276
+    },
+    {
+      "node": "Superficial palmar arch.r",
+      "source_object": "Superficial palmar arch.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 246,
+      "triangles": 480
+    },
+    {
+      "node": "Superficial transverse metacarpal ligament.r",
+      "source_object": "Superficial transverse metacarpal ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Fascia of upper limb",
+        "Muscles",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Superficial venous palmar arch.r",
+      "source_object": "Superficial venous palmar arch.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 366,
+      "triangles": 720
+    },
+    {
+      "node": "Synovial sheaths of digits of hand.r",
+      "source_object": "Synovial sheaths of digits of hand.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Right upper limb",
+        "Tendon sheaths"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 878,
+      "triangles": 1744
+    },
+    {
+      "node": "Tendon sheath - abd. pollicis longus - ext. pollicis brevis.r",
+      "source_object": "Tendon sheath - abd. pollicis longus - ext. pollicis brevis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Right upper limb",
+        "Tendon sheaths"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 342,
+      "triangles": 680
+    },
+    {
+      "node": "Tendon sheath of extensor carpi ulnaris.r",
+      "source_object": "Tendon sheath of extensor carpi ulnaris.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Right upper limb",
+        "Tendon sheaths"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 122,
+      "triangles": 240
+    },
+    {
+      "node": "Tendon sheath of extensor digiti minimi manus.r",
+      "source_object": "Tendon sheath of extensor digiti minimi manus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Right upper limb",
+        "Tendon sheaths"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 298,
+      "triangles": 592
+    },
+    {
+      "node": "Tendon sheath of extensor digitorum and extensor indicis.r",
+      "source_object": "Tendon sheath of extensor digitorum and extensor indicis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Right upper limb",
+        "Tendon sheaths"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 298,
+      "triangles": 592
+    },
+    {
+      "node": "Tendon sheath of extensor pollicis longus.r",
+      "source_object": "Tendon sheath of extensor pollicis longus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Right upper limb",
+        "Tendon sheaths"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 218,
+      "triangles": 432
+    },
+    {
+      "node": "Tendon sheath of extensors carpi radialis.r",
+      "source_object": "Tendon sheath of extensors carpi radialis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Right upper limb",
+        "Tendon sheaths"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 290,
+      "triangles": 576
+    },
+    {
+      "node": "Tendon sheath of flexor carpi radialis.r",
+      "source_object": "Tendon sheath of flexor carpi radialis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Right upper limb",
+        "Tendon sheaths"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 138,
+      "triangles": 272
+    },
+    {
+      "node": "Tendon sheath of flexor pollicis longus.r",
+      "source_object": "Tendon sheath of flexor pollicis longus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Right upper limb",
+        "Tendon sheaths"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 394,
+      "triangles": 784
+    },
+    {
+      "node": "Third metacarpal bone.r",
+      "source_object": "Third metacarpal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 356,
+      "triangles": 708
+    },
+    {
+      "node": "Transverse head of adductor pollicis.r",
+      "source_object": "Transverse head of adductor pollicis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Median nerve",
+        "Muscles",
+        "Muscles of hand",
+        "Muscles of upper limb",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 509,
+      "triangles": 1014
+    },
+    {
+      "node": "Trapeziotrapezoidal interosseous ligament.r",
+      "source_object": "Trapeziotrapezoidal interosseous ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Interosseus intercarpal ligaments",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "node": "Trapezium bone.r",
+      "source_object": "Trapezium bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-7",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 252,
+      "triangles": 500
+    },
+    {
+      "node": "Trapezoid bone.r",
+      "source_object": "Trapezoid bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 184,
+      "triangles": 364
+    },
+    {
+      "node": "Trapezoideocapitate interosseous ligament.r",
+      "source_object": "Trapezoideocapitate interosseous ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Interosseus intercarpal ligaments",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "node": "Triquetrocapitate ligament.r",
+      "source_object": "Triquetrocapitate ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Palmar intercarpal ligaments",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 12,
+      "triangles": 20
+    },
+    {
+      "node": "Triquetrohamate ligament.r",
+      "source_object": "Triquetrohamate ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Palmar intercarpal ligaments",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "node": "Triquetrum bone.r",
+      "source_object": "Triquetrum bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bonus collection",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 90,
+      "triangles": 176
+    },
+    {
+      "node": "Ulna.r",
+      "source_object": "Ulna.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of upper limb",
+        "Bonus collection",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 454,
+      "triangles": 904
+    },
+    {
+      "node": "Ulnar artery.r",
+      "source_object": "Ulnar artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 174,
+      "triangles": 336
+    },
+    {
+      "node": "Ulnar collateral ligament of wrist joint.r",
+      "source_object": "Ulnar collateral ligament of wrist joint.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Joints of hand",
+        "Radiocarpal joint",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 66,
+      "triangles": 128
+    },
+    {
+      "node": "Ulnar head of extensor carpi ulnaris.r",
+      "source_object": "Ulnar head of extensor carpi ulnaris.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of upper limb",
+        "Posterior compartment of forearm",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Trapezius",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 292,
+      "triangles": 582
+    },
+    {
+      "node": "Ulnar head of flexor carpi ulnaris.r",
+      "source_object": "Ulnar head of flexor carpi ulnaris.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of forearm",
+        "Muscles",
+        "Muscles of upper limb",
+        "Right upper limb",
+        "Superficial muscles",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Flexion hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 725,
+      "triangles": 1466
+    },
+    {
+      "node": "Ulnar nerve.r",
+      "source_object": "Ulnar nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 270,
+      "triangles": 528
+    },
+    {
+      "node": "Ulnar veins.r",
+      "source_object": "Ulnar veins.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 222,
+      "triangles": 432
+    },
+    {
+      "node": "Ulnocapitate ligament.r",
+      "source_object": "Ulnocapitate ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Joints of hand",
+        "Palmar ulnocarpal ligament",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 66,
+      "triangles": 128
+    },
+    {
+      "node": "Ulnolunate ligament.r",
+      "source_object": "Ulnolunate ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Joints of hand",
+        "Palmar ulnocarpal ligament",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 104
+    },
+    {
+      "node": "Ulnotriquetral ligament.r",
+      "source_object": "Ulnotriquetral ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Joints of hand",
+        "Palmar ulnocarpal ligament",
+        "Right hand",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 56
+    }
+  ]
+}

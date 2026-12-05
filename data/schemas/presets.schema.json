@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "presets"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "presets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "region",
+          "review_status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "region": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "description": {
+            "type": "string"
+          },
+          "visible_systems": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "isolate": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]*$"
+            }
+          },
+          "hidden": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]*$"
+            }
+          },
+          "opacity": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "labels": {
+            "type": "boolean"
+          },
+          "selected": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "view": {
+            "enum": [
+              "anterior",
+              "posterior",
+              "left",
+              "right",
+              "superior",
+              "inferior"
+            ]
+          },
+          "focus": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]*$"
+            }
+          },
+          "clipping": {
+            "type": "object",
+            "required": [
+              "plane",
+              "position"
+            ],
+            "properties": {
+              "plane": {
+                "enum": [
+                  "axial",
+                  "coronal",
+                  "sagittal",
+                  "oblique"
+                ]
+              },
+              "position": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "flip": {
+                "type": "boolean"
+              },
+              "tilt": {
+                "type": "number",
+                "minimum": -80,
+                "maximum": 80
+              }
+            }
+          },
+          "review_status": {
+            "enum": [
+              "draft",
+              "unreviewed",
+              "in_review",
+              "approved",
+              "rejected"
+            ]
+          },
+          "label_structures": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]*$"
+            }
+          }
+        }
+      }
+    }
+  },
+  "$id": "https://rad-lad.local/schemas/presets.schema.json"
+}

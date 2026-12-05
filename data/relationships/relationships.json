@@ -1,0 +1,11 @@
+{
+  "$schema": "../schemas/relationships.schema.json",
+  "types": ["articulates_with", "originates_from", "inserts_onto", "innervates", "supplied_by", "drains_into", "passes_through", "branches_from", "adjacent_to", "superficial_to", "deep_to", "part_of"],
+  "relationships": [
+    { "id": "rel-scaphoid-radius", "from": "scaphoid-bone", "type": "articulates_with", "to": "radius", "references": [], "review_status": "draft", "provenance": "Spec v1.0 section 3 example" },
+    { "id": "rel-scaphoid-lunate", "from": "scaphoid-bone", "type": "articulates_with", "to": "lunate-bone", "references": [], "review_status": "draft", "provenance": "Spec v1.0 section 3 example" },
+    { "id": "rel-scaphoid-capitate", "from": "scaphoid-bone", "type": "articulates_with", "to": "capitate-bone", "references": [], "review_status": "draft", "provenance": "Spec v1.0 section 3 example" },
+    { "id": "rel-scaphoid-trapezium", "from": "scaphoid-bone", "type": "articulates_with", "to": "trapezium-bone", "references": [], "review_status": "draft", "provenance": "Spec v1.0 section 3 example" },
+    { "id": "rel-scaphoid-trapezoid", "from": "scaphoid-bone", "type": "articulates_with", "to": "trapezoid-bone", "references": [], "review_status": "draft", "provenance": "Spec v1.0 section 3 example" }
+  ]
+}

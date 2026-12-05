@@ -1,0 +1,12 @@
+{
+  "id": "body-hub",
+  "description": "Lightweight full-body navigation asset made of Z-Anatomy surface-region (skin) patches.",
+  "side": "both",
+  "include_collections": ["9: Regions of human body"],
+  "exclude_collections_any": [],
+  "exclude_name_regex": "(?i)(hairs|eyelash|eyebrow$|nail|perionyx|\\.g$)",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|kidney)",
+  "max_subsurf_level": 0,
+  "min_vertices": 5,
+  "output": "assets/models/navigation/body-hub.glb"
+}

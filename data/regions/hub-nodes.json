@@ -1,0 +1,1216 @@
+{
+  "$schema": "../schemas/hub-nodes.schema.json",
+  "asset": "rl-model-body-hub",
+  "nodes": [
+    {
+      "node": "Anal region.l",
+      "region": "pelvis",
+      "laterality": "left"
+    },
+    {
+      "node": "Anal region.r",
+      "region": "pelvis",
+      "laterality": "right"
+    },
+    {
+      "node": "Angle of mouth.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Angle of mouth.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Anterior notch of auricle.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Anterior notch of auricle.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Anterior region of ankle.l",
+      "region": "ankle",
+      "laterality": "left"
+    },
+    {
+      "node": "Anterior region of ankle.r",
+      "region": "ankle",
+      "laterality": "right"
+    },
+    {
+      "node": "Anterior region of arm.l",
+      "region": "upper-arm",
+      "laterality": "left"
+    },
+    {
+      "node": "Anterior region of arm.r",
+      "region": "upper-arm",
+      "laterality": "right"
+    },
+    {
+      "node": "Anterior region of elbow.l",
+      "region": "elbow",
+      "laterality": "left"
+    },
+    {
+      "node": "Anterior region of elbow.r",
+      "region": "elbow",
+      "laterality": "right"
+    },
+    {
+      "node": "Anterior region of forearm.l",
+      "region": "forearm",
+      "laterality": "left"
+    },
+    {
+      "node": "Anterior region of forearm.r",
+      "region": "forearm",
+      "laterality": "right"
+    },
+    {
+      "node": "Anterior region of knee.l",
+      "region": "knee",
+      "laterality": "left"
+    },
+    {
+      "node": "Anterior region of knee.r",
+      "region": "knee",
+      "laterality": "right"
+    },
+    {
+      "node": "Anterior region of leg.l",
+      "region": "lower-leg",
+      "laterality": "left"
+    },
+    {
+      "node": "Anterior region of leg.r",
+      "region": "lower-leg",
+      "laterality": "right"
+    },
+    {
+      "node": "Anterior region of thigh.l",
+      "region": "thigh",
+      "laterality": "left"
+    },
+    {
+      "node": "Anterior region of thigh.r",
+      "region": "thigh",
+      "laterality": "right"
+    },
+    {
+      "node": "Anterior region of wrist.l",
+      "region": "wrist",
+      "laterality": "left"
+    },
+    {
+      "node": "Anterior region of wrist.r",
+      "region": "wrist",
+      "laterality": "right"
+    },
+    {
+      "node": "Antihelix.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Antihelix.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Antitragus.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Antitragus.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Apex of auricle.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Apex of auricle.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Auricular region.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Auricular region.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Auricular tubercle.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Auricular tubercle.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Buccal region.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Buccal region.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Carotid triangle.l",
+      "region": "neck",
+      "laterality": "left"
+    },
+    {
+      "node": "Carotid triangle.r",
+      "region": "neck",
+      "laterality": "right"
+    },
+    {
+      "node": "Cavity of concha.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Cavity of concha.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Concha of auricle.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Concha of auricle.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Crura of antihelix.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Crura of antihelix.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Cubital fossa.l",
+      "region": "elbow",
+      "laterality": "left"
+    },
+    {
+      "node": "Cubital fossa.r",
+      "region": "elbow",
+      "laterality": "right"
+    },
+    {
+      "node": "Cymba conchae.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Cymba conchae.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Deltoid region.l",
+      "region": "shoulder",
+      "laterality": "left"
+    },
+    {
+      "node": "Deltoid region.r",
+      "region": "shoulder",
+      "laterality": "right"
+    },
+    {
+      "node": "Deltopectoral triangle.l",
+      "region": "thorax",
+      "laterality": "left"
+    },
+    {
+      "node": "Deltopectoral triangle.r",
+      "region": "thorax",
+      "laterality": "right"
+    },
+    {
+      "node": "Distal transverse arch of foot.l",
+      "region": "foot",
+      "laterality": "left"
+    },
+    {
+      "node": "Distal transverse arch of foot.r",
+      "region": "foot",
+      "laterality": "right"
+    },
+    {
+      "node": "Dorsal surfaces of digits of foot.l",
+      "region": "foot",
+      "laterality": "left"
+    },
+    {
+      "node": "Dorsal surfaces of digits of foot.r",
+      "region": "foot",
+      "laterality": "right"
+    },
+    {
+      "node": "Dorsal surfaces of digits of hand.l",
+      "region": "hand",
+      "laterality": "left"
+    },
+    {
+      "node": "Dorsal surfaces of digits of hand.r",
+      "region": "hand",
+      "laterality": "right"
+    },
+    {
+      "node": "Dorsum of foot.l",
+      "region": "foot",
+      "laterality": "left"
+    },
+    {
+      "node": "Dorsum of foot.r",
+      "region": "foot",
+      "laterality": "right"
+    },
+    {
+      "node": "Dorsum of hand.l",
+      "region": "hand",
+      "laterality": "left"
+    },
+    {
+      "node": "Dorsum of hand.r",
+      "region": "hand",
+      "laterality": "right"
+    },
+    {
+      "node": "Eminentia conchae.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Eminentia conchae.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Eminentia fossae triangularis.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Eminentia fossae triangularis.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Eminentia scaphae.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Eminentia scaphae.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Epigastric region.l",
+      "region": "abdomen",
+      "laterality": "left"
+    },
+    {
+      "node": "Epigastric region.r",
+      "region": "abdomen",
+      "laterality": "right"
+    },
+    {
+      "node": "Eyebrow.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Eyebrow.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Femoral triangle.l",
+      "region": "thigh",
+      "laterality": "left"
+    },
+    {
+      "node": "Femoral triangle.r",
+      "region": "thigh",
+      "laterality": "right"
+    },
+    {
+      "node": "Fossa antihelica.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Fossa antihelica.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Frontal region.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Frontal region.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Gluteal fold.l",
+      "region": "hip",
+      "laterality": "left"
+    },
+    {
+      "node": "Gluteal fold.r",
+      "region": "hip",
+      "laterality": "right"
+    },
+    {
+      "node": "Gluteal region.l",
+      "region": "hip",
+      "laterality": "left"
+    },
+    {
+      "node": "Gluteal region.r",
+      "region": "hip",
+      "laterality": "right"
+    },
+    {
+      "node": "Greater supraclavicular fossa.l",
+      "region": "neck",
+      "laterality": "left"
+    },
+    {
+      "node": "Greater supraclavicular fossa.r",
+      "region": "neck",
+      "laterality": "right"
+    },
+    {
+      "node": "Hallucial eminence.l",
+      "region": "foot",
+      "laterality": "left"
+    },
+    {
+      "node": "Hallucial eminence.r",
+      "region": "foot",
+      "laterality": "right"
+    },
+    {
+      "node": "Heel region.l",
+      "region": "foot",
+      "laterality": "left"
+    },
+    {
+      "node": "Heel region.r",
+      "region": "foot",
+      "laterality": "right"
+    },
+    {
+      "node": "Helix.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Helix.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Hip region.l",
+      "region": "hip",
+      "laterality": "left"
+    },
+    {
+      "node": "Hip region.r",
+      "region": "hip",
+      "laterality": "right"
+    },
+    {
+      "node": "Hypochondriac region.l",
+      "region": "abdomen",
+      "laterality": "left"
+    },
+    {
+      "node": "Hypochondriac region.r",
+      "region": "abdomen",
+      "laterality": "right"
+    },
+    {
+      "node": "Hypogastric region.l",
+      "region": "abdomen",
+      "laterality": "left"
+    },
+    {
+      "node": "Hypogastric region.r",
+      "region": "abdomen",
+      "laterality": "right"
+    },
+    {
+      "node": "Infra-orbital region.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Infra-orbital region.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Infraclavicular fossa.l",
+      "region": "thorax",
+      "laterality": "left"
+    },
+    {
+      "node": "Infraclavicular fossa.r",
+      "region": "thorax",
+      "laterality": "right"
+    },
+    {
+      "node": "Inframammary region.l",
+      "region": "thorax",
+      "laterality": "left"
+    },
+    {
+      "node": "Inframammary region.r",
+      "region": "thorax",
+      "laterality": "right"
+    },
+    {
+      "node": "Infrascapular region.l",
+      "region": "thoracic-spine",
+      "laterality": "left"
+    },
+    {
+      "node": "Infrascapular region.r",
+      "region": "thoracic-spine",
+      "laterality": "right"
+    },
+    {
+      "node": "Inguinal region.l",
+      "region": "abdomen",
+      "laterality": "left"
+    },
+    {
+      "node": "Inguinal region.r",
+      "region": "abdomen",
+      "laterality": "right"
+    },
+    {
+      "node": "Interscapular region.l",
+      "region": "thoracic-spine",
+      "laterality": "left"
+    },
+    {
+      "node": "Interscapular region.r",
+      "region": "thoracic-spine",
+      "laterality": "right"
+    },
+    {
+      "node": "Intertragic incisure.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Intertragic incisure.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Labial commissure.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Labial commissure.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Lateral bicipital groove.l",
+      "region": "upper-arm",
+      "laterality": "left"
+    },
+    {
+      "node": "Lateral bicipital groove.r",
+      "region": "upper-arm",
+      "laterality": "right"
+    },
+    {
+      "node": "Lateral border of foot.l",
+      "region": "foot",
+      "laterality": "left"
+    },
+    {
+      "node": "Lateral border of foot.r",
+      "region": "foot",
+      "laterality": "right"
+    },
+    {
+      "node": "Lateral border of forearm.l",
+      "region": "forearm",
+      "laterality": "left"
+    },
+    {
+      "node": "Lateral border of forearm.r",
+      "region": "forearm",
+      "laterality": "right"
+    },
+    {
+      "node": "Lateral malleolus.l",
+      "region": "ankle",
+      "laterality": "left"
+    },
+    {
+      "node": "Lateral malleolus.r",
+      "region": "ankle",
+      "laterality": "right"
+    },
+    {
+      "node": "Lateral part of longitudinal arch of foot.l",
+      "region": "foot",
+      "laterality": "left"
+    },
+    {
+      "node": "Lateral part of longitudinal arch of foot.r",
+      "region": "foot",
+      "laterality": "right"
+    },
+    {
+      "node": "Lateral region of abdomen.l",
+      "region": "abdomen",
+      "laterality": "left"
+    },
+    {
+      "node": "Lateral region of abdomen.r",
+      "region": "abdomen",
+      "laterality": "right"
+    },
+    {
+      "node": "Lateral region of neck.l",
+      "region": "neck",
+      "laterality": "left"
+    },
+    {
+      "node": "Lateral region of neck.r",
+      "region": "neck",
+      "laterality": "right"
+    },
+    {
+      "node": "Lateral region of thorax.l",
+      "region": "thorax",
+      "laterality": "left"
+    },
+    {
+      "node": "Lateral region of thorax.r",
+      "region": "thorax",
+      "laterality": "right"
+    },
+    {
+      "node": "Lateral retromalleolar region.l",
+      "region": "ankle",
+      "laterality": "left"
+    },
+    {
+      "node": "Lateral retromalleolar region.r",
+      "region": "ankle",
+      "laterality": "right"
+    },
+    {
+      "node": "Lesser supraclavicular fossa.l",
+      "region": "neck",
+      "laterality": "left"
+    },
+    {
+      "node": "Lesser supraclavicular fossa.r",
+      "region": "neck",
+      "laterality": "right"
+    },
+    {
+      "node": "Lobule of auricle.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Lobule of auricle.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Lumbar region.l",
+      "region": "lumbar-spine",
+      "laterality": "left"
+    },
+    {
+      "node": "Lumbar region.r",
+      "region": "lumbar-spine",
+      "laterality": "right"
+    },
+    {
+      "node": "Mammary region.l",
+      "region": "thorax",
+      "laterality": "left"
+    },
+    {
+      "node": "Mammary region.r",
+      "region": "thorax",
+      "laterality": "right"
+    },
+    {
+      "node": "Mastoid region.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Mastoid region.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Medial bicipital groove.l",
+      "region": "upper-arm",
+      "laterality": "left"
+    },
+    {
+      "node": "Medial bicipital groove.r",
+      "region": "upper-arm",
+      "laterality": "right"
+    },
+    {
+      "node": "Medial border of foot.l",
+      "region": "foot",
+      "laterality": "left"
+    },
+    {
+      "node": "Medial border of foot.r",
+      "region": "foot",
+      "laterality": "right"
+    },
+    {
+      "node": "Medial border of forearm.l",
+      "region": "forearm",
+      "laterality": "left"
+    },
+    {
+      "node": "Medial border of forearm.r",
+      "region": "forearm",
+      "laterality": "right"
+    },
+    {
+      "node": "Medial malleolus.l",
+      "region": "ankle",
+      "laterality": "left"
+    },
+    {
+      "node": "Medial malleolus.r",
+      "region": "ankle",
+      "laterality": "right"
+    },
+    {
+      "node": "Medial part of longitudinal arch of foot.l",
+      "region": "foot",
+      "laterality": "left"
+    },
+    {
+      "node": "Medial part of longitudinal arch of foot.r",
+      "region": "foot",
+      "laterality": "right"
+    },
+    {
+      "node": "Medial retromalleolar region.l",
+      "region": "ankle",
+      "laterality": "left"
+    },
+    {
+      "node": "Medial retromalleolar region.r",
+      "region": "ankle",
+      "laterality": "right"
+    },
+    {
+      "node": "Mental region.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Mental region.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Mentolabial sulcus.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Mentolabial sulcus.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Metatarsal region.l",
+      "region": "foot",
+      "laterality": "left"
+    },
+    {
+      "node": "Metatarsal region.r",
+      "region": "foot",
+      "laterality": "right"
+    },
+    {
+      "node": "Muscular triangle.l",
+      "region": "neck",
+      "laterality": "left"
+    },
+    {
+      "node": "Muscular triangle.r",
+      "region": "neck",
+      "laterality": "right"
+    },
+    {
+      "node": "Nasal region.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Nasal region.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Nasolabial sulcus.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Nasolabial sulcus.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Occipital region.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Occipital region.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Oral region.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Oral region.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Orbital region.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Orbital region.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Palm.l",
+      "region": "hand",
+      "laterality": "left"
+    },
+    {
+      "node": "Palm.r",
+      "region": "hand",
+      "laterality": "right"
+    },
+    {
+      "node": "Palmar surfaces of digits of hand.l",
+      "region": "hand",
+      "laterality": "left"
+    },
+    {
+      "node": "Palmar surfaces of digits of hand.r",
+      "region": "hand",
+      "laterality": "right"
+    },
+    {
+      "node": "Parietal region.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Parietal region.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Parotideomasseteric region.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Parotideomasseteric region.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Pectoral region.l",
+      "region": "thorax",
+      "laterality": "left"
+    },
+    {
+      "node": "Pectoral region.r",
+      "region": "thorax",
+      "laterality": "right"
+    },
+    {
+      "node": "Philtrum.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Philtrum.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Plantar surfaces of digits of foot.l",
+      "region": "foot",
+      "laterality": "left"
+    },
+    {
+      "node": "Plantar surfaces of digits of foot.r",
+      "region": "foot",
+      "laterality": "right"
+    },
+    {
+      "node": "Popliteal fossa.l",
+      "region": "knee",
+      "laterality": "left"
+    },
+    {
+      "node": "Popliteal fossa.r",
+      "region": "knee",
+      "laterality": "right"
+    },
+    {
+      "node": "Posterior auricular groove.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Posterior auricular groove.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Posterior region of arm.l",
+      "region": "upper-arm",
+      "laterality": "left"
+    },
+    {
+      "node": "Posterior region of arm.r",
+      "region": "upper-arm",
+      "laterality": "right"
+    },
+    {
+      "node": "Posterior region of elbow.l",
+      "region": "elbow",
+      "laterality": "left"
+    },
+    {
+      "node": "Posterior region of elbow.r",
+      "region": "elbow",
+      "laterality": "right"
+    },
+    {
+      "node": "Posterior region of forearm.l",
+      "region": "forearm",
+      "laterality": "left"
+    },
+    {
+      "node": "Posterior region of forearm.r",
+      "region": "forearm",
+      "laterality": "right"
+    },
+    {
+      "node": "Posterior region of knee.l",
+      "region": "knee",
+      "laterality": "left"
+    },
+    {
+      "node": "Posterior region of knee.r",
+      "region": "knee",
+      "laterality": "right"
+    },
+    {
+      "node": "Posterior region of leg.l",
+      "region": "lower-leg",
+      "laterality": "left"
+    },
+    {
+      "node": "Posterior region of leg.r",
+      "region": "lower-leg",
+      "laterality": "right"
+    },
+    {
+      "node": "Posterior region of neck.l",
+      "region": "neck",
+      "laterality": "left"
+    },
+    {
+      "node": "Posterior region of neck.r",
+      "region": "neck",
+      "laterality": "right"
+    },
+    {
+      "node": "Posterior region of thigh.l",
+      "region": "thigh",
+      "laterality": "left"
+    },
+    {
+      "node": "Posterior region of thigh.r",
+      "region": "thigh",
+      "laterality": "right"
+    },
+    {
+      "node": "Posterior region of wrist.l",
+      "region": "wrist",
+      "laterality": "left"
+    },
+    {
+      "node": "Posterior region of wrist.r",
+      "region": "wrist",
+      "laterality": "right"
+    },
+    {
+      "node": "Presternal region.l",
+      "region": "thorax",
+      "laterality": "left"
+    },
+    {
+      "node": "Presternal region.r",
+      "region": "thorax",
+      "laterality": "right"
+    },
+    {
+      "node": "Proximal transverse arch of foot.l",
+      "region": "foot",
+      "laterality": "left"
+    },
+    {
+      "node": "Proximal transverse arch of foot.r",
+      "region": "foot",
+      "laterality": "right"
+    },
+    {
+      "node": "Radial foveola.l",
+      "region": "wrist",
+      "laterality": "left"
+    },
+    {
+      "node": "Radial foveola.r",
+      "region": "wrist",
+      "laterality": "right"
+    },
+    {
+      "node": "Sacral region.l",
+      "region": "pelvis",
+      "laterality": "left"
+    },
+    {
+      "node": "Sacral region.r",
+      "region": "pelvis",
+      "laterality": "right"
+    },
+    {
+      "node": "Scapha.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Scapha.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Scapular region.l",
+      "region": "shoulder",
+      "laterality": "left"
+    },
+    {
+      "node": "Scapular region.r",
+      "region": "shoulder",
+      "laterality": "right"
+    },
+    {
+      "node": "Sole.l",
+      "region": "foot",
+      "laterality": "left"
+    },
+    {
+      "node": "Sole.r",
+      "region": "foot",
+      "laterality": "right"
+    },
+    {
+      "node": "Sternocleidomastoid region.l",
+      "region": "neck",
+      "laterality": "left"
+    },
+    {
+      "node": "Sternocleidomastoid region.r",
+      "region": "neck",
+      "laterality": "right"
+    },
+    {
+      "node": "Submandibular triangle.l",
+      "region": "neck",
+      "laterality": "left"
+    },
+    {
+      "node": "Submandibular triangle.r",
+      "region": "neck",
+      "laterality": "right"
+    },
+    {
+      "node": "Submental triangle.l",
+      "region": "neck",
+      "laterality": "left"
+    },
+    {
+      "node": "Submental triangle.r",
+      "region": "neck",
+      "laterality": "right"
+    },
+    {
+      "node": "Temporal region.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Temporal region.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Tragus.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Tragus.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Triangle of auscultation.l",
+      "region": "thoracic-spine",
+      "laterality": "left"
+    },
+    {
+      "node": "Triangle of auscultation.r",
+      "region": "thoracic-spine",
+      "laterality": "right"
+    },
+    {
+      "node": "Triangular fossa.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Triangular fossa.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Tubercle of upper lip.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Tubercle of upper lip.r",
+      "region": "head",
+      "laterality": "right"
+    },
+    {
+      "node": "Umbilical region.l",
+      "region": "abdomen",
+      "laterality": "left"
+    },
+    {
+      "node": "Umbilical region.r",
+      "region": "abdomen",
+      "laterality": "right"
+    },
+    {
+      "node": "Umbilicus.l",
+      "region": "abdomen",
+      "laterality": "left"
+    },
+    {
+      "node": "Umbilicus.r",
+      "region": "abdomen",
+      "laterality": "right"
+    },
+    {
+      "node": "Urogenital region.l",
+      "region": "pelvis",
+      "laterality": "left"
+    },
+    {
+      "node": "Urogenital region.r",
+      "region": "pelvis",
+      "laterality": "right"
+    },
+    {
+      "node": "Vertebral region.l",
+      "region": "thoracic-spine",
+      "laterality": "left"
+    },
+    {
+      "node": "Vertebral region.r",
+      "region": "thoracic-spine",
+      "laterality": "right"
+    },
+    {
+      "node": "Zygomatic region.l",
+      "region": "head",
+      "laterality": "left"
+    },
+    {
+      "node": "Zygomatic region.r",
+      "region": "head",
+      "laterality": "right"
+    }
+  ]
+}
