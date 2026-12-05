@@ -129,9 +129,12 @@ export class AnatomyViewer {
 
   async load(url: string, onProgress?: (fraction: number) => void): Promise<string[]> {
     this.clearModel();
-    const gltf = await new GLTFLoader().loadAsync(url, (e) => {
-      if (e.lengthComputable && onProgress) onProgress(e.loaded / e.total);
-    });
+    const loader = new GLTFLoader();
+    const gltf = url.endsWith(".b64.json")
+      ? await loader.parseAsync(await fetchBase64Model(url, onProgress), "")
+      : await loader.loadAsync(url, (e) => {
+        if (e.lengthComputable && onProgress) onProgress(e.loaded / e.total);
+      });
     this.model = gltf.scene;
     this.scene.add(this.model);
     for (const child of [...this.model.children]) {
@@ -403,4 +406,26 @@ export class AnatomyViewer {
   }
 
   screenshot(): string { this.renderer.render(this.scene, this.camera); return this.renderer.domElement.toDataURL("image/png"); }
+}
+
+/** Hosts that cannot serve .glb receive the binary as {"glb_base64": "..."} JSON (see scripts/package-static.mjs). */
+async function fetchBase64Model(url: string, onProgress?: (f: number) => void): Promise<ArrayBuffer> {
+  const res = await fetch(url);
+  if (!res.ok || !res.body) throw new Error(`HTTP ${res.status}`);
+  const total = Number(res.headers.get("content-length")) || 0;
+  const reader = res.body.getReader();
+  const chunks: Uint8Array[] = [];
+  let got = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    chunks.push(value);
+    got += value.length;
+    if (onProgress && total) onProgress(Math.min(1, got / total));
+  }
+  const text = new TextDecoder().decode(await new Blob(chunks as BlobPart[]).arrayBuffer());
+  const bin = atob((JSON.parse(text) as { glb_base64: string }).glb_base64);
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return bytes.buffer;
 }

@@ -143,4 +143,6 @@ export interface BuildInfo {
   mode: "preview" | "release";
   built: string;
   blockers: string[];
+  /** Set by scripts/package-static.mjs for hosts that cannot serve .glb files. */
+  model_suffix?: string;
 }

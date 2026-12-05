@@ -35,7 +35,12 @@ export class App {
       b.hidden = false;
       b.textContent = `Preview build – includes assets and content not yet approved for publication (${this.data.build.blockers.length} release-gate items outstanding). Not for public release.`;
     }
-    this.viewer = new AnatomyViewer(document.getElementById("canvas-host")!);
+    try {
+      this.viewer = new AnatomyViewer(document.getElementById("canvas-host")!);
+    } catch {
+      this.fatal("This browser could not start 3D graphics (WebGL). Try an up-to-date Chrome, Edge, Firefox or Safari, and check that hardware acceleration is switched on.");
+      return;
+    }
     this.info = new InfoPanel(this.infoRoot, this.data, {
       onSelectConcept: (id) => this.regionPage()?.select(id),
       onCopyLink: () => this.copyLink(),
@@ -84,13 +89,28 @@ export class App {
   currentState(): UrlState { return this.page?.state() ?? { page: "hub", mode: "explore" }; }
 
   navigate(state: UrlState, replace = false) {
-    const url = serializeUrlState(state) || location.pathname;
-    replace ? history.replaceState(null, "", url) : history.pushState(null, "", url);
+    this.setHistory(serializeUrlState(state), replace);
     this.route(state);
   }
 
-  pushUrl() { history.pushState(null, "", serializeUrlState(this.currentState()) || location.pathname); postState(this.currentState()); }
-  replaceUrl() { history.replaceState(null, "", serializeUrlState(this.currentState()) || location.pathname); postState(this.currentState()); }
+  pushUrl() { this.setHistory(serializeUrlState(this.currentState()), false); postState(this.currentState()); }
+  replaceUrl() { this.setHistory(serializeUrlState(this.currentState()), true); postState(this.currentState()); }
+
+  /** Some hosts (sandboxed frames) refuse history changes; the app keeps working without them. */
+  private setHistory(query: string, replace: boolean) {
+    const url = query || location.pathname;
+    try {
+      replace ? history.replaceState(null, "", url) : history.pushState(null, "", url);
+    } catch {
+      /* URL sync unavailable here; Copy link still reports the current state. */
+    }
+  }
+
+  /** Deep link for the current view, built from state rather than location (works in sandboxed hosts). */
+  currentLink(): string {
+    const base = location.href.split(/[?#]/)[0];
+    return base + serializeUrlState(this.currentState());
+  }
 
   async loadModel(path: string) {
     const loading = document.getElementById("loading")!;
@@ -98,7 +118,8 @@ export class App {
     loading.hidden = false;
     bar.style.width = "0%";
     try {
-      await this.viewer.load(`./${path}`, (f) => { bar.style.width = `${Math.round(f * 100)}%`; });
+      const suffix = this.data.build.model_suffix ?? "";
+      await this.viewer.load(`./${path}${suffix}`, (f) => { bar.style.width = `${Math.round(f * 100)}%`; });
     } catch (e) {
       throw new Error(`The 3D model could not be loaded (${(e as Error).message}). Check your connection and try again.`);
     } finally {
@@ -133,7 +154,7 @@ export class App {
   }
 
   async copyLink() {
-    const url = location.href;
+    const url = this.currentLink();
     try {
       await navigator.clipboard.writeText(url);
       toast("Link copied to clipboard.");
@@ -158,6 +179,14 @@ export class App {
     document.getElementById("btn-tools")!.addEventListener("click", () => document.body.classList.toggle("show-tools"));
     document.getElementById("btn-info")!.addEventListener("click", () => document.body.classList.toggle("show-info"));
     if (isEmbedded()) document.body.classList.add("embedded");
+    // Internal "?..." links (e.g. credits) are routed in-app instead of reloading the page.
+    document.addEventListener("click", (e) => {
+      const a = (e.target as HTMLElement).closest("a");
+      const href = a?.getAttribute("href");
+      if (!a || !href || !(href.startsWith("?") || href === "./")) return;
+      e.preventDefault();
+      this.navigate(parseUrlState(href === "./" ? "" : href).state);
+    });
     this.bindSearch();
   }
 

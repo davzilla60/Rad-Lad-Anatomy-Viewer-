@@ -23,6 +23,7 @@ export class DataStore {
   hubAsset = "";
   build: BuildInfo = { mode: "preview", built: "", blockers: [] };
   private education = new Map<string, Education | null>();
+  private educationIndex: Set<string> | null = null;
 
   constructor(private base = "./data/") {}
 
@@ -58,6 +59,8 @@ export class DataStore {
       this.json<{ asset: string; nodes: HubNode[] }>("regions/hub-nodes.json"),
       this.json<BuildInfo>("build-info.json").catch(() => this.build),
     ]);
+    const edu = await this.json<{ concepts: string[] }>("anatomy/education/index.json").catch(() => null);
+    this.educationIndex = edu ? new Set(edu.concepts) : null;
     this.ingestConcepts(c.concepts);
     this.instances = i.instances;
     r.regions.forEach((x) => this.regions.set(x.id, x));
@@ -91,6 +94,7 @@ export class DataStore {
   }
 
   async educationFor(conceptId: string): Promise<Education | null> {
+    if (this.educationIndex && !this.educationIndex.has(conceptId)) return null;
     if (!this.education.has(conceptId)) {
       const e = await this.json<Education>(`anatomy/education/${conceptId}.json`).catch(() => null);
       this.education.set(conceptId, e);
