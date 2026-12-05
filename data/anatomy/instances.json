@@ -2,6 +2,16 @@
   "$schema": "../schemas/instances.schema.json",
   "instances": [
     {
+      "id": "abdominal-part-of-pectoralis-major-muscle.right@za-adult",
+      "concept": "abdominal-part-of-pectoralis-major-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "(Abdominal part of pectoralis major muscle).r",
+      "depth": 3,
+      "triangles": 1508
+    },
+    {
       "id": "abductor-digiti-minimi-of-hand.right@za-adult",
       "concept": "abductor-digiti-minimi-of-hand",
       "laterality": "right",
@@ -32,6 +42,26 @@
       "triangles": 2462
     },
     {
+      "id": "acromial-part-of-deltoid-muscle.right@za-adult",
+      "concept": "acromial-part-of-deltoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Acromial part of deltoid muscle.r",
+      "depth": 3,
+      "triangles": 2964
+    },
+    {
+      "id": "acromioclavicular-ligament.right@za-adult",
+      "concept": "acromioclavicular-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Acromioclavicular ligament.r",
+      "depth": 5,
+      "triangles": 96
+    },
+    {
       "id": "antebrachial-fascia.right@za-adult",
       "concept": "antebrachial-fascia",
       "laterality": "right",
@@ -40,6 +70,56 @@
       "node": "Antebrachial fascia.r",
       "depth": 1,
       "triangles": 4460
+    },
+    {
+      "id": "anterior-circumflex-humeral-artery.right@za-adult",
+      "concept": "anterior-circumflex-humeral-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Anterior circumflex humeral artery.r",
+      "depth": 4,
+      "triangles": 432
+    },
+    {
+      "id": "anterior-circumflex-humeral-vein.right@za-adult",
+      "concept": "anterior-circumflex-humeral-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Anterior circumflex humeral vein.r",
+      "depth": 2,
+      "triangles": 624
+    },
+    {
+      "id": "anterior-division-of-inferior-trunk-of-brachial-plexus.right@za-adult",
+      "concept": "anterior-division-of-inferior-trunk-of-brachial-plexus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Anterior division of inferior trunk of brachial plexus.r",
+      "depth": 4,
+      "triangles": 96
+    },
+    {
+      "id": "anterior-division-of-middle-trunk-of-brachial-plexus.right@za-adult",
+      "concept": "anterior-division-of-middle-trunk-of-brachial-plexus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Anterior division of middle trunk of brachial plexus.r",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
+      "id": "anterior-division-of-superior-trunk-of-brachial-plexus.right@za-adult",
+      "concept": "anterior-division-of-superior-trunk-of-brachial-plexus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Anterior division of superior trunk of brachial plexus.r",
+      "depth": 4,
+      "triangles": 48
     },
     {
       "id": "anterior-interosseous-nerve-of-forearm.right@za-adult",
@@ -72,6 +152,46 @@
       "triangles": 212
     },
     {
+      "id": "anterior-root-of-spinal-nerve.right@za-adult",
+      "concept": "anterior-root-of-spinal-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Anterior root of spinal nerve.r",
+      "depth": 4,
+      "triangles": 1104
+    },
+    {
+      "id": "anterior-sternoclavicular-ligament.right@za-adult",
+      "concept": "anterior-sternoclavicular-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Anterior sternoclavicular ligament.r",
+      "depth": 5,
+      "triangles": 96
+    },
+    {
+      "id": "articular-capsule-of-acromioclavicular-joint.right@za-adult",
+      "concept": "articular-capsule-of-acromioclavicular-joint",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Articular capsule of acromioclavicular joint.r",
+      "depth": 5,
+      "triangles": 320
+    },
+    {
+      "id": "articular-capsule-of-glenohumeral-joint.right@za-adult",
+      "concept": "articular-capsule-of-glenohumeral-joint",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Articular capsule of glenohumeral joint.r",
+      "depth": 5,
+      "triangles": 3232
+    },
+    {
       "id": "articular-capsule-of-radiocarpal-joint.right@za-adult",
       "concept": "articular-capsule-of-radiocarpal-joint",
       "laterality": "right",
@@ -80,6 +200,16 @@
       "node": "Articular capsule of radiocarpal joint.r",
       "depth": 5,
       "triangles": 1342
+    },
+    {
+      "id": "articular-capsule-of-sternoclavicular-joint.right@za-adult",
+      "concept": "articular-capsule-of-sternoclavicular-joint",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Articular capsule of sternoclavicular joint.r",
+      "depth": 5,
+      "triangles": 280
     },
     {
       "id": "articular-capsules-of-distal-interphalangeal-joints.right@za-adult",
@@ -112,6 +242,16 @@
       "triangles": 1392
     },
     {
+      "id": "articular-disc-of-acromioclavicular-joint.right@za-adult",
+      "concept": "articular-disc-of-acromioclavicular-joint",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Articular disc of acromioclavicular joint.r",
+      "depth": 5,
+      "triangles": 56
+    },
+    {
       "id": "articular-disc-of-distal-radio-ulnar-joint.right@za-adult",
       "concept": "articular-disc-of-distal-radio-ulnar-joint",
       "laterality": "right",
@@ -122,6 +262,56 @@
       "triangles": 28
     },
     {
+      "id": "articular-disc-of-sternoclavicular-joint.right@za-adult",
+      "concept": "articular-disc-of-sternoclavicular-joint",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Articular disc of sternoclavicular joint.r",
+      "depth": 5,
+      "triangles": 56
+    },
+    {
+      "id": "ascending-part-of-trapezius-muscle.right@za-adult",
+      "concept": "ascending-part-of-trapezius-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Ascending part of trapezius muscle.r",
+      "depth": 3,
+      "triangles": 4596
+    },
+    {
+      "id": "axillary-artery.right@za-adult",
+      "concept": "axillary-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Axillary artery.r",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
+      "id": "axillary-nerve.right@za-adult",
+      "concept": "axillary-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Axillary nerve.r",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
+      "id": "axillary-vein.right@za-adult",
+      "concept": "axillary-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Axillary vein.r",
+      "depth": 2,
+      "triangles": 288
+    },
+    {
       "id": "basilic-vein.right@za-adult",
       "concept": "basilic-vein",
       "laterality": "right",
@@ -130,6 +320,26 @@
       "node": "Basilic vein.r",
       "depth": 2,
       "triangles": 720
+    },
+    {
+      "id": "body-of-sternum.unsided@za-adult",
+      "concept": "body-of-sternum",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Body of sternum",
+      "depth": 6,
+      "triangles": 4466
+    },
+    {
+      "id": "brachiocephalic-trunk.unsided@za-adult",
+      "concept": "brachiocephalic-trunk",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Brachiocephalic trunk",
+      "depth": 4,
+      "triangles": 96
     },
     {
       "id": "brachioradialis-muscle.right@za-adult",
@@ -170,6 +380,66 @@
       "node": "Cephalic vein.r",
       "depth": 2,
       "triangles": 1152
+    },
+    {
+      "id": "circumflex-scapular-artery.right@za-adult",
+      "concept": "circumflex-scapular-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Circumflex scapular artery.r",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
+      "id": "circumflex-scapular-vein.right@za-adult",
+      "concept": "circumflex-scapular-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Circumflex scapular vein.r",
+      "depth": 2,
+      "triangles": 240
+    },
+    {
+      "id": "clavicle.right@za-adult",
+      "concept": "clavicle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Clavicle.r",
+      "depth": 6,
+      "triangles": 1550
+    },
+    {
+      "id": "clavicular-head-of-pectoralis-major-muscle.right@za-adult",
+      "concept": "clavicular-head-of-pectoralis-major-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Clavicular head of pectoralis major muscle.r",
+      "depth": 3,
+      "triangles": 850
+    },
+    {
+      "id": "clavicular-part-of-deltoid-muscle.right@za-adult",
+      "concept": "clavicular-part-of-deltoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Clavicular part of deltoid muscle.r",
+      "depth": 3,
+      "triangles": 2902
+    },
+    {
+      "id": "clavipectoral-fascia.right@za-adult",
+      "concept": "clavipectoral-fascia",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Clavipectoral fascia.r",
+      "depth": 1,
+      "triangles": 1280
     },
     {
       "id": "collateral-interphalangeal-ligaments-of-hand.right@za-adult",
@@ -242,6 +512,136 @@
       "triangles": 96
     },
     {
+      "id": "conoid-ligament.right@za-adult",
+      "concept": "conoid-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Conoid ligament.r",
+      "depth": 5,
+      "triangles": 56
+    },
+    {
+      "id": "coraco-acromial-ligament.right@za-adult",
+      "concept": "coraco-acromial-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Coraco-acromial ligament.r",
+      "depth": 5,
+      "triangles": 12
+    },
+    {
+      "id": "coracobrachial-bursa.right@za-adult",
+      "concept": "coracobrachial-bursa",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Coracobrachial bursa.r",
+      "depth": 3,
+      "triangles": 1472
+    },
+    {
+      "id": "coracobrachialis-muscle.right@za-adult",
+      "concept": "coracobrachialis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Coracobrachialis muscle.r",
+      "depth": 3,
+      "triangles": 1160
+    },
+    {
+      "id": "coracohumeral-ligament.right@za-adult",
+      "concept": "coracohumeral-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Coracohumeral ligament.r",
+      "depth": 5,
+      "triangles": 200
+    },
+    {
+      "id": "costal-cartilage-of-fifth-rib.right@za-adult",
+      "concept": "costal-cartilage-of-fifth-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Costal cartilage of fifth rib.r",
+      "depth": 6,
+      "triangles": 6492
+    },
+    {
+      "id": "costal-cartilage-of-first-rib.right@za-adult",
+      "concept": "costal-cartilage-of-first-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Costal cartilage of first rib.r",
+      "depth": 6,
+      "triangles": 2772
+    },
+    {
+      "id": "costal-cartilage-of-fourth-rib.right@za-adult",
+      "concept": "costal-cartilage-of-fourth-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Costal cartilage of fourth rib.r",
+      "depth": 6,
+      "triangles": 4472
+    },
+    {
+      "id": "costal-cartilage-of-second-rib.right@za-adult",
+      "concept": "costal-cartilage-of-second-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Costal cartilage of second rib.r",
+      "depth": 6,
+      "triangles": 3408
+    },
+    {
+      "id": "costal-cartilage-of-third-rib.right@za-adult",
+      "concept": "costal-cartilage-of-third-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Costal cartilage of third rib.r",
+      "depth": 6,
+      "triangles": 3600
+    },
+    {
+      "id": "costocervical-trunk.right@za-adult",
+      "concept": "costocervical-trunk",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Costocervical trunk.r",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
+      "id": "costoclavicular-ligament.right@za-adult",
+      "concept": "costoclavicular-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Costoclavicular ligament.r",
+      "depth": 5,
+      "triangles": 12
+    },
+    {
+      "id": "costotransverse-ligament.right@za-adult",
+      "concept": "costotransverse-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Costotransverse ligament.r",
+      "depth": 5,
+      "triangles": 396
+    },
+    {
       "id": "cruciform-part-of-fibrous-sheath-of-digit-of-hand.right@za-adult",
       "concept": "cruciform-part-of-fibrous-sheath-of-digit-of-hand",
       "laterality": "right",
@@ -262,6 +662,16 @@
       "triangles": 336
     },
     {
+      "id": "deep-branch-of-transverse-cervical-artery.right@za-adult",
+      "concept": "deep-branch-of-transverse-cervical-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "(Deep branch of transverse cervical artery).r",
+      "depth": 4,
+      "triangles": 1440
+    },
+    {
       "id": "deep-branch-of-ulnar-nerve.right@za-adult",
       "concept": "deep-branch-of-ulnar-nerve",
       "laterality": "right",
@@ -270,6 +680,16 @@
       "node": "Deep branch of ulnar nerve.r",
       "depth": 4,
       "triangles": 240
+    },
+    {
+      "id": "deep-cervical-artery.right@za-adult",
+      "concept": "deep-cervical-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Deep cervical artery.r",
+      "depth": 4,
+      "triangles": 528
     },
     {
       "id": "deep-head-of-flexor-pollicis-brevis.right@za-adult",
@@ -310,6 +730,46 @@
       "node": "Deep venous palmar arch.r",
       "depth": 2,
       "triangles": 816
+    },
+    {
+      "id": "deltoid-fascia.right@za-adult",
+      "concept": "deltoid-fascia",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Deltoid fascia.r",
+      "depth": 1,
+      "triangles": 3541
+    },
+    {
+      "id": "deltoid-region.right@za-adult",
+      "concept": "deltoid-region",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Deltoid region.r",
+      "depth": 0,
+      "triangles": 624
+    },
+    {
+      "id": "deltopectoral-triangle.right@za-adult",
+      "concept": "deltopectoral-triangle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Deltopectoral triangle.r",
+      "depth": 0,
+      "triangles": 88
+    },
+    {
+      "id": "descending-part-of-trapezius-muscle.right@za-adult",
+      "concept": "descending-part-of-trapezius-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Descending part of trapezius muscle.r",
+      "depth": 3,
+      "triangles": 6760
     },
     {
       "id": "distal-phalanx-of-fifth-finger-of-hand.right@za-adult",
@@ -522,6 +982,16 @@
       "triangles": 104
     },
     {
+      "id": "dorsal-scapular-nerve.right@za-adult",
+      "concept": "dorsal-scapular-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Dorsal scapular nerve.r",
+      "depth": 4,
+      "triangles": 432
+    },
+    {
       "id": "dorsal-surfaces-of-digits-of-hand.right@za-adult",
       "concept": "dorsal-surfaces-of-digits-of-hand",
       "laterality": "right",
@@ -652,6 +1122,16 @@
       "triangles": 512
     },
     {
+      "id": "fifth-rib.right@za-adult",
+      "concept": "fifth-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Fifth rib.r",
+      "depth": 6,
+      "triangles": 9376
+    },
+    {
       "id": "first-metacarpal-bone.right@za-adult",
       "concept": "first-metacarpal-bone",
       "laterality": "right",
@@ -660,6 +1140,26 @@
       "node": "First metacarpal bone.r",
       "depth": 6,
       "triangles": 682
+    },
+    {
+      "id": "first-posterior-intercostal-artery.right@za-adult",
+      "concept": "first-posterior-intercostal-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "First posterior intercostal artery.r",
+      "depth": 4,
+      "triangles": 528
+    },
+    {
+      "id": "first-rib.right@za-adult",
+      "concept": "first-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "First rib.r",
+      "depth": 6,
+      "triangles": 3210
     },
     {
       "id": "flexor-carpi-radialis.right@za-adult",
@@ -722,6 +1222,46 @@
       "triangles": 642
     },
     {
+      "id": "fourth-rib.right@za-adult",
+      "concept": "fourth-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Fourth rib.r",
+      "depth": 6,
+      "triangles": 8646
+    },
+    {
+      "id": "ganglia-of-sympathetic-trunk.right@za-adult",
+      "concept": "ganglia-of-sympathetic-trunk",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Ganglia of sympathetic trunk.r",
+      "depth": 4,
+      "triangles": 6336
+    },
+    {
+      "id": "glenoid-labrum.right@za-adult",
+      "concept": "glenoid-labrum",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Glenoid labrum.r",
+      "depth": 5,
+      "triangles": 848
+    },
+    {
+      "id": "greater-supraclavicular-fossa.right@za-adult",
+      "concept": "greater-supraclavicular-fossa",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Greater supraclavicular fossa.r",
+      "depth": 0,
+      "triangles": 200
+    },
+    {
       "id": "hamate-bone.right@za-adult",
       "concept": "hamate-bone",
       "laterality": "right",
@@ -762,6 +1302,156 @@
       "triangles": 12798
     },
     {
+      "id": "humerus.right@za-adult",
+      "concept": "humerus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Humerus.r",
+      "depth": 6,
+      "triangles": 4280
+    },
+    {
+      "id": "iliocostalis-colli-muscle.right@za-adult",
+      "concept": "iliocostalis-colli-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Iliocostalis colli muscle.r",
+      "depth": 3,
+      "triangles": 2050
+    },
+    {
+      "id": "iliocostalis-thoracis-muscle.right@za-adult",
+      "concept": "iliocostalis-thoracis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Iliocostalis thoracis muscle.r",
+      "depth": 3,
+      "triangles": 5772
+    },
+    {
+      "id": "inferior-glenohumeral-ligament.right@za-adult",
+      "concept": "inferior-glenohumeral-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Inferior glenohumeral ligament.r",
+      "depth": 5,
+      "triangles": 320
+    },
+    {
+      "id": "inferior-subscapular-nerve.right@za-adult",
+      "concept": "inferior-subscapular-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Inferior subscapular nerve.r",
+      "depth": 4,
+      "triangles": 336
+    },
+    {
+      "id": "inferior-thyroid-artery.right@za-adult",
+      "concept": "inferior-thyroid-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Inferior thyroid artery.r",
+      "depth": 4,
+      "triangles": 240
+    },
+    {
+      "id": "inferior-transverse-scapular-ligament.right@za-adult",
+      "concept": "inferior-transverse-scapular-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Inferior transverse scapular ligament.r",
+      "depth": 5,
+      "triangles": 12
+    },
+    {
+      "id": "inferior-trunk-of-brachial-plexus.right@za-adult",
+      "concept": "inferior-trunk-of-brachial-plexus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Inferior trunk of brachial plexus.r",
+      "depth": 4,
+      "triangles": 96
+    },
+    {
+      "id": "infraclavicular-fossa.right@za-adult",
+      "concept": "infraclavicular-fossa",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Infraclavicular fossa.r",
+      "depth": 0,
+      "triangles": 212
+    },
+    {
+      "id": "infraspinatus-muscle.right@za-adult",
+      "concept": "infraspinatus-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Infraspinatus muscle.r",
+      "depth": 3,
+      "triangles": 3166
+    },
+    {
+      "id": "interclavicular-ligament.right@za-adult",
+      "concept": "interclavicular-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Interclavicular ligament.r",
+      "depth": 5,
+      "triangles": 80
+    },
+    {
+      "id": "internal-intercostal-membrane.right@za-adult",
+      "concept": "internal-intercostal-membrane",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Internal intercostal membrane.r",
+      "depth": 5,
+      "triangles": 4720
+    },
+    {
+      "id": "internal-jugular-vein.right@za-adult",
+      "concept": "internal-jugular-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Internal jugular vein.r",
+      "depth": 2,
+      "triangles": 576
+    },
+    {
+      "id": "internal-thoracic-artery.right@za-adult",
+      "concept": "internal-thoracic-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Internal thoracic artery.r",
+      "depth": 4,
+      "triangles": 432
+    },
+    {
+      "id": "internal-thoracic-veins.right@za-adult",
+      "concept": "internal-thoracic-veins",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Internal thoracic veins.r",
+      "depth": 2,
+      "triangles": 576
+    },
+    {
       "id": "interosseous-membrane-of-forearm.right@za-adult",
       "concept": "interosseous-membrane-of-forearm",
       "laterality": "right",
@@ -782,6 +1472,56 @@
       "triangles": 48
     },
     {
+      "id": "interscapular-region.right@za-adult",
+      "concept": "interscapular-region",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Interscapular region.r",
+      "depth": 0,
+      "triangles": 268
+    },
+    {
+      "id": "interspinales-colli-muscles.right@za-adult",
+      "concept": "interspinales-colli-muscles",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Interspinales colli muscles.r",
+      "depth": 3,
+      "triangles": 444
+    },
+    {
+      "id": "interspinales-thoracis-muscles.right@za-adult",
+      "concept": "interspinales-thoracis-muscles",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Interspinales thoracis muscles.r",
+      "depth": 3,
+      "triangles": 198
+    },
+    {
+      "id": "intertubercular-tendon-sheath.right@za-adult",
+      "concept": "intertubercular-tendon-sheath",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Intertubercular tendon sheath.r",
+      "depth": 1,
+      "triangles": 208
+    },
+    {
+      "id": "intra-articular-ligament-of-head-of-rib.right@za-adult",
+      "concept": "intra-articular-ligament-of-head-of-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Intra-articular ligament of head of rib.r",
+      "depth": 5,
+      "triangles": 108
+    },
+    {
       "id": "lateral-border-of-forearm.right@za-adult",
       "concept": "lateral-border-of-forearm",
       "laterality": "right",
@@ -790,6 +1530,156 @@
       "node": "Lateral border of forearm.r",
       "depth": 0,
       "triangles": 156
+    },
+    {
+      "id": "lateral-pectoral-nerve.right@za-adult",
+      "concept": "lateral-pectoral-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Lateral pectoral nerve.r",
+      "depth": 4,
+      "triangles": 1200
+    },
+    {
+      "id": "lateral-region-of-neck.right@za-adult",
+      "concept": "lateral-region-of-neck",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Lateral region of neck.r",
+      "depth": 0,
+      "triangles": 460
+    },
+    {
+      "id": "lateral-region-of-thorax.right@za-adult",
+      "concept": "lateral-region-of-thorax",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Lateral region of thorax.r",
+      "depth": 0,
+      "triangles": 788
+    },
+    {
+      "id": "lateral-thoracic-artery.right@za-adult",
+      "concept": "lateral-thoracic-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Lateral thoracic artery.r",
+      "depth": 4,
+      "triangles": 480
+    },
+    {
+      "id": "latissimus-dorsi-muscle.right@za-adult",
+      "concept": "latissimus-dorsi-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Latissimus dorsi muscle.r",
+      "depth": 3,
+      "triangles": 21580
+    },
+    {
+      "id": "lesser-supraclavicular-fossa.right@za-adult",
+      "concept": "lesser-supraclavicular-fossa",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Lesser supraclavicular fossa.r",
+      "depth": 0,
+      "triangles": 48
+    },
+    {
+      "id": "levator-scapulae.right@za-adult",
+      "concept": "levator-scapulae",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Levator scapulae.r",
+      "depth": 3,
+      "triangles": 3082
+    },
+    {
+      "id": "levatores-breves-costarum.right@za-adult",
+      "concept": "levatores-breves-costarum",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Levatores breves costarum.r",
+      "depth": 3,
+      "triangles": 2690
+    },
+    {
+      "id": "levatores-longi-costarum.right@za-adult",
+      "concept": "levatores-longi-costarum",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Levatores longi costarum.r",
+      "depth": 3,
+      "triangles": 5930
+    },
+    {
+      "id": "long-head-of-biceps-brachii.right@za-adult",
+      "concept": "long-head-of-biceps-brachii",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Long head of biceps brachii.r",
+      "depth": 3,
+      "triangles": 3218
+    },
+    {
+      "id": "long-head-of-triceps-brachii.right@za-adult",
+      "concept": "long-head-of-triceps-brachii",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Long head of triceps brachii.r",
+      "depth": 3,
+      "triangles": 3950
+    },
+    {
+      "id": "long-thoracic-nerve.right@za-adult",
+      "concept": "long-thoracic-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Long thoracic nerve.r",
+      "depth": 4,
+      "triangles": 672
+    },
+    {
+      "id": "longissimus-capitis-muscle.right@za-adult",
+      "concept": "longissimus-capitis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Longissimus capitis muscle.r",
+      "depth": 3,
+      "triangles": 1574
+    },
+    {
+      "id": "longissimus-colli-muscle.right@za-adult",
+      "concept": "longissimus-colli-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Longissimus colli muscle.r",
+      "depth": 3,
+      "triangles": 1826
+    },
+    {
+      "id": "longus-colli-muscle.right@za-adult",
+      "concept": "longus-colli-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Longus colli muscle.r",
+      "depth": 3,
+      "triangles": 6294
     },
     {
       "id": "lumbrical-muscles-of-hand.right@za-adult",
@@ -822,6 +1712,36 @@
       "triangles": 12
     },
     {
+      "id": "mammary-region.right@za-adult",
+      "concept": "mammary-region",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Mammary region.r",
+      "depth": 0,
+      "triangles": 320
+    },
+    {
+      "id": "manubrium-of-sternum.unsided@za-adult",
+      "concept": "manubrium-of-sternum",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Manubrium of sternum",
+      "depth": 6,
+      "triangles": 2662
+    },
+    {
+      "id": "medial-antebrachial-cutaneous-nerve.right@za-adult",
+      "concept": "medial-antebrachial-cutaneous-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Medial antebrachial cutaneous nerve.r",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
       "id": "medial-border-of-forearm.right@za-adult",
       "concept": "medial-border-of-forearm",
       "laterality": "right",
@@ -830,6 +1750,26 @@
       "node": "Medial border of forearm.r",
       "depth": 0,
       "triangles": 156
+    },
+    {
+      "id": "medial-brachial-cutaneous-nerve.right@za-adult",
+      "concept": "medial-brachial-cutaneous-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Medial brachial cutaneous nerve.r",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
+      "id": "medial-pectoral-nerve.right@za-adult",
+      "concept": "medial-pectoral-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Medial pectoral nerve.r",
+      "depth": 4,
+      "triangles": 336
     },
     {
       "id": "median-antebrachial-vein.right@za-adult",
@@ -850,6 +1790,16 @@
       "node": "Median nerve.r",
       "depth": 4,
       "triangles": 864
+    },
+    {
+      "id": "middle-glenohumeral-ligament.right@za-adult",
+      "concept": "middle-glenohumeral-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Middle glenohumeral ligament.r",
+      "depth": 5,
+      "triangles": 280
     },
     {
       "id": "middle-phalanx-of-fifth-finger-of-hand.right@za-adult",
@@ -892,6 +1842,56 @@
       "triangles": 360
     },
     {
+      "id": "middle-trunk-of-brachial-plexus.right@za-adult",
+      "concept": "middle-trunk-of-brachial-plexus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Middle trunk of brachial plexus.r",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
+      "id": "multifidus-colli-muscle.right@za-adult",
+      "concept": "multifidus-colli-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Multifidus colli muscle.r",
+      "depth": 3,
+      "triangles": 1390
+    },
+    {
+      "id": "multifidus-thoracis-muscle.right@za-adult",
+      "concept": "multifidus-thoracis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Multifidus thoracis muscle.r",
+      "depth": 3,
+      "triangles": 3902
+    },
+    {
+      "id": "muscular-branches-of-axillary-nerve.right@za-adult",
+      "concept": "muscular-branches-of-axillary-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Muscular branches of axillary nerve.r",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
+      "id": "muscular-triangle.right@za-adult",
+      "concept": "muscular-triangle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Muscular triangle.r",
+      "depth": 0,
+      "triangles": 260
+    },
+    {
       "id": "oblique-head-of-adductor-pollicis.right@za-adult",
       "concept": "oblique-head-of-adductor-pollicis",
       "laterality": "right",
@@ -900,6 +1900,16 @@
       "node": "Oblique head of adductor pollicis.r",
       "depth": 3,
       "triangles": 450
+    },
+    {
+      "id": "omohyoid-muscle.right@za-adult",
+      "concept": "omohyoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Omohyoid muscle.r",
+      "depth": 3,
+      "triangles": 2706
     },
     {
       "id": "opponens-digiti-minimi-muscle-of-hand.right@za-adult",
@@ -1102,6 +2112,46 @@
       "triangles": 4374
     },
     {
+      "id": "pectoral-branches-of-thoraco-acromial-artery.right@za-adult",
+      "concept": "pectoral-branches-of-thoraco-acromial-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Pectoral branches of thoraco-acromial artery.r",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
+      "id": "pectoral-fascia.right@za-adult",
+      "concept": "pectoral-fascia",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Pectoral fascia.r",
+      "depth": 1,
+      "triangles": 2709
+    },
+    {
+      "id": "pectoral-region.right@za-adult",
+      "concept": "pectoral-region",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Pectoral region.r",
+      "depth": 0,
+      "triangles": 516
+    },
+    {
+      "id": "pectoralis-minor-muscle.right@za-adult",
+      "concept": "pectoralis-minor-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Pectoralis minor muscle.r",
+      "depth": 3,
+      "triangles": 4142
+    },
+    {
       "id": "pisiform-bone.right@za-adult",
       "concept": "pisiform-bone",
       "laterality": "right",
@@ -1142,6 +2192,16 @@
       "triangles": 264
     },
     {
+      "id": "platysma.right@za-adult",
+      "concept": "platysma",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Platysma.r",
+      "depth": 3,
+      "triangles": 6548
+    },
+    {
       "id": "posterior-antebrachial-cutaneous-nerve.right@za-adult",
       "concept": "posterior-antebrachial-cutaneous-nerve",
       "laterality": "right",
@@ -1150,6 +2210,66 @@
       "node": "Posterior antebrachial cutaneous nerve.r",
       "depth": 4,
       "triangles": 432
+    },
+    {
+      "id": "posterior-circumflex-humeral-artery.right@za-adult",
+      "concept": "posterior-circumflex-humeral-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Posterior circumflex humeral artery.r",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
+      "id": "posterior-circumflex-humeral-vein.right@za-adult",
+      "concept": "posterior-circumflex-humeral-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Posterior circumflex humeral vein.r",
+      "depth": 2,
+      "triangles": 336
+    },
+    {
+      "id": "posterior-cord-of-brachial-plexus.right@za-adult",
+      "concept": "posterior-cord-of-brachial-plexus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Posterior cord of brachial plexus.r",
+      "depth": 4,
+      "triangles": 96
+    },
+    {
+      "id": "posterior-division-of-inferior-trunk-of-brachial-plexus.right@za-adult",
+      "concept": "posterior-division-of-inferior-trunk-of-brachial-plexus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Posterior division of inferior trunk of brachial plexus.r",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
+      "id": "posterior-division-of-middle-trunk-of-brachial-plexus.right@za-adult",
+      "concept": "posterior-division-of-middle-trunk-of-brachial-plexus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Posterior division of middle trunk of brachial plexus.r",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
+      "id": "posterior-division-of-superior-trunk-of-brachial-plexus.right@za-adult",
+      "concept": "posterior-division-of-superior-trunk-of-brachial-plexus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Posterior division of superior trunk of brachial plexus.r",
+      "depth": 4,
+      "triangles": 48
     },
     {
       "id": "posterior-interosseous-nerve-of-forearm.right@za-adult",
@@ -1162,6 +2282,16 @@
       "triangles": 288
     },
     {
+      "id": "posterior-region-of-arm.right@za-adult",
+      "concept": "posterior-region-of-arm",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Posterior region of arm.r",
+      "depth": 0,
+      "triangles": 912
+    },
+    {
       "id": "posterior-region-of-forearm.right@za-adult",
       "concept": "posterior-region-of-forearm",
       "laterality": "right",
@@ -1172,6 +2302,16 @@
       "triangles": 1332
     },
     {
+      "id": "posterior-region-of-neck.right@za-adult",
+      "concept": "posterior-region-of-neck",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Posterior region of neck.r",
+      "depth": 0,
+      "triangles": 684
+    },
+    {
       "id": "posterior-region-of-wrist.right@za-adult",
       "concept": "posterior-region-of-wrist",
       "laterality": "right",
@@ -1180,6 +2320,36 @@
       "node": "Posterior region of wrist.r",
       "depth": 0,
       "triangles": 240
+    },
+    {
+      "id": "posterior-root-of-spinal-nerve.right@za-adult",
+      "concept": "posterior-root-of-spinal-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Posterior root of spinal nerve.r",
+      "depth": 4,
+      "triangles": 1008
+    },
+    {
+      "id": "posterior-sternoclavicular-ligament.right@za-adult",
+      "concept": "posterior-sternoclavicular-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Posterior sternoclavicular ligament.r",
+      "depth": 5,
+      "triangles": 136
+    },
+    {
+      "id": "presternal-region.right@za-adult",
+      "concept": "presternal-region",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Presternal region.r",
+      "depth": 0,
+      "triangles": 284
     },
     {
       "id": "pronator-quadratus.right@za-adult",
@@ -1332,6 +2502,16 @@
       "triangles": 408
     },
     {
+      "id": "radiate-ligament-of-head-of-rib.right@za-adult",
+      "concept": "radiate-ligament-of-head-of-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Radiate ligament of head of rib.r",
+      "depth": 5,
+      "triangles": 3456
+    },
+    {
       "id": "radiocapitate-ligament.right@za-adult",
       "concept": "radiocapitate-ligament",
       "laterality": "right",
@@ -1360,6 +2540,96 @@
       "node": "Radius.r",
       "depth": 6,
       "triangles": 784
+    },
+    {
+      "id": "rhomboid-major-muscle.right@za-adult",
+      "concept": "rhomboid-major-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Rhomboid major muscle.r",
+      "depth": 3,
+      "triangles": 4800
+    },
+    {
+      "id": "rhomboid-minor-muscle.right@za-adult",
+      "concept": "rhomboid-minor-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Rhomboid minor muscle.r",
+      "depth": 3,
+      "triangles": 1494
+    },
+    {
+      "id": "right-brachiocephalic-vein.unsided@za-adult",
+      "concept": "right-brachiocephalic-vein",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Right brachiocephalic vein",
+      "depth": 2,
+      "triangles": 96
+    },
+    {
+      "id": "right-subclavian-artery.unsided@za-adult",
+      "concept": "right-subclavian-artery",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Right subclavian artery",
+      "depth": 4,
+      "triangles": 144
+    },
+    {
+      "id": "right-subclavian-vein.unsided@za-adult",
+      "concept": "right-subclavian-vein",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Right subclavian vein",
+      "depth": 2,
+      "triangles": 144
+    },
+    {
+      "id": "roots-of-brachial-plexus.right@za-adult",
+      "concept": "roots-of-brachial-plexus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Roots of brachial plexus.r",
+      "depth": 4,
+      "triangles": 768
+    },
+    {
+      "id": "scalenus-anterior-muscle.right@za-adult",
+      "concept": "scalenus-anterior-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Scalenus anterior muscle.r",
+      "depth": 3,
+      "triangles": 1386
+    },
+    {
+      "id": "scalenus-medius-muscle.right@za-adult",
+      "concept": "scalenus-medius-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Scalenus medius muscle.r",
+      "depth": 3,
+      "triangles": 2078
+    },
+    {
+      "id": "scalenus-posterior-muscle.right@za-adult",
+      "concept": "scalenus-posterior-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Scalenus posterior muscle.r",
+      "depth": 3,
+      "triangles": 1326
     },
     {
       "id": "scaphocapitate-ligament.right@za-adult",
@@ -1402,6 +2672,36 @@
       "triangles": 144
     },
     {
+      "id": "scapula.right@za-adult",
+      "concept": "scapula",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Scapula.r",
+      "depth": 6,
+      "triangles": 25326
+    },
+    {
+      "id": "scapular-region.right@za-adult",
+      "concept": "scapular-region",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Scapular region.r",
+      "depth": 0,
+      "triangles": 676
+    },
+    {
+      "id": "scapular-spinal-part-of-deltoid-muscle.right@za-adult",
+      "concept": "scapular-spinal-part-of-deltoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Scapular spinal part of deltoid muscle.r",
+      "depth": 3,
+      "triangles": 4378
+    },
+    {
       "id": "second-metacarpal-bone.right@za-adult",
       "concept": "second-metacarpal-bone",
       "laterality": "right",
@@ -1412,6 +2712,296 @@
       "triangles": 764
     },
     {
+      "id": "second-posterior-intercostal-artery.right@za-adult",
+      "concept": "second-posterior-intercostal-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Second posterior intercostal artery.r",
+      "depth": 4,
+      "triangles": 816
+    },
+    {
+      "id": "second-rib.right@za-adult",
+      "concept": "second-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Second rib.r",
+      "depth": 6,
+      "triangles": 5364
+    },
+    {
+      "id": "semispinalis-colli-muscle.right@za-adult",
+      "concept": "semispinalis-colli-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Semispinalis colli muscle.r",
+      "depth": 3,
+      "triangles": 2584
+    },
+    {
+      "id": "semispinalis-thoracis-muscle.right@za-adult",
+      "concept": "semispinalis-thoracis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Semispinalis thoracis muscle.r",
+      "depth": 3,
+      "triangles": 4972
+    },
+    {
+      "id": "serratus-anterior-muscle.right@za-adult",
+      "concept": "serratus-anterior-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Serratus anterior muscle.r",
+      "depth": 3,
+      "triangles": 25240
+    },
+    {
+      "id": "serratus-posterior-superior-muscle.right@za-adult",
+      "concept": "serratus-posterior-superior-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Serratus posterior superior muscle.r",
+      "depth": 3,
+      "triangles": 5518
+    },
+    {
+      "id": "seventh-rib.right@za-adult",
+      "concept": "seventh-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Seventh rib.r",
+      "depth": 6,
+      "triangles": 9776
+    },
+    {
+      "id": "short-head-of-biceps-brachii.right@za-adult",
+      "concept": "short-head-of-biceps-brachii",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Short head of biceps brachii.r",
+      "depth": 3,
+      "triangles": 2696
+    },
+    {
+      "id": "sixth-rib.right@za-adult",
+      "concept": "sixth-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Sixth rib.r",
+      "depth": 6,
+      "triangles": 10132
+    },
+    {
+      "id": "spinal-ganglion.right@za-adult",
+      "concept": "spinal-ganglion",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Spinal ganglion.r",
+      "depth": 4,
+      "triangles": 1680
+    },
+    {
+      "id": "spinalis-colli-muscle.right@za-adult",
+      "concept": "spinalis-colli-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Spinalis colli muscle.r",
+      "depth": 3,
+      "triangles": 596
+    },
+    {
+      "id": "splenius-capitis-muscle.right@za-adult",
+      "concept": "splenius-capitis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Splenius capitis muscle.r",
+      "depth": 3,
+      "triangles": 5262
+    },
+    {
+      "id": "splenius-colli-muscle.right@za-adult",
+      "concept": "splenius-colli-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Splenius colli muscle.r",
+      "depth": 3,
+      "triangles": 4314
+    },
+    {
+      "id": "sternocleidomastoid-muscle.right@za-adult",
+      "concept": "sternocleidomastoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Sternocleidomastoid muscle.r",
+      "depth": 3,
+      "triangles": 4952
+    },
+    {
+      "id": "sternocleidomastoid-region.right@za-adult",
+      "concept": "sternocleidomastoid-region",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Sternocleidomastoid region.r",
+      "depth": 0,
+      "triangles": 544
+    },
+    {
+      "id": "sternocostal-head-of-pectoralis-major-muscle.right@za-adult",
+      "concept": "sternocostal-head-of-pectoralis-major-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Sternocostal head of pectoralis major muscle.r",
+      "depth": 3,
+      "triangles": 3222
+    },
+    {
+      "id": "sternohyoid-muscle.right@za-adult",
+      "concept": "sternohyoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Sternohyoid muscle.r",
+      "depth": 3,
+      "triangles": 1394
+    },
+    {
+      "id": "sternothyroid-muscle.right@za-adult",
+      "concept": "sternothyroid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Sternothyroid muscle.r",
+      "depth": 3,
+      "triangles": 1088
+    },
+    {
+      "id": "subacromial-bursa.right@za-adult",
+      "concept": "subacromial-bursa",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Subacromial bursa.r",
+      "depth": 3,
+      "triangles": 1472
+    },
+    {
+      "id": "subclavian-nerve.right@za-adult",
+      "concept": "subclavian-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Subclavian nerve.r",
+      "depth": 4,
+      "triangles": 144
+    },
+    {
+      "id": "subclavius-muscle.right@za-adult",
+      "concept": "subclavius-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Subclavius muscle.r",
+      "depth": 3,
+      "triangles": 794
+    },
+    {
+      "id": "subcutaneous-acromial-bursa.right@za-adult",
+      "concept": "subcutaneous-acromial-bursa",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Subcutaneous acromial bursa.r",
+      "depth": 3,
+      "triangles": 1472
+    },
+    {
+      "id": "subdeltoid-bursa.right@za-adult",
+      "concept": "subdeltoid-bursa",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Subdeltoid bursa.r",
+      "depth": 3,
+      "triangles": 1472
+    },
+    {
+      "id": "subscapular-artery.right@za-adult",
+      "concept": "subscapular-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Subscapular artery.r",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
+      "id": "subscapular-vein.right@za-adult",
+      "concept": "subscapular-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Subscapular vein.r",
+      "depth": 2,
+      "triangles": 288
+    },
+    {
+      "id": "subscapularis-muscle.right@za-adult",
+      "concept": "subscapularis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Subscapularis muscle.r",
+      "depth": 3,
+      "triangles": 2954
+    },
+    {
+      "id": "subtendinous-bursa-of-infraspinatus-muscle.right@za-adult",
+      "concept": "subtendinous-bursa-of-infraspinatus-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Subtendinous bursa of infraspinatus muscle.r",
+      "depth": 3,
+      "triangles": 1472
+    },
+    {
+      "id": "subtendinous-bursa-of-teres-major-muscle.right@za-adult",
+      "concept": "subtendinous-bursa-of-teres-major-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Subtendinous bursa of teres major muscle.r",
+      "depth": 3,
+      "triangles": 1472
+    },
+    {
+      "id": "subtendinous-bursa-of-trapezius-muscle.right@za-adult",
+      "concept": "subtendinous-bursa-of-trapezius-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Subtendinous bursa of trapezius muscle.r",
+      "depth": 3,
+      "triangles": 1472
+    },
+    {
       "id": "superficial-branch-of-radial-nerve.right@za-adult",
       "concept": "superficial-branch-of-radial-nerve",
       "laterality": "right",
@@ -1420,6 +3010,16 @@
       "node": "Superficial branch of radial nerve.r",
       "depth": 4,
       "triangles": 720
+    },
+    {
+      "id": "superficial-branch-of-transverse-cervical-artery.right@za-adult",
+      "concept": "superficial-branch-of-transverse-cervical-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "(Superficial branch of transverse cervical artery).r",
+      "depth": 4,
+      "triangles": 528
     },
     {
       "id": "superficial-branch-of-ulnar-nerve.right@za-adult",
@@ -1440,6 +3040,16 @@
       "node": "Superficial head of flexor pollicis brevis.r",
       "depth": 3,
       "triangles": 276
+    },
+    {
+      "id": "superficial-investing-cervical-fascia.right@za-adult",
+      "concept": "superficial-investing-cervical-fascia",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Superficial investing cervical fascia.r",
+      "depth": 1,
+      "triangles": 3336
     },
     {
       "id": "superficial-palmar-arch.right@za-adult",
@@ -1470,6 +3080,146 @@
       "node": "Superficial venous palmar arch.r",
       "depth": 2,
       "triangles": 720
+    },
+    {
+      "id": "superior-glenohumeral-ligament.right@za-adult",
+      "concept": "superior-glenohumeral-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Superior glenohumeral ligament.r",
+      "depth": 5,
+      "triangles": 200
+    },
+    {
+      "id": "superior-lateral-brachial-cutaneous-nerve.right@za-adult",
+      "concept": "superior-lateral-brachial-cutaneous-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Superior lateral brachial cutaneous nerve.r",
+      "depth": 4,
+      "triangles": 336
+    },
+    {
+      "id": "superior-lobe-of-right-lung.unsided@za-adult",
+      "concept": "superior-lobe-of-right-lung",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Superior lobe of right lung",
+      "depth": 6,
+      "triangles": 7748
+    },
+    {
+      "id": "superior-subscapular-nerve.right@za-adult",
+      "concept": "superior-subscapular-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Superior subscapular nerve.r",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
+      "id": "superior-thyroid-vein.right@za-adult",
+      "concept": "superior-thyroid-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Superior thyroid vein.r",
+      "depth": 2,
+      "triangles": 192
+    },
+    {
+      "id": "superior-transverse-scapular-ligament.right@za-adult",
+      "concept": "superior-transverse-scapular-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Superior transverse scapular ligament.r",
+      "depth": 5,
+      "triangles": 12
+    },
+    {
+      "id": "superior-trunk-of-brachial-plexus.right@za-adult",
+      "concept": "superior-trunk-of-brachial-plexus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Superior trunk of brachial plexus.r",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
+      "id": "suprascapular-artery.right@za-adult",
+      "concept": "suprascapular-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Suprascapular artery.r",
+      "depth": 4,
+      "triangles": 528
+    },
+    {
+      "id": "suprascapular-nerve.right@za-adult",
+      "concept": "suprascapular-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Suprascapular nerve.r",
+      "depth": 4,
+      "triangles": 816
+    },
+    {
+      "id": "suprascapular-vein.right@za-adult",
+      "concept": "suprascapular-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Suprascapular vein.r",
+      "depth": 2,
+      "triangles": 432
+    },
+    {
+      "id": "supraspinatus-muscle.right@za-adult",
+      "concept": "supraspinatus-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Supraspinatus muscle.r",
+      "depth": 3,
+      "triangles": 1430
+    },
+    {
+      "id": "supreme-intercostal-artery.right@za-adult",
+      "concept": "supreme-intercostal-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Supreme intercostal artery.r",
+      "depth": 4,
+      "triangles": 96
+    },
+    {
+      "id": "sympathetic-nerves.right@za-adult",
+      "concept": "sympathetic-nerves",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Sympathetic nerves.r",
+      "depth": 4,
+      "triangles": 4080
+    },
+    {
+      "id": "sympathetic-trunk.right@za-adult",
+      "concept": "sympathetic-trunk",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Sympathetic trunk.r",
+      "depth": 4,
+      "triangles": 4224
     },
     {
       "id": "synovial-sheaths-of-digits-of-hand.right@za-adult",
@@ -1562,6 +3312,26 @@
       "triangles": 784
     },
     {
+      "id": "teres-major-muscle.right@za-adult",
+      "concept": "teres-major-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Teres major muscle.r",
+      "depth": 3,
+      "triangles": 1154
+    },
+    {
+      "id": "teres-minor-muscle.right@za-adult",
+      "concept": "teres-minor-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Teres minor muscle.r",
+      "depth": 3,
+      "triangles": 1522
+    },
+    {
       "id": "third-metacarpal-bone.right@za-adult",
       "concept": "third-metacarpal-bone",
       "laterality": "right",
@@ -1572,6 +3342,86 @@
       "triangles": 708
     },
     {
+      "id": "third-rib.right@za-adult",
+      "concept": "third-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Third rib.r",
+      "depth": 6,
+      "triangles": 6980
+    },
+    {
+      "id": "thoraco-acromial-artery.right@za-adult",
+      "concept": "thoraco-acromial-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Thoraco-acromial artery.r",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
+      "id": "thoracodorsal-artery.right@za-adult",
+      "concept": "thoracodorsal-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Thoracodorsal artery.r",
+      "depth": 4,
+      "triangles": 240
+    },
+    {
+      "id": "thoracodorsal-nerve.right@za-adult",
+      "concept": "thoracodorsal-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Thoracodorsal nerve.r",
+      "depth": 4,
+      "triangles": 768
+    },
+    {
+      "id": "thoracodorsal-vein.right@za-adult",
+      "concept": "thoracodorsal-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Thoracodorsal vein.r",
+      "depth": 2,
+      "triangles": 336
+    },
+    {
+      "id": "thyrocervical-trunk.right@za-adult",
+      "concept": "thyrocervical-trunk",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Thyrocervical trunk.r",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
+      "id": "thyrohyoid-muscle.right@za-adult",
+      "concept": "thyrohyoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Thyrohyoid muscle.r",
+      "depth": 3,
+      "triangles": 700
+    },
+    {
+      "id": "transverse-cervical-artery.right@za-adult",
+      "concept": "transverse-cervical-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Transverse cervical artery.r",
+      "depth": 4,
+      "triangles": 528
+    },
+    {
       "id": "transverse-head-of-adductor-pollicis.right@za-adult",
       "concept": "transverse-head-of-adductor-pollicis",
       "laterality": "right",
@@ -1580,6 +3430,36 @@
       "node": "Transverse head of adductor pollicis.r",
       "depth": 3,
       "triangles": 1014
+    },
+    {
+      "id": "transverse-humeral-ligament.right@za-adult",
+      "concept": "transverse-humeral-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Transverse humeral ligament.r",
+      "depth": 5,
+      "triangles": 136
+    },
+    {
+      "id": "transverse-part-of-trapezius-muscle.right@za-adult",
+      "concept": "transverse-part-of-trapezius-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Transverse part of trapezius muscle.r",
+      "depth": 3,
+      "triangles": 2992
+    },
+    {
+      "id": "transversus-thoracis-muscle.right@za-adult",
+      "concept": "transversus-thoracis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Transversus thoracis muscle.r",
+      "depth": 3,
+      "triangles": 1670
     },
     {
       "id": "trapeziotrapezoidal-interosseous-ligament.right@za-adult",
@@ -1612,6 +3492,16 @@
       "triangles": 364
     },
     {
+      "id": "trapezoid-ligament.right@za-adult",
+      "concept": "trapezoid-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Trapezoid ligament.r",
+      "depth": 5,
+      "triangles": 56
+    },
+    {
       "id": "trapezoideocapitate-interosseous-ligament.right@za-adult",
       "concept": "trapezoideocapitate-interosseous-ligament",
       "laterality": "right",
@@ -1620,6 +3510,16 @@
       "node": "Trapezoideocapitate interosseous ligament.r",
       "depth": 5,
       "triangles": 12
+    },
+    {
+      "id": "triangle-of-auscultation.right@za-adult",
+      "concept": "triangle-of-auscultation",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Triangle of auscultation.r",
+      "depth": 0,
+      "triangles": 20
     },
     {
       "id": "triquetrocapitate-ligament.right@za-adult",
@@ -1750,6 +3650,16 @@
       "node": "Ulnotriquetral ligament.r",
       "depth": 5,
       "triangles": 56
+    },
+    {
+      "id": "vertebral-vein.right@za-adult",
+      "concept": "vertebral-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-shoulder-right",
+      "node": "Vertebral vein.r",
+      "depth": 2,
+      "triangles": 576
     }
   ]
 }

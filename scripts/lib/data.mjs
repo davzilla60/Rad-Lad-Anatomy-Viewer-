@@ -1,7 +1,8 @@
 // Shared loader for the central data files.
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
-export const ROOT = new URL("../../", import.meta.url).pathname;
+import { fileURLToPath } from "node:url";
+export const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 export const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
 
 export const DATA_FILES = {

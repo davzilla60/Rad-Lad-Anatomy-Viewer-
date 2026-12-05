@@ -88,12 +88,30 @@ Details, the checksum method and open findings: [`provenance/sources/README.md`]
     `right-subclavian-artery` / `left-subclavian-artery`.
   - 16 of the 21 labels have every concept in the model and 2 have some. The 3 left-only structures (left subclavian
     artery, left brachiocephalic vein, superior lobe of left lung) have none.
-- **Not done:** the concept and instance records (`npm run data:generate`, then `map-ta2.mjs`) need Node.js.
+## Step 4: shoulder records and checks (6 December 2026)
+
+- Ran `npm run data:generate` and `map-ta2.mjs`, creating 191 shoulder concepts and instances. The total is now
+  366 of each; 357 have a TA2 ID. All are `unreviewed`. None of the 175 wrist records changed.
+- The shoulder region has a viewer block (`rl-model-shoulder-right`, right side, focus on humerus, scapula and
+  clavicle) but stays `planned`, so the app does not open it yet.
+- Every target concept in the CT label map that is in the model now has a record, and its TA2 ID matches.
+- Generator fix: Z-Anatomy's "8: Visceral systems" / "Respiratory system" now classifies as kind `organ`, system
+  `respiratory`. It previously fell through to system `other`, which the validator rejects. A unit test covers it.
+- Windows fixes. The Phase 1 scripts were written on Linux.
+  - They built the repo path with `URL.pathname`, which gives `C:\C:\...` on Windows. They now use `fileURLToPath`.
+  - The release gate and generator compared their own address against `` `file://${argv[1]}` ``, which never matches
+    on Windows, so the gate ran nothing. They now use `pathToFileURL`.
+- Results: `validate` passes; `npm test` passes 18/18; `build:preview` builds; the strict gate fails with
+  15 blockers as intended (nothing is approved), including the two new ones for `rl-model-shoulder-right`.
+- **Type check not run.** The local antivirus (Avast WebShield) blocked `typescript-7.0.2.tgz` from
+  registry.npmjs.org as malicious content. It was not bypassed. The other packages were installed from the
+  lockfile's pinned versions and hashes without TypeScript. Nothing else depends on it, and vitest does not need it.
+  `npm ci` and `npm run typecheck` will fail on this machine until that is resolved.
 
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 case and the shoulder model.
-2. Install Node.js, then run `npm run data:generate`, `node scripts/data/map-ta2.mjs <TA2.csv>`,
-   `npm run validate`, `npm test` and `npm run gate`.
+2. Resolve the TypeScript 7.0.2 antivirus block: check whether it is a false positive, or pin another version.
+   Then run `npm run typecheck`.
 3. Export s0197 to a web format outside Git. Start the Cornerstone3D viewer under `src/imaging/` with CT
    window/level, slice scrolling and a mask overlay linked to concept IDs.

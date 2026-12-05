@@ -11,7 +11,7 @@
       "coordinate_space": "NIfTI world space (RAS+, mm); masks share the CT grid",
       "review_status": "draft",
       "label_map": {
-        "note": "Shoulder module subset (Phase 2 first region). Each TotalSegmentator mask maps to one or more Z-Anatomy objects (targets). Concept id = slug(Z-Anatomy name without side suffix), the repo rule used by scripts/data/generate-region-records.mjs. TA2 ids use the same name matching as scripts/data/map-ta2.mjs against Z-Anatomy TA2.csv (commit 4b9e36c7). concept_in_model: a structure with that concept id is in assets/models/regions/shoulder-right.glb (provenance/derived/shoulder-right.json); object_in_model: this exact side-specific object is. concept_status: 'extracted' = every target concept is in the model; 'partly-extracted' = some are; 'proposed' = none. Concept records themselves are generated with Node (npm run data:generate), which has not been run yet.",
+        "note": "Shoulder module subset (Phase 2 first region). Each TotalSegmentator mask maps to one or more Z-Anatomy objects (targets). Concept id = slug(Z-Anatomy name without side suffix), the repo rule used by scripts/data/generate-region-records.mjs. TA2 ids use the same name matching as scripts/data/map-ta2.mjs against Z-Anatomy TA2.csv (commit 4b9e36c7). concept_in_model: a structure with that concept id is in assets/models/regions/shoulder-right.glb (provenance/derived/shoulder-right.json); object_in_model: this exact side-specific object is. concept_status: 'extracted' = every target concept is in the model; 'partly-extracted' = some are; 'proposed' = none. Concept and instance records for every target with concept_in_model were generated on 2026-12-06 (npm run data:generate, then map-ta2.mjs) and are in data/anatomy/; their TA2 ids match the ones listed here.",
         "source_labels": "TotalSegmentator v2 'total' task, 117 classes",
         "labels": [
           {
@@ -226,7 +226,7 @@
       "outstanding": [
         "Named reviewer: anatomy of the masks (TotalSegmentator output, model-assisted)",
         "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)",
-        "Shoulder model extracted (assets/models/regions/shoulder-right.glb); concept and instance records still to be generated with Node (npm run data:generate, then map-ta2)",
+        "Shoulder model extracted and its 191 concept/instance records generated (unreviewed); shoulder region stays 'planned' until reviewed",
         "Web-format export (kept outside Git) and viewer integration"
       ]
     }

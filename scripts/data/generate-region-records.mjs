@@ -11,8 +11,9 @@
 // Usage: node scripts/data/generate-region-records.mjs
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
-const ROOT = new URL("../../", import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
 const write = (p, v) => writeFileSync(join(ROOT, p), JSON.stringify(v, null, 2) + "\n");
 
@@ -45,6 +46,7 @@ export function classify(node) {
     if (/ligament/.test(name)) return { kind: "ligament", system: "fascial" };
     return { kind: "muscle", system: "muscular" };
   }
+  if (cols.includes("8: Visceral systems") && cols.includes("Respiratory system")) return { kind: "organ", system: "respiratory" };
   return { kind: "other", system: "other" };
 }
 
@@ -138,4 +140,4 @@ function main() {
   if (unmapped.length) console.log("  unmapped hub nodes:", unmapped.join(", "));
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) main();
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main();
