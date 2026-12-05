@@ -8,3 +8,14 @@ public/licenses/
 *.blend1
 sources/
 local/
+# Phase 2: imaging originals and bulk derivatives stay outside the repository (spec 1.1, 4.3, 5.1).
+*.zip
+*.7z
+*.nii
+*.nii.gz
+*.dcm
+*.mha
+*.nrrd
+Totalsegmentator*/
+# Inventory records (metadata and checksums only) are committed:
+!provenance/sources/
