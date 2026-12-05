@@ -34,6 +34,12 @@
               "planned"
             ]
           },
+          "preview_status": {
+            "description": "Status used in development and preview builds only. Release builds always use 'status', so a region can be reviewed in previews while staying 'planned' for the public.",
+            "enum": [
+              "available"
+            ]
+          },
           "hub_collections": {
             "type": "array",
             "items": {

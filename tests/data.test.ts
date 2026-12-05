@@ -43,3 +43,22 @@ describe("central data model", () => {
     expect(instances.filter((i) => restricted.test(i.node))).toEqual([]);
   });
 });
+
+describe("regions under review (preview_status)", () => {
+  const shoulder = regions.find((r) => r.id === "shoulder")!;
+  it("opens the shoulder in preview builds only", async () => {
+    const { effectiveRegion } = await import("../src/core/data-store");
+    expect(effectiveRegion(shoulder, "preview").status).toBe("available");
+    expect(effectiveRegion(shoulder, "release").status).toBe("planned");
+    const wrist = regions.find((r) => r.id === "wrist")!;
+    expect(effectiveRegion(wrist, "release").status).toBe("available");
+  });
+
+  it("every CT label-map concept marked in the model resolves to a shoulder instance", () => {
+    const reg = load<{ datasets: { label_map: { labels: { targets: { concept: string; concept_in_model: boolean }[] }[] } }[] }>("imaging/datasets.json");
+    const shoulderConcepts = new Set(instances.filter((i) => i.asset === shoulder.viewer!.asset).map((i) => i.concept));
+    const missing = reg.datasets.flatMap((d) => d.label_map.labels.flatMap((l) => l.targets))
+      .filter((t) => t.concept_in_model && !shoulderConcepts.has(t.concept)).map((t) => t.concept);
+    expect(missing).toEqual([]);
+  });
+});

@@ -10,6 +10,9 @@
 .labels { list-style: none; padding: 0; margin: 8px 0; font-size: .9rem; }
 .labels li { display: flex; align-items: center; gap: 6px; padding: 2px 4px; border-radius: 4px; }
 .labels li.hot { background: #e3eedd; }
+.labels li.picked { outline: 2px solid var(--olive); }
+.atlas-link { margin-left: auto; white-space: nowrap; text-decoration: none; border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; }
+.atlas-link:hover { border-color: var(--olive); }
 .swatch { width: 12px; height: 12px; border-radius: 2px; border: 1px solid #0003; flex: none; }
 #ct-stage { position: relative; background: #000; min-height: 0; }
 #ct-viewport { position: absolute; inset: 0; }

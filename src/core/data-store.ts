@@ -7,6 +7,16 @@ import type {
 
 export interface HubNode { node: string; region: string | null; laterality: string }
 
+/** Regions under review can be opened in previews; release builds always use the published status. */
+export function effectiveRegion(r: Region, buildMode: BuildInfo["mode"]): Region {
+  return buildMode !== "release" && r.preview_status ? { ...r, status: r.preview_status } : r;
+}
+
+interface ImagingRegistry {
+  datasets: { id: string; label_map?: { labels: { label: string; side: string | null; targets?: { concept: string }[] }[] } }[];
+  cases: { id: string; dataset: string; review_status: string }[];
+}
+
 export class DataStore {
   concepts = new Map<string, Concept>();
   aliases = new Map<string, string>();
@@ -63,7 +73,7 @@ export class DataStore {
     this.educationIndex = edu ? new Set(edu.concepts) : null;
     this.ingestConcepts(c.concepts);
     this.instances = i.instances;
-    r.regions.forEach((x) => this.regions.set(x.id, x));
+    r.regions.forEach((x) => this.regions.set(x.id, effectiveRegion(x, build.mode)));
     s.systems.forEach((x) => this.systems.set(x.id, x));
     p.presets.forEach((x) => this.presets.set(x.id, x));
     this.relationships = rel.relationships;
@@ -106,6 +116,27 @@ export class DataStore {
     return this.relationships
       .filter((r) => r.from === conceptId || r.to === conceptId)
       .map((r) => ({ type: r.type, other: r.from === conceptId ? r.to : r.from, direction: r.from === conceptId ? "out" : "in", rel: r }));
+  }
+
+  private imaging: Promise<ImagingRegistry | null> | null = null;
+  /**
+   * Imaging cases whose label map includes this concept (data/imaging/datasets.json), best side match first.
+   * Draft cases are included: callers decide where they may be shown (currently the dev server only).
+   */
+  async imagingCasesFor(conceptId: string, side?: string): Promise<{ caseId: string; label: string; side: string | null; reviewStatus: string }[]> {
+    this.imaging ??= this.json<ImagingRegistry>("imaging/datasets.json").catch(() => null);
+    const reg = await this.imaging;
+    if (!reg) return [];
+    const out: { caseId: string; label: string; side: string | null; reviewStatus: string }[] = [];
+    for (const ds of reg.datasets) {
+      const labels = (ds.label_map?.labels ?? []).filter((l) => l.targets?.some((t) => t.concept === conceptId));
+      if (!labels.length) continue;
+      const best = [...labels].sort((a, b) => Number(b.side === side) - Number(a.side === side))[0];
+      for (const c of reg.cases.filter((c) => c.dataset === ds.id)) {
+        out.push({ caseId: c.id, label: best.label, side: best.side, reviewStatus: c.review_status });
+      }
+    }
+    return out;
   }
 
   /** Only live links are shown; planned/retired links stay hidden (spec 6.5). */

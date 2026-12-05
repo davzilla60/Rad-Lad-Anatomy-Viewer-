@@ -28,4 +28,11 @@ npm run dev        # then open http://localhost:5173/imaging.html
 ## Not done yet
 
 Side-by-side planes or crosshairs, cine, measurement and annotation tools (spec 5.4), MRI and DICOM loading,
-two-way linking with the 3D atlas (the shoulder region is still `planned`), and a mobile layout pass.
+and a mobile layout pass.
+
+## Links with the 3D atlas
+
+- **CT → 3D:** the "3D ↗" link on a label opens `./?page=viewer&region=<case region>&structure=<concept>&side=<side>`.
+- **3D → CT:** the info panel calls `DataStore.imagingCasesFor()` and links to
+  `imaging.html?dataset=<case>&structure=<concept>&side=<side>`. This is dev only.
+- The match is by concept ID only. The atlas is a generic body and is not registered to the patient (spec 5.3).

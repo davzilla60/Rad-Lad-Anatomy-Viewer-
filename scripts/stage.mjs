@@ -17,7 +17,7 @@ const pub = join(ROOT, "public");
 rmSync(join(pub, "data"), { recursive: true, force: true });
 rmSync(join(pub, "assets"), { recursive: true, force: true });
 mkdirSync(pub, { recursive: true });
-cpSync(join(ROOT, "data"), join(pub, "data"), { recursive: true, filter: (s) => !s.includes("/schemas") });
+cpSync(join(ROOT, "data"), join(pub, "data"), { recursive: true, filter: (s) => !/[\\/]schemas([\\/]|$)/.test(s) });
 cpSync(join(ROOT, "assets/models"), join(pub, "assets/models"), { recursive: true });
 cpSync(join(ROOT, "licenses"), join(pub, "licenses"), { recursive: true });
 // Index of authored education records, so the app never requests files that do not exist.

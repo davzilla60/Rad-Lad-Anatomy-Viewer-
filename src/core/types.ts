@@ -36,6 +36,8 @@ export interface Region {
   name: string;
   group?: string;
   status: "available" | "planned";
+  /** Used instead of `status` in non-release builds (see DataStore.load). */
+  preview_status?: "available";
   viewer?: { asset: string; sides: ("left" | "right")[]; focus?: string[]; view?: ViewName; default_systems?: string[] };
 }
 

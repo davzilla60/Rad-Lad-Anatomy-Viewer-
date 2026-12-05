@@ -82,12 +82,26 @@ async function main() {
   }
   status.textContent = "";
   viewer.setWindow(WINDOWS[0].width, WINDOWS[0].centre);
+  // Arriving from the 3D atlas ("Show on CT"): go to the label that carries that concept, preferring the same side.
+  const wanted = state.structure
+    ? exp.table.filter((r) => r.targets.some((t) => t.concept === state.structure))
+      .sort((a, b) => Number(b.side === (state.side ?? null)) - Number(a.side === (state.side ?? null)))[0]
+    : undefined;
+  if (state.structure && !wanted) status.textContent = `"${state.structure}" is not labelled on this scan.`;
   if (state.slice !== undefined) await viewer.setSlice(state.slice);
-  else await viewer.setSlice(viewer.sliceCount() / 2);
-  buildControls(viewer, exp);
+  else if (!wanted) await viewer.setSlice(viewer.sliceCount() / 2);
+  const ui = buildControls(viewer, exp, rec.region);
+  if (wanted) { await viewer.jumpToLabel(wanted.value); ui.highlight(wanted.value); }
 }
 
-function buildControls(viewer: CtViewer, exp: CaseExport) {
+/** Link into the 3D atlas viewer (index.html) for a concept. The atlas model is generic, not this patient. */
+function atlasHref(region: string, concept: string, side: string | null): string {
+  const q = new URLSearchParams({ page: "viewer", region, structure: concept });
+  if (side) q.set("side", side);
+  return `./?${q}`;
+}
+
+function buildControls(viewer: CtViewer, exp: CaseExport, region: string) {
   const side = $("controls");
   clear(side);
   const byValue = new Map(exp.table.map((r) => [r.value, r]));
@@ -117,8 +131,13 @@ function buildControls(viewer: CtViewer, exp: CaseExport) {
       cb,
       h("span", { class: "swatch", style: `background: rgb(${r.colour.join(",")})` }),
       h("button", { type: "button", class: "link", title: "Go to this structure", onclick: async () => { await viewer.jumpToLabel(r.value); } }, labelName(r)),
-      h("span", { class: "muted small", title: concepts.length ? `Atlas concept${concepts.length > 1 ? "s" : ""}: ${concepts.join(", ")}` : "No matching structure in the right-shoulder atlas model" },
-        concepts.length ? " ●" : " ○"));
+      concepts.length
+        ? h("a", {
+          class: "atlas-link small", href: atlasHref(region, concepts[0], r.side), target: "_blank", rel: "noopener",
+          title: `Open ${words(concepts[0])} in the 3D atlas (generic model, right side only; not this patient)` +
+            (concepts.length > 1 ? `. This label also covers: ${concepts.slice(1).map(words).join(", ")}` : ""),
+        }, "3D ↗")
+        : h("span", { class: "muted small", title: "No matching structure in the right-shoulder atlas model (left side or outside the region)" }, "○"));
   }));
 
   side.append(
@@ -130,7 +149,7 @@ function buildControls(viewer: CtViewer, exp: CaseExport) {
       h("label", { class: "row" }, outline, " Outline"),
       h("label", { class: "row" }, "Fill ", fill),
       list,
-      h("p", { class: "small muted" }, "● has a matching structure in the 3D shoulder atlas model; ○ not in it (left side or outside the region). Click a name to go to it.")),
+      h("p", { class: "small muted" }, "Click a name to go to it. “3D ↗” opens the same structure in the 3D atlas (a generic body, right side only, not registered to this patient); ○ means the atlas model has no matching structure.")),
     h("section", {}, h("h3", {}, "Mouse"), h("p", { class: "small muted" }, "Left-drag: window/level · Middle-drag: pan · Right-drag: zoom · Wheel: slices · R: reset view")),
   );
 
@@ -172,6 +191,12 @@ function buildControls(viewer: CtViewer, exp: CaseExport) {
   }
   viewer.onChange(sync);
   sync();
+  return {
+    highlight(value: number) {
+      for (const li of list.querySelectorAll("li")) li.classList.toggle("picked", Number(li.getAttribute("data-value")) === value);
+      list.querySelector("li.picked")?.scrollIntoView({ block: "nearest" });
+    },
+  };
 }
 
 function renderInfo(rec: (typeof registry.cases)[number], ds: (typeof registry.datasets)[number], asset: (typeof manifest.assets)[number] | undefined, exp: CaseExport) {

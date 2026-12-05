@@ -138,10 +138,30 @@ Details, the checksum method and open findings: [`provenance/sources/README.md`]
   - Cornerstone does not draw a separately loaded label volume, so the labels are copied into a labelmap derived
     from the CT.
 
+## Step 6: CT and 3D atlas linked (6 December 2026)
+
+- **CT → 3D:** every label with a matching atlas structure has a "3D ↗" link. It opens the shoulder viewer with
+  that structure selected. Labels that cover several structures (sternum) open the first and list the others in
+  the tooltip. Left-side labels open the right-side model, and the app says so.
+- **3D → CT:** the 3D info panel shows "On a real scan → Show on CT ↗" for structures in a CT label map. The CT page
+  opens at that structure's centre, prefers the same side, and highlights the row. The link appears on the dev
+  server only (`import.meta.env.DEV`), the only place the CT page exists; builds drop the code.
+- **Shoulder in previews:** new optional region field `preview_status: "available"`. Development and preview builds
+  open the shoulder; release builds use `status` ("planned"). A unit test covers both.
+- **Deep links show their structure:** a link to a structure now switches on that structure's layer if the region's
+  default layers hide it. Before, the right subclavian artery was selected but invisible because the shoulder opens
+  on bones only. This applies to the wrist as well.
+- **Windows fix in `stage.mjs`:** the filter meant to keep `data/schemas` out of `public/` only matched `/`, so on
+  Windows the schemas were copied into builds.
+- Both directions were checked in the browser. 20/20 tests pass and `validate` passes.
+- Wording on both sides says the atlas is a generic body matched by structure name, not by position (spec 5.3).
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 case and the shoulder model.
 2. Resolve the TypeScript 7.0.2 antivirus block: check whether it is a false positive, or pin another version.
    Then run `npm run typecheck`. The new imaging code has not been type-checked.
-3. Imaging viewer, continued: link to the 3D atlas both ways (needs the shoulder region opened for preview), linked
-   multi-plane views with a crosshair, cine, and then the annotation editor (spec 5.4).
+3. Imaging viewer, continued: linked multi-plane views with a crosshair, cine, and then the annotation editor
+   (spec 5.4).
+4. Image quality: s0197 is 1.5 mm resampled data, so it looks soft when enlarged. A CT at original resolution needs a
+   different source with clear licence and privacy terms.

@@ -72,6 +72,11 @@ export class RegionPage {
     }
     if (state.labels !== undefined) this.labels = state.labels;
     if (state.clip) this.setClip(state.clip);
+    // A deep link to a structure must show it: if the default layers hide it (e.g. an artery when the region
+    // opens on bones only), switch its own layer on. Links that choose layers (preset/system) are left as they are.
+    if (requested && this.byConcept.has(requested.id) && !state.preset && !state.system) {
+      requested.systems.forEach((s) => this.vis.systemsOff.delete(s));
+    }
     this.applyVisibility();
     if (state.structure) {
       if (requested && this.byConcept.has(requested.id)) {

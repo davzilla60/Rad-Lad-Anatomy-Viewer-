@@ -64,6 +64,8 @@ export class InfoPanel {
   async show(concept: Concept, side: string) {
     this.current = { concept, side };
     const edu = await this.data.educationFor(concept.id);
+    // Imaging cases are drafts and their images are only served by the dev server, so the link is dev-only.
+    const ctCases = import.meta.env.DEV ? await this.data.imagingCasesFor(concept.id, side) : [];
     if (this.current?.concept.id !== concept.id) return; // a newer selection won
     clear(this.root);
     const systems = concept.systems.map((s) => this.data.systems.get(s)?.name ?? s).join(", ");
@@ -85,6 +87,20 @@ export class InfoPanel {
       ),
       this.reviewBadges(concept, edu),
     );
+    if (import.meta.env.DEV && ctCases.length) { // the DEV check lets builds drop this block entirely
+      this.root.append(h("section", { class: "info-sec" },
+        h("h3", {}, "On a real scan"),
+        h("ul", { class: "rel-list" }, ctCases.map((c) => {
+          const q = new URLSearchParams({ dataset: c.caseId, structure: concept.id });
+          if (c.side) q.set("side", c.side);
+          return h("li", {},
+            h("a", { href: `./imaging.html?${q}`, target: "_blank", rel: "noopener" }, "Show on CT ↗"),
+            ` ${c.caseId}${c.side && c.side !== side ? ` (${c.side} side)` : ""} `,
+            status(c.reviewStatus));
+        })),
+        h("p", { class: "muted small" }, "Development only. A different, real patient: matched by structure name, not by position."),
+      ));
+    }
 
     if (edu) {
       this.root.append(this.levelPicker(concept, side));
