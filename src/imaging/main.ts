@@ -2,14 +2,15 @@
 // its local export (local/imaging/<case>/, written by scripts/imaging/export_case.py and served only by the dev
 // server). Production builds do not include this page or the data: the source is not cleared for publication.
 //
-// URL: imaging.html?dataset=<case id>&plane=axial|coronal|sagittal&slice=<n>
+// URL: imaging.html?dataset=<case id>&layout=three|single&plane=axial|coronal|sagittal&slice=<n>
+//   plane = the active plane (the one shown in the single layout); slice = its slice.
 import "../styles.css";
 import "./imaging.css";
 import registry from "../../data/imaging/datasets.json";
 import manifest from "../../data/asset-manifest.json";
 import { parseUrlState } from "../core/url-state";
 import { clear, h } from "../ui/dom";
-import type { CtViewer, Plane } from "./ct-viewer";
+import type { CtViewer, Layout, Plane } from "./ct-viewer";
 
 interface LabelRow {
   value: number;
@@ -67,13 +68,16 @@ async function main() {
 
   renderInfo(rec, ds, asset, exp);
   status.textContent = "Loading Cornerstone3D…";
-  const { CtViewer } = await import("./ct-viewer");
+  const { CtViewer, PLANE_COLOURS } = await import("./ct-viewer");
   const colours = Object.fromEntries(exp.table.map((r) => [r.value, r.colour]));
   const segmentNames = Object.fromEntries(exp.table.map((r) => [r.value, labelName(r)]));
+  const layout: Layout = new URLSearchParams(location.search).get("layout") === "single" ? "single" : "three";
+  const elements = Object.fromEntries(PLANES.map((p) => [p, $(`vp-${p}`) as HTMLDivElement])) as Record<Plane, HTMLDivElement>;
+  showLayout(layout, (state.plane as Plane) ?? "axial");
   let viewer: CtViewer;
   try {
-    viewer = await CtViewer.create($("ct-viewport") as HTMLDivElement,
-      { id: rec.id, ctUrl: base + exp.ct.file, labelsUrl: base + exp.labels.file, colours, segmentNames, plane: (state.plane as Plane) ?? "axial" },
+    viewer = await CtViewer.create(
+      { id: rec.id, ctUrl: base + exp.ct.file, labelsUrl: base + exp.labels.file, colours, segmentNames, elements, layout, active: (state.plane as Plane) ?? "axial" },
       (s) => { status.textContent = s; });
   } catch (e) {
     console.error(e);
@@ -90,8 +94,15 @@ async function main() {
   if (state.structure && !wanted) status.textContent = `"${state.structure}" is not labelled on this scan.`;
   if (state.slice !== undefined) await viewer.setSlice(state.slice);
   else if (!wanted) await viewer.setSlice(viewer.sliceCount() / 2);
-  const ui = buildControls(viewer, exp, rec.region);
+  const ui = buildControls(viewer, exp, rec.region, PLANE_COLOURS);
   if (wanted) { await viewer.jumpToLabel(wanted.value); ui.highlight(wanted.value); }
+}
+
+/** Show the panes for a layout: all three, or only the active plane (the others stay rendered, hidden). */
+function showLayout(layout: Layout, active: Plane) {
+  const panes = $("panes");
+  panes.className = `layout-${layout}`;
+  for (const el of panes.querySelectorAll<HTMLElement>(".pane")) el.classList.toggle("active", el.dataset.plane === active);
 }
 
 /** Link into the 3D atlas viewer (index.html) for a concept. The atlas model is generic, not this patient. */
@@ -101,13 +112,24 @@ function atlasHref(region: string, concept: string, side: string | null): string
   return `./?${q}`;
 }
 
-function buildControls(viewer: CtViewer, exp: CaseExport, region: string) {
+function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeColours: Record<Plane, string>) {
   const side = $("controls");
   clear(side);
   const byValue = new Map(exp.table.map((r) => [r.value, r]));
 
-  // Planes
-  const planeBtns = PLANES.map((p) => h("button", { type: "button", "data-plane": p, onclick: () => { viewer.setPlane(p); sync(); } }, words(p)));
+  // Layout, active plane and what the left button does
+  const layoutBtns = (["three", "single"] as Layout[]).map((l) => h("button", {
+    type: "button", "data-layout": l, onclick: () => { showLayout(l, viewer.getActive()); viewer.setLayout(l); sync(); },
+  }, l === "three" ? "Three planes" : "Single plane"));
+  const planeBtns = PLANES.map((p) => h("button", {
+    type: "button", "data-plane": p, onclick: () => { viewer.setActive(p); showLayout(viewer.getLayout(), p); sync(); },
+  }, words(p)));
+  const toolBtns = ([["crosshairs", "Crosshair"], ["window", "Window/level"]] as const).map(([t, name]) => h("button", {
+    type: "button", "data-tool": t, onclick: () => viewer.setPrimaryTool(t),
+  }, name));
+  const toolSection = h("section", {}, h("h3", {}, "Left button"), h("div", { class: "btn-row" }, toolBtns),
+    h("p", { class: "small muted" }, "Crosshair: click or drag in any plane to move the other two to that point. Each line has the colour of the plane it shows."));
+  for (const p of PLANES) document.querySelector<HTMLElement>(`.pane[data-plane="${p}"]`)!.style.setProperty("--plane-colour", planeColours[p]);
   // Slice
   const slider = h("input", { type: "range", min: 0, max: viewer.sliceCount() - 1, step: 1, "aria-label": "Slice" }) as HTMLInputElement;
   const sliceOut = h("output", {});
@@ -141,29 +163,34 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string) {
   }));
 
   side.append(
-    h("section", {}, h("h3", {}, "Plane"), h("div", { class: "btn-row" }, planeBtns)),
+    h("section", {}, h("h3", {}, "Layout"), h("div", { class: "btn-row" }, layoutBtns)),
+    h("section", {}, h("h3", {}, "Plane"), h("div", { class: "btn-row" }, planeBtns),
+      h("div", { class: "small muted" }, "The slider, arrow keys and link follow this plane. In three planes, clicking a plane also selects it.")),
+    toolSection,
     h("section", {}, h("h3", {}, "Slice"), slider, h("div", { class: "small muted" }, sliceOut, " · mouse wheel scrolls")),
-    h("section", {}, h("h3", {}, "Window"), h("div", { class: "btn-row" }, winBtns), h("div", { class: "small muted" }, winOut, " · left-drag adjusts")),
+    h("section", {}, h("h3", {}, "Window"), h("div", { class: "btn-row" }, winBtns), h("div", { class: "small muted" }, winOut, " · applies to all planes")),
     h("section", {}, h("h3", {}, "Labels"),
       h("label", { class: "row" }, show, " Show labels"),
       h("label", { class: "row" }, outline, " Outline"),
       h("label", { class: "row" }, "Fill ", fill),
       list,
       h("p", { class: "small muted" }, "Click a name to go to it. “3D ↗” opens the same structure in the 3D atlas (a generic body, right side only, not registered to this patient); ○ means the atlas model has no matching structure.")),
-    h("section", {}, h("h3", {}, "Mouse"), h("p", { class: "small muted" }, "Left-drag: window/level · Middle-drag: pan · Right-drag: zoom · Wheel: slices · R: reset view")),
+    h("section", {}, h("h3", {}, "Mouse"), h("p", { class: "small muted" }, "Left: crosshair or window/level (see above; always window/level in a single plane) · Middle-drag: pan · Right-drag: zoom · Wheel: slices · R: reset view")),
   );
 
   const hover = $("hover");
-  const vpEl = $("ct-viewport");
-  vpEl.addEventListener("mousemove", (e) => {
-    const rect = vpEl.getBoundingClientRect();
-    const s = viewer.sample(e.clientX - rect.left, e.clientY - rect.top);
-    if (!s) { hover.textContent = ""; return; }
-    const r = byValue.get(s.label);
-    hover.textContent = `${r ? labelName(r) : "—"} · ${s.hu ?? "?"} HU · voxel ${s.ijk.map(Math.round).join(", ")}`;
-    for (const li of list.querySelectorAll("li")) li.classList.toggle("hot", Number(li.getAttribute("data-value")) === s.label);
-  });
-  vpEl.addEventListener("mouseleave", () => { hover.textContent = ""; });
+  for (const p of PLANES) {
+    const vpEl = $(`vp-${p}`);
+    vpEl.addEventListener("mousemove", (e) => {
+      const rect = vpEl.getBoundingClientRect();
+      const s = viewer.sample(p, e.clientX - rect.left, e.clientY - rect.top);
+      if (!s) { hover.textContent = ""; return; }
+      const r = byValue.get(s.label);
+      hover.textContent = `${words(p)}: ${r ? labelName(r) : "—"} · ${s.hu ?? "?"} HU · voxel ${s.ijk.map(Math.round).join(", ")}`;
+      for (const li of list.querySelectorAll("li")) li.classList.toggle("hot", Number(li.getAttribute("data-value")) === s.label);
+    });
+    vpEl.addEventListener("mouseleave", () => { hover.textContent = ""; });
+  }
   window.addEventListener("keydown", (e) => {
     if ((e.target as HTMLElement).tagName === "INPUT") return;
     if (e.key === "ArrowUp" || e.key === "ArrowDown") { viewer.setSlice(viewer.sliceIndex() + (e.key === "ArrowUp" ? 1 : -1)); e.preventDefault(); }
@@ -178,14 +205,21 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string) {
     sliceOut.textContent = `${i + 1} / ${n}`;
     const w = viewer.getWindow();
     winOut.textContent = `W ${Math.round(w.width)} / L ${Math.round(w.centre)}`;
-    for (const b of planeBtns) b.classList.toggle("primary", b.getAttribute("data-plane") === viewer.getPlane());
-    const o = viewer.orientationLabels();
-    $("ori-left").textContent = o.left; $("ori-right").textContent = o.right;
-    $("ori-top").textContent = o.top; $("ori-bottom").textContent = o.bottom;
+    const active = viewer.getActive(), layout = viewer.getLayout();
+    for (const b of planeBtns) b.classList.toggle("primary", b.getAttribute("data-plane") === active);
+    for (const b of layoutBtns) b.classList.toggle("primary", b.getAttribute("data-layout") === layout);
+    for (const b of toolBtns) b.classList.toggle("primary", b.getAttribute("data-tool") === viewer.getPrimaryTool());
+    toolSection.hidden = layout !== "three";
+    for (const pane of document.querySelectorAll<HTMLElement>(".pane")) {
+      const p = pane.dataset.plane as Plane;
+      pane.classList.toggle("active", p === active);
+      const o = viewer.orientationLabels(p);
+      for (const k of ["left", "right", "top", "bottom"] as const) pane.querySelector(`.ori-${k}`)!.textContent = o[k];
+    }
     clearTimeout(urlTimer);
     urlTimer = window.setTimeout(() => {
       const q = new URLSearchParams(location.search);
-      q.set("plane", viewer.getPlane()); q.set("slice", String(i));
+      q.set("layout", layout); q.set("plane", active); q.set("slice", String(i));
       try { history.replaceState(null, "", `?${q}`); } catch { /* sandboxed host */ }
     }, 250);
   }

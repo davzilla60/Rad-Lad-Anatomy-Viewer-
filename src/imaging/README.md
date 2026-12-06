@@ -1,11 +1,20 @@
 # Imaging viewer (Phase 2, spec 5.2)
 
-Development page: `imaging.html?dataset=<case id>&plane=axial|coronal|sagittal&slice=<n>`.
+Development page: `imaging.html?dataset=<case id>&layout=three|single&plane=axial|coronal|sagittal&slice=<n>`.
+`plane` is the active plane (the one shown in the single layout) and `slice` is its slice.
 
 - `ct-viewer.ts`: reusable Cornerstone3D 5.28 wrapper. It loads a NIfTI volume and an optional labelmap on the same
-  grid, and supports axial/coronal/sagittal planes, window/level, slice scrolling, pan/zoom, overlay fill, outline and
-  per-label visibility. It also reads the label value and HU under the cursor, can jump to a label's centre, and
-  derives orientation letters from the camera.
+  grid into three viewports (axial, coronal, sagittal). It supports:
+  - a three-plane layout linked by a crosshair, or a single plane
+  - window/level shared by all planes, slice scrolling, pan and zoom
+  - overlay fill, outline and per-label visibility
+  - the label value and HU under the cursor, jumping every plane to a label's centre, and orientation letters
+    derived from the camera
+- The crosshair is a small subclass of Cornerstone's `CrosshairsTool` (`LinkedCrosshairsTool`):
+  - Rotation into oblique planes and slab thickness are off, so the planes stay axial, coronal and sagittal.
+  - A click moves the crosshair centre directly. Cornerstone's own click-to-jump only works when rotation is on.
+  - Camera resets are ignored. Cornerstone resets all three views on any camera reset, and every canvas resize
+    triggers one, so without this "go to structure" and window resizes were undone.
 - `main.ts`: the page. It reads the case from `data/imaging/datasets.json` and the exported label table from
   `local-imaging/<case>/case.json`.
 - `shims/events.ts`: browser stand-in for Node's `events` (see the comment in the file).
@@ -27,8 +36,8 @@ npm run dev        # then open http://localhost:5173/imaging.html
 
 ## Not done yet
 
-Side-by-side planes or crosshairs, cine, measurement and annotation tools (spec 5.4), MRI and DICOM loading,
-and a mobile layout pass.
+Cine, measurement and annotation tools (spec 5.4), MRI and DICOM loading, and a mobile layout pass (on narrow
+screens the three planes are small).
 
 ## Links with the 3D atlas
 

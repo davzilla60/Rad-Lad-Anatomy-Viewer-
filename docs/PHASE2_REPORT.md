@@ -156,12 +156,36 @@ Details, the checksum method and open findings: [`provenance/sources/README.md`]
 - Both directions were checked in the browser. 20/20 tests pass and `validate` passes.
 - Wording on both sides says the atlas is a generic body matched by structure name, not by position (spec 5.3).
 
+## Step 7: three-plane view with crosshair (6 December 2026)
+
+- The CT page now opens with three linked planes: a large axial view, with coronal and sagittal stacked beside it.
+  "Single plane" shows one plane full size, as before. The layout is kept in the URL (`layout=three|single`).
+- A crosshair links the planes. Clicking or dragging in one plane moves the other two to that point. Each line has its
+  plane's colour, which is also shown beside the pane name.
+- The left button can be switched between crosshair and window/level. Window/level applies to all three planes.
+- "Go to structure", and arriving from the 3D atlas, move all three planes through the structure's centre, with the
+  crosshair on it. The images are not panned.
+- The slider, arrow keys, URL and orientation letters follow the active plane, which is the last one clicked or
+  scrolled.
+- Rotation into oblique planes and slab thickness are off, so the views stay axial, coronal and sagittal for
+  teaching. A small subclass of Cornerstone's crosshair works around two problems:
+  - Its click-to-jump only works when rotation is on, so it did nothing. A click now moves the crosshair centre
+    directly.
+  - Any camera reset reset all three views, and every canvas resize causes one. "Go to structure" was undone straight
+    away, and resizing the window lost the position.
+- Checked in the browser:
+  - opening from the 3D atlas with the right humerus selected
+  - clicking the left upper lobe in the coronal view
+  - single and three-plane layouts
+  - shared window/level
+  - window resize
+- 20/20 tests and `validate` pass. The preview build still contains no imaging page or Cornerstone code.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 case and the shoulder model.
 2. Resolve the TypeScript 7.0.2 antivirus block: check whether it is a false positive, or pin another version.
    Then run `npm run typecheck`. The new imaging code has not been type-checked.
-3. Imaging viewer, continued: linked multi-plane views with a crosshair, cine, and then the annotation editor
-   (spec 5.4).
+3. Imaging viewer, continued: cine, and then the annotation editor (spec 5.4).
 4. Image quality: s0197 is 1.5 mm resampled data, so it looks soft when enlarged. A CT at original resolution needs a
    different source with clear licence and privacy terms.

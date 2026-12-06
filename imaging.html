@@ -21,9 +21,26 @@
   <main class="imaging-main">
     <aside id="controls" aria-label="Imaging controls"></aside>
     <section id="ct-stage" aria-label="CT image">
-      <div id="ct-viewport"></div>
-      <span class="ori" id="ori-left"></span><span class="ori" id="ori-right"></span>
-      <span class="ori" id="ori-top"></span><span class="ori" id="ori-bottom"></span>
+      <div id="panes" class="layout-three">
+      <div class="pane" data-plane="axial">
+        <div class="vp" id="vp-axial"></div>
+        <span class="pane-title">Axial</span>
+        <span class="ori ori-left"></span><span class="ori ori-right"></span>
+        <span class="ori ori-top"></span><span class="ori ori-bottom"></span>
+      </div>
+      <div class="pane" data-plane="coronal">
+        <div class="vp" id="vp-coronal"></div>
+        <span class="pane-title">Coronal</span>
+        <span class="ori ori-left"></span><span class="ori ori-right"></span>
+        <span class="ori ori-top"></span><span class="ori ori-bottom"></span>
+      </div>
+      <div class="pane" data-plane="sagittal">
+        <div class="vp" id="vp-sagittal"></div>
+        <span class="pane-title">Sagittal</span>
+        <span class="ori ori-left"></span><span class="ori ori-right"></span>
+        <span class="ori ori-top"></span><span class="ori ori-bottom"></span>
+      </div>
+      </div>
       <div id="hover" aria-live="off"></div>
       <div id="status" role="status">Loading…</div>
     </section>
