@@ -133,7 +133,18 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
   // Slice
   const slider = h("input", { type: "range", min: 0, max: viewer.sliceCount() - 1, step: 1, "aria-label": "Slice" }) as HTMLInputElement;
   const sliceOut = h("output", {});
-  slider.addEventListener("input", () => viewer.setSlice(Number(slider.value)));
+  slider.addEventListener("input", () => { cine.stop(); viewer.setSlice(Number(slider.value)); });
+  // Cine: steps the active plane through its slices.
+  const playBtn = h("button", { type: "button", "aria-pressed": "false", onclick: () => cine.toggle() }, "▶ Play");
+  const fps = h("input", { type: "range", min: 2, max: 30, value: 10, step: 1, "aria-label": "Cine speed, slices per second" }) as HTMLInputElement;
+  const fpsOut = h("output", {}, "10 / s");
+  const bounce = h("input", { type: "checkbox", checked: true }) as HTMLInputElement;
+  fps.addEventListener("input", () => { fpsOut.textContent = `${fps.value} / s`; if (cine.playing) cine.start(); });
+  const cine = makeCine(viewer, () => Number(fps.value), () => bounce.checked, (on) => {
+    playBtn.textContent = on ? "❚❚ Pause" : "▶ Play";
+    playBtn.setAttribute("aria-pressed", String(on));
+    playBtn.classList.toggle("primary", on);
+  });
   // Window
   const winOut = h("output", {});
   const winBtns = WINDOWS.map((w) => h("button", { type: "button", onclick: () => viewer.setWindow(w.width, w.centre) }, w.name));
@@ -168,6 +179,11 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
       h("div", { class: "small muted" }, "The slider, arrow keys and link follow this plane. In three planes, clicking a plane also selects it.")),
     toolSection,
     h("section", {}, h("h3", {}, "Slice"), slider, h("div", { class: "small muted" }, sliceOut, " · mouse wheel scrolls")),
+    h("section", {}, h("h3", {}, "Cine"),
+      h("div", { class: "btn-row" }, playBtn),
+      h("label", { class: "row" }, "Speed ", fps, fpsOut),
+      h("label", { class: "row" }, bounce, " Back and forth (off: loop to the start)"),
+      h("div", { class: "small muted" }, "Plays the active plane. Space: play/pause.")),
     h("section", {}, h("h3", {}, "Window"), h("div", { class: "btn-row" }, winBtns), h("div", { class: "small muted" }, winOut, " · applies to all planes")),
     h("section", {}, h("h3", {}, "Labels"),
       h("label", { class: "row" }, show, " Show labels"),
@@ -175,7 +191,7 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
       h("label", { class: "row" }, "Fill ", fill),
       list,
       h("p", { class: "small muted" }, "Click a name to go to it. “3D ↗” opens the same structure in the 3D atlas (a generic body, right side only, not registered to this patient); ○ means the atlas model has no matching structure.")),
-    h("section", {}, h("h3", {}, "Mouse"), h("p", { class: "small muted" }, "Left: crosshair or window/level (see above; always window/level in a single plane) · Middle-drag: pan · Right-drag: zoom · Wheel: slices · R: reset view")),
+    h("section", {}, h("h3", {}, "Mouse"), h("p", { class: "small muted" }, "Left: crosshair or window/level (see above; always window/level in a single plane) · Middle-drag: pan · Right-drag: zoom · Wheel: slices · Space: cine · R: reset view")),
   );
 
   const hover = $("hover");
@@ -192,8 +208,9 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
     vpEl.addEventListener("mouseleave", () => { hover.textContent = ""; });
   }
   window.addEventListener("keydown", (e) => {
-    if ((e.target as HTMLElement).tagName === "INPUT") return;
-    if (e.key === "ArrowUp" || e.key === "ArrowDown") { viewer.setSlice(viewer.sliceIndex() + (e.key === "ArrowUp" ? 1 : -1)); e.preventDefault(); }
+    if (["INPUT", "BUTTON", "SELECT", "A", "TEXTAREA"].includes((e.target as HTMLElement).tagName)) return;
+    if (e.key === " ") { cine.toggle(); e.preventDefault(); }
+    if (e.key === "ArrowUp" || e.key === "ArrowDown") { cine.stop(); viewer.setSlice(viewer.sliceIndex() + (e.key === "ArrowUp" ? 1 : -1)); e.preventDefault(); }
     if (e.key === "r" || e.key === "R") viewer.resetView();
   });
 
@@ -231,6 +248,34 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
       list.querySelector("li.picked")?.scrollIntoView({ block: "nearest" });
     },
   };
+}
+
+/** Cine loop for the active plane. One slice per tick; a tick is skipped while the previous move is still running. */
+function makeCine(viewer: CtViewer, fps: () => number, bounce: () => boolean, onState: (playing: boolean) => void) {
+  let timer = 0, dir = 1, busy = false;
+  const c = {
+    get playing() { return timer !== 0; },
+    start() {
+      clearInterval(timer);
+      timer = window.setInterval(async () => {
+        if (busy) return;
+        busy = true;
+        try {
+          const n = viewer.sliceCount(), i = viewer.sliceIndex();
+          let next = i + dir;
+          if (next < 0 || next >= n) {
+            if (bounce()) { dir = -dir; next = i + dir; } else next = dir > 0 ? 0 : n - 1;
+          }
+          await viewer.setSlice(next);
+        } finally { busy = false; }
+      }, 1000 / fps());
+      onState(true);
+    },
+    stop() { if (!timer) return; clearInterval(timer); timer = 0; onState(false); },
+    toggle() { c.playing ? c.stop() : c.start(); },
+  };
+  document.addEventListener("visibilitychange", () => { if (document.hidden) c.stop(); });
+  return c;
 }
 
 function renderInfo(rec: (typeof registry.cases)[number], ds: (typeof registry.datasets)[number], asset: (typeof manifest.assets)[number] | undefined, exp: CaseExport) {

@@ -8,6 +8,8 @@ Development page: `imaging.html?dataset=<case id>&layout=three|single&plane=axia
   - a three-plane layout linked by a crosshair, or a single plane
   - window/level shared by all planes, slice scrolling, pan and zoom
   - overlay fill, outline and per-label visibility
+  - cine playback of the active plane (in `main.ts`: play/pause, 2–30 slices per second, back-and-forth or loop,
+    Space key)
   - the label value and HU under the cursor, jumping every plane to a label's centre, and orientation letters
     derived from the camera
 - The crosshair is a small subclass of Cornerstone's `CrosshairsTool` (`LinkedCrosshairsTool`):
@@ -36,7 +38,7 @@ npm run dev        # then open http://localhost:5173/imaging.html
 
 ## Not done yet
 
-Cine, measurement and annotation tools (spec 5.4), MRI and DICOM loading, and a mobile layout pass (on narrow
+Measurement and annotation tools (spec 5.4), MRI and DICOM loading, and a mobile layout pass (on narrow
 screens the three planes are small).
 
 ## Links with the 3D atlas

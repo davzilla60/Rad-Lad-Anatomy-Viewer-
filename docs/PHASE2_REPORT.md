@@ -181,11 +181,22 @@ Details, the checksum method and open findings: [`provenance/sources/README.md`]
   - window resize
 - 20/20 tests and `validate` pass. The preview build still contains no imaging page or Cornerstone code.
 
+## Step 8: cine playback (6 December 2026)
+
+- A Cine section plays the active plane through its slices:
+  - play/pause button, or the Space key
+  - speed from 2 to 30 slices per second (default 10)
+  - back and forth, or loop to the start
+- In the three-plane layout the crosshair lines in the other planes move with it.
+- Playback stops when the slider or arrow keys are used, or when the tab is hidden.
+- Checked in the browser: 10 slices per second advanced 20 slices in 2 seconds; at the last slice it reversed;
+  pause and Space work.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 case and the shoulder model.
 2. Resolve the TypeScript 7.0.2 antivirus block: check whether it is a false positive, or pin another version.
    Then run `npm run typecheck`. The new imaging code has not been type-checked.
-3. Imaging viewer, continued: cine, and then the annotation editor (spec 5.4).
+3. Imaging viewer, continued: the annotation editor (spec 5.4).
 4. Image quality: s0197 is 1.5 mm resampled data, so it looks soft when enlarged. A CT at original resolution needs a
    different source with clear licence and privacy terms.
