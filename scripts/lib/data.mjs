@@ -25,6 +25,12 @@ export function educationFiles() {
   return existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => `data/anatomy/education/${f}`) : [];
 }
 
+/** Per-case imaging annotation files written by the CT page's editor (data/imaging/annotations/<case>.json). */
+export function annotationFiles() {
+  const dir = join(ROOT, "data/imaging/annotations");
+  return existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => `data/imaging/annotations/${f}`) : [];
+}
+
 export function loadAll() {
   const d = Object.fromEntries(Object.keys(DATA_FILES).map((p) => [p, readJson(p)]));
   return {

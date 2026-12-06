@@ -20,7 +20,11 @@ import {
   type Types,
 } from "@cornerstonejs/core";
 import {
+  ArrowAnnotateTool,
   CrosshairsTool,
+  PlanarFreehandROITool,
+  ProbeTool,
+  annotation as csAnnotation,
   Enums as ToolEnums,
   PanTool,
   StackScrollTool,
@@ -37,7 +41,23 @@ import { cornerstoneNiftiImageLoader, createNiftiImageIdsAndCacheMetadata } from
 
 export type Plane = "axial" | "coronal" | "sagittal";
 export type Layout = "single" | "three";
-export type PrimaryTool = "crosshairs" | "window";
+export type AnnotationTool = "landmark" | "arrow" | "outline";
+export type PrimaryTool = "crosshairs" | "window" | AnnotationTool;
+
+/** An annotation as the viewer sees it: geometry in patient space plus where it was drawn. No anatomy. */
+export interface ViewerAnnotation {
+  uid: string;
+  kind: AnnotationTool;
+  plane: Plane;
+  slice: number;
+  normal: Types.Point3;
+  up: Types.Point3;
+  points: Types.Point3[]; // patient space (LPS, mm)
+  voxels: Types.Point3[]; // fractional voxel indices on the CT grid
+  closed?: boolean;
+  label?: string;
+}
+export type AnnotationEvent = { type: "completed" | "modified" | "removed" | "selected"; uid: string; annotation?: ViewerAnnotation };
 export const PLANES: Plane[] = ["axial", "coronal", "sagittal"];
 
 const AXIS: Record<Plane, Enums.OrientationAxis> = {
@@ -66,7 +86,17 @@ class LinkedCrosshairsTool extends CrosshairsTool {
   }
 }
 
-const TOOLS = [WindowLevelTool, PanTool, ZoomTool, StackScrollTool, LinkedCrosshairsTool];
+// Landmark = Cornerstone's probe (a point), arrow = arrow annotate, outline = planar freehand ROI. Each shows only its
+// label (the structure name), not intensity statistics.
+const ANNOTATION_TOOLS: Record<AnnotationTool, string> = {
+  landmark: ProbeTool.toolName,
+  arrow: ArrowAnnotateTool.toolName,
+  outline: PlanarFreehandROITool.toolName,
+};
+const KIND_BY_TOOL = Object.fromEntries(Object.entries(ANNOTATION_TOOLS).map(([k, v]) => [v, k as AnnotationTool]));
+const MAX_OUTLINE_POINTS = 2000;
+
+const TOOLS = [WindowLevelTool, PanTool, ZoomTool, StackScrollTool, LinkedCrosshairsTool, ProbeTool, ArrowAnnotateTool, PlanarFreehandROITool];
 let initialised: Promise<void> | null = null;
 function initOnce(): Promise<void> {
   initialised ??= (async () => {
@@ -155,6 +185,17 @@ export class CtViewer {
       getReferenceLineSlabThicknessControlsOn: () => false,
       mobile: { enabled: false, opacity: 0.8, handleRadius: 9 },
     });
+    const labelLines = (data: { label?: string; text?: string }) => [data.label || data.text || ""].filter(Boolean);
+    tg.addTool(ProbeTool.toolName, { getTextLines: labelLines });
+    tg.addTool(ArrowAnnotateTool.toolName, {
+      getTextCallback: (done: (t: string) => void) => done(this.newLabel),
+      changeTextCallback: (_d: unknown, _e: unknown, done: (t: string) => void) => done(this.newLabel), // double-click: relabel with the current structure
+      arrowFirst: true,
+    });
+    tg.addTool(PlanarFreehandROITool.toolName, {
+      calculateStats: false, getTextLines: labelLines, allowOpenContours: true,
+      smoothing: { smoothOnAdd: true, smoothOnEdit: false, knotsRatioPercentageOnAdd: 30, knotsRatioPercentageOnEdit: 40 },
+    });
     for (const id of this.vpIds) tg.addViewport(id, this.engine.id);
     tg.setToolActive(PanTool.toolName, { bindings: [{ mouseButton: ToolEnums.MouseBindings.Auxiliary }] });
     tg.setToolActive(ZoomTool.toolName, { bindings: [{ mouseButton: ToolEnums.MouseBindings.Secondary }] });
@@ -206,6 +247,7 @@ export class CtViewer {
       this.el(p).addEventListener("wheel", () => this.setActive(p), { capture: true, passive: true });
     }
     eventTarget.addEventListener(Enums.Events.IMAGE_VOLUME_MODIFIED, fire);
+    this.bindAnnotationEvents();
     this.resizeObserver = new ResizeObserver(() => this.engine.resize(true, true));
     for (const p of PLANES) this.resizeObserver.observe(this.el(p));
     this.applyTools();
@@ -238,15 +280,180 @@ export class CtViewer {
     const tg = ToolGroupManager.getToolGroup(this.toolGroupId);
     if (!tg) return;
     const primary = [{ mouseButton: ToolEnums.MouseBindings.Primary }];
-    const crosshairs = this.layout === "three" && this.primary === "crosshairs";
-    if (crosshairs) {
-      tg.setToolPassive(WindowLevelTool.toolName);
-      tg.setToolActive(LinkedCrosshairsTool.toolName, { bindings: primary });
-    } else {
-      // Keep the crosshair lines visible (enabled) in the three-plane layout while the left button does window/level.
-      if (this.layout === "three") tg.setToolEnabled(LinkedCrosshairsTool.toolName);
-      else tg.setToolDisabled(LinkedCrosshairsTool.toolName);
-      tg.setToolActive(WindowLevelTool.toolName, { bindings: primary });
+    // In the single layout the crosshair has no other plane to drive, so its choice falls back to window/level.
+    const want: PrimaryTool = this.primary === "crosshairs" && this.layout !== "three" ? "window" : this.primary;
+    // Annotation tools are passive when not chosen: their annotations stay visible and can still be dragged.
+    for (const [kind, name] of Object.entries(ANNOTATION_TOOLS)) {
+      if (kind === want) tg.setToolActive(name, { bindings: primary });
+      else tg.setToolPassive(name);
+    }
+    if (want === "window") tg.setToolActive(WindowLevelTool.toolName, { bindings: primary });
+    else tg.setToolPassive(WindowLevelTool.toolName);
+    if (want === "crosshairs") tg.setToolActive(LinkedCrosshairsTool.toolName, { bindings: primary });
+    // Keep the crosshair lines visible (enabled, not draggable) in the three-plane layout while another tool is chosen.
+    else if (this.layout === "three") tg.setToolEnabled(LinkedCrosshairsTool.toolName);
+    else tg.setToolDisabled(LinkedCrosshairsTool.toolName);
+    this.render();
+  }
+
+  // ---- Annotations -------------------------------------------------------------------------------------------
+  private newLabel = "";
+  private annotationListeners: ((e: AnnotationEvent) => void)[] = [];
+  /** Text given to the next annotation drawn (the caller passes the chosen structure's name). */
+  setNewAnnotationLabel(text: string) { this.newLabel = text; }
+  onAnnotation(f: (e: AnnotationEvent) => void) { this.annotationListeners.push(f); }
+
+  private ownAnnotation(a: { annotationUID?: string; metadata?: { toolName?: string } } | undefined): a is csAnnotationT {
+    return !!a?.annotationUID && !!a.metadata?.toolName && a.metadata.toolName in KIND_BY_TOOL;
+  }
+
+  private bindAnnotationEvents() {
+    const emit = (e: AnnotationEvent) => this.annotationListeners.forEach((f) => f(e));
+    const E = ToolEnums.Events;
+    eventTarget.addEventListener(E.ANNOTATION_COMPLETED, ((evt: CustomEvent) => {
+      const a = evt.detail.annotation;
+      if (!this.ownAnnotation(a)) return;
+      if (KIND_BY_TOOL[a.metadata.toolName] !== "arrow") a.data.label = this.newLabel;
+      const v = this.toViewerAnnotation(a);
+      if (v) emit({ type: "completed", uid: v.uid, annotation: v });
+      this.render();
+    }) as EventListener);
+    eventTarget.addEventListener(E.ANNOTATION_MODIFIED, ((evt: CustomEvent) => {
+      const a = evt.detail.annotation;
+      if (!this.ownAnnotation(a) || this.restoring) return;
+      const v = this.toViewerAnnotation(a);
+      if (v) emit({ type: "modified", uid: v.uid, annotation: v });
+    }) as EventListener);
+    eventTarget.addEventListener(E.ANNOTATION_REMOVED, ((evt: CustomEvent) => {
+      const a = evt.detail.annotation;
+      if (this.ownAnnotation(a) && !this.restoring) emit({ type: "removed", uid: a.annotationUID });
+    }) as EventListener);
+    eventTarget.addEventListener(E.ANNOTATION_SELECTION_CHANGE, ((evt: CustomEvent) => {
+      const uid = (evt.detail.selection as string[] | undefined)?.[0];
+      if (uid) emit({ type: "selected", uid });
+    }) as EventListener);
+  }
+
+  private toViewerAnnotation(a: csAnnotationT): ViewerAnnotation | null {
+    const kind = KIND_BY_TOOL[a.metadata.toolName];
+    const ct = cache.getVolume(this.ctVolumeId);
+    let points: Types.Point3[] = kind === "outline" ? (a.data.contour?.polyline ?? []) : (a.data.handles?.points ?? []);
+    if (!ct || !points.length) return null;
+    if (points.length > MAX_OUTLINE_POINTS) {
+      const step = points.length / MAX_OUTLINE_POINTS;
+      points = Array.from({ length: MAX_OUTLINE_POINTS }, (_, i) => points[Math.floor(i * step)]);
+    }
+    const normal = a.metadata.viewPlaneNormal as Types.Point3;
+    const plane = (["axial", "coronal", "sagittal"] as Plane[]).find((p) => {
+      const n = this.vp(p).getCamera().viewPlaneNormal!;
+      return Math.abs(n[0] * normal[0] + n[1] * normal[1] + n[2] * normal[2]) > 0.99;
+    }) ?? "axial";
+    return {
+      uid: a.annotationUID,
+      kind,
+      plane,
+      slice: this.sliceAt(plane, points[0]),
+      normal: [...normal] as Types.Point3,
+      up: [...(a.metadata.viewUp ?? this.vp(plane).getCamera().viewUp!)] as Types.Point3,
+      points: points.map((q) => [q[0], q[1], q[2]] as Types.Point3),
+      voxels: points.map((q) => utilities.transformWorldToIndexContinuous(ct.imageData, q) as Types.Point3),
+      closed: kind === "outline" ? !!a.data.contour?.closed : undefined,
+      label: (kind === "arrow" ? a.data.text : a.data.label) || undefined,
+    };
+  }
+
+  /** Slice index (as the viewport counts) of the slice in `plane` that contains a patient-space point. */
+  private sliceAt(plane: Plane, world: Types.Point3): number {
+    const vp = this.vp(plane);
+    const cam = vp.getCamera();
+    const n = cam.viewPlaneNormal!, f = cam.focalPoint!;
+    const d = (world[0] - f[0]) * n[0] + (world[1] - f[1]) * n[1] + (world[2] - f[2]) * n[2];
+    const ct = cache.getVolume(this.ctVolumeId)!;
+    const spacing = Math.abs(n[0]) * ct.spacing[0] + Math.abs(n[1]) * ct.spacing[1] + Math.abs(n[2]) * ct.spacing[2];
+    // Slice indices count along the view direction opposite to the normal in Cornerstone's volume viewports.
+    const idx = vp.getSliceIndex() - Math.round(d / spacing);
+    return Math.max(0, Math.min(vp.getNumberOfSlices() - 1, idx));
+  }
+
+  private restoring = false;
+  /**
+   * Put saved annotations back on the views. Geometry comes from patient-space points, so it lines up whatever the
+   * current zoom, pan or layout. Returns the uids actually added.
+   */
+  addAnnotations(list: ViewerAnnotation[]): string[] {
+    const FoR = this.vp("axial").getFrameOfReferenceUID();
+    const added: string[] = [];
+    this.restoring = true;
+    try {
+      for (const v of list) {
+        const toolName = ANNOTATION_TOOLS[v.kind];
+        if (!toolName || !v.points.length) continue;
+        const pts = v.points.map((p) => [...p] as Types.Point3);
+        const data: Record<string, unknown> = v.kind === "outline"
+          ? { contour: { polyline: pts, closed: !!v.closed }, handles: { points: [], activeHandleIndex: null, textBox: textBox() }, label: v.label ?? "", cachedStats: {} }
+          : { handles: { points: pts, activeHandleIndex: null, textBox: textBox() }, label: v.label ?? "", text: v.kind === "arrow" ? v.label ?? "" : undefined, cachedStats: {} };
+        const ann = {
+          annotationUID: v.uid,
+          highlighted: false,
+          invalidated: true,
+          isLocked: false,
+          isVisible: true,
+          metadata: {
+            toolName,
+            FrameOfReferenceUID: FoR,
+            viewPlaneNormal: [...v.normal] as Types.Point3,
+            viewUp: [...v.up] as Types.Point3,
+            referencedImageId: this.referencedImageIdFor(v.plane, pts[0]),
+            volumeId: this.ctVolumeId,
+          },
+          data,
+        };
+        csAnnotation.state.addAnnotation(ann as never, FoR);
+        added.push(v.uid);
+      }
+    } finally { this.restoring = false; }
+    this.render();
+    return added;
+  }
+
+  /** Cornerstone decides which slice shows an annotation from its referenced image id; find the one for a point. */
+  private referencedImageIdFor(plane: Plane, world: Types.Point3): string | undefined {
+    const vp = this.vp(plane) as Types.IVolumeViewport & { getImageIds?: () => string[] };
+    const ids = (cache.getVolume(this.ctVolumeId)?.imageIds ?? []) as string[];
+    if (plane !== "axial" || !ids.length) return undefined; // only axial slices are source images; others are reformats
+    const ct = cache.getVolume(this.ctVolumeId)!;
+    const k = Math.round((utilities.transformWorldToIndexContinuous(ct.imageData, world) as number[])[2]);
+    void vp;
+    return ids[Math.max(0, Math.min(ids.length - 1, k))];
+  }
+
+  removeAnnotation(uid: string) {
+    this.restoring = true;
+    try { csAnnotation.state.removeAnnotation(uid); } finally { this.restoring = false; }
+    this.render();
+  }
+  setAnnotationLabel(uid: string, text: string) {
+    const a = csAnnotation.state.getAnnotation(uid) as csAnnotationT | undefined;
+    if (!a) return;
+    a.data.label = text;
+    if (a.metadata.toolName === ArrowAnnotateTool.toolName) a.data.text = text;
+    a.invalidated = true;
+    this.render();
+  }
+  selectedAnnotationIds(): string[] { return csAnnotation.selection.getAnnotationsSelected() ?? []; }
+  selectAnnotation(uid: string) { csAnnotation.selection.setAnnotationSelected(uid, true, false); this.render(); }
+
+  /** Move every plane through a patient-space point (the crosshair follows). Makes `plane` the active plane. */
+  async goTo(world: Types.Point3, plane?: Plane) {
+    if (plane) this.setActive(plane);
+    for (const p of PLANES) {
+      const vp = this.vp(p);
+      const cam = vp.getCamera();
+      const n = cam.viewPlaneNormal!, f = cam.focalPoint!;
+      const d = (world[0] - f[0]) * n[0] + (world[1] - f[1]) * n[1] + (world[2] - f[2]) * n[2];
+      const shift = n.map((c) => c * d) as Types.Point3;
+      vp.setCamera({ focalPoint: f.map((c, i) => c + shift[i]) as Types.Point3, position: cam.position!.map((c, i) => c + shift[i]) as Types.Point3 });
+      await this.setSlice(this.sliceIndex(p), p);
     }
     this.render();
   }
@@ -319,23 +526,8 @@ export class CtViewer {
     this.centroids ??= this.computeCentroids(lab);
     const c = this.centroids.get(value);
     if (!c) return false;
-    const world = utilities.transformIndexToWorld(lab.imageData, c);
-    for (const p of PLANES) {
-      const vp = this.vp(p);
-      const cam = vp.getCamera();
-      const normal = cam.viewPlaneNormal!;
-      const focal = cam.focalPoint!;
-      // Shift the camera along the view normal so the plane passes through the centroid. The in-plane position is
-      // kept (no panning), so the image does not jump sideways; the crosshair marks the point instead.
-      const d = (world[0] - focal[0]) * normal[0] + (world[1] - focal[1]) * normal[1] + (world[2] - focal[2]) * normal[2];
-      const shift = normal.map((n) => n * d) as Types.Point3;
-      vp.setCamera({
-        focalPoint: focal.map((f, i) => f + shift[i]) as Types.Point3,
-        position: cam.position!.map((q, i) => q + shift[i]) as Types.Point3,
-      });
-      await this.setSlice(this.sliceIndex(p), p); // snap onto a real slice
-    }
-    this.render();
+    // Each plane slides along its own normal to the centroid; nothing pans, the crosshair marks the point.
+    await this.goTo(utilities.transformIndexToWorld(lab.imageData, c) as Types.Point3);
     return true;
   }
 
@@ -381,4 +573,20 @@ export class CtViewer {
     cache.removeVolumeLoadObject(this.ctVolumeId);
     if (this.labelVolumeId) cache.removeVolumeLoadObject(this.labelVolumeId);
   }
+}
+
+type csAnnotationT = {
+  annotationUID: string;
+  invalidated?: boolean;
+  metadata: { toolName: string; viewPlaneNormal: Types.Point3; viewUp?: Types.Point3 };
+  data: {
+    label?: string;
+    text?: string;
+    handles?: { points: Types.Point3[] };
+    contour?: { polyline: Types.Point3[]; closed: boolean };
+  };
+};
+
+function textBox() {
+  return { hasMoved: false, worldPosition: [0, 0, 0], worldBoundingBox: { topLeft: [0, 0, 0], topRight: [0, 0, 0], bottomLeft: [0, 0, 0], bottomRight: [0, 0, 0] } };
 }

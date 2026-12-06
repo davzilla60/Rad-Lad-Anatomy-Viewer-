@@ -94,9 +94,23 @@ async function main() {
   if (state.structure && !wanted) status.textContent = `"${state.structure}" is not labelled on this scan.`;
   if (state.slice !== undefined) await viewer.setSlice(state.slice);
   else if (!wanted) await viewer.setSlice(viewer.sliceCount() / 2);
-  const ui = buildControls(viewer, exp, rec.region, PLANE_COLOURS);
+  const hooks: Hooks = {};
+  const ui = buildControls(viewer, exp, rec.region, PLANE_COLOURS, hooks);
   if (wanted) { await viewer.jumpToLabel(wanted.value); ui.highlight(wanted.value); }
+
+  // Annotation editor (spec 5.4), dev only like the rest of this page.
+  const ct = rec.series.find((s) => s.id === "ct") as { shape: number[]; spacing_mm: number[] };
+  const { AnnotationPanel } = await import("./annotation-panel");
+  const panel = new AnnotationPanel($("annotations"), viewer,
+    { id: rec.id, series: "ct", grid: { shape: ct.shape as [number, number, number], spacing_mm: ct.spacing_mm as [number, number, number] } },
+    (s) => ui.setAnnotating(!!s));
+  hooks.pickStructure = (concept, side) => panel.setStructure(concept, side);
+  await panel.init();
+  // Arriving from the 3D atlas: that structure is ready to annotate.
+  if (state.structure) panel.setStructure(state.structure, state.side ?? null);
 }
+
+interface Hooks { pickStructure?: (concept: string, side: "left" | "right" | null) => void }
 
 /** Show the panes for a layout: all three, or only the active plane (the others stay rendered, hidden). */
 function showLayout(layout: Layout, active: Plane) {
@@ -112,7 +126,7 @@ function atlasHref(region: string, concept: string, side: string | null): string
   return `./?${q}`;
 }
 
-function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeColours: Record<Plane, string>) {
+function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeColours: Record<Plane, string>, hooks: Hooks) {
   const side = $("controls");
   clear(side);
   const byValue = new Map(exp.table.map((r) => [r.value, r]));
@@ -124,11 +138,14 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
   const planeBtns = PLANES.map((p) => h("button", {
     type: "button", "data-plane": p, onclick: () => { viewer.setActive(p); showLayout(viewer.getLayout(), p); sync(); },
   }, words(p)));
-  const toolBtns = ([["crosshairs", "Crosshair"], ["window", "Window/level"]] as const).map(([t, name]) => h("button", {
+  const TOOL_NAMES = [["crosshairs", "Crosshair"], ["window", "Window/level"], ["landmark", "Landmark"], ["arrow", "Arrow"], ["outline", "Outline"]] as const;
+  const toolBtns = TOOL_NAMES.map(([t, name]) => h("button", {
     type: "button", "data-tool": t, onclick: () => viewer.setPrimaryTool(t),
   }, name));
+  const drawBtns = toolBtns.filter((b) => ["landmark", "arrow", "outline"].includes(b.getAttribute("data-tool")!));
+  const crossBtn = toolBtns[0];
   const toolSection = h("section", {}, h("h3", {}, "Left button"), h("div", { class: "btn-row" }, toolBtns),
-    h("p", { class: "small muted" }, "Crosshair: click or drag in any plane to move the other two to that point. Each line has the colour of the plane it shows."));
+    h("p", { class: "small muted" }, "Crosshair: click or drag in any plane to move the other two to that point. Each line has the colour of the plane it shows. Landmark, Arrow and Outline draw annotations (choose a structure in the Annotations panel first)."));
   for (const p of PLANES) document.querySelector<HTMLElement>(`.pane[data-plane="${p}"]`)!.style.setProperty("--plane-colour", planeColours[p]);
   // Slice
   const slider = h("input", { type: "range", min: 0, max: viewer.sliceCount() - 1, step: 1, "aria-label": "Slice" }) as HTMLInputElement;
@@ -163,7 +180,10 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
     return h("li", { "data-value": r.value },
       cb,
       h("span", { class: "swatch", style: `background: rgb(${r.colour.join(",")})` }),
-      h("button", { type: "button", class: "link", title: "Go to this structure", onclick: async () => { await viewer.jumpToLabel(r.value); } }, labelName(r)),
+      h("button", { type: "button", class: "link", title: "Go to this structure", onclick: async () => {
+        if (concepts[0]) hooks.pickStructure?.(concepts[0], r.side);
+        await viewer.jumpToLabel(r.value);
+      } }, labelName(r)),
       concepts.length
         ? h("a", {
           class: "atlas-link small", href: atlasHref(region, concepts[0], r.side), target: "_blank", rel: "noopener",
@@ -226,7 +246,7 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
     for (const b of planeBtns) b.classList.toggle("primary", b.getAttribute("data-plane") === active);
     for (const b of layoutBtns) b.classList.toggle("primary", b.getAttribute("data-layout") === layout);
     for (const b of toolBtns) b.classList.toggle("primary", b.getAttribute("data-tool") === viewer.getPrimaryTool());
-    toolSection.hidden = layout !== "three";
+    crossBtn.hidden = layout !== "three"; // single plane: nothing for the crosshair to drive
     for (const pane of document.querySelectorAll<HTMLElement>(".pane")) {
       const p = pane.dataset.plane as Plane;
       pane.classList.toggle("active", p === active);
@@ -242,7 +262,13 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
   }
   viewer.onChange(sync);
   sync();
+  const setAnnotating = (on: boolean) => {
+    for (const b of drawBtns) { b.disabled = !on; b.title = on ? "" : "Choose a structure in the Annotations panel first"; }
+    if (!on && drawBtns.some((b) => b.getAttribute("data-tool") === viewer.getPrimaryTool())) viewer.setPrimaryTool(viewer.getLayout() === "three" ? "crosshairs" : "window");
+  };
+  setAnnotating(false);
   return {
+    setAnnotating,
     highlight(value: number) {
       for (const li of list.querySelectorAll("li")) li.classList.toggle("picked", Number(li.getAttribute("data-value")) === value);
       list.querySelector("li.picked")?.scrollIntoView({ block: "nearest" });

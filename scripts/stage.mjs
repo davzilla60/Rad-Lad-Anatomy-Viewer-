@@ -17,7 +17,8 @@ const pub = join(ROOT, "public");
 rmSync(join(pub, "data"), { recursive: true, force: true });
 rmSync(join(pub, "assets"), { recursive: true, force: true });
 mkdirSync(pub, { recursive: true });
-cpSync(join(ROOT, "data"), join(pub, "data"), { recursive: true, filter: (s) => !/[\\/]schemas([\\/]|$)/.test(s) });
+cpSync(join(ROOT, "data"), join(pub, "data"), { recursive: true, filter: (s) => !/[\\/](schemas|annotations)([\\/]|$)/.test(s) });
+// Imaging annotations are left out too: they belong to draft cases that only the dev server shows.
 cpSync(join(ROOT, "assets/models"), join(pub, "assets/models"), { recursive: true });
 cpSync(join(ROOT, "licenses"), join(pub, "licenses"), { recursive: true });
 // Index of authored education records, so the app never requests files that do not exist.

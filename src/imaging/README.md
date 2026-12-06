@@ -19,6 +19,11 @@ Development page: `imaging.html?dataset=<case id>&layout=three|single&plane=axia
     triggers one, so without this "go to structure" and window resizes were undone.
 - `main.ts`: the page. It reads the case from `data/imaging/datasets.json` and the exported label table from
   `local-imaging/<case>/case.json`.
+- `annotation-format.ts`: the annotation record and file format, its runtime check and the reviewer rules. It is
+  shared by the page, the dev-server endpoint and the tests. The matching schema is
+  `data/schemas/imaging-annotations.schema.json`.
+- `annotation-panel.ts`: the annotation editor panel (spec 5.4). It handles the structure picker, your name, the list
+  with review status, Go to and Delete, and Save.
 - `shims/events.ts`: browser stand-in for Node's `events` (see the comment in the file).
 
 ## Data stays out of Git and out of builds
@@ -38,8 +43,33 @@ npm run dev        # then open http://localhost:5173/imaging.html
 
 ## Not done yet
 
-Measurement and annotation tools (spec 5.4), MRI and DICOM loading, and a mobile layout pass (on narrow
+Measurement tools, mask review (editor step 3), MRI and DICOM loading, and a mobile layout pass (on narrow
 screens the three planes are small).
+
+## Annotation editor (spec 5.4, first version)
+
+- **Drawing.** Choose a structure from the concept list, or click a label name. Then pick Landmark, Arrow or Outline
+  under "Left button" and draw on any plane. The drawing tools stay disabled until a structure is chosen.
+  - Landmark is Cornerstone's `ProbeTool`, Arrow is `ArrowAnnotateTool`, and Outline is `PlanarFreehandROITool`.
+  - They show the structure name only, with no intensity statistics.
+  - Drag a handle to edit. Select an annotation and press Delete to remove it.
+- **Storage.** Saving writes `data/imaging/annotations/<case>.json` through the dev server
+  (`PUT /__dev/annotations/<case>`, plugin in `vite.config.ts`).
+  - The endpoint only exists on the dev server.
+  - It refuses cross-origin requests and anything that fails `checkAnnotationFile`.
+  - It writes to a temporary file and then renames it.
+- **Coordinates.** Each point is stored in patient space (LPS, mm) and as fractional CT voxel indices. Never screen
+  pixels, so annotations stay in place under zoom, pan, resize and layout changes. Each record also stores:
+  - the plane and slice index it was drawn on
+  - the camera direction
+  - the case, series, concept and side
+- **Review.** Everything starts as `draft`. Setting `approved` or `rejected` requires your name and records it with
+  the date. `npm run validate` checks the files against the schema and checks that each case and concept exists.
+- **Not in builds.** `stage.mjs` leaves `data/imaging/annotations/` out of `public/`, and the page and panel are not
+  build inputs.
+- **The registry field.** The `annotations: []` field reserved in `data/imaging/datasets.json` (Phase 1) stays
+  empty. Annotations live in one file per case, so the editor never rewrites the shared registry, and each record
+  carries the reserved required fields (`id`, `case`, `concept`, `coordinate_space`, `review_status`).
 
 ## Links with the 3D atlas
 

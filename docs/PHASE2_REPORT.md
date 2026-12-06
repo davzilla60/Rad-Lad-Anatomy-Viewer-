@@ -192,11 +192,55 @@ Details, the checksum method and open findings: [`provenance/sources/README.md`]
 - Checked in the browser: 10 slices per second advanced 20 slices in 2 seconds; at the last slice it reversed;
   pause and Space work.
 
+## Step 9: annotation editor, first version (6 December 2026)
+
+Spec 5.4 asks for a private editor for "selecting structures, placing/editing landmarks and outlines, assigning
+slices, importing masks and saving reviewed annotations". This step covers everything except mask import and review,
+which comes next.
+
+- **Panel on the CT page** (development only):
+  - "Your name", a structure picker (all 366 concepts, plus a side), and the list of the case's annotations
+  - review status, Go to and Delete for each annotation
+  - Save
+  - Clicking a label name, or arriving from the 3D atlas, picks that structure.
+- **Drawing.** The left button can now also be Landmark, Arrow or Outline, on any of the three planes. These tools
+  stay disabled until a structure is chosen. Annotations are labelled with the structure name, show only on the slice
+  they were drawn on, and can be dragged to edit.
+- **Format.** `src/imaging/annotation-format.ts` and `data/schemas/imaging-annotations.schema.json`. Each
+  annotation stores:
+  - case, series, concept, side and kind
+  - plane and slice
+  - camera direction
+  - points in patient space (LPS mm) and as CT voxel indices
+  - review status, author, reviewer, dates and notes
+
+  No screen coordinates and no image data are stored.
+- **Saving.** A dev-server-only endpoint writes `data/imaging/annotations/<case>.json`. It accepts requests only
+  from this server's own pages and only files that pass the format check, and it writes atomically.
+  `npm run validate` checks the files and their case and concept references. Builds leave them out.
+- **Review rule.** Annotations start as drafts. "Approved" and "rejected" need a reviewer name and record it with the
+  date. The editor, the schema and a unit test all enforce this.
+- **Checked in the browser:**
+  - Drew a landmark (axial), an arrow (coronal) and an outline (sagittal) on the right humerus; the recorded slices
+    match the viewer.
+  - Approving without a name was refused; with a name it was recorded.
+  - Saved, reloaded: all three came back in the same places, with no false "unsaved changes".
+  - Annotations hide on other slices. "Go to" returns to the annotation.
+  - The test file was then deleted, so the repository has no annotations yet.
+- 24/24 tests (4 new) and `validate` pass. The preview build contains no editor code and no annotation files.
+- **Limits:**
+  - Approval is by typed name only; there is no login on the dev page.
+  - Outlines are freehand, smoothed after drawing.
+  - Only the CT series can be annotated.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 case and the shoulder model.
 2. Resolve the TypeScript 7.0.2 antivirus block: check whether it is a false positive, or pin another version.
    Then run `npm run typecheck`. The new imaging code has not been type-checked.
-3. Imaging viewer, continued: the annotation editor (spec 5.4).
+3. Annotation editor, continued:
+   - step 3: review the imported TotalSegmentator masks (accepted, needs correction or rejected) with reviewer and
+     notes
+   - step 4: show reviewed annotations to learners and link them from the 3D atlas (spec 5.3 level 1)
 4. Image quality: s0197 is 1.5 mm resampled data, so it looks soft when enlarged. A CT at original resolution needs a
    different source with clear licence and privacy terms.
