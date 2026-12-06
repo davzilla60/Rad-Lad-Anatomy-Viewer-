@@ -2,8 +2,9 @@
 // its local export (local/imaging/<case>/, written by scripts/imaging/export_case.py and served only by the dev
 // server). Production builds do not include this page or the data: the source is not cleared for publication.
 //
-// URL: imaging.html?dataset=<case id>&layout=three|single&plane=axial|coronal|sagittal&slice=<n>
+// URL: imaging.html?dataset=<case id>&layout=three|single&plane=axial|coronal|sagittal&slice=<n>[&learner=1]
 //   plane = the active plane (the one shown in the single layout); slice = its slice.
+//   learner=1: the learner view (only reviewed annotations and accepted masks, read-only); otherwise the editor.
 import "../styles.css";
 import "./imaging.css";
 import registry from "../../data/imaging/datasets.json";
@@ -96,6 +97,8 @@ async function main() {
   else if (!wanted) await viewer.setSlice(viewer.sliceCount() / 2);
   const hooks: Hooks = {};
   const ui = buildControls(viewer, exp, rec.region, PLANE_COLOURS, hooks);
+  const learner = new URLSearchParams(location.search).get("learner") === "1";
+  if (learner) { await startLearnerView(viewer, rec, exp, ui, state.structure, state.side ?? null); return; }
   if (wanted) { await viewer.jumpToLabel(wanted.value); ui.highlight(wanted.value); }
 
   // Annotation editor (spec 5.4), dev only like the rest of this page.
@@ -117,6 +120,30 @@ async function main() {
   hooks.pickLabel = (value) => masks.select(value, false);
   await masks.init();
   if (wanted) await masks.select(wanted.value, false);
+
+  const preview = h("a", { href: "#" }, "Preview the learner view") as HTMLAnchorElement;
+  preview.addEventListener("click", () => { const q = new URLSearchParams(location.search); q.set("learner", "1"); preview.href = `?${q}`; });
+  $("annotations").querySelector("h2")?.after(h("p", { class: "small" }, preview, " (save first: it shows only approved annotations and accepted masks)."));
+}
+
+/** Learner view: reviewed items only, read-only, no editor panels (spec 5.3 levels 1 and 2). */
+async function startLearnerView(
+  viewer: CtViewer, rec: (typeof registry.cases)[number], exp: CaseExport, ui: ReturnType<typeof buildControls>,
+  structure: string | undefined, side: string | null,
+) {
+  const [{ LearnerPanel }, { loadReviewedCase }] = await Promise.all([import("./learner-panel"), import("./reviewed")]);
+  const rc = await loadReviewedCase(rec.id);
+  ui.setLearner(new Set(rc.masks.map((m) => m.label_value)));
+  $("mask-review").hidden = true;
+  const editor = new URLSearchParams(location.search);
+  editor.delete("learner");
+  const panel = new LearnerPanel($("annotations"), viewer, rc,
+    new Map(exp.table.map((r) => [r.value, labelName(r)])), `?${editor}`,
+    { atlasHref: (c, s) => atlasHref(rec.region, c, s), highlight: (v) => ui.highlight(v) });
+  await panel.init();
+  if (structure && !(await panel.goToStructure(structure, side))) {
+    $("status").textContent = `Nothing has been reviewed for "${words(structure)}" on this scan yet.`;
+  }
 }
 
 interface Hooks {
@@ -288,6 +315,21 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
   setAnnotating(false);
   return {
     setAnnotating,
+    /**
+     * Learner view: no drawing tools, and only the given (accepted) labels are listed and drawn. The others stay in
+     * the editor until a reviewer accepts them.
+     */
+    setLearner(accepted: Set<number>) {
+      for (const b of drawBtns) b.hidden = true;
+      toolSection.querySelector("p")!.textContent = "Crosshair: click or drag in any plane to move the other two to that point. Each line has the colour of the plane it shows. Annotations are read-only here.";
+      for (const [v, cb] of boxes) {
+        const ok = accepted.has(v);
+        cb.checked = ok;
+        viewer.setLabelVisible(v, ok);
+        (cb.closest("li") as HTMLElement).hidden = !ok;
+      }
+      if (!accepted.size) list.before(h("p", { class: "small muted" }, "No mask on this scan has been accepted by a reviewer yet."));
+    },
     /** Show only one label (null: all). Keeps the checkboxes in step. */
     showOnly(value: number | null) {
       for (const [v, cb] of boxes) { cb.checked = value === null || v === value; viewer.setLabelVisible(v, cb.checked); }

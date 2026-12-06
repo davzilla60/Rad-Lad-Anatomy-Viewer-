@@ -274,7 +274,19 @@ export class CtViewer {
   }
   getPrimaryTool(): PrimaryTool { return this.primary; }
   /** What the left mouse button does in the three-plane layout. In the single layout it is always window/level. */
-  setPrimaryTool(t: PrimaryTool) { this.primary = t; this.applyTools(); this.fire(); }
+  setPrimaryTool(t: PrimaryTool) {
+    if (this.readOnly && t in ANNOTATION_TOOLS) return;
+    this.primary = t; this.applyTools(); this.fire();
+  }
+
+  private readOnly = false;
+  /** Learner view: annotations are drawn but cannot be created, moved or deleted. */
+  setReadOnly(on: boolean) {
+    this.readOnly = on;
+    if (on && this.primary in ANNOTATION_TOOLS) this.primary = this.layout === "three" ? "crosshairs" : "window";
+    this.applyTools();
+    this.fire();
+  }
 
   private applyTools() {
     const tg = ToolGroupManager.getToolGroup(this.toolGroupId);
@@ -284,7 +296,8 @@ export class CtViewer {
     const want: PrimaryTool = this.primary === "crosshairs" && this.layout !== "three" ? "window" : this.primary;
     // Annotation tools are passive when not chosen: their annotations stay visible and can still be dragged.
     for (const [kind, name] of Object.entries(ANNOTATION_TOOLS)) {
-      if (kind === want) tg.setToolActive(name, { bindings: primary });
+      if (this.readOnly) tg.setToolEnabled(name); // drawn only, no handles to drag
+      else if (kind === want) tg.setToolActive(name, { bindings: primary });
       else tg.setToolPassive(name);
     }
     if (want === "window") tg.setToolActive(WindowLevelTool.toolName, { bindings: primary });

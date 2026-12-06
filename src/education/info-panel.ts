@@ -66,6 +66,15 @@ export class InfoPanel {
     const edu = await this.data.educationFor(concept.id);
     // Imaging cases are drafts and their images are only served by the dev server, so the link is dev-only.
     const ctCases = import.meta.env.DEV ? await this.data.imagingCasesFor(concept.id, side) : [];
+    // What a reviewer has approved for this structure on each case (dev server files; spec 5.3 levels 1 and 2).
+    const reviewed = new Map<string, { annotations: number; masks: number }>();
+    if (import.meta.env.DEV && ctCases.length) {
+      const { loadReviewedCase, reviewedFor } = await import("../imaging/reviewed");
+      for (const c of ctCases) {
+        const r = reviewedFor(await loadReviewedCase(c.caseId), concept.id, side);
+        reviewed.set(c.caseId, { annotations: r.annotations.length, masks: r.masks.length });
+      }
+    }
     if (this.current?.concept.id !== concept.id) return; // a newer selection won
     clear(this.root);
     const systems = concept.systems.map((s) => this.data.systems.get(s)?.name ?? s).join(", ");
@@ -93,12 +102,23 @@ export class InfoPanel {
         h("ul", { class: "rel-list" }, ctCases.map((c) => {
           const q = new URLSearchParams({ dataset: c.caseId, structure: concept.id });
           if (c.side) q.set("side", c.side);
+          const learn = new URLSearchParams(q);
+          learn.set("learner", "1");
+          const r = reviewed.get(c.caseId) ?? { annotations: 0, masks: 0 };
+          const what = [
+            r.annotations ? `${r.annotations} approved annotation${r.annotations === 1 ? "" : "s"}` : "",
+            r.masks ? `mask accepted` : "",
+          ].filter(Boolean).join(", ");
           return h("li", {},
-            h("a", { href: `./imaging.html?${q}`, target: "_blank", rel: "noopener" }, "Show on CT ↗"),
+            what
+              ? h("a", { href: `./imaging.html?${learn}`, target: "_blank", rel: "noopener" }, "Show on CT ↗")
+              : h("span", { class: "muted" }, "Not reviewed on CT yet"),
             ` ${c.caseId}${c.side && c.side !== side ? ` (${c.side} side)` : ""} `,
-            status(c.reviewStatus));
+            status(c.reviewStatus),
+            h("div", { class: "small" }, what ? `${what}. ` : "",
+              h("a", { href: `./imaging.html?${q}`, target: "_blank", rel: "noopener" }, "Editor ↗")));
         })),
-        h("p", { class: "muted small" }, "Development only. A different, real patient: matched by structure name, not by position."),
+        h("p", { class: "muted small" }, "Development only. A different, real patient: matched by structure name, not by position. “Show on CT” shows only what a named reviewer approved."),
       ));
     }
 

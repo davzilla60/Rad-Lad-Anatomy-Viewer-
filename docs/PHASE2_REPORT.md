@@ -268,12 +268,42 @@ TotalSegmentator mask.
     Slicer) and a re-export, which then shows earlier decisions as out of date.
   - Approval is by typed name only.
 
+## Step 11: learner view and atlas links (6 December 2026)
+
+Step 4 of the annotation editor, for spec 5.3 levels 1 and 2. What learners see is now separate from the editor and
+limited to what a named reviewer approved.
+
+- **Learner view** of the CT page (`&learner=1`):
+  - shows only approved annotations and masks accepted on the current labels file
+  - read-only: no drawing tools, and markers cannot be moved or deleted
+  - a "Reviewed on this scan" list with reviewer and date, Go to, and a link to the same structure in the 3D atlas
+  - clicking a marker on the image highlights it in the list
+- **3D atlas → CT.** For a selected structure, "On a real scan" now says what is reviewed ("1 approved annotation,
+  mask accepted"). "Show on CT" opens the learner view at that structure, same side first. When nothing is reviewed
+  it says "Not reviewed on CT yet" and offers only the editor.
+- **Rules** in `src/imaging/reviewed.ts`, shared by both pages, with 3 new unit tests. An approval without a reviewer
+  name, or a mask decision made on a different labels file, does not count.
+- **Still development only.** The case is a draft and its images are not cleared for publication, so the learner
+  view is a preview. The production bundle is byte-identical to before.
+- **Checked in the browser** with temporary test approvals (one approved landmark and an accepted right humerus mask;
+  two draft annotations and a flagged scapula mask):
+  - The atlas showed "1 approved annotation, mask accepted" for the humerus and "Not reviewed on CT yet" for the
+    scapula.
+  - The learner view opened at the landmark's slice. It showed only the landmark and the humerus mask; the drafts and
+    the scapula were hidden.
+  - Dragging the landmark did not move it.
+  - The editor was unchanged and its preview link carried the current position.
+  - The test files were then deleted.
+- 31/31 tests and `validate` pass.
+- **Not done:** publishing. Showing a reviewed case on the public site needs the case itself approved (rights and
+  privacy), and a release step that copies only approved items and the needed images into the build.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 case and the shoulder model.
 2. Resolve the TypeScript 7.0.2 antivirus block: check whether it is a false positive, or pin another version.
    Then run `npm run typecheck`. The new imaging code has not been type-checked.
-3. Annotation editor step 4: show reviewed annotations and accepted masks to learners, and link them from the 3D
-   atlas (spec 5.3 levels 1 and 2). Needs a named reviewer to have approved something first.
+3. Publishing path for reviewed imaging: approve a case (rights, privacy, alignment), then a release step that
+   copies only its approved annotations, accepted masks and images into the build, guarded by the release gate.
 4. Image quality: s0197 is 1.5 mm resampled data, so it looks soft when enlarged. A CT at original resolution needs a
    different source with clear licence and privacy terms.

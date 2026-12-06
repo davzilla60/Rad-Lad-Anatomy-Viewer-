@@ -1,6 +1,6 @@
 # Imaging viewer (Phase 2, spec 5.2)
 
-Development page: `imaging.html?dataset=<case id>&layout=three|single&plane=axial|coronal|sagittal&slice=<n>`.
+Development page: `imaging.html?dataset=<case id>&learner=1&layout=three|single&plane=axial|coronal|sagittal&slice=<n>`.
 `plane` is the active plane (the one shown in the single layout) and `slice` is its slice.
 
 - `ct-viewer.ts`: reusable Cornerstone3D 5.28 wrapper. It loads a NIfTI volume and an optional labelmap on the same
@@ -26,6 +26,8 @@ Development page: `imaging.html?dataset=<case id>&layout=three|single&plane=axia
   with review status, Go to and Delete, and Save.
 - `mask-review-format.ts` and `mask-review-panel.ts`: the mask review record and file format, its rules, and the
   review panel. The matching schema is `data/schemas/imaging-mask-reviews.schema.json`.
+- `reviewed.ts` and `learner-panel.ts`: what learners may see (approved annotations, accepted masks) and the learner
+  view's panel. `reviewed.ts` is also used by the 3D atlas.
 - `shims/events.ts`: browser stand-in for Node's `events` (see the comment in the file).
 
 ## Data stays out of Git and out of builds
@@ -99,9 +101,31 @@ TotalSegmentator masks are automatic segmentations, so none counts as checked un
   centroids). Writing this found that `sliceAt` had the wrong sign for points off the current slice; it is fixed and
   checked in all three planes.
 
+## Learner view (spec 5.3 levels 1 and 2, editor step 4)
+
+`imaging.html?dataset=<case>&learner=1` shows the case as a learner would see it. It is a development-only preview
+while the case is a draft.
+
+- **Only reviewed items.** Approved annotations that carry a reviewer name and date, and masks accepted on the labels
+  file now loaded (same checksum). Drafts, items in review, rejected items, masks needing correction and out-of-date
+  decisions stay in the editor. The rules are in `reviewed.ts` and covered by `tests/reviewed.test.ts`.
+- **Read-only.** The drawing buttons are hidden and the annotation tools are only drawn (`CtViewer.setReadOnly`), so
+  markers cannot be moved or deleted. The editor and mask review panels are not loaded. Only accepted labels are
+  listed and drawn.
+- **Panel.** "Reviewed on this scan" lists each approved annotation and accepted mask with its reviewer and date, a
+  Go to button and a "3D ↗" link to the same structure in the atlas. Clicking a marker on the image highlights it in
+  the list.
+- **From the atlas.** Arriving with `structure` and `side` goes to that structure's approved annotation (same side
+  first), else its accepted mask. If nothing is reviewed, the page says so.
+- **Switching.** The editor has a "Preview the learner view" link, and the learner view an "Open the editor" link.
+
 ## Links with the 3D atlas
 
 - **CT → 3D:** the "3D ↗" link on a label opens `./?page=viewer&region=<case region>&structure=<concept>&side=<side>`.
-- **3D → CT:** the info panel calls `DataStore.imagingCasesFor()` and links to
-  `imaging.html?dataset=<case>&structure=<concept>&side=<side>`. This is dev only.
+- **3D → CT:** the info panel calls `DataStore.imagingCasesFor()`, then `loadReviewedCase()` and `reviewedFor()` from
+  `reviewed.ts`. It reports what is reviewed for the selected structure ("1 approved annotation, mask accepted").
+  - "Show on CT ↗" opens the learner view (`&learner=1`). It only appears when something is reviewed; otherwise the
+    panel says "Not reviewed on CT yet".
+  - "Editor ↗" always opens the editor.
+  - This is dev only: the block sits behind `import.meta.env.DEV`, and the production bundle is unchanged.
 - The match is by concept ID only. The atlas is a generic body and is not registered to the patient (spec 5.3).
