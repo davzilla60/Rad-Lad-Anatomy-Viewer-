@@ -233,14 +233,47 @@ which comes next.
   - Outlines are freehand, smoothed after drawing.
   - Only the CT series can be annotated.
 
+## Step 10: mask review (6 December 2026)
+
+Spec 8.3 says AI segmentation must not be treated as verified. The editor can now record a decision for each
+TotalSegmentator mask.
+
+- **Mask review panel** on the CT page (development only):
+  - step through the 21 labels, or jump to the next one without a decision
+  - show only the current mask, and go to its first, centre and last slice in any plane
+  - decide: not reviewed, in review, accepted, needs correction or rejected
+  - tick issues (boundary, misses part, includes too much, leaks into a neighbour, missing slices, wrong side, wrong
+    structure, artefact) and write notes
+- **Rules.** Accepted, needs correction and rejected need a reviewer name and record it with the date. Needs
+  correction and rejected need an issue or a note. Accepted cannot list issues. The panel, the schema and unit tests
+  all enforce these.
+- **Tied to the masks.** Each decision stores the checksum of the labels file. A re-export with different masks shows
+  earlier decisions as out of date, so they never carry over silently.
+- **Saving.** `data/imaging/mask-reviews/<case>.json`, through the same dev-server-only endpoint as annotations (now
+  one plugin for both). `npm run validate` checks the files. Builds leave them out.
+- **Fixed on the way:** the viewer's slice-from-position calculation had the wrong sign for points away from the
+  current slice. Annotations were unaffected (they lie on the current slice), but slice ranges were mirrored.
+- **Checked in the browser:**
+  - The right humerus covers axial slices 15–41, coronal 30–64 and sagittal 27–57. These stay the same from any
+    starting position and match the slider after First and Last slice.
+  - Accepting without a name, rejecting without a reason, accepting with an issue, and removing the last reason from
+    a flagged mask were all refused with a message.
+  - Saved, reloaded: decisions, issues, notes and reviewer came back. A record with a different checksum showed as out
+    of date and was left out of the counts.
+  - Clicking a label name selects that mask.
+  - The test file was then deleted, so the repository has no mask reviews yet.
+- 28/28 tests (4 new) and `validate` pass.
+- **Limits:**
+  - The panel records what is wrong but cannot repaint a mask; corrections need a segmentation tool (for example 3D
+    Slicer) and a re-export, which then shows earlier decisions as out of date.
+  - Approval is by typed name only.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 case and the shoulder model.
 2. Resolve the TypeScript 7.0.2 antivirus block: check whether it is a false positive, or pin another version.
    Then run `npm run typecheck`. The new imaging code has not been type-checked.
-3. Annotation editor, continued:
-   - step 3: review the imported TotalSegmentator masks (accepted, needs correction or rejected) with reviewer and
-     notes
-   - step 4: show reviewed annotations to learners and link them from the 3D atlas (spec 5.3 level 1)
+3. Annotation editor step 4: show reviewed annotations and accepted masks to learners, and link them from the 3D
+   atlas (spec 5.3 levels 1 and 2). Needs a named reviewer to have approved something first.
 4. Image quality: s0197 is 1.5 mm resampled data, so it looks soft when enlarged. A CT at original resolution needs a
    different source with clear licence and privacy terms.

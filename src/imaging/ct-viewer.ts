@@ -370,8 +370,9 @@ export class CtViewer {
     const d = (world[0] - f[0]) * n[0] + (world[1] - f[1]) * n[1] + (world[2] - f[2]) * n[2];
     const ct = cache.getVolume(this.ctVolumeId)!;
     const spacing = Math.abs(n[0]) * ct.spacing[0] + Math.abs(n[1]) * ct.spacing[1] + Math.abs(n[2]) * ct.spacing[2];
-    // Slice indices count along the view direction opposite to the normal in Cornerstone's volume viewports.
-    const idx = vp.getSliceIndex() - Math.round(d / spacing);
+    // Slice indices increase along the view-plane normal (checked against label extents in all three planes;
+    // annotations alone could not show the sign, because they lie on the current slice where d is 0).
+    const idx = vp.getSliceIndex() + Math.round(d / spacing);
     return Math.max(0, Math.min(vp.getNumberOfSlices() - 1, idx));
   }
 
@@ -521,31 +522,55 @@ export class CtViewer {
 
   /** Move every plane through the centre of a label (for "show me this structure"); the crosshair follows. */
   async jumpToLabel(value: number): Promise<boolean> {
-    const lab = this.labelVolumeId ? cache.getVolume(this.labelVolumeId) : null;
-    if (!lab) return false;
-    this.centroids ??= this.computeCentroids(lab);
-    const c = this.centroids.get(value);
-    if (!c) return false;
+    const st = this.labelStats().get(value);
+    if (!st) return false;
     // Each plane slides along its own normal to the centroid; nothing pans, the crosshair marks the point.
-    await this.goTo(utilities.transformIndexToWorld(lab.imageData, c) as Types.Point3);
+    await this.goTo(this.indexToWorld(st.centroid));
     return true;
   }
 
-  private centroids?: Map<number, Types.Point3>;
-  /** One pass over the label array: voxel-index centroid of every label value. */
-  private computeCentroids(lab: Types.IImageVolume): Map<number, Types.Point3> {
+  /**
+   * First and last slice (as the viewer counts in that plane) that contain a label, from its voxel bounding box.
+   * Null if the label is empty or the labels are not loaded.
+   */
+  labelSliceRange(value: number, p: Plane = this.active): [number, number] | null {
+    const st = this.labelStats().get(value);
+    if (!st) return null;
+    const a = this.sliceAt(p, this.indexToWorld(st.min)), b = this.sliceAt(p, this.indexToWorld(st.max));
+    return [Math.min(a, b), Math.max(a, b)];
+  }
+
+  private indexToWorld(ijk: Types.Point3): Types.Point3 {
+    const lab = cache.getVolume(this.labelVolumeId!)!;
+    return utilities.transformIndexToWorld(lab.imageData, ijk) as Types.Point3;
+  }
+
+  private stats?: Map<number, { centroid: Types.Point3; min: Types.Point3; max: Types.Point3 }>;
+  /** One pass over the label array: voxel-index centroid and bounding box of every label value (cached). */
+  private labelStats(): Map<number, { centroid: Types.Point3; min: Types.Point3; max: Types.Point3 }> {
+    if (this.stats) return this.stats;
+    const lab = this.labelVolumeId ? cache.getVolume(this.labelVolumeId) : null;
+    if (!lab) return new Map();
     const [nx, ny] = lab.dimensions;
     const data = lab.voxelManager.getCompleteScalarDataArray() as ArrayLike<number>;
-    const acc = new Map<number, [number, number, number, number]>();
+    // per value: sum i, j, k, count, min i, j, k, max i, j, k
+    const acc = new Map<number, number[]>();
     for (let idx = 0; idx < data.length; idx++) {
       const v = data[idx];
       if (!v) continue;
       const i = idx % nx, j = Math.floor(idx / nx) % ny, k = Math.floor(idx / (nx * ny));
-      const a = acc.get(v) ?? [0, 0, 0, 0];
+      let a = acc.get(v);
+      if (!a) { a = [0, 0, 0, 0, i, j, k, i, j, k]; acc.set(v, a); }
       a[0] += i; a[1] += j; a[2] += k; a[3]++;
-      acc.set(v, a);
+      if (i < a[4]) a[4] = i; if (j < a[5]) a[5] = j; if (k < a[6]) a[6] = k;
+      if (i > a[7]) a[7] = i; if (j > a[8]) a[8] = j; if (k > a[9]) a[9] = k;
     }
-    return new Map([...acc].map(([v, a]) => [v, [a[0] / a[3], a[1] / a[3], a[2] / a[3]] as Types.Point3]));
+    this.stats = new Map([...acc].map(([v, a]) => [v, {
+      centroid: [a[0] / a[3], a[1] / a[3], a[2] / a[3]] as Types.Point3,
+      min: [a[4], a[5], a[6]] as Types.Point3,
+      max: [a[7], a[8], a[9]] as Types.Point3,
+    }]));
+    return this.stats;
   }
 
   /** Patient-direction letters for the left, right, top and bottom screen edges (LPS: +x L, +y P, +z S). */

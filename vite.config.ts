@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { defineConfig, type Plugin } from "vite";
 import { checkAnnotationFile, serialiseAnnotationFile, type AnnotationFile } from "./src/imaging/annotation-format";
+import { checkMaskReviewFile, serialiseMaskReviewFile, type MaskReviewFile } from "./src/imaging/mask-review-format";
 
 // Phase 2 imaging (spec 4.3, 5.1): exported cases live in local/imaging/<case>/ (git-ignored) and are served by the
 // DEV server only, at /local-imaging/<case>/<file>. They are never copied into public/ or a build, because the
@@ -31,36 +32,49 @@ function localImaging(): Plugin {
   };
 }
 
-// Annotation editor (spec 5.4): the CT page loads and saves data/imaging/annotations/<case>.json through the DEV
-// server only. Builds have no endpoint, so production pages cannot write anything. Requests must come from this
-// server's own pages (Origin check) and the body must pass checkAnnotationFile before it is written.
-const ANNOTATIONS = fileURLToPath(new URL("./data/imaging/annotations/", import.meta.url));
-const ANNOTATION_PATH = /^\/__dev\/annotations\/([a-z0-9][a-z0-9-]{0,80})$/;
+// Annotation editor and mask review (spec 5.4): the CT page loads and saves data/imaging/<kind>/<case>.json through
+// the DEV server only. Builds have no endpoint, so production pages cannot write anything. Requests must come from
+// this server's own pages (Origin check) and the body must pass the kind's check before it is written.
+const STORES = {
+  annotations: {
+    check: checkAnnotationFile,
+    serialise: (d: unknown) => serialiseAnnotationFile(d as AnnotationFile),
+    count: (d: unknown) => (d as AnnotationFile).annotations.length,
+  },
+  "mask-reviews": {
+    check: checkMaskReviewFile,
+    serialise: (d: unknown) => serialiseMaskReviewFile(d as MaskReviewFile),
+    count: (d: unknown) => (d as MaskReviewFile).reviews.length,
+  },
+} as const;
+type StoreKind = keyof typeof STORES;
+const STORE_PATH = /^\/__dev\/(annotations|mask-reviews)\/([a-z0-9][a-z0-9-]{0,80})$/;
 const MAX_BODY = 4 * 1024 * 1024;
 const REGISTRY = fileURLToPath(new URL("./data/imaging/datasets.json", import.meta.url));
 
-function annotationStore(): Plugin {
+function caseStore(): Plugin {
   return {
-    name: "rad-lad-annotation-store",
+    name: "rad-lad-case-store",
     apply: "serve",
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
         const path = (req.url ?? "").split("?")[0];
-        if (!path.startsWith("/__dev/annotations/")) return next();
+        if (!path.startsWith("/__dev/")) return next();
         const send = (code: number, body: unknown) => {
           res.statusCode = code;
           res.setHeader("Content-Type", "application/json");
           res.setHeader("Cache-Control", "no-store");
           res.end(JSON.stringify(body));
         };
-        const m = ANNOTATION_PATH.exec(path);
+        const m = STORE_PATH.exec(path);
         if (!m) return send(404, { error: "Not found" });
-        const caseId = m[1];
+        const kind = m[1] as StoreKind, caseId = m[2], store = STORES[kind];
         const cases: { id: string }[] = JSON.parse(readFileSync(REGISTRY, "utf8")).cases;
         if (!cases.some((c) => c.id === caseId)) return send(404, { error: `Unknown imaging case ${caseId}` });
-        const file = join(ANNOTATIONS, `${caseId}.json`);
+        const dir = fileURLToPath(new URL(`./data/imaging/${kind}/`, import.meta.url));
+        const file = join(dir, `${caseId}.json`);
         if (req.method === "GET") {
-          if (!existsSync(file)) return send(404, { error: "No annotations saved for this case yet" });
+          if (!existsSync(file)) return send(404, { error: "Nothing saved for this case yet" });
           res.setHeader("Content-Type", "application/json");
           res.setHeader("Cache-Control", "no-store");
           return void res.end(readFileSync(file));
@@ -80,13 +94,13 @@ function annotationStore(): Plugin {
           if (size > MAX_BODY) return;
           let doc: unknown;
           try { doc = JSON.parse(Buffer.concat(chunks).toString("utf8")); } catch { return send(400, { error: "Invalid JSON" }); }
-          const problems = checkAnnotationFile(doc, caseId);
+          const problems = store.check(doc, caseId);
           if (problems.length) return send(422, { error: "Not saved", problems: problems.slice(0, 20) });
-          mkdirSync(ANNOTATIONS, { recursive: true });
+          mkdirSync(dir, { recursive: true });
           const tmp = `${file}.tmp`;
-          writeFileSync(tmp, serialiseAnnotationFile(doc as AnnotationFile)); // write then rename: no half-written file
+          writeFileSync(tmp, store.serialise(doc)); // write then rename: no half-written file
           renameSync(tmp, file);
-          send(200, { saved: (doc as AnnotationFile).annotations.length, file: `data/imaging/annotations/${caseId}.json` });
+          send(200, { saved: store.count(doc), file: `data/imaging/${kind}/${caseId}.json` });
         });
       });
     },
@@ -95,7 +109,7 @@ function annotationStore(): Plugin {
 
 export default defineConfig({
   base: "./", // relative paths: works on Netlify, sub-paths and inside a Wix iframe
-  plugins: [localImaging(), annotationStore()],
+  plugins: [localImaging(), caseStore()],
   // Browser stand-in for Node's "events" (needed by xmlbuilder2, pulled in by Cornerstone3D via vtk.js).
   resolve: { alias: { events: fileURLToPath(new URL("./src/imaging/shims/events.ts", import.meta.url)) } },
   build: { target: "es2022", chunkSizeWarningLimit: 900 },

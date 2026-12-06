@@ -3,7 +3,7 @@
 import Ajv from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import { readdirSync } from "node:fs";
-import { DATA_FILES, annotationFiles, educationFiles, loadAll, readJson } from "./lib/data.mjs";
+import { DATA_FILES, annotationFiles, educationFiles, maskReviewFiles, loadAll, readJson } from "./lib/data.mjs";
 
 const errors = [];
 const warn = [];
@@ -18,6 +18,7 @@ const check = (path, schema) => {
 for (const [p, s] of Object.entries(DATA_FILES)) check(p, s);
 for (const p of educationFiles()) check(p, "education");
 for (const p of annotationFiles()) check(p, "imaging-annotations");
+for (const p of maskReviewFiles()) check(p, "imaging-mask-reviews");
 
 const all = loadAll();
 const dup = (arr, what) => {
@@ -103,4 +104,18 @@ if (hubRegions.length) warn.push(`${hubRegions.length} hub nodes without region`
 
 warn.forEach((w) => console.warn("WARN ", w));
 if (errors.length) { errors.forEach((e) => console.error("ERROR", e)); console.error(`\n${errors.length} validation error(s)`); process.exit(1); }
-console.log(`Data valid: ${all.concepts.length} concepts, ${all.instances.length} instances, ${all.presets.length} presets, ${all.education.length} education records, ${all.manifest.length} manifest assets, ${annotationCount} imaging annotations.`);
+let maskReviewCount = 0;
+for (const p of maskReviewFiles()) {
+  const doc = readJson(p);
+  const name = p.split("/").pop().replace(/\.json$/, "");
+  if (doc.case !== name) errors.push(`${p}: file name must be the case id (${doc.case})`);
+  if (!caseIds.has(doc.case)) errors.push(`${p}: unknown imaging case '${doc.case}'`);
+  const seenValues = new Set();
+  for (const r of doc.reviews || []) {
+    maskReviewCount++;
+    if (seenValues.has(r.label_value)) errors.push(`${p}: label ${r.label_value} reviewed twice`);
+    seenValues.add(r.label_value);
+    (r.concepts || []).forEach((c) => needConcept(c, `${p} label ${r.label_value}`));
+  }
+}
+console.log(`Data valid: ${all.concepts.length} concepts, ${all.instances.length} instances, ${all.presets.length} presets, ${all.education.length} education records, ${all.manifest.length} manifest assets, ${annotationCount} imaging annotations, ${maskReviewCount} mask reviews.`);

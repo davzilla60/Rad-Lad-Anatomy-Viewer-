@@ -54,3 +54,13 @@ label.stack input, label.stack select { font: inherit; color: var(--ink, #1a1a1a
 .ann-list li.picked { outline: 2px solid var(--olive); }
 .ann-list .btn-row { margin-top: 4px; align-items: center; }
 #controls button:disabled { opacity: .45; cursor: not-allowed; }
+/* Mask review */
+#mask-review { border-bottom: 1px solid var(--line); padding-bottom: 10px; margin-bottom: 6px; }
+#mask-review h2 { font-size: 1.1rem; margin: 6px 0; }
+#mask-review textarea { font: inherit; padding: 4px 6px; resize: vertical; }
+fieldset.issues { border: 1px solid var(--line); border-radius: 6px; margin: 6px 0; padding: 4px 8px; }
+fieldset.issues label.row { margin: 2px 0; }
+.mask-mark { font-weight: 700; min-width: 1em; }
+.mask-mark.accepted { color: #1b7f3b; }
+.mask-mark.needs_correction { color: #a35a00; }
+.mask-mark.rejected, .mask-mark.stale { color: #b3261e; }

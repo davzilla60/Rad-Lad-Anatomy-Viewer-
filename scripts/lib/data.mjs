@@ -26,10 +26,13 @@ export function educationFiles() {
 }
 
 /** Per-case imaging annotation files written by the CT page's editor (data/imaging/annotations/<case>.json). */
-export function annotationFiles() {
-  const dir = join(ROOT, "data/imaging/annotations");
-  return existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => `data/imaging/annotations/${f}`) : [];
+export function annotationFiles(kind = "annotations") {
+  const dir = join(ROOT, "data/imaging", kind);
+  return existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => `data/imaging/${kind}/${f}`) : [];
 }
+
+/** Per-case segmentation mask review files written by the CT page (data/imaging/mask-reviews/<case>.json). */
+export const maskReviewFiles = () => annotationFiles("mask-reviews");
 
 export function loadAll() {
   const d = Object.fromEntries(Object.keys(DATA_FILES).map((p) => [p, readJson(p)]));

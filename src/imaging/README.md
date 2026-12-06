@@ -24,6 +24,8 @@ Development page: `imaging.html?dataset=<case id>&layout=three|single&plane=axia
   `data/schemas/imaging-annotations.schema.json`.
 - `annotation-panel.ts`: the annotation editor panel (spec 5.4). It handles the structure picker, your name, the list
   with review status, Go to and Delete, and Save.
+- `mask-review-format.ts` and `mask-review-panel.ts`: the mask review record and file format, its rules, and the
+  review panel. The matching schema is `data/schemas/imaging-mask-reviews.schema.json`.
 - `shims/events.ts`: browser stand-in for Node's `events` (see the comment in the file).
 
 ## Data stays out of Git and out of builds
@@ -43,7 +45,7 @@ npm run dev        # then open http://localhost:5173/imaging.html
 
 ## Not done yet
 
-Measurement tools, mask review (editor step 3), MRI and DICOM loading, and a mobile layout pass (on narrow
+Measurement tools, mask correction (the editor records what is wrong but cannot repaint a mask), MRI and DICOM loading, and a mobile layout pass (on narrow
 screens the three planes are small).
 
 ## Annotation editor (spec 5.4, first version)
@@ -70,6 +72,32 @@ screens the three planes are small).
 - **The registry field.** The `annotations: []` field reserved in `data/imaging/datasets.json` (Phase 1) stays
   empty. Annotations live in one file per case, so the editor never rewrites the shared registry, and each record
   carries the reserved required fields (`id`, `case`, `concept`, `coordinate_space`, `review_status`).
+
+## Mask review (spec 5.4 step 3, 5.3 level 2, 8.3)
+
+TotalSegmentator masks are automatic segmentations, so none counts as checked until a named reviewer accepts it.
+
+- **Panel.** The Mask review panel steps through the case's labels: Previous, Next, and "Next without a decision".
+  Clicking a label name on the left also selects it.
+  - "Show only this mask" hides the other labels (the label checkboxes follow).
+  - First slice, Centre and Last slice move the active plane to the mask's extent. The panel shows that range for the
+    active plane. Use them in each plane, together with the slider, cine and the fill and outline controls.
+- **Decision.** Not reviewed, In review, Accepted, Needs correction or Rejected, plus issue tick boxes and notes.
+  - Accepted, Needs correction and Rejected need your name (the "Your name" field in Annotations) and record it with
+    the date.
+  - Needs correction and Rejected need at least one issue or a note. Accepted cannot list issues.
+  - The label list shows ✓ accepted, ! needs correction, ✗ rejected, ? out of date.
+- **Storage.** "Save reviews" writes `data/imaging/mask-reviews/<case>.json` through the dev server
+  (`PUT /__dev/mask-reviews/<case>`, the same plugin and checks as annotations). One record per label value, in label
+  order, including the ones not yet reviewed.
+- **Tied to the mask file.** Each record stores the SHA-256 of the `labels.nii.gz` it was made on (from `case.json`).
+  If the case is re-exported with different masks, earlier decisions show as out of date and no longer count; any
+  change starts a new review, keeping issues and notes.
+- **Not in builds.** `stage.mjs` leaves `data/imaging/mask-reviews/` out of `public/`. `npm run validate` checks the
+  files against the schema and checks the case and concept references.
+- **Slice ranges.** They come from each label's voxel bounding box (one pass over the label array, cached with the
+  centroids). Writing this found that `sliceAt` had the wrong sign for points off the current slice; it is fixed and
+  checked in all three planes.
 
 ## Links with the 3D atlas
 

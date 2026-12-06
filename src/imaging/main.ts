@@ -20,7 +20,7 @@ interface LabelRow {
   colour: [number, number, number];
   voxels: number;
 }
-interface CaseExport { case: string; ct: { file: string }; labels: { file: string; overlapping_voxels: number }; table: LabelRow[] }
+interface CaseExport { case: string; ct: { file: string }; labels: { file: string; sha256: string; overlapping_voxels: number }; table: LabelRow[] }
 
 const WINDOWS: { id: string; name: string; width: number; centre: number }[] = [
   { id: "bone", name: "Bone", width: 1800, centre: 400 },
@@ -108,9 +108,21 @@ async function main() {
   await panel.init();
   // Arriving from the 3D atlas: that structure is ready to annotate.
   if (state.structure) panel.setStructure(state.structure, state.side ?? null);
+
+  // Mask review (spec 5.4 step 3): a decision for each TotalSegmentator label.
+  const { MaskReviewPanel } = await import("./mask-review-panel");
+  const masks = new MaskReviewPanel($("mask-review"), viewer, rec.id,
+    exp.table.map((r) => ({ value: r.value, label: r.label, side: r.side, concepts: r.targets.map((t) => t.concept), name: labelName(r), voxels: r.voxels, colour: r.colour })),
+    exp.labels.sha256, ui);
+  hooks.pickLabel = (value) => masks.select(value, false);
+  await masks.init();
+  if (wanted) await masks.select(wanted.value, false);
 }
 
-interface Hooks { pickStructure?: (concept: string, side: "left" | "right" | null) => void }
+interface Hooks {
+  pickStructure?: (concept: string, side: "left" | "right" | null) => void;
+  pickLabel?: (value: number) => void;
+}
 
 /** Show the panes for a layout: all three, or only the active plane (the others stay rendered, hidden). */
 function showLayout(layout: Layout, active: Plane) {
@@ -173,8 +185,13 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
   outline.addEventListener("change", () => viewer.setOverlay({ outline: outline.checked }));
   fill.addEventListener("input", () => viewer.setOverlay({ fill: Number(fill.value) / 100 }));
 
+  const boxes = new Map<number, HTMLInputElement>();
+  const marks = new Map<number, HTMLElement>();
   const list = h("ul", { class: "labels" }, exp.table.map((r) => {
     const cb = h("input", { type: "checkbox", checked: true, "aria-label": `Show ${labelName(r)}` }) as HTMLInputElement;
+    boxes.set(r.value, cb);
+    const mark = h("span", { class: "mask-mark small" });
+    marks.set(r.value, mark);
     cb.addEventListener("change", () => viewer.setLabelVisible(r.value, cb.checked));
     const concepts = r.targets.filter((t) => t.concept_in_model).map((t) => t.concept);
     return h("li", { "data-value": r.value },
@@ -182,8 +199,10 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
       h("span", { class: "swatch", style: `background: rgb(${r.colour.join(",")})` }),
       h("button", { type: "button", class: "link", title: "Go to this structure", onclick: async () => {
         if (concepts[0]) hooks.pickStructure?.(concepts[0], r.side);
+        hooks.pickLabel?.(r.value);
         await viewer.jumpToLabel(r.value);
       } }, labelName(r)),
+      mark,
       concepts.length
         ? h("a", {
           class: "atlas-link small", href: atlasHref(region, concepts[0], r.side), target: "_blank", rel: "noopener",
@@ -269,6 +288,20 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
   setAnnotating(false);
   return {
     setAnnotating,
+    /** Show only one label (null: all). Keeps the checkboxes in step. */
+    showOnly(value: number | null) {
+      for (const [v, cb] of boxes) { cb.checked = value === null || v === value; viewer.setLabelVisible(v, cb.checked); }
+      if (!show.checked) { show.checked = true; viewer.setOverlay({ visible: true }); }
+    },
+    /** Mask review state beside a label name. */
+    markLabel(value: number, status: string, stale: boolean) {
+      const m = marks.get(value);
+      if (!m) return;
+      const sym = stale ? "?" : status === "accepted" ? "✓" : status === "needs_correction" ? "!" : status === "rejected" ? "✗" : "";
+      m.textContent = sym;
+      m.className = `mask-mark small ${stale ? "stale" : status}`;
+      m.title = stale ? "Mask review out of date" : sym ? `Mask ${status.replace("_", " ")}` : "";
+    },
     highlight(value: number) {
       for (const li of list.querySelectorAll("li")) li.classList.toggle("picked", Number(li.getAttribute("data-value")) === value);
       list.querySelector("li.picked")?.scrollIntoView({ block: "nearest" });

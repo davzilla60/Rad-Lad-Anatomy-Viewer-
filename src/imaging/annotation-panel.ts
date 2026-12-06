@@ -11,7 +11,8 @@ import type { AnnotationEvent, CtViewer, Plane, ViewerAnnotation } from "./ct-vi
 interface ConceptLite { id: string; name: string }
 export interface StructureChoice { concept: string; side: "left" | "right" | null }
 
-const NAME_KEY = "radlad-annotator-name";
+/** Where "Your name" is kept between visits; the mask review panel reads it too. */
+export const NAME_KEY = "radlad-annotator-name";
 const KIND_NAMES = { landmark: "Landmark", arrow: "Arrow", outline: "Outline" } as const;
 const STATUS_NAMES: Record<ReviewStatus, string> = {
   draft: "Draft", unreviewed: "Unreviewed", in_review: "In review", approved: "Approved", rejected: "Rejected",
