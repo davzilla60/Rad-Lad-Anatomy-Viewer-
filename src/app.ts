@@ -104,6 +104,7 @@ export class App {
     } catch {
       /* URL sync unavailable here; Copy link still reports the current state. */
     }
+    window.dispatchEvent(new Event("radlad:url")); // lets page-level widgets (the dev viewing-mode switch) follow the view
   }
 
   /** Deep link for the current view, built from state rather than location (works in sandboxed hosts). */

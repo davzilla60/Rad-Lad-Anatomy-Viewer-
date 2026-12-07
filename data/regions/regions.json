@@ -3,7 +3,11 @@
   "regions": [
     { "id": "head", "name": "Head", "group": "head-neck", "status": "planned", "hub_collections": ["Head", "Auricular region"] },
     { "id": "neck", "name": "Neck", "group": "head-neck", "status": "planned", "hub_collections": ["Neck"] },
-    { "id": "shoulder", "name": "Shoulder", "group": "upper-limb", "status": "planned", "hub_collections": ["Regions of upper limb"], "hub_node_regex": "^Scapular region" },
+    {
+      "id": "shoulder", "name": "Shoulder", "group": "upper-limb", "status": "planned", "preview_status": "available",
+      "hub_collections": ["Regions of upper limb"], "hub_node_regex": "^Scapular region",
+      "viewer": { "asset": "rl-model-shoulder-right", "sides": ["right"], "focus": ["humerus", "scapula", "clavicle"], "view": "anterior", "default_systems": ["skeletal"] }
+    },
     { "id": "thoracic-spine", "name": "Thoracic spine and back", "group": "thorax", "status": "planned", "hub_node_regex": "^(Interscapular region|Infrascapular region|Vertebral region|Triangle of auscultation)" },
     { "id": "lumbar-spine", "name": "Lumbar spine", "group": "abdomen-pelvis", "status": "planned", "hub_node_regex": "^Lumbar region" },
     { "id": "thorax", "name": "Thorax", "group": "thorax", "status": "planned", "hub_collections": ["Anterior region of thorax", "Pectoral region", "Regions of thorax"] },

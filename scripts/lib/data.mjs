@@ -1,7 +1,8 @@
 // Shared loader for the central data files.
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
-export const ROOT = new URL("../../", import.meta.url).pathname;
+import { fileURLToPath } from "node:url";
+export const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 export const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
 
 export const DATA_FILES = {
@@ -17,12 +18,22 @@ export const DATA_FILES = {
   "data/relationships/relationships.json": "relationships",
   "data/links/links.json": "links",
   "data/imaging/datasets.json": "imaging",
+  "data/imaging/radiographs.json": "imaging-radiographs",
 };
 
 export function educationFiles() {
   const dir = join(ROOT, "data/anatomy/education");
   return existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => `data/anatomy/education/${f}`) : [];
 }
+
+/** Per-case imaging annotation files written by the CT page's editor (data/imaging/annotations/<case>.json). */
+export function annotationFiles(kind = "annotations") {
+  const dir = join(ROOT, "data/imaging", kind);
+  return existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => `data/imaging/${kind}/${f}`) : [];
+}
+
+/** Per-case segmentation mask review files written by the CT page (data/imaging/mask-reviews/<case>.json). */
+export const maskReviewFiles = () => annotationFiles("mask-reviews");
 
 export function loadAll() {
   const d = Object.fromEntries(Object.keys(DATA_FILES).map((p) => [p, readJson(p)]));
@@ -39,6 +50,7 @@ export function loadAll() {
     relationships: d["data/relationships/relationships.json"],
     links: d["data/links/links.json"],
     imaging: d["data/imaging/datasets.json"],
+    radiographs: d["data/imaging/radiographs.json"].cases,
     education: educationFiles().map((p) => ({ path: p, doc: readJson(p) })),
   };
 }

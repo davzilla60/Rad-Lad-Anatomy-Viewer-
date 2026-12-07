@@ -2,6 +2,32 @@
   "$schema": "../schemas/concepts.schema.json",
   "concepts": [
     {
+      "id": "abdominal-part-of-pectoralis-major-muscle",
+      "name": "(Abdominal part of pectoralis major muscle)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "(Abdominal part of pectoralis major muscle)"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "abductor-digiti-minimi-of-hand",
       "name": "Abductor digiti minimi of hand",
       "source_ids": [
@@ -113,6 +139,80 @@
       }
     },
     {
+      "id": "acromial-part-of-deltoid-muscle",
+      "name": "Acromial part of deltoid muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Acromial part of deltoid muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "acromial-part-of-deltoid"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2454",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Pars acromialis musculi deltoidei",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "acromioclavicular-ligament",
+      "name": "Acromioclavicular ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Acromioclavicular ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1745",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum acromioclaviculare",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "antebrachial-fascia",
       "name": "Antebrachial fascia",
       "source_ids": [
@@ -146,6 +246,186 @@
       },
       "latin": {
         "value": "Fascia antebrachii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-circumflex-humeral-artery",
+      "name": "Anterior circumflex humeral artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior circumflex humeral artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4630",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria circumflexa anterior humeri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-circumflex-humeral-vein",
+      "name": "Anterior circumflex humeral vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior circumflex humeral vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4976",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena circumflexa anterior humeri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-division-of-inferior-trunk-of-brachial-plexus",
+      "name": "Anterior division of inferior trunk of brachial plexus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior division of inferior trunk of brachial plexus"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6405",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Divisio anterior trunci inferioris plexus brachialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-division-of-middle-trunk-of-brachial-plexus",
+      "name": "Anterior division of middle trunk of brachial plexus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior division of middle trunk of brachial plexus"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6402",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Divisio anterior trunci medii plexus brachialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-division-of-superior-trunk-of-brachial-plexus",
+      "name": "Anterior division of superior trunk of brachial plexus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior division of superior trunk of brachial plexus"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6399",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Divisio anterior trunci superioris plexus brachialis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -261,6 +541,150 @@
       }
     },
     {
+      "id": "anterior-root-of-spinal-nerve",
+      "name": "Anterior root of spinal nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior root of spinal nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6145",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Radix anterior nervi spinalis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-sternoclavicular-ligament",
+      "name": "Anterior sternoclavicular ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior sternoclavicular ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1754",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum sternoclaviculare anterius",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "articular-capsule-of-acromioclavicular-joint",
+      "name": "Articular capsule of acromioclavicular joint",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Articular capsule of acromioclavicular joint"
+        }
+      ],
+      "kind": "joint-capsule",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "7152",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Capsula articularis articularis acromioclavicularis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "articular-capsule-of-glenohumeral-joint",
+      "name": "Articular capsule of glenohumeral joint",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Articular capsule of glenohumeral joint"
+        }
+      ],
+      "kind": "joint-capsule",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "7138",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Capsula articularis articulatio glenohumeralis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "articular-capsule-of-radiocarpal-joint",
       "name": "Articular capsule of radiocarpal joint",
       "source_ids": [
@@ -294,6 +718,42 @@
       },
       "latin": {
         "value": "Capsula articularis articulatio radiocarpea",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "articular-capsule-of-sternoclavicular-joint",
+      "name": "Articular capsule of sternoclavicular joint",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Articular capsule of sternoclavicular joint"
+        }
+      ],
+      "kind": "joint-capsule",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "7153",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Capsula articularis articuli sternoclavicularis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -409,6 +869,42 @@
       }
     },
     {
+      "id": "articular-disc-of-acromioclavicular-joint",
+      "name": "Articular disc of acromioclavicular joint",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Articular disc of acromioclavicular joint"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1746",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Discus articulationis acromioclavicularis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "articular-disc-of-distal-radio-ulnar-joint",
       "name": "Articular disc of distal radio-ulnar joint",
       "source_ids": [
@@ -446,6 +942,188 @@
       }
     },
     {
+      "id": "articular-disc-of-sternoclavicular-joint",
+      "name": "Articular disc of sternoclavicular joint",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Articular disc of sternoclavicular joint"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1751",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Discus articulationis sternoclavicularis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "ascending-part-of-trapezius-muscle",
+      "name": "Ascending part of trapezius muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Ascending part of trapezius muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "ascending-part-of-trapezius"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2229",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Pars ascendens musculi trapezii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "axillary-artery",
+      "name": "Axillary artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Axillary artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4616",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria axillaris",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "axillary-nerve",
+      "name": "Axillary nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Axillary nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6440",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nervus axillaris",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "axillary-vein",
+      "name": "Axillary vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Axillary vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4963",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena axillaris",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "basilic-vein",
       "name": "Basilic vein",
       "source_ids": [
@@ -479,6 +1157,78 @@
       },
       "latin": {
         "value": "Vena basilica",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "body-of-sternum",
+      "name": "Body of sternum",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Body of sternum"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1134",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Corpus sterni",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "brachiocephalic-trunk",
+      "name": "Brachiocephalic trunk",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Brachiocephalic trunk"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4179",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Truncus brachiocephalicus",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -631,6 +1381,226 @@
       },
       "latin": {
         "value": "Vena cephalica",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "circumflex-scapular-artery",
+      "name": "Circumflex scapular artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Circumflex scapular artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4629",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria circumflexa scapulae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "circumflex-scapular-vein",
+      "name": "Circumflex scapular vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Circumflex scapular vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4973",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena circumflexa scapulae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "clavicle",
+      "name": "Clavicle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Clavicle"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1168",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Clavicula",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "clavicular-head-of-pectoralis-major-muscle",
+      "name": "Clavicular head of pectoralis major muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Clavicular head of pectoralis major muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "clavicular-head-of-pectoralis-major"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2302",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Pars clavicularis musculi pectoralis majoris",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "clavicular-part-of-deltoid-muscle",
+      "name": "Clavicular part of deltoid muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Clavicular part of deltoid muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "clavicular-part-of-deltoid"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2453",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Pars clavicularis musculi deltoidei",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "clavipectoral-fascia",
+      "name": "Clavipectoral fascia",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Clavipectoral fascia"
+        }
+      ],
+      "kind": "fascia",
+      "systems": [
+        "fascial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2318",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Fascia clavipectoralis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -884,6 +1854,466 @@
       }
     },
     {
+      "id": "conoid-ligament",
+      "name": "Conoid ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Conoid ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1749",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum conoideum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "coraco-acromial-ligament",
+      "name": "Coraco-acromial ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Coraco-acromial ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1740",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum coracoacromiale",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "coracobrachial-bursa",
+      "name": "Coracobrachial bursa",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Coracobrachial bursa"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "coracobrachialis-muscle",
+      "name": "Coracobrachialis muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Coracobrachialis muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "coracobrachialis"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2468",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus coracobrachialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "coracohumeral-ligament",
+      "name": "Coracohumeral ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Coracohumeral ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1770",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum coracohumerale",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "costal-cartilage-of-fifth-rib",
+      "name": "Costal cartilage of fifth rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Costal cartilage of fifth rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1140*5",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Cartilago costae quinti costae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "costal-cartilage-of-first-rib",
+      "name": "Costal cartilage of first rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Costal cartilage of first rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1140*1",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Cartilago costae primae costae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "costal-cartilage-of-fourth-rib",
+      "name": "Costal cartilage of fourth rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Costal cartilage of fourth rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1140*4",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Cartilago costae quarti costae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "costal-cartilage-of-second-rib",
+      "name": "Costal cartilage of second rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Costal cartilage of second rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1140*2",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Cartilago costae secundae costae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "costal-cartilage-of-third-rib",
+      "name": "Costal cartilage of third rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Costal cartilage of third rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1140*3",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Cartilago costae tertiae costae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "costocervical-trunk",
+      "name": "Costocervical trunk",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Costocervical trunk"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4607",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Truncus costocervicalis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "costoclavicular-ligament",
+      "name": "Costoclavicular ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Costoclavicular ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1756",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum costoclaviculare",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "costotransverse-ligament",
+      "name": "Costotransverse ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Costotransverse ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1725",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum costotransversarium",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "cruciform-part-of-fibrous-sheath-of-digit-of-hand",
       "name": "Cruciform part of fibrous sheath of digit of hand",
       "source_ids": [
@@ -948,6 +2378,32 @@
       }
     },
     {
+      "id": "deep-branch-of-transverse-cervical-artery",
+      "name": "(Deep branch of transverse cervical artery)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "(Deep branch of transverse cervical artery)"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "deep-branch-of-ulnar-nerve",
       "name": "Deep branch of ulnar nerve",
       "source_ids": [
@@ -981,6 +2437,42 @@
       },
       "latin": {
         "value": "Ramus profundus nervi ulnaris",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "deep-cervical-artery",
+      "name": "Deep cervical artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Deep cervical artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4608",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria cervicalis profunda",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -1129,6 +2621,152 @@
       },
       "latin": {
         "value": "Arcus venosus palmaris profundus",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "deltoid-fascia",
+      "name": "Deltoid fascia",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Deltoid fascia"
+        }
+      ],
+      "kind": "fascia",
+      "systems": [
+        "fascial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2540",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Fascia deltoidea",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "deltoid-region",
+      "name": "Deltoid region",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Deltoid region"
+        }
+      ],
+      "kind": "surface-region",
+      "systems": [
+        "integumentary"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "283",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Regio deltoidea",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "deltopectoral-triangle",
+      "name": "Deltopectoral triangle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Deltopectoral triangle"
+        }
+      ],
+      "kind": "surface-region",
+      "systems": [
+        "integumentary"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "249",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Trigonum deltopectorale",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "descending-part-of-trapezius-muscle",
+      "name": "Descending part of trapezius muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Descending part of trapezius muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "descending-part-of-trapezius"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2227",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Pars descendens musculi trapezii",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -1910,6 +3548,42 @@
       }
     },
     {
+      "id": "dorsal-scapular-nerve",
+      "name": "Dorsal scapular nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Dorsal scapular nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6409",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nervus dorsalis scapulae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "dorsal-surfaces-of-digits-of-hand",
       "name": "Dorsal surfaces of digits of hand",
       "source_ids": [
@@ -2393,6 +4067,42 @@
       }
     },
     {
+      "id": "fifth-rib",
+      "name": "Fifth rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Fifth rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1106*5",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Quinta costa",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "first-metacarpal-bone",
       "name": "First metacarpal bone",
       "source_ids": [
@@ -2428,6 +4138,78 @@
       },
       "latin": {
         "value": "Os primum metarcapi",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "first-posterior-intercostal-artery",
+      "name": "First posterior intercostal artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "First posterior intercostal artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4610",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria intercostalis posterior prima",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "first-rib",
+      "name": "First rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "First rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1107",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Costa prima",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -2656,6 +4438,150 @@
       }
     },
     {
+      "id": "fourth-rib",
+      "name": "Fourth rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Fourth rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1106*4",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Quarta costa",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "ganglia-of-sympathetic-trunk",
+      "name": "Ganglia of sympathetic trunk",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Ganglia of sympathetic trunk"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6606",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ganglia trunci sympathici",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "glenoid-labrum",
+      "name": "Glenoid labrum",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Glenoid labrum"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1765",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Labrum glenoideum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "greater-supraclavicular-fossa",
+      "name": "Greater supraclavicular fossa",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Greater supraclavicular fossa"
+        }
+      ],
+      "kind": "surface-region",
+      "systems": [
+        "integumentary"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "240",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Fossa supraclavicularis major",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "hamate-bone",
       "name": "Hamate bone",
       "source_ids": [
@@ -2806,6 +4732,552 @@
       }
     },
     {
+      "id": "humerus",
+      "name": "Humerus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Humerus"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1180",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Humerus",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "iliocostalis-colli-muscle",
+      "name": "Iliocostalis colli muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Iliocostalis colli muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "iliocostalis-colli"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2261",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus iliocostalis colli",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "iliocostalis-thoracis-muscle",
+      "name": "Iliocostalis thoracis muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Iliocostalis thoracis muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "iliocostalis-thoracis"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2260",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus iliocostalis thoracis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-glenohumeral-ligament",
+      "name": "Inferior glenohumeral ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior glenohumeral ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1769",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum glenohumerale inferius",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-subscapular-nerve",
+      "name": "Inferior subscapular nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior subscapular nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6429",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nervus subscapularis inferior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-thyroid-artery",
+      "name": "Inferior thyroid artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior thyroid artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4591",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria thyreoidea inferior arteria thyroidea inferior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-transverse-scapular-ligament",
+      "name": "Inferior transverse scapular ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior transverse scapular ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1742",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum transversum inferius scapulae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-trunk-of-brachial-plexus",
+      "name": "Inferior trunk of brachial plexus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior trunk of brachial plexus"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6404",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Truncus inferior plexus brachialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "infraclavicular-fossa",
+      "name": "Infraclavicular fossa",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Infraclavicular fossa"
+        }
+      ],
+      "kind": "surface-region",
+      "systems": [
+        "integumentary"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "248",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Fossa infraclavicularis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "infraspinatus-muscle",
+      "name": "Infraspinatus muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Infraspinatus muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "infraspinatus"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2458",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus infraspinatus",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "interclavicular-ligament",
+      "name": "Interclavicular ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Interclavicular ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1757",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum interclaviculare",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "internal-intercostal-membrane",
+      "name": "Internal intercostal membrane",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Internal intercostal membrane"
+        }
+      ],
+      "kind": "membrane",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1711",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Membrana intercostalis interna",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "internal-jugular-vein",
+      "name": "Internal jugular vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Internal jugular vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4800",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena jugularis interna",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "internal-thoracic-artery",
+      "name": "Internal thoracic artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Internal thoracic artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4576",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria thoracica interna",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "internal-thoracic-veins",
+      "name": "Internal thoracic veins",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Internal thoracic veins"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4786",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Venae thoracicae internae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "interosseous-membrane-of-forearm",
       "name": "Interosseous membrane of forearm",
       "source_ids": [
@@ -2880,6 +5352,186 @@
       }
     },
     {
+      "id": "interscapular-region",
+      "name": "Interscapular region",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Interscapular region"
+        }
+      ],
+      "kind": "surface-region",
+      "systems": [
+        "integumentary"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "7209",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Interscapulare regionis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "interspinales-colli-muscles",
+      "name": "Interspinales colli muscles",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Interspinales colli muscles"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2293",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculi interspinales colli",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "interspinales-thoracis-muscles",
+      "name": "Interspinales thoracis muscles",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Interspinales thoracis muscles"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2292",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculi interspinales thoracis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "intertubercular-tendon-sheath",
+      "name": "Intertubercular tendon sheath",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intertubercular tendon sheath"
+        }
+      ],
+      "kind": "tendon-sheath",
+      "systems": [
+        "fascial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2570",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vagina tendinis intertubercularis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "intra-articular-ligament-of-head-of-rib",
+      "name": "Intra-articular ligament of head of rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intra-articular ligament of head of rib"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1723",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum intraarticulare capitis costae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "lateral-border-of-forearm",
       "name": "Lateral border of forearm",
       "source_ids": [
@@ -2913,6 +5565,554 @@
       },
       "latin": {
         "value": "Margo lateralis antebrachii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lateral-pectoral-nerve",
+      "name": "Lateral pectoral nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral pectoral nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6419",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nervus pectoralis lateralis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lateral-region-of-neck",
+      "name": "Lateral region of neck",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral region of neck"
+        }
+      ],
+      "kind": "surface-region",
+      "systems": [
+        "integumentary"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "239",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Regio lateralis colli",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lateral-region-of-thorax",
+      "name": "Lateral region of thorax",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral region of thorax"
+        }
+      ],
+      "kind": "surface-region",
+      "systems": [
+        "integumentary"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "254",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Regio lateralis thoracis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lateral-thoracic-artery",
+      "name": "Lateral thoracic artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral thoracic artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4625",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria thoracica lateralis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "latissimus-dorsi-muscle",
+      "name": "Latissimus dorsi muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Latissimus dorsi muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "latissimus-dorsi"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2231",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus latissimus dorsi",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lesser-supraclavicular-fossa",
+      "name": "Lesser supraclavicular fossa",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lesser supraclavicular fossa"
+        }
+      ],
+      "kind": "surface-region",
+      "systems": [
+        "integumentary"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "238",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Fossa supraclavicularis minor",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "levator-scapulae",
+      "name": "Levator scapulae",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Levator scapulae"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2234",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Levator scapulae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "levatores-breves-costarum",
+      "name": "Levatores breves costarum",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Levatores breves costarum"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2310",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Levatores breves costarum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "levatores-longi-costarum",
+      "name": "Levatores longi costarum",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Levatores longi costarum"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2309",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Levatores longi costarum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "long-head-of-biceps-brachii",
+      "name": "Long head of biceps brachii",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Long head of biceps brachii"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2465",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Caput longum musculi bicipitis brachii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "long-head-of-triceps-brachii",
+      "name": "Long head of triceps brachii",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Long head of triceps brachii"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2472",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Caput longum musculi tricipitis brachii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "long-thoracic-nerve",
+      "name": "Long thoracic nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Long thoracic nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6410",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nervus thoracicus longus",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "longissimus-capitis-muscle",
+      "name": "Longissimus capitis muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Longissimus capitis muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "longissimus-capitis"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2266",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus longissimus capitis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "longissimus-colli-muscle",
+      "name": "Longissimus colli muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Longissimus colli muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "longissimus-colli"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2265",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus longissimus colli",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "longus-colli-muscle",
+      "name": "Longus colli muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Longus colli muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "longus-colli"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2148",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus longus colli",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -3030,6 +6230,114 @@
       }
     },
     {
+      "id": "mammary-region",
+      "name": "Mammary region",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Mammary region"
+        }
+      ],
+      "kind": "surface-region",
+      "systems": [
+        "integumentary"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "252",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Regio mammaria",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "manubrium-of-sternum",
+      "name": "Manubrium of sternum",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Manubrium of sternum"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1130",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Manubrium sterni",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "medial-antebrachial-cutaneous-nerve",
+      "name": "Medial antebrachial cutaneous nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial antebrachial cutaneous nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6446",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nervus cutaneus medialis antebrachii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "medial-border-of-forearm",
       "name": "Medial border of forearm",
       "source_ids": [
@@ -3063,6 +6371,78 @@
       },
       "latin": {
         "value": "Margo medialis antebrachii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "medial-brachial-cutaneous-nerve",
+      "name": "Medial brachial cutaneous nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial brachial cutaneous nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6445",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nervus cutaneus medialis brachii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "medial-pectoral-nerve",
+      "name": "Medial pectoral nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial pectoral nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6444",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nervus pectoralis medialis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -3137,6 +6517,42 @@
       },
       "latin": {
         "value": "Nervus medianus",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "middle-glenohumeral-ligament",
+      "name": "Middle glenohumeral ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Middle glenohumeral ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1768",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum glenohumerale medium",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -3289,6 +6705,190 @@
       }
     },
     {
+      "id": "middle-trunk-of-brachial-plexus",
+      "name": "Middle trunk of brachial plexus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Middle trunk of brachial plexus"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6401",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Truncus medius plexus brachialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "multifidus-colli-muscle",
+      "name": "Multifidus colli muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Multifidus colli muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "multifidus-colli"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2279",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus multifidus colli",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "multifidus-thoracis-muscle",
+      "name": "Multifidus thoracis muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Multifidus thoracis muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "multifidus-thoracis"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2278",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus multifidus thoracis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "muscular-branches-of-axillary-nerve",
+      "name": "Muscular branches of axillary nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Muscular branches of axillary nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6441",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Rami musculares nervi axillaris",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "muscular-triangle",
+      "name": "Muscular triangle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Muscular triangle"
+        }
+      ],
+      "kind": "surface-region",
+      "systems": [
+        "integumentary"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "236",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Trigonum musculare",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "oblique-head-of-adductor-pollicis",
       "name": "Oblique head of adductor pollicis",
       "source_ids": [
@@ -3322,6 +6922,44 @@
       },
       "latin": {
         "value": "Caput obliquum adductoris pollicis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "omohyoid-muscle",
+      "name": "Omohyoid muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Omohyoid muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "omohyoid"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2169",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus omohyoideus",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -4070,6 +7708,152 @@
       }
     },
     {
+      "id": "pectoral-branches-of-thoraco-acromial-artery",
+      "name": "Pectoral branches of thoraco-acromial artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Pectoral branches of thoraco-acromial artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4624",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Rami pectorales arteriae thoracoacromialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "pectoral-fascia",
+      "name": "Pectoral fascia",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Pectoral fascia"
+        }
+      ],
+      "kind": "fascia",
+      "systems": [
+        "fascial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2317",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Fascia pectoralis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "pectoral-region",
+      "name": "Pectoral region",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Pectoral region"
+        }
+      ],
+      "kind": "surface-region",
+      "systems": [
+        "integumentary"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "251",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Regio pectoralis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "pectoralis-minor-muscle",
+      "name": "Pectoralis minor muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Pectoralis minor muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "pectoralis-minor"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2305",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus pectoralis minor",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "pisiform-bone",
       "name": "Pisiform bone",
       "source_ids": [
@@ -4220,6 +8004,42 @@
       }
     },
     {
+      "id": "platysma",
+      "name": "Platysma",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Platysma"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2147",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Platysma",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "posterior-antebrachial-cutaneous-nerve",
       "name": "Posterior antebrachial cutaneous nerve",
       "source_ids": [
@@ -4253,6 +8073,222 @@
       },
       "latin": {
         "value": "Nervus cutaneus posterior antebrachii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-circumflex-humeral-artery",
+      "name": "Posterior circumflex humeral artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior circumflex humeral artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4631",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria circumflexa posterior humeri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-circumflex-humeral-vein",
+      "name": "Posterior circumflex humeral vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior circumflex humeral vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4975",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena circumflexa posterior humeri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-cord-of-brachial-plexus",
+      "name": "Posterior cord of brachial plexus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior cord of brachial plexus"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6416",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Fasciculus posterior plexus brachialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-division-of-inferior-trunk-of-brachial-plexus",
+      "name": "Posterior division of inferior trunk of brachial plexus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior division of inferior trunk of brachial plexus"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6406",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Divisio posterior trunci inferioris plexus brachialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-division-of-middle-trunk-of-brachial-plexus",
+      "name": "Posterior division of middle trunk of brachial plexus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior division of middle trunk of brachial plexus"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6403",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Divisio posterior trunci medii plexus brachialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-division-of-superior-trunk-of-brachial-plexus",
+      "name": "Posterior division of superior trunk of brachial plexus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior division of superior trunk of brachial plexus"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6400",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Divisio posterior trunci superioris plexus brachialis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -4294,6 +8330,42 @@
       }
     },
     {
+      "id": "posterior-region-of-arm",
+      "name": "Posterior region of arm",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior region of arm"
+        }
+      ],
+      "kind": "surface-region",
+      "systems": [
+        "integumentary"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "288",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Regio posterior brachii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "posterior-region-of-forearm",
       "name": "Posterior region of forearm",
       "source_ids": [
@@ -4331,6 +8403,42 @@
       }
     },
     {
+      "id": "posterior-region-of-neck",
+      "name": "Posterior region of neck",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior region of neck"
+        }
+      ],
+      "kind": "surface-region",
+      "systems": [
+        "integumentary"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "243",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Regio posterior colli",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "posterior-region-of-wrist",
       "name": "Posterior region of wrist",
       "source_ids": [
@@ -4364,6 +8472,114 @@
       },
       "latin": {
         "value": "Regio posterior carpi",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-root-of-spinal-nerve",
+      "name": "Posterior root of spinal nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior root of spinal nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6146",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Radix posterior nervi spinalis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-sternoclavicular-ligament",
+      "name": "Posterior sternoclavicular ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior sternoclavicular ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1755",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum sternoclaviculare posterius",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "presternal-region",
+      "name": "Presternal region",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Presternal region"
+        }
+      ],
+      "kind": "surface-region",
+      "systems": [
+        "integumentary"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "247",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Regio presternalis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -4923,6 +9139,42 @@
       }
     },
     {
+      "id": "radiate-ligament-of-head-of-rib",
+      "name": "Radiate ligament of head of rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Radiate ligament of head of rib"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1722",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum radiatum capitis costae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "radiocapitate-ligament",
       "name": "Radiocapitate ligament",
       "source_ids": [
@@ -5030,6 +9282,340 @@
       },
       "latin": {
         "value": "Radius",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "rhomboid-major-muscle",
+      "name": "Rhomboid major muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Rhomboid major muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "rhomboid-major"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2232",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus rhomboideus major",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "rhomboid-minor-muscle",
+      "name": "Rhomboid minor muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Rhomboid minor muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "rhomboid-minor"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2233",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus rhomboideus minor",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "right-brachiocephalic-vein",
+      "name": "Right brachiocephalic vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right brachiocephalic vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4792",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena brachiocephalica dextra",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "right-subclavian-artery",
+      "name": "Right subclavian artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right subclavian artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4182",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria subclavia dextra",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "right-subclavian-vein",
+      "name": "Right subclavian vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right subclavian vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "7212",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena subclavia dextra",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "roots-of-brachial-plexus",
+      "name": "Roots of brachial plexus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Roots of brachial plexus"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6397",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Radices plexus brachialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "scalenus-anterior-muscle",
+      "name": "Scalenus anterior muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Scalenus anterior muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "scalenus-anterior"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2152",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus scalenus anterior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "scalenus-medius-muscle",
+      "name": "Scalenus medius muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Scalenus medius muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "scalenus-medius"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2153",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus scalenus medius",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "scalenus-posterior-muscle",
+      "name": "Scalenus posterior muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Scalenus posterior muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "scalenus-posterior"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2154",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus scalenus posterior",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -5184,6 +9770,116 @@
       }
     },
     {
+      "id": "scapula",
+      "name": "Scapula",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Scapula"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1143",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Scapula",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "scapular-region",
+      "name": "Scapular region",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Scapular region"
+        }
+      ],
+      "kind": "surface-region",
+      "systems": [
+        "integumentary"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "266",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Regio scapularis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "scapular-spinal-part-of-deltoid-muscle",
+      "name": "Scapular spinal part of deltoid muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Scapular spinal part of deltoid muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "scapular-spinal-part-of-deltoid"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2455",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Pars spinalis scapularis musculi deltoidei",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "second-metacarpal-bone",
       "name": "Second metacarpal bone",
       "source_ids": [
@@ -5223,6 +9919,1072 @@
       }
     },
     {
+      "id": "second-posterior-intercostal-artery",
+      "name": "Second posterior intercostal artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Second posterior intercostal artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4613",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria intercostalis posterior secunda",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "second-rib",
+      "name": "Second rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Second rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1111",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Costa secunda",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "semispinalis-colli-muscle",
+      "name": "Semispinalis colli muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Semispinalis colli muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "semispinalis-colli"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2282",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus semispinalis colli",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "semispinalis-thoracis-muscle",
+      "name": "Semispinalis thoracis muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Semispinalis thoracis muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "semispinalis-thoracis"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2281",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus semispinalis thoracis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "serratus-anterior-muscle",
+      "name": "Serratus anterior muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Serratus anterior muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "serratus-anterior"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2307",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus serratus anterior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "serratus-posterior-superior-muscle",
+      "name": "Serratus posterior superior muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Serratus posterior superior muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "serratus-posterior-superior"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2236",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus serratus posterior superior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "seventh-rib",
+      "name": "Seventh rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Seventh rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1106*7",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Septima costa",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "short-head-of-biceps-brachii",
+      "name": "Short head of biceps brachii",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Short head of biceps brachii"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2466",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Caput breve musculi bicipitis brachii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "sixth-rib",
+      "name": "Sixth rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sixth rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1106*6",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Sexta costa",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "spinal-ganglion",
+      "name": "Spinal ganglion",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Spinal ganglion"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6167",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ganglion spinale",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "spinalis-colli-muscle",
+      "name": "Spinalis colli muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Spinalis colli muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "spinalis-colli"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2269",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus spinalis colli",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "splenius-capitis-muscle",
+      "name": "Splenius capitis muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Splenius capitis muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "splenius-capitis"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2273",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus splenius capitis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "splenius-colli-muscle",
+      "name": "Splenius colli muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Splenius colli muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "splenius-colli"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2274",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus splenius colli",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "sternocleidomastoid-muscle",
+      "name": "Sternocleidomastoid muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sternocleidomastoid muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "sternocleidomastoid"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2156",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus sternocleidomastoideus",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "sternocleidomastoid-region",
+      "name": "Sternocleidomastoid region",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sternocleidomastoid region"
+        }
+      ],
+      "kind": "surface-region",
+      "systems": [
+        "integumentary"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "237",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Regio sternocleidomastoidea",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "sternocostal-head-of-pectoralis-major-muscle",
+      "name": "Sternocostal head of pectoralis major muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sternocostal head of pectoralis major muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "sternocostal-head-of-pectoralis-major"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2303",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Pars sternocostalis musculi pectoralis majoris",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "sternohyoid-muscle",
+      "name": "Sternohyoid muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sternohyoid muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "sternohyoid"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2168",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus sternohyoideus",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "sternothyroid-muscle",
+      "name": "Sternothyroid muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sternothyroid muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "sternothyroid"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2173",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus sternothyreoideus",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "subacromial-bursa",
+      "name": "Subacromial bursa",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Subacromial bursa"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2557",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Bursa subacromialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "subclavian-nerve",
+      "name": "Subclavian nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Subclavian nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6412",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nervus subclavius",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "subclavius-muscle",
+      "name": "Subclavius muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Subclavius muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "subclavius"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2306",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus subclavius",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "subcutaneous-acromial-bursa",
+      "name": "Subcutaneous acromial bursa",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Subcutaneous acromial bursa"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "subdeltoid-bursa",
+      "name": "Subdeltoid bursa",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Subdeltoid bursa"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2558",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Bursa subdeltoidea",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "subscapular-artery",
+      "name": "Subscapular artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Subscapular artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4627",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria subscapularis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "subscapular-vein",
+      "name": "Subscapular vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Subscapular vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4972",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena subscapularis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "subscapularis-muscle",
+      "name": "Subscapularis muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Subscapularis muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "subscapularis"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2460",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus subscapularis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "subtendinous-bursa-of-infraspinatus-muscle",
+      "name": "Subtendinous bursa of infraspinatus muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Subtendinous bursa of infraspinatus muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "subtendinous-bursa-of-infraspinatus"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2560",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Bursa subtendinea musculi infraspinati",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "subtendinous-bursa-of-teres-major-muscle",
+      "name": "Subtendinous bursa of teres major muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Subtendinous bursa of teres major muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "subtendinous-bursa-of-teres-major"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2562",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Bursa subtendinea musculi teretis majoris",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "subtendinous-bursa-of-trapezius-muscle",
+      "name": "Subtendinous bursa of trapezius muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Subtendinous bursa of trapezius muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "subtendinous-bursa-of-trapezius"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2555",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Bursa subtendinea musculi trapezii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "superficial-branch-of-radial-nerve",
       "name": "Superficial branch of radial nerve",
       "source_ids": [
@@ -5257,6 +11019,32 @@
       "latin": {
         "value": "Ramus superficialis nervi radialis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superficial-branch-of-transverse-cervical-artery",
+      "name": "(Superficial branch of transverse cervical artery)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "(Superficial branch of transverse cervical artery)"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -5330,6 +11118,42 @@
       },
       "latin": {
         "value": "Caput superficiale flexoris brevis pollicis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superficial-investing-cervical-fascia",
+      "name": "Superficial investing cervical fascia",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superficial investing cervical fascia"
+        }
+      ],
+      "kind": "fascia",
+      "systems": [
+        "fascial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2207",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Fascia investiens superficialis colli lamina",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -5441,6 +11265,512 @@
       },
       "latin": {
         "value": "Arcus venosus palmaris superficialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-glenohumeral-ligament",
+      "name": "Superior glenohumeral ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior glenohumeral ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1767",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum glenohumerale superius",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-lateral-brachial-cutaneous-nerve",
+      "name": "Superior lateral brachial cutaneous nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior lateral brachial cutaneous nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6442",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nervus cutaneus lateralis posterioris femoris",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-lobe-of-right-lung",
+      "name": "Superior lobe of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior lobe of right lung"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3284",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Lobus superior pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-subscapular-nerve",
+      "name": "Superior subscapular nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior subscapular nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6428",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nervus subscapularis superior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-thyroid-vein",
+      "name": "Superior thyroid vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior thyroid vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4812",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena thyreoidea superior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-transverse-scapular-ligament",
+      "name": "Superior transverse scapular ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior transverse scapular ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1741",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum transversum superius scapulae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-trunk-of-brachial-plexus",
+      "name": "Superior trunk of brachial plexus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior trunk of brachial plexus"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6398",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Truncus superior plexus brachialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "suprascapular-artery",
+      "name": "Suprascapular artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Suprascapular artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4599",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria suprascapularis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "suprascapular-nerve",
+      "name": "Suprascapular nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Suprascapular nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6411",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nervus suprascapularis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "suprascapular-vein",
+      "name": "Suprascapular vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Suprascapular vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4961",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena suprascapularis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "supraspinatus-muscle",
+      "name": "Supraspinatus muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Supraspinatus muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "supraspinatus"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2457",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus supraspinatus",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "supreme-intercostal-artery",
+      "name": "Supreme intercostal artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Supreme intercostal artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4609",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria intercostalis suprema",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "sympathetic-nerves",
+      "name": "Sympathetic nerves",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sympathetic nerves"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6617",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nervi sympathici",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "sympathetic-trunk",
+      "name": "Sympathetic trunk",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sympathetic trunk"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6602",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Truncus sympathicus",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -5758,6 +12088,82 @@
       }
     },
     {
+      "id": "teres-major-muscle",
+      "name": "Teres major muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Teres major muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "teres-major"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2462",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus teres major",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "teres-minor-muscle",
+      "name": "Teres minor muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Teres minor muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "teres-minor"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2459",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus teres minor",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "third-metacarpal-bone",
       "name": "Third metacarpal bone",
       "source_ids": [
@@ -5797,6 +12203,296 @@
       }
     },
     {
+      "id": "third-rib",
+      "name": "Third rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Third rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1106*3",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Tertia costa",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "thoraco-acromial-artery",
+      "name": "Thoraco-acromial artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Thoraco-acromial artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4619",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria thoracoacromialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "thoracodorsal-artery",
+      "name": "Thoracodorsal artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Thoracodorsal artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4628",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria thoracodorsalis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "thoracodorsal-nerve",
+      "name": "Thoracodorsal nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Thoracodorsal nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6430",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nervus thoracodorsalis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "thoracodorsal-vein",
+      "name": "Thoracodorsal vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Thoracodorsal vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4974",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena thoracodorsalis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "thyrocervical-trunk",
+      "name": "Thyrocervical trunk",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Thyrocervical trunk"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4590",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Truncus thyreocervicalis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "thyrohyoid-muscle",
+      "name": "Thyrohyoid muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Thyrohyoid muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "thyrohyoid"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2174",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus thyreohyoideus",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "transverse-cervical-artery",
+      "name": "Transverse cervical artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Transverse cervical artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4601",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria transversa colli arteria transversa cervicis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "transverse-head-of-adductor-pollicis",
       "name": "Transverse head of adductor pollicis",
       "source_ids": [
@@ -5830,6 +12526,118 @@
       },
       "latin": {
         "value": "Caput transversum adductoris pollicis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "transverse-humeral-ligament",
+      "name": "Transverse humeral ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Transverse humeral ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1771",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum transversum humeri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "transverse-part-of-trapezius-muscle",
+      "name": "Transverse part of trapezius muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Transverse part of trapezius muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "transverse-part-of-trapezius"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2228",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Pars transversa musculi trapezii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "transversus-thoracis-muscle",
+      "name": "Transversus thoracis muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Transversus thoracis muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "transversus-thoracis"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2315",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus transversus thoracis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -5949,6 +12757,42 @@
       }
     },
     {
+      "id": "trapezoid-ligament",
+      "name": "Trapezoid ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Trapezoid ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1748",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum trapezoideum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "trapezoideocapitate-interosseous-ligament",
       "name": "Trapezoideocapitate interosseous ligament",
       "source_ids": [
@@ -5982,6 +12826,42 @@
       },
       "latin": {
         "value": "Ligamentum trapezoideocapitatum interosseum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "triangle-of-auscultation",
+      "name": "Triangle of auscultation",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Triangle of auscultation"
+        }
+      ],
+      "kind": "surface-region",
+      "systems": [
+        "integumentary"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "267",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Trigonum auscultationis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -6465,6 +13345,42 @@
       },
       "latin": {
         "value": "Ligamentum ulnotriquetrum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vertebral-vein",
+      "name": "Vertebral vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebral vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "shoulder"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4780",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena vertebralis",
         "source": "src-zanatomy-ta2"
       }
     }

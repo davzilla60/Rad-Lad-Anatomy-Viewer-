@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rad-lad.local/schemas/imaging-mask-reviews.schema.json",
+  "title": "Segmentation mask reviews for one case (spec 5.3 level 2, 5.4, 8.3)",
+  "description": "Written by the CT page's mask review panel (dev server only). One decision per label value, tied to the checksum of the labels file it was made on. Mirrors src/imaging/mask-review-format.ts.",
+  "type": "object",
+  "required": ["case", "reviews"],
+  "additionalProperties": false,
+  "properties": {
+    "case": { "$ref": "#/$defs/id" },
+    "note": { "type": "string", "maxLength": 2000 },
+    "reviews": { "type": "array", "maxItems": 1000, "items": { "$ref": "#/$defs/review" } }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,80}$" },
+    "datetime": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?Z$" },
+    "review": {
+      "type": "object",
+      "required": ["label_value", "label", "side", "concepts", "labels_sha256", "status", "issues", "modified"],
+      "additionalProperties": false,
+      "properties": {
+        "label_value": { "type": "integer", "minimum": 1, "maximum": 65535 },
+        "label": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "side": { "enum": ["left", "right", null] },
+        "concepts": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+        "labels_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "status": { "enum": ["unreviewed", "in_review", "accepted", "needs_correction", "rejected"] },
+        "issues": {
+          "type": "array", "uniqueItems": true,
+          "items": { "enum": ["boundary_inaccurate", "under_segmented", "over_segmented", "leaks_into_neighbour", "missing_slices", "wrong_side", "wrong_structure", "artefact"] }
+        },
+        "notes": { "type": "string", "maxLength": 2000 },
+        "reviewer": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "reviewed": { "$ref": "#/$defs/datetime" },
+        "modified": { "$ref": "#/$defs/datetime" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "status": { "enum": ["accepted", "needs_correction", "rejected"] } } },
+          "then": { "required": ["reviewer", "reviewed"] },
+          "else": { "not": { "anyOf": [{ "required": ["reviewer"] }, { "required": ["reviewed"] }] } }
+        },
+        {
+          "if": { "properties": { "status": { "enum": ["needs_correction", "rejected"] } } },
+          "then": { "anyOf": [{ "properties": { "issues": { "minItems": 1 } } }, { "required": ["notes"], "properties": { "notes": { "pattern": "\\S" } } }] }
+        },
+        {
+          "if": { "properties": { "status": { "const": "accepted" } } },
+          "then": { "properties": { "issues": { "maxItems": 0 } } }
+        }
+      ]
+    }
+  }
+}

@@ -3,7 +3,7 @@
 import Ajv from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import { readdirSync } from "node:fs";
-import { DATA_FILES, educationFiles, loadAll, readJson } from "./lib/data.mjs";
+import { DATA_FILES, annotationFiles, educationFiles, maskReviewFiles, loadAll, readJson } from "./lib/data.mjs";
 
 const errors = [];
 const warn = [];
@@ -17,6 +17,8 @@ const check = (path, schema) => {
 };
 for (const [p, s] of Object.entries(DATA_FILES)) check(p, s);
 for (const p of educationFiles()) check(p, "education");
+for (const p of annotationFiles()) check(p, "imaging-annotations");
+for (const p of maskReviewFiles()) check(p, "imaging-mask-reviews");
 
 const all = loadAll();
 const dup = (arr, what) => {
@@ -82,10 +84,48 @@ for (const { path, doc } of all.education) {
   }
   (doc.imaging_relevance.related_resources || []).forEach((x) => linkIds.has(x) || errors.push(`${path}: unknown link ${x}`));
 }
+const caseIds = new Set(all.imaging.cases.map((c) => c.id));
+// Radiographs (X-ray view): ids unique across both registries, label concepts known, points inside the image.
+dup([...all.imaging.cases.map((c) => c.id), ...all.radiographs.map((c) => c.id)], "imaging case id");
+for (const c of all.radiographs) {
+  dup(c.labels.map((l) => `${c.id}/${l.id}`), "radiograph label id");
+  for (const l of c.labels) {
+    if (l.concept) needConcept(l.concept, `radiograph ${c.id} ${l.id}`);
+    const [x, y] = l.point;
+    if (x > c.image.width || y > c.image.height) errors.push(`radiograph ${c.id} ${l.id}: point outside the ${c.image.width} x ${c.image.height} image`);
+  }
+}
+let annotationCount = 0;
+for (const p of annotationFiles()) {
+  const doc = readJson(p);
+  const name = p.split("/").pop().replace(/\.json$/, "");
+  if (doc.case !== name) errors.push(`${p}: file name must be the case id (${doc.case})`);
+  if (!caseIds.has(doc.case)) errors.push(`${p}: unknown imaging case '${doc.case}'`);
+  for (const a of doc.annotations || []) {
+    annotationCount++;
+    needConcept(a.concept, `${p} ${a.id}`);
+    if (a.case !== doc.case) errors.push(`${p} ${a.id}: case differs from the file's case`);
+    if ((a.points || []).length !== (a.voxels || []).length) errors.push(`${p} ${a.id}: points and voxels differ in length`);
+  }
+}
 for (const s of [...(await import("./lib/data.mjs")).dataSources(all)]) if (!assetIds.has(s)) errors.push(`data source '${s}' not in asset manifest`);
 const hubRegions = all.hub.nodes.filter((n) => !n.region);
 if (hubRegions.length) warn.push(`${hubRegions.length} hub nodes without region`);
 
 warn.forEach((w) => console.warn("WARN ", w));
 if (errors.length) { errors.forEach((e) => console.error("ERROR", e)); console.error(`\n${errors.length} validation error(s)`); process.exit(1); }
-console.log(`Data valid: ${all.concepts.length} concepts, ${all.instances.length} instances, ${all.presets.length} presets, ${all.education.length} education records, ${all.manifest.length} manifest assets.`);
+let maskReviewCount = 0;
+for (const p of maskReviewFiles()) {
+  const doc = readJson(p);
+  const name = p.split("/").pop().replace(/\.json$/, "");
+  if (doc.case !== name) errors.push(`${p}: file name must be the case id (${doc.case})`);
+  if (!caseIds.has(doc.case)) errors.push(`${p}: unknown imaging case '${doc.case}'`);
+  const seenValues = new Set();
+  for (const r of doc.reviews || []) {
+    maskReviewCount++;
+    if (seenValues.has(r.label_value)) errors.push(`${p}: label ${r.label_value} reviewed twice`);
+    seenValues.add(r.label_value);
+    (r.concepts || []).forEach((c) => needConcept(c, `${p} label ${r.label_value}`));
+  }
+}
+console.log(`Data valid: ${all.concepts.length} concepts, ${all.instances.length} instances, ${all.presets.length} presets, ${all.education.length} education records, ${all.manifest.length} manifest assets, ${annotationCount} imaging annotations, ${maskReviewCount} mask reviews.`);

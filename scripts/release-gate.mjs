@@ -9,6 +9,7 @@
 import { createHash } from "node:crypto";
 import { readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
+import { pathToFileURL } from "node:url";
 import { ROOT, loadAll, readJson, dataSources } from "./lib/data.mjs";
 
 export function runGate({ preview = false } = {}) {
@@ -69,7 +70,7 @@ export function runGate({ preview = false } = {}) {
   return { blockers, assets: [...closure] };
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const preview = process.argv.includes("--preview");
   const { blockers, assets } = runGate({ preview });
   console.log(`Release gate: ${assets.length} assets in build closure: ${assets.join(", ")}`);

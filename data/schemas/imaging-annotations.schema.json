@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rad-lad.local/schemas/imaging-annotations.schema.json",
+  "title": "Imaging annotations for one case (spec 5.3 level 1, 5.4)",
+  "description": "Written by the CT page's annotation editor (dev server only). Coordinates and text only; no image data. Mirrors src/imaging/annotation-format.ts.",
+  "type": "object",
+  "required": ["case", "grid", "annotations"],
+  "additionalProperties": false,
+  "properties": {
+    "case": { "$ref": "#/$defs/id" },
+    "note": { "type": "string", "maxLength": 2000 },
+    "grid": {
+      "type": "object",
+      "required": ["shape", "spacing_mm"],
+      "additionalProperties": false,
+      "properties": { "shape": { "$ref": "#/$defs/vec3" }, "spacing_mm": { "$ref": "#/$defs/vec3" } }
+    },
+    "annotations": { "type": "array", "maxItems": 5000, "items": { "$ref": "#/$defs/annotation" } }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,80}$" },
+    "vec3": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number" } },
+    "datetime": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?Z$" },
+    "annotation": {
+      "type": "object",
+      "required": ["id", "case", "series", "concept", "side", "kind", "coordinate_space", "plane", "slice", "view", "points", "voxels", "review_status", "author", "created", "modified"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^a-[a-z0-9]{6,32}$" },
+        "case": { "$ref": "#/$defs/id" },
+        "series": { "$ref": "#/$defs/id" },
+        "concept": { "$ref": "#/$defs/id" },
+        "side": { "enum": ["left", "right", null] },
+        "kind": { "enum": ["landmark", "arrow", "outline"] },
+        "coordinate_space": { "const": "patient-lps-mm" },
+        "plane": { "enum": ["axial", "coronal", "sagittal"] },
+        "slice": { "type": "integer", "minimum": 0 },
+        "view": {
+          "type": "object",
+          "required": ["normal", "up"],
+          "additionalProperties": false,
+          "properties": { "normal": { "$ref": "#/$defs/vec3" }, "up": { "$ref": "#/$defs/vec3" } }
+        },
+        "points": { "type": "array", "minItems": 1, "maxItems": 2000, "items": { "$ref": "#/$defs/vec3" } },
+        "voxels": { "type": "array", "minItems": 1, "maxItems": 2000, "items": { "$ref": "#/$defs/vec3" } },
+        "closed": { "type": "boolean" },
+        "text": { "type": "string", "maxLength": 200 },
+        "review_status": { "enum": ["draft", "unreviewed", "in_review", "approved", "rejected"] },
+        "author": { "type": "string", "maxLength": 100 },
+        "reviewer": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "reviewed": { "$ref": "#/$defs/datetime" },
+        "notes": { "type": "string", "maxLength": 2000 },
+        "created": { "$ref": "#/$defs/datetime" },
+        "modified": { "$ref": "#/$defs/datetime" }
+      },
+      "allOf": [
+        { "if": { "properties": { "review_status": { "enum": ["approved", "rejected"] } } }, "then": { "required": ["reviewer", "reviewed"] } }
+      ]
+    }
+  }
+}

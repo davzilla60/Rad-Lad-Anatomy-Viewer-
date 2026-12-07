@@ -4,9 +4,10 @@
 // only matched IDs/terms are written, each tagged with source "src-zanatomy-ta2".
 // Usage: node scripts/data/map-ta2.mjs /path/to/TA2.csv
 import { readFileSync, writeFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 const [csvPath] = process.argv.slice(2);
 if (!csvPath) { console.error("usage: map-ta2.mjs TA2.csv"); process.exit(2); }
-const ROOT = new URL("../../", import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 const lines = readFileSync(csvPath, "utf8").replace(/^﻿/, "").split(/\r?\n/).filter(Boolean);
 const table = new Map();
 for (const line of lines.slice(1)) {

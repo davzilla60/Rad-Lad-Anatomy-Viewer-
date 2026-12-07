@@ -63,6 +63,10 @@ unzip ../sources/zanatomy/Z-Anatomy.zip -d ../sources/za
 pip install bpy==5.3.0          # Blender as a Python module (Python 3.13)
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/wrist.json
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/hub.json
+python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/shoulder.json
+# or with an installed Blender: blender -b --factory-startup --python scripts/blender/extract_region.py -- --source ... --config ...
+# Phase 2 imaging (development only; data stays in git-ignored local/): see src/imaging/README.md
+python -I scripts/imaging/export_case.py <TotalSegmentator v2.0.1 folder> . shoulder-ct-ts-s0197   # then npm run dev, open /imaging.html
 npm run data:generate && node scripts/data/map-ta2.mjs ../sources/zanatomy/TA2.csv && npm run validate
 ```
 

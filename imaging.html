@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Rad-Lad Imaging (development)</title>
+</head>
+<body>
+  <div id="preview-banner" role="note">Development page – draft imaging data, not reviewed and not for publication.</div>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Rad-Lad Anatomy Engine home">
+      <svg viewBox="0 0 64 50" width="34" height="27" aria-hidden="true">
+        <polygon points="15,10 30,18 15,26 0,18" fill="#72da7a" />
+        <polygon points="32,24 62,40 32,50 2,40" fill="#6a8060" />
+        <polygon points="38,0 60,12 38,24 16,12" fill="#1a1a1a" />
+      </svg>
+      <span class="brand-name">Rad-Lad</span><span class="brand-sub">Imaging</span>
+    </a>
+  </header>
+  <main class="imaging-main">
+    <aside id="controls" aria-label="Imaging controls"></aside>
+    <section id="ct-stage" aria-label="Image">
+      <div id="panes" class="layout-three">
+      <div class="pane" data-plane="axial">
+        <div class="vp" id="vp-axial"></div>
+        <span class="pane-title">Axial</span>
+        <span class="ori ori-left"></span><span class="ori ori-right"></span>
+        <span class="ori ori-top"></span><span class="ori ori-bottom"></span>
+      </div>
+      <div class="pane" data-plane="coronal">
+        <div class="vp" id="vp-coronal"></div>
+        <span class="pane-title">Coronal</span>
+        <span class="ori ori-left"></span><span class="ori ori-right"></span>
+        <span class="ori ori-top"></span><span class="ori ori-bottom"></span>
+      </div>
+      <div class="pane" data-plane="sagittal">
+        <div class="vp" id="vp-sagittal"></div>
+        <span class="pane-title">Sagittal</span>
+        <span class="ori ori-left"></span><span class="ori ori-right"></span>
+        <span class="ori ori-top"></span><span class="ori ori-bottom"></span>
+      </div>
+      </div>
+      <div id="hover" aria-live="off"></div>
+      <div id="status" role="status">Loading…</div>
+    </section>
+    <aside id="info" aria-label="Annotations, mask review and case information"><section id="annotations" aria-label="Annotations"></section><section id="mask-review" aria-label="Mask review"></section><div id="info-body"></div></aside>
+  </main>
+  <script type="module" src="/src/imaging/main.ts"></script>
+</body>
+</html>

@@ -23,6 +23,7 @@ describe("pipeline and release controls", () => {
     expect(classify(node("Scaphoid bone.r", ["1: Skeletal system"], ["Bone"]))).toEqual({ kind: "bone", system: "skeletal" });
     expect(classify(node("Flexor retinaculum of wrist.r", ["4: Muscular system"], ["Ligament"]))).toEqual({ kind: "retinaculum", system: "fascial" });
     expect(classify(node("Cephalic vein.r", ["5: Cardiovascular system"], ["Vein"]))).toEqual({ kind: "vein", system: "cardiovascular-venous" });
+    expect(classify(node("Superior lobe of right lung", ["8: Visceral systems", "Lungs", "Respiratory system"], ["Other"]))).toEqual({ kind: "organ", system: "respiratory" });
   });
 
   it("only exchanges embed messages with allowed origins", () => {
