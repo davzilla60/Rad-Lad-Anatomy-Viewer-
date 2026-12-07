@@ -10,8 +10,9 @@ Development page: `imaging.html?dataset=<case id>&learner=1&layout=three|single&
   - overlay fill, outline and per-label visibility
   - cine playback of the active plane (in `main.ts`: play/pause, 2–30 slices per second, back-and-forth or loop,
     Space key)
-  - the label value and HU under the cursor, jumping every plane to a label's centre, and orientation letters
-    derived from the camera
+  - the label value and image value under the cursor (HU on CT, signal on MRI), jumping every plane to a label's
+    centre, and orientation letters derived from the camera
+  - `gridAligned`: lays each plane on the voxel grid instead of the patient axes, for oblique acquisitions (MRI, below)
 - The crosshair is a small subclass of Cornerstone's `CrosshairsTool` (`LinkedCrosshairsTool`):
   - Rotation into oblique planes and slab thickness are off, so the planes stay axial, coronal and sagittal.
   - A click moves the crosshair centre directly. Cornerstone's own click-to-jump only works when rotation is on.
@@ -33,8 +34,8 @@ Development page: `imaging.html?dataset=<case id>&learner=1&layout=three|single&
 ## Data stays out of Git and out of builds
 
 Cases are exported by `scripts/imaging/export_case.py` to `local/imaging/<case>/`, which is git-ignored. The Vite
-**dev server only** serves them at `/local-imaging/` (plugin in `vite.config.ts`, which accepts only the three export
-file names). `imaging.html` is not a build input, so `npm run build` and `build:preview` contain neither the page,
+**dev server only** serves them at `/local-imaging/` (plugin in `vite.config.ts`, which accepts only the export file
+names: `ct.nii.gz` or `mri.nii.gz`, `labels.nii.gz`, `case.json`). `imaging.html` is not a build input, so `npm run build` and `build:preview` contain neither the page,
 Cornerstone3D nor any image data. Before this page can ship, the source data must be approved (manifest), the
 labels reviewed, and `lib-cornerstone3d` changed to `bundled-software`.
 
@@ -42,12 +43,56 @@ labels reviewed, and `lib-cornerstone3d` changed to `bundled-software`.
 
 ```
 python -I scripts/imaging/export_case.py "<…>/Totalsegmentator_dataset_v201" . shoulder-ct-ts-s0197
-npm run dev        # then open http://localhost:5173/imaging.html
+python -I scripts/imaging/export_case.py "<…>/Totalsegmentator_dataset_v300" . shoulder-mri-ts-s0205   # also s0145, s0119
+npm run dev        # then open http://localhost:5173/imaging.html (CT) or imaging.html?dataset=shoulder-mri-ts-s0205
 ```
+
+## MRI
+
+Three shoulder MRI cases, one per standard plane, each a different patient and a single series:
+
+| Case | Plane | Sequence | Side | Voxels (mm) | Tilt |
+|---|---|---|---|---|---|
+| `shoulder-mri-ts-s0205` | axial | proton density | right | 0.44 × 0.44 × 2.6 | 23° |
+| `shoulder-mri-ts-s0145` | oblique sagittal | T2 | right | 3.6 × 0.5 × 0.5 | 38° |
+| `shoulder-mri-ts-s0119` | oblique coronal | T2, fat suppressed | **left** (no usable right-sided coronal) | 0.27 × 3.5 × 0.27 | 45° |
+
+The page reads the modality from `case.json` and the acquisition plane from the series record
+(`acquisition_plane` in `data/imaging/datasets.json`), and changes these things for MRI:
+
+- **Planes on the voxel grid** (`gridAligned`). Each plane's normal is one of the voxel axes, so the acquired plane
+  shows the slices as scanned instead of cutting across them. The axes are assigned to the three planes together
+  (the best match over all assignments), with the thick-slice axis kept for the acquisition plane. Choosing per plane
+  failed on the 45° coronal, where the coronal and sagittal planes both picked the same axis. The edge letters show
+  the tilt.
+- **Opens in its acquisition plane, single plane by default.** The other two planes are still available, rebuilt
+  from 21–32 slices, so they look coarse.
+- **Windows.** MR signal has no fixed scale. The export stores a starting window (1st to 99.5th percentile of the
+  non-zero voxels); "Full range" and "More contrast" use it, and window/level drag does the rest.
+- **Wording.** The readout shows "signal" instead of HU; the atlas shows "Show on MRI".
+- **Other scans of this region** (case information panel) links to the CT and the other MRI planes, keeping the
+  structure you arrived with.
+
+Only the humerus, scapula and clavicle have masks on MRI. The rotator cuff, deltoid, labrum and tendons are clearly
+visible but can only be taught with hand annotations.
+
+**Two loader bugs worked around** (`fixNiftiSlicePositions()` in `ct-viewer.ts`). `@cornerstonejs/nifti-volume-loader`
+5.28 gets the geometry right only for cubic voxels, which is why the CT never showed them:
+
+- It places slice i at `origin + i × (dx·spacing_i, dy·spacing_j, dz·spacing_k)`, where every component should use the
+  slice spacing. On s0205 the slices came out 2.26 mm apart instead of 2.6, and annotation positions drifted from the
+  NIfTI affine by up to 9 mm.
+- It writes `pixelSpacing` as `[spacing_i, spacing_j]`, but Cornerstone reads it as `[between rows, between columns]`,
+  i.e. `[spacing_j, spacing_i]`. With unequal in-plane spacing (s0145: 3.6 × 0.5 mm) the image was squeezed to a sliver.
+
+The function rewrites each slice's metadata after loading. Checked on all three MRI cases: a saved landmark's
+patient-space point equals the NIfTI affine applied to its voxel index (to 0.01 mm) and lies on the right mask, and
+each mask's slice range matches the label file. The CT's slice ranges are unchanged.
 
 ## Not done yet
 
-Measurement tools, mask correction (the editor records what is wrong but cannot repaint a mask), MRI and DICOM loading, and a mobile layout pass (on narrow
+Measurement tools, mask correction (the editor records what is wrong but cannot repaint a mask), DICOM loading, CT and
+MRI side by side, and a mobile layout pass (on narrow
 screens the three planes are small).
 
 ## Annotation editor (spec 5.4, first version)
@@ -124,8 +169,26 @@ while the case is a draft.
 - **CT → 3D:** the "3D ↗" link on a label opens `./?page=viewer&region=<case region>&structure=<concept>&side=<side>`.
 - **3D → CT:** the info panel calls `DataStore.imagingCasesFor()`, then `loadReviewedCase()` and `reviewedFor()` from
   `reviewed.ts`. It reports what is reviewed for the selected structure ("1 approved annotation, mask accepted").
-  - "Show on CT ↗" opens the learner view (`&learner=1`). It only appears when something is reviewed; otherwise the
-    panel says "Not reviewed on CT yet".
+  - "Show on CT ↗" (or MRI) opens the learner view (`&learner=1`). It only appears when something is reviewed;
+    otherwise the panel says "Not reviewed on CT yet" (or MRI).
   - "Editor ↗" always opens the editor.
   - This is dev only: the block sits behind `import.meta.env.DEV`, and the production bundle is unchanged.
 - The match is by concept ID only. The atlas is a generic body and is not registered to the patient (spec 5.3).
+
+## Viewing-mode switch (3D, CT, MRI)
+
+`src/ui/mode-switch.ts` adds three tiles to the top bar of the atlas and the imaging page: **3D Anatomy** (cube),
+**CT Anatomy** (gantry) and **MRI Anatomy** (scanner). Each tile is one link with an icon and a text label.
+
+- **What it keeps:** the region, and the structure and side where the target page supports them. CT and MRI open the
+  first registered case of that region and modality, preferring the same side (or a case with both sides).
+  `&learner=1` is kept between CT and MRI.
+- **States:** the current mode is highlighted (`aria-current="page"`). A mode with no case for the region is greyed out
+  and says why ("No CT scan of the wrist yet", or "Choose a region first" on the home page). It can still be focused.
+- **Keyboard:** Tab, or Left/Right/Home/End between tiles, then Enter.
+- **Sizes:** the word "Anatomy" is dropped below 1480 px wide. Below 820 px the switch takes its own full-width row.
+  Below 420 px the icon sits above the text. Animations are off with reduced motion.
+- The links are refreshed on hover, focus and click, and the atlas fires `radlad:url` when its URL changes, so they
+  follow the current selection.
+- Dev only: the atlas loads the module behind `import.meta.env.DEV`. The preview build has no switch code.
+

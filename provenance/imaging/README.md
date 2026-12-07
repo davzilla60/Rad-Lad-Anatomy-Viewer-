@@ -54,3 +54,67 @@ The first version of the review only treated a mask as cut when it touched a fac
 Visual review of s0457 showed both humeri 1 voxel from the lateral faces, so the threshold is now
 3 voxels and the gap is reported. The left/right test was also written with the wrong sign
 convention at first. A two-case test caught it before the full run.
+
+## Shoulder MRI
+
+`shoulder-mri-case-review.csv` comes from `scripts/imaging/review_shoulder_mri_cases.py`, run on TotalSegmentator
+MRI v3.0.0. Only `usb` cases (University Hospital Basel, 915) were considered; the 381 `idc` cases stay excluded until
+their licences are traced. 818 cases were kept: the 22 dedicated shoulder or upper-limb studies, plus every case with
+a non-empty humerus, scapula or clavicle mask.
+
+| Column | Meaning |
+|---|---|
+| `shape`, `spacing_mm`, `orientation`, `plane`, `oblique_deg` | MRI grid. `plane` is the acquisition plane (the axis with the largest spacing); `oblique_deg` is the largest angle between a voxel axis and its nearest RAS axis |
+| `<bone>_<side>_ml`, `shoulder_masks` | Mask volumes, and which shoulder masks are non-empty |
+| `cut_at_edge` | Masks within 2 voxels of a volume face. Expected on a shoulder study, whose field of view is small |
+| `laterality` | Both sides present: `ok` if each `_left` mask has the smaller RAS x. One side only: `single side` |
+| `brain_in_view` | Head in the field of view (facial-identifiability flag) |
+| `other_masks` | Other non-empty masks, i.e. what else is in view |
+| `dedicated` | Study type is shoulder, upper arm, upper limb or brachial plexus |
+| `sequence_guess` | From TR/TE: T1 (TR < 1000, TE < 25), PD (TR ≥ 2000, TE < 50), T2 (TR ≥ 2000, TE ≥ 50), gradient echo |
+
+**Findings**
+
+- The 22 dedicated studies are proper clinical shoulder MRI: 0.2–0.5 mm in plane, mostly 3 T, T1, PD and T2 in
+  axial, oblique coronal and oblique sagittal planes. Each case is a single series.
+- The 29 body MRIs with both shoulders fully in view are of little use: the shoulders are small and blurred, and most
+  include the head.
+- One slice per candidate was reviewed with mask outlines (kept locally, outside Git). For one-shoulder studies the
+  side was checked as: on a right shoulder the humerus lies to the patient's right of the scapula.
+
+### Selected case: `s0205` → `shoulder-mri-ts-s0205` in `data/imaging/datasets.json`
+
+- A right shoulder, matching the right-shoulder 3D model and the right side of the CT case.
+- Axial, proton-density weighted (TR 4970 / TE 34 ms), Siemens Skyra 3 T, 0.44 mm in plane, 2 mm slices every 2.6 mm,
+  32 slices, about 23° oblique.
+- The glenoid, labrum, subscapularis and deltoid are clearly shown. The humerus, scapula and clavicle masks fit the
+  cortex; the other side's masks are empty.
+- Shoulder only: no head or face.
+- Alternatives: s0145 (right, oblique sagittal T2), s0058 (right, axial PD, 81 years old), s0119 and s0395 (left,
+  oblique coronal T2).
+- Rejected: s0473 (humerus mask labelled right, scapula and clavicle labelled left), studies of 7-year-olds.
+
+**Limitations**
+
+- Pathology is unknown: the MRI dataset has no pathology field, and these are routine clinical studies.
+- The metadata does not say whether fat suppression was used; on review the fat looks suppressed.
+- One series only, so no T1/T2 comparison for the same patient, and reformats into other planes are coarse.
+- Bone masks only; no masks for muscles, tendons, labrum or capsule.
+
+**Status:** draft, awaiting a named anatomy and rights/privacy reviewer.
+
+### Sagittal and coronal cases
+
+Chosen from the dedicated studies by reviewing three slices each (25, 50 and 75 % through the bone masks) with mask
+outlines, kept locally outside Git.
+
+- **`s0145` → `shoulder-mri-ts-s0145`**: right shoulder, oblique sagittal T2 (TR 4210 / TE 72 ms), Siemens Skyra fit 3 T,
+  0.5 mm in plane, 3 mm slices every 3.6 mm, 27 slices, about 38° oblique. Shows the humeral head, acromion,
+  coracoid and clavicle, with the rotator cuff around the head. All three right-side masks fit.
+- **`s0119` → `shoulder-mri-ts-s0119`**: **left** shoulder, oblique coronal T2 with fat suppression on review
+  (TR 3738 / TE 72 ms), GE Discovery MR750w 3 T, 0.27 mm in plane, 3.2 mm slices every 3.5 mm, 21 slices, about 45°
+  oblique. The clearest view of the supraspinatus, subacromial space and glenohumeral joint in the set. On the most
+  posterior slices the humerus mask has small stray islands.
+- **Why the coronal is a left shoulder:** the only right-sided coronal study, s0689, is cut at an unusual angle and
+  has a humerus mask only. Alternative left coronal: s0395 (T2, 50 years old).
+- Both are shoulder-only (no head or face). Pathology unknown, as for s0205.

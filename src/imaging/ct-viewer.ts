@@ -65,6 +65,70 @@ const AXIS: Record<Plane, Enums.OrientationAxis> = {
   coronal: Enums.OrientationAxis.CORONAL,
   sagittal: Enums.OrientationAxis.SAGITTAL,
 };
+/** Cornerstone's standard camera for each plane (LPS), used to pick the nearest voxel axes on an oblique scan. */
+const STANDARD: Record<Plane, { normal: Types.Point3; up: Types.Point3 }> = {
+  axial: { normal: [0, 0, -1], up: [0, -1, 0] },
+  coronal: { normal: [0, -1, 0], up: [0, 0, 1] },
+  sagittal: { normal: [1, 0, 0], up: [0, 0, 1] },
+};
+const dot = (a: ArrayLike<number>, b: ArrayLike<number>) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+/** The volume's voxel axes (row-major 3x3 direction cosines, LPS) as three vectors. */
+const axesOf = (direction: ArrayLike<number>) => [0, 1, 2].map((i) => [direction[i * 3], direction[i * 3 + 1], direction[i * 3 + 2]] as Types.Point3);
+
+/**
+ * Cameras for the three planes lying exactly on the voxel grid, so an oblique scan (e.g. shoulder MRI tilted 20-45
+ * degrees) is shown as acquired instead of cut across. Each plane gets its own voxel axis as normal: the assignment
+ * that best matches the standard normals, with the acquired (thick-slice) axis kept for the acquisition plane when
+ * it is known. Choosing per plane is not enough: at 45 degrees two planes can pick the same axis. Up is the nearer of
+ * the plane's two in-plane axes to the standard up. The letters at the edges show the tilt.
+ */
+function gridOrientations(direction: ArrayLike<number>, spacing: ArrayLike<number>, acquisition?: Plane) {
+  const axes = axesOf(direction);
+  const thick = Math.max(...Array.from(spacing)) > 1.2 * Math.min(...Array.from(spacing)) ? Array.from(spacing).indexOf(Math.max(...Array.from(spacing))) : -1;
+  const perms = [[0, 1, 2], [0, 2, 1], [1, 0, 2], [1, 2, 0], [2, 0, 1], [2, 1, 0]]
+    .filter((perm) => !acquisition || thick < 0 || perm[PLANES.indexOf(acquisition)] === thick);
+  const score = (perm: number[]) => PLANES.reduce((t, p, i) => t + Math.abs(dot(axes[perm[i]], STANDARD[p].normal)), 0);
+  const best = perms.reduce((b, perm) => (score(perm) > score(b) ? perm : b), perms[0]);
+  const signed = (i: number, v: Types.Point3) => axes[i].map((c) => (dot(axes[i], v) < 0 ? -c : c)) as Types.Point3;
+  return Object.fromEntries(PLANES.map((p, i) => {
+    const n = best[i];
+    const [u1, u2] = [0, 1, 2].filter((k) => k !== n);
+    const u = Math.abs(dot(axes[u1], STANDARD[p].up)) >= Math.abs(dot(axes[u2], STANDARD[p].up)) ? u1 : u2;
+    return [p, { viewPlaneNormal: signed(n, STANDARD[p].normal), viewUp: signed(u, STANDARD[p].up) }];
+  })) as Record<Plane, { viewPlaneNormal: Types.Point3; viewUp: Types.Point3 }>;
+}
+
+type PlaneMeta = { imagePositionPatient: number[]; pixelSpacing: number[]; sliceThickness: number; rowPixelSpacing: number; columnPixelSpacing: number };
+/**
+ * Work around two geometry bugs in @cornerstonejs/nifti-volume-loader 5.28. Neither shows with cubic voxels (the CT).
+ * - Slice positions. It places slice i at origin + i * (dx * spacing_i, dy * spacing_j, dz * spacing_k), with
+ *   (dx, dy, dz) the slice direction, where every component should use the slice spacing (k). On the axial shoulder
+ *   MRI (0.44 x 0.44 x 2.6 mm, tilted 23 degrees) slices came out 2.26 mm apart instead of 2.6, and positions drifted
+ *   from the NIfTI affine by up to 9 mm.
+ * - Pixel spacing order. It sets pixelSpacing to [spacing_i, spacing_j], but Cornerstone reads it as [between rows,
+ *   between columns] = [spacing_j, spacing_i] (its rowPixelSpacing/columnPixelSpacing are right). With unequal in-plane
+ *   spacing (the sagittal shoulder MRI: 3.6 x 0.5 mm) the image was squeezed to a sliver.
+ * This rewrites each slice's metadata from the first slice: the slice direction recovered from the loader's own step,
+ * the slice spacing, and the pixel spacing in Cornerstone's order.
+ */
+function fixNiftiSlicePositions(imageIds: string[]) {
+  const gm = utilities.genericMetadataProvider;
+  const get = (id: string) => gm.get("imagePlaneModule", id) as PlaneMeta | undefined;
+  const a = get(imageIds[0]), b = imageIds.length > 1 ? get(imageIds[1]) : undefined;
+  if (!a) return;
+  const [si, sj] = a.pixelSpacing; // as the loader wrote it: [spacing_i, spacing_j]
+  const step = [si, sj, a.sliceThickness];
+  const dir = b ? [0, 1, 2].map((c) => (b.imagePositionPatient[c] - a.imagePositionPatient[c]) / step[c]) : [0, 0, 0];
+  imageIds.forEach((id, i) => {
+    const m = get(id)!;
+    gm.add(id, { type: "imagePlaneModule", metadata: {
+      ...m,
+      pixelSpacing: [sj, si],
+      imagePositionPatient: a.imagePositionPatient.map((o, c) => o + i * a.sliceThickness * dir[c]),
+    } });
+  });
+}
+
 /** Crosshair line colour per plane: a plane's line in the other views has that plane's colour. */
 export const PLANE_COLOURS: Record<Plane, string> = { axial: "rgb(255, 216, 77)", coronal: "rgb(114, 218, 122)", sagittal: "rgb(95, 180, 255)" };
 
@@ -117,6 +181,12 @@ export interface CtViewerOptions {
   elements: Record<Plane, HTMLDivElement>; // one element per plane; the caller lays them out (see setLayout)
   active?: Plane;
   layout?: Layout;
+  /** Lay each plane on the voxel grid (for oblique acquisitions such as shoulder MRI). Default: patient axes. */
+  gridAligned?: boolean;
+  /** The plane the series was acquired in; with gridAligned it keeps the thick-slice axis for this plane. */
+  acquisitionPlane?: Plane;
+  /** Name of the image in status messages, e.g. "CT" or "MRI". */
+  imageName?: string;
 }
 
 export class CtViewer {
@@ -158,18 +228,20 @@ export class CtViewer {
 
   private async load(onStatus?: (s: string) => void) {
     const abs = (u: string) => new URL(u, location.href).href; // the NIfTI loader requires absolute URLs
-    onStatus?.("Loading CT…");
+    onStatus?.(`Loading ${this.opts.imageName ?? "CT"}…`);
     const ctIds = await createNiftiImageIdsAndCacheMetadata({ url: abs(this.opts.ctUrl) });
+    fixNiftiSlicePositions(ctIds);
     const ct = await volumeLoader.createAndCacheVolume(this.ctVolumeId, { imageIds: ctIds });
 
     this.engine = new RenderingEngine(`${this.opts.id}-engine`);
+    const grid = this.opts.gridAligned ? gridOrientations(ct.direction, ct.spacing, this.opts.acquisitionPlane) : null;
     this.engine.setViewports(PLANES.map((p) => {
       this.el(p).oncontextmenu = (e) => e.preventDefault();
       return {
         viewportId: this.vpId(p),
         type: Enums.ViewportType.ORTHOGRAPHIC,
         element: this.el(p),
-        defaultOptions: { orientation: AXIS[p], background: [0, 0, 0] as Types.Point3 },
+        defaultOptions: { orientation: grid ? grid[p] : AXIS[p], background: [0, 0, 0] as Types.Point3 },
       };
     }));
     ct.load?.();
@@ -211,10 +283,11 @@ export class CtViewer {
       // segmentations from derived labelmaps; a plainly loaded volume gets an actor but no voxel data on the GPU.
       const srcId = `nifti-volume:${this.opts.id}-labels-src`;
       const labIds = await createNiftiImageIdsAndCacheMetadata({ url: abs(this.opts.labelsUrl) });
+      fixNiftiSlicePositions(labIds);
       const src = await volumeLoader.createAndCacheVolume(srcId, { imageIds: labIds });
       await new Promise<void>((resolve) => (src.load ? src.load(() => resolve()) : resolve()));
       await new Promise<void>((resolve) => (ct.load ? ct.load(() => resolve()) : resolve()));
-      if (src.dimensions.join() !== ct.dimensions.join()) throw new Error("Label volume grid differs from the CT");
+      if (src.dimensions.join() !== ct.dimensions.join()) throw new Error("Label volume grid differs from the image");
       this.labelVolumeId = `${this.opts.id}-labelmap`;
       const lab = volumeLoader.createAndCacheDerivedLabelmapVolume(this.ctVolumeId, { volumeId: this.labelVolumeId });
       lab.voxelManager.setCompleteScalarDataArray!(src.voxelManager.getCompleteScalarDataArray() as ArrayLike<number>);
@@ -382,7 +455,8 @@ export class CtViewer {
     const n = cam.viewPlaneNormal!, f = cam.focalPoint!;
     const d = (world[0] - f[0]) * n[0] + (world[1] - f[1]) * n[1] + (world[2] - f[2]) * n[2];
     const ct = cache.getVolume(this.ctVolumeId)!;
-    const spacing = Math.abs(n[0]) * ct.spacing[0] + Math.abs(n[1]) * ct.spacing[1] + Math.abs(n[2]) * ct.spacing[2];
+    // Slice spacing along the normal, as Cornerstone computes it (on a grid-aligned plane: that voxel axis's spacing).
+    const spacing = utilities.getSpacingInNormalDirection(ct, n);
     // Slice indices increase along the view-plane normal (checked against label extents in all three planes;
     // annotations alone could not show the sign, because they lie on the current slice where d is 0).
     const idx = vp.getSliceIndex() + Math.round(d / spacing);
@@ -434,10 +508,11 @@ export class CtViewer {
   private referencedImageIdFor(plane: Plane, world: Types.Point3): string | undefined {
     const vp = this.vp(plane) as Types.IVolumeViewport & { getImageIds?: () => string[] };
     const ids = (cache.getVolume(this.ctVolumeId)?.imageIds ?? []) as string[];
-    if (plane !== "axial" || !ids.length) return undefined; // only axial slices are source images; others are reformats
     const ct = cache.getVolume(this.ctVolumeId)!;
+    // Cornerstone's image ids are the volume's k frames, so only a plane parallel to them (normal along the voxel k
+    // axis) has one; the other planes are reformats.
+    if (!ids.length || Math.abs(dot(axesOf(ct.direction)[2], vp.getCamera().viewPlaneNormal!)) < 0.99) return undefined;
     const k = Math.round((utilities.transformWorldToIndexContinuous(ct.imageData, world) as number[])[2]);
-    void vp;
     return ids[Math.max(0, Math.min(ids.length - 1, k))];
   }
 
@@ -479,7 +554,7 @@ export class CtViewer {
     await utilities.jumpToSlice(this.el(p), { imageIndex: Math.max(0, Math.min(n - 1, Math.round(index))) });
   }
 
-  /** Window/level in Hounsfield units, applied to all planes. */
+  /** Window/level (Hounsfield units on CT, signal units on MRI), applied to all planes. */
   setWindow(width: number, centre: number) {
     for (const p of PLANES) this.vp(p).setProperties({ voiRange: { lower: centre - width / 2, upper: centre + width / 2 } }, this.ctVolumeId);
     this.render();
@@ -519,7 +594,7 @@ export class CtViewer {
     this.render();
   }
 
-  /** Label value and CT number under a canvas position (CSS pixels relative to that plane's element). */
+  /** Label value and image value (CT number or MR signal) under a canvas position (CSS pixels relative to that plane's element). */
   sample(p: Plane, x: number, y: number): { label: number; hu: number | null; ijk: Types.Point3 } | null {
     const world = this.vp(p).canvasToWorld([x, y] as Types.Point2);
     const ct = cache.getVolume(this.ctVolumeId);

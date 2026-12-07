@@ -174,6 +174,110 @@
           "The model is the right shoulder only (like the right wrist), so left-side objects are not in it."
         ]
       }
+    },
+    {
+      "id": "totalsegmentator-mri-v3.0.0",
+      "title": "TotalSegmentator MRI dataset v3.0.0",
+      "asset": "p2-totalsegmentator-mri-v3.0.0",
+      "modality": "MRI",
+      "format": "NIfTI (mri.nii.gz + one binary mask per structure)",
+      "coordinate_space": "NIfTI world space (RAS+, mm); masks share the MRI grid",
+      "review_status": "draft",
+      "source_restriction": "Only 'usb' cases (University Hospital Basel). 'idc' cases stay excluded until each one's IDC collection and licence are traced (asset manifest).",
+      "label_map": {
+        "note": "Shoulder module subset for MRI. Targets are the same as in the CT label map (totalsegmentator-ct-v2.0.1), so CT, MRI and the 3D atlas share concept ids.",
+        "source_labels": "TotalSegmentator MRI v3.0.0, 50 classes",
+        "labels": [
+          {
+            "label": "humerus_left",
+            "side": "left",
+            "targets": [
+              {
+                "za_object": "Humerus.l",
+                "concept": "humerus",
+                "ta2": "1180",
+                "concept_in_model": true,
+                "object_in_model": false
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "humerus_right",
+            "side": "right",
+            "targets": [
+              {
+                "za_object": "Humerus.r",
+                "concept": "humerus",
+                "ta2": "1180",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "scapula_left",
+            "side": "left",
+            "targets": [
+              {
+                "za_object": "Scapula.l",
+                "concept": "scapula",
+                "ta2": "1143",
+                "concept_in_model": true,
+                "object_in_model": false
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "scapula_right",
+            "side": "right",
+            "targets": [
+              {
+                "za_object": "Scapula.r",
+                "concept": "scapula",
+                "ta2": "1143",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "clavicula_left",
+            "side": "left",
+            "targets": [
+              {
+                "za_object": "Clavicle.l",
+                "concept": "clavicle",
+                "ta2": "1168",
+                "concept_in_model": true,
+                "object_in_model": false
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "clavicula_right",
+            "side": "right",
+            "targets": [
+              {
+                "za_object": "Clavicle.r",
+                "concept": "clavicle",
+                "ta2": "1168",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          }
+        ],
+        "not_available": "Around the shoulder the MRI model labels only the humerus, scapula and clavicle. Rotator cuff, deltoid, biceps tendon, labrum, capsule, ligaments and vessels have no mask: they can only be shown as reviewed hand annotations.",
+        "mapping_notes": [
+          "Same mapping as the CT label map for these six labels."
+        ]
+      }
     }
   ],
   "cases": [
@@ -182,6 +286,7 @@
       "dataset": "totalsegmentator-ct-v2.0.1",
       "source_case": "s0197",
       "region": "shoulder",
+      "side": "both",
       "review_status": "draft",
       "selection": "From 177 no_pathology cases whose study type covers the shoulder girdle, 8 have all six shoulder bones complete (> 3 voxels from every face) with laterality and situs checks passing (provenance/imaging/shoulder-case-review.csv). Six of these start at the neck (no face). s0197 has by far the fewest air-like voxels (<= -1015 HU) within 2 voxels of the shoulder-bone masks: 5, all beside the left clavicle (likely thin skin over the clavicle), against 137 to 2047 per worst bone in the other five. This is a sign the bones are not clipped by the reconstructed field of view. It also has little obliquity (0.7 deg). Alternative: s0931 (CT angiography, arms nearer the anatomical position, useful for the vascular labels; 86 years old, 3 deg oblique).",
       "meta": {
@@ -228,6 +333,178 @@
         "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)",
         "Shoulder model extracted and its 191 concept/instance records generated (unreviewed); shoulder region stays 'planned' until reviewed",
         "Web-format export (kept outside Git) and viewer integration"
+      ]
+    },
+    {
+      "id": "shoulder-mri-ts-s0205",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0205",
+      "region": "shoulder",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "From the 915 usb MRI cases, 22 are dedicated shoulder or upper-limb studies (meta.csv study_type). Their bone masks were checked for side (on a right shoulder the humerus lies to the patient's right of the scapula, and the reverse on a left) and reviewed on one slice each. s0205 is a right shoulder, matching the right-shoulder 3D model and the right side of the CT case: axial, proton-density weighted at 3 T, 0.44 mm in plane, with the glenoid, labrum, subscapularis and deltoid clearly shown and well-fitting humerus, scapula and clavicle masks. Rejected: s0473 (humerus mask right, scapula and clavicle masks left), studies of 7-year-olds, and the 29 body MRIs that contain both shoulders (shoulders small and blurred; most include the head). Alternatives: s0145 (right, oblique sagittal T2), s0058 (right, axial PD, 81 years old), s0119 and s0395 (left, oblique coronal T2).",
+      "meta": {
+        "study_type": "mri shoulder",
+        "age": 53,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "field_strength_t": 3,
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 4970,
+        "echo_time_ms": 34,
+        "sequence": "Proton-density weighted (from TR/TE). Fat appears suppressed on review, but the metadata does not say so.",
+        "slice_thickness_mm": 2,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "sha256": "8f5cf4e911be7311b0dbfb02dd3a2acc2dccbae0938ce11a4e88c7419edc3443",
+          "bytes": 3771799,
+          "shape": [320, 320, 32],
+          "spacing_mm": [0.4375, 0.4375, 2.6],
+          "acquisition_plane": "axial",
+          "orientation": "Axial acquisition, about 23 degrees oblique to the RAS axes (voxel axes nearest R, A, S; sform_code 2, qform_code 0; xyzt_units unset, mm assumed). Slices 2 mm thick with 0.6 mm gaps.",
+          "affine": [[0.4218, 0.0074, -0.6887, 43.7127], [0.0276, 0.4177, 0.7557, -72.0419], [0.1128, -0.1299, 2.3905, -8.8461], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, 0 to 790, no scaling). No Hounsfield units."
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid; 3 non-empty: humerus_right, scapula_right, clavicula_right)",
+          "mask_set_sha256": "fbb865405b08301a32224d5704f093430534c0723a91ce5e6f148e8bb0faf751",
+          "alignment": "Shape and affine identical to the MRI. Outlines follow the cortex of the humeral head and glenoid on review.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (only right-side masks; the humerus lies to the patient's right of the scapula in RAS space). A single-shoulder study has no midline, so the side rests on the header and the masks agreeing.",
+        "field_of_view": "Shoulder only: no face or head. The humerus, scapula and clavicle all run out of the field of view, as expected for a shoulder study.",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: anatomy of the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)",
+        "Soft-tissue structures (rotator cuff, labrum, deltoid) need hand annotations: there are no masks for them"
+      ]
+    },
+    {
+      "id": "shoulder-mri-ts-s0145",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0145",
+      "region": "shoulder",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "From the 22 dedicated shoulder or upper-limb studies among the 915 usb MRI cases (see shoulder-mri-ts-s0205 and provenance/imaging/shoulder-mri-case-review.csv), reviewed on three slices each with mask outlines. s0145 is the sagittal view of the shoulder MRI set: a right shoulder (like the 3D model and s0205), oblique sagittal T2 at 3 T, showing the humeral head, acromion, coracoid and clavicle with the rotator cuff around the head. Its humerus, scapula and clavicle masks fit. Alternative: s0952 (left, sagittal T1, but a 7-year-old: not used).",
+      "meta": {
+        "study_type": "mri shoulder",
+        "age": 51,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra_fit",
+        "field_strength_t": 3,
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 4210,
+        "echo_time_ms": 72,
+        "sequence": "T2 weighted (from TR/TE). Fat appears suppressed on review, but the metadata does not say so.",
+        "slice_thickness_mm": 3,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "test"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "sha256": "c2cf998c16c6ca208c1785a8d8852ecbf5808f2fd2662848116f7d033a7c3470",
+          "bytes": 2631019,
+          "shape": [27, 320, 320],
+          "spacing_mm": [3.6, 0.5, 0.5],
+          "acquisition_plane": "sagittal",
+          "orientation": "Sagittal acquisition along the first voxel axis, about 38 degrees oblique to the RAS axes (oblique sagittal, along the scapular plane; sform_code 2, qform_code 0; xyzt_units unset, mm assumed). Slices 3 mm thick every 3.6 mm.",
+          "affine": [[2.827, -0.2809, -0.1302, 121.6857], [2.1917, 0.3885, 0.0798, -71.6589], [0.4056, -0.1419, 0.4761, -47.1869], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, 0 to 390, no scaling). No Hounsfield units."
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid; 3 non-empty: humerus_right, scapula_right, clavicula_right)",
+          "mask_set_sha256": "05333dd0ed84e640ddc3b9042093a79da6b64ea48ae18ce734c59487eb2790c8",
+          "alignment": "Shape and affine identical to the MRI. Outlines follow the humeral head, acromion and clavicle on review.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (only right-side masks; the humerus lies to the patient's right of the scapula in RAS space). A single-shoulder study has no midline, so the side rests on the header and the masks agreeing.",
+        "field_of_view": "Shoulder only: no face or head.",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: anatomy of the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)",
+        "Soft-tissue structures (rotator cuff, deltoid) need hand annotations: there are no masks for them"
+      ]
+    },
+    {
+      "id": "shoulder-mri-ts-s0119",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0119",
+      "region": "shoulder",
+      "side": "left",
+      "review_status": "draft",
+      "selection": "From the 22 dedicated shoulder or upper-limb studies among the 915 usb MRI cases (see shoulder-mri-ts-s0205 and provenance/imaging/shoulder-mri-case-review.csv), reviewed on three slices each with mask outlines. s0119 is the coronal view of the shoulder MRI set: oblique coronal T2 with fat suppression at 3 T, 0.27 mm in plane, the clearest view of the supraspinatus, the subacromial space and the glenohumeral joint in the set. It is a LEFT shoulder: no right-sided oblique coronal study was usable (s0689, the only one, is cut at an unusual angle and has a humerus mask only). Alternative: s0395 (left, oblique coronal T2, 50 years old).",
+      "meta": {
+        "study_type": "mri shoulder",
+        "age": 27,
+        "sex": "f",
+        "manufacturer": "ge",
+        "scanner_model": "DISCOVERY MR750w",
+        "field_strength_t": 3,
+        "scanning_sequence": "RM",
+        "repetition_time_ms": 3738,
+        "echo_time_ms": 71.808,
+        "sequence": "T2 weighted (from TR/TE), fat suppressed on review; the metadata does not say so.",
+        "slice_thickness_mm": 3.2,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "sha256": "954887084526284b91fcedeaa439931888f16ebdcdc085de3ba40a6488208b0a",
+          "bytes": 7167519,
+          "shape": [512, 21, 512],
+          "spacing_mm": [0.2734, 3.5001, 0.2734],
+          "acquisition_plane": "coronal",
+          "orientation": "Coronal acquisition along the second voxel axis, about 45 degrees oblique to the RAS axes (oblique coronal, along the supraspinatus; sform_code 2, qform_code 0; xyzt_units unset, mm assumed). Slices 3.2 mm thick every 3.5 mm. At 45 degrees the coronal and sagittal axes are nearly tied, so the viewer assigns the acquired axis to coronal from this record.",
+          "affine": [[0.1932, 2.3468, 0.0619, -220.6853], [-0.1922, 2.4555, 0.0318, -6.9812], [-0.0221, -0.845, 0.2644, 33.0243], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, 0 to 4168, no scaling). No Hounsfield units."
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid; 3 non-empty: humerus_left, scapula_left, clavicula_left)",
+          "mask_set_sha256": "a15b0b34c59b70b79b5a6e4af237721170c40b563cd4ff004f3617577d0a15ec",
+          "alignment": "Shape and affine identical to the MRI. Outlines follow the humeral head, glenoid, acromion and clavicle on review; on the most posterior slices the humerus mask has small stray islands.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (only left-side masks; the humerus lies to the patient's left of the scapula in RAS space). A single-shoulder study has no midline, so the side rests on the header and the masks agreeing.",
+        "field_of_view": "Shoulder only: no face or head.",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "side": "Left shoulder. The 3D atlas model is right-sided, so its links open the right-side structure of the same name."
+      },
+      "outstanding": [
+        "Named reviewer: anatomy of the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)",
+        "Soft-tissue structures (supraspinatus, deltoid, labrum) need hand annotations: there are no masks for them"
       ]
     }
   ],

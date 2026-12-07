@@ -7,9 +7,9 @@ import { checkMaskReviewFile, serialiseMaskReviewFile, type MaskReviewFile } fro
 
 // Phase 2 imaging (spec 4.3, 5.1): exported cases live in local/imaging/<case>/ (git-ignored) and are served by the
 // DEV server only, at /local-imaging/<case>/<file>. They are never copied into public/ or a build, because the
-// source data is not cleared for publication. Only the three files export_case.py writes can be requested.
+// source data is not cleared for publication. Only the files export_case.py writes can be requested.
 const LOCAL_IMAGING = fileURLToPath(new URL("./local/imaging/", import.meta.url));
-const ALLOWED = /^\/local-imaging\/([a-z0-9][a-z0-9-]{0,80})\/(ct\.nii\.gz|labels\.nii\.gz|case\.json)$/;
+const ALLOWED = /^\/local-imaging\/([a-z0-9][a-z0-9-]{0,80})\/(ct\.nii\.gz|mri\.nii\.gz|labels\.nii\.gz|case\.json)$/;
 
 function localImaging(): Plugin {
   return {

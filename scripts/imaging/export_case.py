@@ -3,14 +3,18 @@
 Read-only on the dataset. Writes OUTSIDE Git, to local/imaging/<case id>/ (ignored by .gitignore), because the
 source data is not cleared for publication (asset manifest: distributed false, not-publishable):
 
-  ct.nii.gz       the original CT, byte-for-byte (checked against the SHA-256 in data/imaging/datasets.json)
-  labels.nii.gz   one uint8 label volume on the CT grid; value k = the k-th label in the dataset's label_map
+  ct.nii.gz or    the original image (the case's CT or MR series), byte-for-byte, checked against the SHA-256 in
+  mri.nii.gz      data/imaging/datasets.json
+  labels.nii.gz   one uint8 label volume on the image grid; value k = the k-th label in the dataset's label_map
                   (1-based, 0 = background). Built from the binary TotalSegmentator masks; where masks overlap,
-                  the later label wins and the overlap is counted in the report.
-  case.json       label table (value, TotalSegmentator label, concept targets, colour), checksums, voxel counts
+                  the later label wins and the overlap is counted in the report. Labels whose mask is empty on this
+                  case (e.g. the other side on a one-shoulder MRI) are left out of the table; values stay k.
+  case.json       image (file, modality, starting window), label table (value, TotalSegmentator label, concept
+                  targets, colour), checksums, voxel counts
 
 Usage: python -I scripts/imaging/export_case.py <dataset_root> <repo_root> <case_id>
   e.g. python -I scripts/imaging/export_case.py D:/.../Totalsegmentator_dataset_v201 . shoulder-ct-ts-s0197
+       python -I scripts/imaging/export_case.py D:/.../Totalsegmentator_dataset_v300 . shoulder-mri-ts-s0205
 """
 import hashlib
 import json
@@ -39,29 +43,41 @@ def sha256(path):
     return h.hexdigest()
 
 
+def starting_window(img, modality):
+    """CT opens in a bone window (HU). MR signal has no fixed scale, so its window spans the 1st to 99.5th
+    percentile of the non-zero voxels (outside the patient is 0)."""
+    if modality == "CT":
+        return {"width": 1800, "centre": 400}
+    v = np.asarray(img.dataobj)
+    lo, hi = np.percentile(v[v > 0], [1, 99.5])
+    return {"width": round(float(hi - lo)), "centre": round(float(hi + lo) / 2)}
+
+
 def main():
     with open(os.path.join(REPO, "data", "imaging", "datasets.json"), encoding="utf-8") as f:
         reg = json.load(f)
     case = next(c for c in reg["cases"] if c["id"] == CASE_ID)
     ds = next(d for d in reg["datasets"] if d["id"] == case["dataset"])
-    ct_series = next(s for s in case["series"] if s["id"] == "ct")
+    series = next(s for s in case["series"] if s["modality"] != "SEG")  # the image series (CT or MR)
     src = os.path.join(DATA_ROOT, case["source_case"])
-    ct_path = os.path.join(src, "ct.nii.gz")
-    if sha256(ct_path) != ct_series["sha256"]:
-        sys.exit("CT checksum does not match data/imaging/datasets.json; refusing to export")
+    img_path = os.path.join(src, series["file"])
+    if sha256(img_path) != series["sha256"]:
+        sys.exit("Image checksum does not match data/imaging/datasets.json; refusing to export")
 
     out = os.path.join(REPO, "local", "imaging", CASE_ID)
     os.makedirs(out, exist_ok=True)
-    shutil.copyfile(ct_path, os.path.join(out, "ct.nii.gz"))
+    shutil.copyfile(img_path, os.path.join(out, series["file"]))
 
-    ct = nib.load(ct_path)
-    labels = np.zeros(ct.shape, dtype=np.uint8)
+    img = nib.load(img_path)
+    labels = np.zeros(img.shape, dtype=np.uint8)
     table, overlap = [], 0
     for k, entry in enumerate(ds["label_map"]["labels"], start=1):
         m_img = nib.load(os.path.join(src, "segmentations", f"{entry['label']}.nii.gz"))
-        if m_img.shape != ct.shape or np.abs(m_img.affine - ct.affine).max() > 1e-2:
-            sys.exit(f"{entry['label']}: mask grid differs from the CT")
+        if m_img.shape != img.shape or np.abs(m_img.affine - img.affine).max() > 1e-2:
+            sys.exit(f"{entry['label']}: mask grid differs from the image")
         m = np.asarray(m_img.dataobj) > 0
+        if not m.any():
+            continue  # not on this scan
         overlap += int((labels[m] > 0).sum())
         labels[m] = k
         table.append({
@@ -72,7 +88,7 @@ def main():
             "colour": list(PALETTE[(k - 1) % len(PALETTE)]),
             "voxels": int(m.sum()),
         })
-    lab_img = nib.Nifti1Image(labels, ct.affine, header=ct.header.copy())
+    lab_img = nib.Nifti1Image(labels, img.affine, header=img.header.copy())
     lab_img.set_data_dtype(np.uint8)
     lab_img.header["scl_slope"], lab_img.header["scl_inter"] = 1, 0
     lab_img.header["descrip"] = b""
@@ -85,7 +101,8 @@ def main():
         "asset": ds["asset"],
         "review_status": case["review_status"],
         "notice": "Local development copy. Not cleared for publication; do not upload or commit.",
-        "ct": {"file": "ct.nii.gz", "sha256": ct_series["sha256"], "shape": list(ct.shape)},
+        "image": {"file": series["file"], "modality": series["modality"], "sha256": series["sha256"],
+                  "shape": list(img.shape), "window": starting_window(img, series["modality"])},
         "labels": {"file": "labels.nii.gz", "sha256": sha256(lab_path), "overlapping_voxels": overlap},
         "table": table,
     }

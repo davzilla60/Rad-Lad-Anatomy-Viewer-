@@ -1,0 +1,144 @@
+// Viewing-mode switch shared by the 3D atlas and the imaging page: 3D Anatomy, CT Anatomy, MRI Anatomy.
+// Each mode is one link (icon + text, the whole tile clickable). Switching keeps the region, and the structure and
+// side where the target page supports them: the atlas opens that structure, the imaging page jumps to its label.
+// CT and MRI exist only on the dev server for now (draft cases), so the atlas loads this module in DEV only.
+import registry from "../../data/imaging/datasets.json";
+import { h } from "./dom";
+
+export type ViewMode = "3d" | "ct" | "mri";
+export interface ModeContext {
+  region?: string;
+  structure?: string;
+  side?: string | null;
+  /** On the imaging page: stay in the learner view when switching between CT and MRI. */
+  learner?: boolean;
+}
+
+const MODES: { id: ViewMode; short: string; name: string; modality?: string }[] = [
+  { id: "3d", short: "3D", name: "3D model" },
+  { id: "ct", short: "CT", name: "CT scan", modality: "CT" },
+  { id: "mri", short: "MRI", name: "MRI scan", modality: "MRI" },
+];
+
+// Icons: 24 x 24, drawn with the current text colour. Built with createElementNS (no innerHTML, see dom.ts).
+type Shape = [string, Record<string, string | number>];
+const ICONS: Record<ViewMode, Shape[]> = {
+  // An isometric cube.
+  "3d": [
+    ["path", { d: "M12 2.6 20.6 7.4v9.2L12 21.4 3.4 16.6V7.4Z" }],
+    ["path", { d: "M3.4 7.4 12 12.2l8.6-4.8M12 12.2v9.2" }],
+  ],
+  // A CT gantry: a thick ring with the patient's cross-section inside, on a table.
+  ct: [
+    ["circle", { cx: 12, cy: 10.5, r: 7.6, "stroke-width": 3 }],
+    ["ellipse", { cx: 12, cy: 10.5, rx: 3.1, ry: 2.3, fill: "currentColor", "fill-opacity": 0.35 }],
+    ["path", { d: "M2.5 21h19M12 18.1V21" }],
+  ],
+  // An MRI scanner: a deep box-shaped magnet with a bore, field lines and a table.
+  mri: [
+    ["rect", { x: 2.6, y: 3.4, width: 18.8, height: 14.6, rx: 3.2 }],
+    ["circle", { cx: 12, cy: 10.7, r: 4.3 }],
+    ["path", { d: "M5.4 7.6c-1 2-1 4.2 0 6.2M18.6 7.6c1 2 1 4.2 0 6.2M6.5 21h11M12 18v3" }],
+  ],
+};
+function icon(mode: ViewMode): SVGSVGElement {
+  const NS = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(NS, "svg");
+  for (const [k, v] of Object.entries({ viewBox: "0 0 24 24", width: 24, height: 24, fill: "none", stroke: "currentColor", "stroke-width": 1.8, "stroke-linecap": "round", "stroke-linejoin": "round", "aria-hidden": "true", focusable: "false" })) svg.setAttribute(k, String(v));
+  for (const [tag, attrs] of ICONS[mode]) {
+    const el = document.createElementNS(NS, tag);
+    for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, String(v));
+    svg.append(el);
+  }
+  return svg;
+}
+
+type Case = (typeof registry.cases)[number] & { side?: string };
+/** The registered case to open for a modality and region: same side (or both sides) first, then registry order. */
+export function caseFor(modality: string, region: string | undefined, side?: string | null): Case | undefined {
+  if (!region) return undefined;
+  const cases = (registry.cases as Case[]).filter((c) => c.region === region &&
+    registry.datasets.find((d) => d.id === c.dataset)?.modality === modality);
+  const fits = (c: Case) => !side || c.side === side || c.side === "both";
+  return cases.find(fits) ?? cases[0];
+}
+
+function hrefFor(mode: (typeof MODES)[number], ctx: ModeContext): string | null {
+  if (mode.id === "3d") {
+    const q = new URLSearchParams();
+    if (ctx.region) { q.set("page", "viewer"); q.set("region", ctx.region); }
+    if (ctx.region && ctx.structure) q.set("structure", ctx.structure);
+    if (ctx.region && ctx.structure && ctx.side) q.set("side", ctx.side);
+    return `./${q.size ? `?${q}` : ""}`;
+  }
+  const c = caseFor(mode.modality!, ctx.region, ctx.side);
+  if (!c) return null;
+  const q = new URLSearchParams({ dataset: c.id });
+  if (ctx.structure) q.set("structure", ctx.structure);
+  if (ctx.structure && ctx.side) q.set("side", ctx.side);
+  if (ctx.learner) q.set("learner", "1");
+  return `./imaging.html?${q}`;
+}
+
+const words = (s: string) => s.replace(/-/g, " ");
+
+/**
+ * The switch. `getContext` is read whenever the links may be used (hover, focus, click) and on `refresh()`, so it
+ * follows the page's current region and structure without reloading.
+ */
+export function modeSwitch(active: ViewMode, getContext: () => ModeContext): HTMLElement & { refresh(): void } {
+  const links = MODES.map((m) => {
+    const a = h("a", { class: "mode-tile", "data-mode": m.id },
+      h("span", { class: "mode-icon" }), h("span", { class: "mode-text" }, h("span", { class: "mode-short" }, m.short), h("span", { class: "mode-word" }, " Anatomy")));
+    a.querySelector(".mode-icon")!.append(icon(m.id));
+    return { m, a };
+  });
+  const nav = h("nav", { class: "mode-switch", "aria-label": "Viewing mode" }, links.map((l) => l.a)) as HTMLElement & { refresh(): void };
+
+  nav.refresh = () => {
+    const ctx = getContext();
+    for (const { m, a } of links) {
+      const isActive = m.id === active;
+      const href = hrefFor(m, ctx);
+      a.classList.toggle("active", isActive);
+      if (isActive) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+      if (href && !isActive) {
+        a.setAttribute("href", href);
+        a.removeAttribute("aria-disabled");
+      } else if (isActive) {
+        a.setAttribute("href", location.href); // focusable; a click does nothing (see below)
+        a.removeAttribute("aria-disabled");
+      } else {
+        a.removeAttribute("href");
+        a.setAttribute("aria-disabled", "true");
+        a.tabIndex = 0; // still reachable, so keyboard users hear why it is unavailable
+      }
+      const what = ctx.structure ? ` (${words(ctx.structure)}${ctx.side ? `, ${ctx.side}` : ""})` : ctx.region ? ` (${words(ctx.region)})` : "";
+      const why = isActive ? "You are here"
+        : href ? `Open the ${m.name}${what}`
+          : ctx.region ? `No ${m.short} scan of the ${words(ctx.region)} yet` : `Choose a region first`;
+      a.title = why;
+      a.setAttribute("aria-label", `${m.short} Anatomy${isActive ? " (current)" : href ? "" : ` – unavailable: ${why}`}`);
+    }
+  };
+  // Keep the links current right before they are used; the page may have changed region or structure since.
+  for (const ev of ["pointerenter", "focusin"]) nav.addEventListener(ev, () => nav.refresh());
+  nav.addEventListener("click", (e) => {
+    const a = (e.target as Element).closest("a.mode-tile");
+    if (!a) return;
+    if (a.classList.contains("active") || a.getAttribute("aria-disabled") === "true") { e.preventDefault(); return; }
+    nav.refresh(); // in case the context changed between hover and click
+  });
+  // Left/Right (and Home/End) move between the tiles; Tab still moves through them in order.
+  nav.addEventListener("keydown", (e) => {
+    const i = links.findIndex((l) => l.a === document.activeElement);
+    if (i < 0) return;
+    const next = e.key === "ArrowRight" ? (i + 1) % links.length : e.key === "ArrowLeft" ? (i - 1 + links.length) % links.length
+      : e.key === "Home" ? 0 : e.key === "End" ? links.length - 1 : -1;
+    if (next < 0) return;
+    e.preventDefault();
+    links[next].a.focus();
+  });
+  nav.refresh();
+  return nav;
+}

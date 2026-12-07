@@ -298,9 +298,77 @@ limited to what a named reviewer approved.
 - **Not done:** publishing. Showing a reviewed case on the public site needs the case itself approved (rights and
   privacy), and a release step that copies only approved items and the needed images into the build.
 
+## Step 12: shoulder MRI cases (7 December 2026)
+
+- **Search.** Checked the 915 `usb` cases of TotalSegmentator MRI v3.0.0 (read-only;
+  `scripts/imaging/review_shoulder_mri_cases.py`, metrics in `provenance/imaging/shoulder-mri-case-review.csv`).
+  22 are dedicated shoulder or upper-limb studies of good quality. The body MRIs that include both shoulders are too
+  coarse to teach from.
+- **Selected `s0205`** as draft case `shoulder-mri-ts-s0205`: a right shoulder, axial proton-density, 3 T, 0.44 mm in
+  plane. Registered with the new dataset `totalsegmentator-mri-v3.0.0`, whose label map has the six shoulder bones
+  with the same concept targets as the CT, so CT, MRI and the 3D atlas share concept ids. Image checksum matches
+  the inventory.
+- **Export.** `export_case.py` now handles any image series (`ct.nii.gz` or `mri.nii.gz`), skips labels whose mask is
+  empty on the case, and writes the modality and a starting window into `case.json`. The CT case was re-exported in
+  the new format: its labels file is byte-identical (SHA-256 `7f9832c7…`), so mask reviews made on it stay valid.
+- **Viewer.**
+  - Planes can lie on the voxel grid (`gridAligned`), so the tilted axial MRI is shown as acquired.
+  - MRI opens in a single plane, with windows based on its signal range and "signal" in the readout.
+  - Annotations record the series id (`mri`). In the 3D atlas, "On a real scan" lists the CT and the MRI, with
+    "Show on MRI".
+- **Bug found and worked around.** Cornerstone's NIfTI loader scales the slice step per axis with the in-plane
+  spacing. On the CT (cubic voxels) this has no effect; on the MRI it put slices 2.26 mm apart instead of 2.6, and a
+  test landmark landed 9 mm from where the NIfTI affine puts its voxel. `fixNiftiSlicePositions()` corrects the slice
+  positions after loading.
+- **Checked in the browser** (test files deleted afterwards):
+  - The MRI and its masks line up; the patient's right is on the viewer's left.
+  - Slice ranges of all three masks match the label file (humerus 13–32, scapula 7–32, clavicle 1–7 of 32).
+  - A landmark saved on the clavicle lies on the clavicle mask. Its patient-space point equals the affine applied to
+    its voxel index (to 0.01 mm), and it reloads at the same place.
+  - The CT case is unchanged: right humerus ranges are still axial 15–41, coronal 30–64, sagittal 27–57.
+- The atlas bundle changes only by the modality field in its case list; no MRI or imaging code is in the build.
+- 31/31 tests and `validate` pass. The new viewer code is not unit-tested: it needs WebGL and Cornerstone, so it was
+  checked in the browser.
+- **Coronal and sagittal MRI added** (same day), so each standard plane has an MRI:
+  - `shoulder-mri-ts-s0145`: right shoulder, oblique sagittal T2.
+  - `shoulder-mri-ts-s0119`: oblique coronal T2 with fat suppression. It is a **left** shoulder: the only right-sided
+    coronal study was unusable.
+  - Each case opens in the plane it was acquired in (`acquisition_plane` in the series record).
+  - The case information panel links to the other scans of the region, keeping the structure.
+- **Two more viewer fixes found with these scans:**
+  - At 45° (s0119) choosing a voxel axis per plane gave the coronal and sagittal planes the same axis. The axes are now
+    assigned to the three planes together, with the thick-slice axis kept for the acquisition plane.
+  - A second loader bug: `pixelSpacing` is written in the wrong order, which only matters when the in-plane spacings
+    differ (s0145: 3.6 × 0.5 mm, shown as a sliver). `fixNiftiSlicePositions()` now corrects it too.
+- **Checked on all three MRI cases:**
+  - Each opens in its acquired plane with the masks in place.
+  - The mask slice ranges match the label files.
+  - A landmark lies on the right mask, its patient-space point equals the NIfTI affine applied to its voxel index (to
+    0.01 mm), and it reloads at the same place.
+  - The CT and s0205 ranges are unchanged.
+  - Test files were deleted.
+- **Not done:**
+  - CT and MRI side by side.
+  - Hand annotations of soft tissue (rotator cuff, labrum).
+  - A named reviewer for the three MRI cases. Their pathology is unknown.
+
+## Step 13: viewing-mode switch (7 December 2026)
+
+- **Done:** one switch for 3D Anatomy, CT Anatomy and MRI Anatomy in the top bar of both pages. Each tile has an icon and
+  a label, is fully clickable, and shows the active mode. Switching keeps the region, and the structure and side where
+  supported. Details in `src/imaging/README.md`.
+- **Checked:**
+  - Links follow the selection on the atlas and on the CT and MRI pages (a left humerus opens the left coronal MRI).
+  - Unavailable modes are greyed out with a reason (home page, wrist).
+  - Keyboard navigation with a visible focus ring.
+  - Layout at 1600 px, 1400 px, tablet (768 px) and mobile (375 px).
+  - 31/31 tests, validation and the preview build pass. The preview bundle has no switch code.
+- **Not done:** the switch is not in production builds, because CT and MRI are still draft cases.
+
 ## Next steps
 
-1. Review and approve or restrict the three source records, the s0197 case and the shoulder model.
+1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,
+   s0119) and the shoulder model.
 2. Resolve the TypeScript 7.0.2 antivirus block: check whether it is a false positive, or pin another version.
    Then run `npm run typecheck`. The new imaging code has not been type-checked.
 3. Publishing path for reviewed imaging: approve a case (rights, privacy, alignment), then a release step that

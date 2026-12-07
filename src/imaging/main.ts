@@ -12,6 +12,7 @@ import manifest from "../../data/asset-manifest.json";
 import { parseUrlState } from "../core/url-state";
 import { clear, h } from "../ui/dom";
 import type { CtViewer, Layout, Plane } from "./ct-viewer";
+import { modeSwitch } from "../ui/mode-switch";
 
 interface LabelRow {
   value: number;
@@ -21,14 +22,31 @@ interface LabelRow {
   colour: [number, number, number];
   voxels: number;
 }
-interface CaseExport { case: string; ct: { file: string }; labels: { file: string; sha256: string; overlapping_voxels: number }; table: LabelRow[] }
+interface CaseExport {
+  case: string;
+  image: { file: string; modality: "CT" | "MR"; window: { width: number; centre: number } };
+  labels: { file: string; sha256: string; overlapping_voxels: number };
+  table: LabelRow[];
+}
+const isMr = (exp: CaseExport) => exp.image.modality === "MR";
+const modalityName = (exp: CaseExport) => (isMr(exp) ? "MRI" : "CT");
 
-const WINDOWS: { id: string; name: string; width: number; centre: number }[] = [
+const CT_WINDOWS: { id: string; name: string; width: number; centre: number }[] = [
   { id: "bone", name: "Bone", width: 1800, centre: 400 },
   { id: "soft", name: "Soft tissue", width: 400, centre: 40 },
   { id: "mediastinum", name: "Mediastinum", width: 350, centre: 50 },
   { id: "lung", name: "Lung", width: 1500, centre: -600 },
 ];
+/** CT has fixed Hounsfield windows. MR signal has no fixed scale: the export's window (1st to 99.5th percentile of
+ *  the body) and a narrower one for soft tissue contrast; window/level drag does the rest. */
+function windowsFor(exp: CaseExport) {
+  if (!isMr(exp)) return CT_WINDOWS;
+  const w = exp.image.window;
+  return [
+    { id: "auto", name: "Full range", width: w.width, centre: w.centre },
+    { id: "contrast", name: "More contrast", width: Math.round(w.width * 0.6), centre: Math.round(w.centre * 0.9) },
+  ];
+}
 const PLANES: Plane[] = ["axial", "coronal", "sagittal"];
 const DEFAULT_CASE = "shoulder-ct-ts-s0197";
 
@@ -42,6 +60,8 @@ function labelName(r: LabelRow): string {
 }
 
 const $ = (id: string) => document.getElementById(id)!;
+/** The structure the user is on (from the link, then the last label chosen); the mode switch carries it across. */
+let current: { structure?: string; side: string | null } = { side: null };
 
 async function main() {
   const { state, warnings } = parseUrlState(location.search);
@@ -51,6 +71,13 @@ async function main() {
   if (warnings.length) console.warn(warnings);
   if (!rec) { status.textContent = `Imaging case "${caseId}" is not registered in data/imaging/datasets.json.`; return; }
   const ds = registry.datasets.find((d) => d.id === rec.dataset)!;
+  // Viewing-mode switch (3D / CT / MRI): keeps the region, the structure last chosen here, and the learner view.
+  current = { structure: state.structure, side: state.side ?? null };
+  const sw = modeSwitch(ds.modality === "MRI" ? "mri" : "ct", () => ({
+    region: rec.region, structure: current.structure, side: current.side,
+    learner: new URLSearchParams(location.search).get("learner") === "1",
+  }));
+  document.querySelector(".topbar .brand")?.after(sw);
   const asset = manifest.assets.find((a) => a.id === ds.asset);
 
   const base = `./local-imaging/${rec.id}/`;
@@ -63,22 +90,30 @@ async function main() {
     status.textContent = "";
     status.append(
       "The local copy of this case is not available. It is only served by the development server (npm run dev), after exporting it with ",
-      h("code", {}, `python -I scripts/imaging/export_case.py <TotalSegmentator v2.0.1 folder> . ${rec.id}`), ".");
+      h("code", {}, `python -I scripts/imaging/export_case.py <${ds.title} folder> . ${rec.id}`), ".");
     return;
   }
 
   renderInfo(rec, ds, asset, exp);
+  // The plane the series was acquired in (MRI): it opens there unless the link names another plane.
+  const acquired = (rec.series.find((s) => s.modality !== "SEG") as { acquisition_plane?: Plane }).acquisition_plane;
+  const startPlane: Plane = (state.plane as Plane) ?? acquired ?? "axial";
   status.textContent = "Loading Cornerstone3D…";
   const { CtViewer, PLANE_COLOURS } = await import("./ct-viewer");
   const colours = Object.fromEntries(exp.table.map((r) => [r.value, r.colour]));
   const segmentNames = Object.fromEntries(exp.table.map((r) => [r.value, labelName(r)]));
-  const layout: Layout = new URLSearchParams(location.search).get("layout") === "single" ? "single" : "three";
+  // An MRI series is thick-sliced in its acquisition plane, so it opens in that plane alone; three planes stay available.
+  const layoutParam = new URLSearchParams(location.search).get("layout");
+  const layout: Layout = layoutParam === "single" || (!layoutParam && isMr(exp)) ? "single" : "three";
   const elements = Object.fromEntries(PLANES.map((p) => [p, $(`vp-${p}`) as HTMLDivElement])) as Record<Plane, HTMLDivElement>;
-  showLayout(layout, (state.plane as Plane) ?? "axial");
+  showLayout(layout, startPlane);
   let viewer: CtViewer;
   try {
     viewer = await CtViewer.create(
-      { id: rec.id, ctUrl: base + exp.ct.file, labelsUrl: base + exp.labels.file, colours, segmentNames, elements, layout, active: (state.plane as Plane) ?? "axial" },
+      {
+        id: rec.id, ctUrl: base + exp.image.file, labelsUrl: base + exp.labels.file, colours, segmentNames, elements, layout,
+        active: startPlane, gridAligned: isMr(exp), acquisitionPlane: acquired, imageName: modalityName(exp),
+      },
       (s) => { status.textContent = s; });
   } catch (e) {
     console.error(e);
@@ -86,7 +121,7 @@ async function main() {
     return;
   }
   status.textContent = "";
-  viewer.setWindow(WINDOWS[0].width, WINDOWS[0].centre);
+  viewer.setWindow(exp.image.window.width, exp.image.window.centre);
   // Arriving from the 3D atlas ("Show on CT"): go to the label that carries that concept, preferring the same side.
   const wanted = state.structure
     ? exp.table.filter((r) => r.targets.some((t) => t.concept === state.structure))
@@ -102,10 +137,10 @@ async function main() {
   if (wanted) { await viewer.jumpToLabel(wanted.value); ui.highlight(wanted.value); }
 
   // Annotation editor (spec 5.4), dev only like the rest of this page.
-  const ct = rec.series.find((s) => s.id === "ct") as { shape: number[]; spacing_mm: number[] };
+  const ct = rec.series.find((s) => s.modality !== "SEG") as { id: string; shape: number[]; spacing_mm: number[] };
   const { AnnotationPanel } = await import("./annotation-panel");
   const panel = new AnnotationPanel($("annotations"), viewer,
-    { id: rec.id, series: "ct", grid: { shape: ct.shape as [number, number, number], spacing_mm: ct.spacing_mm as [number, number, number] } },
+    { id: rec.id, series: ct.id, grid: { shape: ct.shape as [number, number, number], spacing_mm: ct.spacing_mm as [number, number, number] } },
     (s) => ui.setAnnotating(!!s));
   hooks.pickStructure = (concept, side) => panel.setStructure(concept, side);
   await panel.init();
@@ -203,7 +238,7 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
   });
   // Window
   const winOut = h("output", {});
-  const winBtns = WINDOWS.map((w) => h("button", { type: "button", onclick: () => viewer.setWindow(w.width, w.centre) }, w.name));
+  const winBtns = windowsFor(exp).map((w) => h("button", { type: "button", onclick: () => viewer.setWindow(w.width, w.centre) }, w.name));
   // Overlay
   const show = h("input", { type: "checkbox", checked: true }) as HTMLInputElement;
   const outline = h("input", { type: "checkbox", checked: true }) as HTMLInputElement;
@@ -225,6 +260,7 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
       cb,
       h("span", { class: "swatch", style: `background: rgb(${r.colour.join(",")})` }),
       h("button", { type: "button", class: "link", title: "Go to this structure", onclick: async () => {
+        current = { structure: concepts[0] ?? r.targets[0]?.concept, side: r.side };
         if (concepts[0]) hooks.pickStructure?.(concepts[0], r.side);
         hooks.pickLabel?.(r.value);
         await viewer.jumpToLabel(r.value);
@@ -268,7 +304,8 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
       const s = viewer.sample(p, e.clientX - rect.left, e.clientY - rect.top);
       if (!s) { hover.textContent = ""; return; }
       const r = byValue.get(s.label);
-      hover.textContent = `${words(p)}: ${r ? labelName(r) : "—"} · ${s.hu ?? "?"} HU · voxel ${s.ijk.map(Math.round).join(", ")}`;
+      const value = isMr(exp) ? `signal ${s.hu ?? "?"}` : `${s.hu ?? "?"} HU`;
+      hover.textContent = `${words(p)}: ${r ? labelName(r) : "—"} · ${value} · voxel ${s.ijk.map(Math.round).join(", ")}`;
       for (const li of list.querySelectorAll("li")) li.classList.toggle("hot", Number(li.getAttribute("data-value")) === s.label);
     });
     vpEl.addEventListener("mouseleave", () => { hover.textContent = ""; });
@@ -382,29 +419,55 @@ function makeCine(viewer: CtViewer, fps: () => number, bounce: () => boolean, on
 function renderInfo(rec: (typeof registry.cases)[number], ds: (typeof registry.datasets)[number], asset: (typeof manifest.assets)[number] | undefined, exp: CaseExport) {
   const info = $("info-body");
   clear(info);
-  const m = rec.meta;
-  const ct = rec.series.find((s) => s.id === "ct")!;
-  const checks = rec.checks as Record<string, string>;
+  const m = rec.meta as Record<string, string | number | undefined>;
+  const ct = rec.series.find((s) => s.modality !== "SEG")!;
+  const checks = rec.checks as Record<string, string | undefined>;
+  const study = isMr(exp)
+    ? `${m.study_type}, ${m.manufacturer} ${m.scanner_model}, ${m.field_strength_t} T, TR ${m.repetition_time_ms} / TE ${m.echo_time_ms} ms`
+    : `${m.study_type}, ${m.manufacturer} ${m.scanner_model}, ${m.kvp} kVp`;
   info.append(
-    h("h2", {}, "Shoulder CT (draft)"),
+    h("h2", {}, `${words(rec.region)} ${modalityName(exp)} (draft)`),
     h("p", { class: "warn" }, "Draft, unreviewed. Local development only: the source data is not cleared for publication. Labels are model-generated (TotalSegmentator) and have not been checked by a radiologist."),
     h("dl", {},
       h("dt", {}, "Case"), h("dd", {}, `${rec.id} (source ${rec.source_case})`),
-      h("dt", {}, "Study"), h("dd", {}, `${m.study_type}, ${m.manufacturer} ${m.scanner_model}, ${m.kvp} kVp`),
+      h("dt", {}, "Study"), h("dd", {}, study),
+      m.sequence ? h("dt", {}, "Sequence") : null, m.sequence ? h("dd", {}, String(m.sequence)) : null,
       h("dt", {}, "Patient"), h("dd", {}, `${m.age}-year-old ${m.sex === "f" ? "female" : m.sex === "m" ? "male" : m.sex}`),
       h("dt", {}, "Grid"), h("dd", {}, `${(ct as { shape: number[] }).shape.join(" × ")} voxels, ${(ct as { spacing_mm: number[] }).spacing_mm.join(" × ")} mm`),
       h("dt", {}, "Labels"), h("dd", {}, `${exp.table.length} structures${exp.labels.overlapping_voxels ? ` (${exp.labels.overlapping_voxels} voxels where masks overlap)` : ""}`),
     ),
     h("h3", {}, "Read this first"),
     h("ul", { class: "small" },
-      h("li", {}, checks.arm_position),
-      h("li", {}, checks.field_of_view),
+      checks.arm_position ? h("li", {}, checks.arm_position) : null,
+      checks.field_of_view ? h("li", {}, checks.field_of_view) : null,
+      checks.side ? h("li", {}, checks.side) : null,
+      isMr(exp) ? h("li", {}, "One MRI series, acquired as thick slices tilted to the shoulder. It opens in the plane it was acquired in; the other two views are rebuilt from it and look coarse. Only the bones have masks: muscles, tendons and the labrum need hand annotations.") : null,
       h("li", {}, "The 3D atlas model is a different (generic) body. Matching names link the two; the shapes and positions are not registered to this patient (spec 5.3)."),
     ),
+    otherScans(rec),
     h("h3", {}, "Source and licence"),
     h("p", { class: "small" }, asset?.required_attribution ?? ds.title),
     h("p", { class: "small muted" }, `${ds.title}. Licence: ${asset?.licence ?? "see manifest"}. Viewer: Cornerstone3D (MIT).`),
   );
+}
+
+/** Links to the other registered scans of the same region (CT, and each MRI plane), keeping the structure. */
+function otherScans(rec: (typeof registry.cases)[number]) {
+  const others = registry.cases.filter((c) => c.region === rec.region && c.id !== rec.id);
+  if (!others.length) return null;
+  const here = new URLSearchParams(location.search);
+  return h("div", {},
+    h("h3", {}, "Other scans of this region"),
+    h("ul", { class: "small" }, others.map((c) => {
+      const ds = registry.datasets.find((d) => d.id === c.dataset);
+      const img = c.series.find((s) => s.modality !== "SEG") as { acquisition_plane?: string };
+      const q = new URLSearchParams({ dataset: c.id });
+      for (const k of ["structure", "side", "learner"]) { const v = here.get(k); if (v) q.set(k, v); }
+      const seq = (c.meta as { sequence?: string }).sequence?.split(" ")[0];
+      const what = [ds?.modality ?? "Scan", img.acquisition_plane, seq].filter(Boolean).join(", ");
+      return h("li", {}, h("a", { href: `?${q}` }, what), ` · ${c.source_case}, ${c.review_status}`);
+    })),
+    h("p", { class: "small muted" }, "Each scan is a different patient. The structure you arrived with is kept."));
 }
 
 main().catch((e) => { console.error(e); $("status").textContent = `Error: ${(e as Error).message}`; });

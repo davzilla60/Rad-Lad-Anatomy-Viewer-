@@ -111,14 +111,14 @@ export class InfoPanel {
           ].filter(Boolean).join(", ");
           return h("li", {},
             what
-              ? h("a", { href: `./imaging.html?${learn}`, target: "_blank", rel: "noopener" }, "Show on CT ↗")
-              : h("span", { class: "muted" }, "Not reviewed on CT yet"),
+              ? h("a", { href: `./imaging.html?${learn}`, target: "_blank", rel: "noopener" }, `Show on ${c.modality} ↗`)
+              : h("span", { class: "muted" }, `Not reviewed on ${c.modality} yet`),
             ` ${c.caseId}${c.side && c.side !== side ? ` (${c.side} side)` : ""} `,
             status(c.reviewStatus),
             h("div", { class: "small" }, what ? `${what}. ` : "",
               h("a", { href: `./imaging.html?${q}`, target: "_blank", rel: "noopener" }, "Editor ↗")));
         })),
-        h("p", { class: "muted small" }, "Development only. A different, real patient: matched by structure name, not by position. “Show on CT” shows only what a named reviewer approved."),
+        h("p", { class: "muted small" }, "Development only. Each scan is a different, real patient: matched by structure name, not by position. “Show on …” shows only what a named reviewer approved."),
       ));
     }
 
