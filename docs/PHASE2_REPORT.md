@@ -385,11 +385,12 @@ limited to what a named reviewer approved.
   - Switch links in both directions (humerus and scapula, right side).
   - 31/31 tests, validation and the preview build pass. Images are git-ignored and not in the build.
 - **Open:**
-  - **Rights:** the owner says the images come from Shutterstock and from Wikimedia (public domain).
-    - The two tinted images are from Shutterstock and the two plain radiographs from Wikimedia (confirmed by the
-      owner).
-    - Still needed: Commons file pages and tags, and the Shutterstock image IDs and licence type. See
-      `provenance/imaging/README.md`.
+  - **Rights:**
+    - The two plain radiographs are from Wikimedia Commons (Mikael Häggström, CC0 1.0). Both file pages were read and
+      recorded.
+    - The two tinted images are from Shutterstock: the licence is held by the owner and no source reference is
+      needed.
+    - See `provenance/imaging/README.md`.
   - A radiologist needs to review the view, side and labels of every image.
 
 ## Next steps

@@ -226,7 +226,10 @@ function renderInfo() {
       h("dt", {}, "View"), h("dd", {}, c.view),
       h("dt", {}, "Side"), h("dd", {}, sideText(c)),
       h("dt", {}, "Size"), h("dd", {}, `${c.image.width} × ${c.image.height} px`),
-      h("dt", {}, "Source"), h("dd", {}, c.provenance.origin),
+      h("dt", {}, "Source"), h("dd", {}, (c.provenance as { url?: string }).url
+        ? h("a", { href: (c.provenance as { url?: string }).url!, target: "_blank", rel: "noopener" }, `${c.provenance.origin} ↗`) : c.provenance.origin),
+      (c.provenance as { author?: string }).author ? h("dt", {}, "Author") : null,
+      (c.provenance as { author?: string }).author ? h("dd", {}, (c.provenance as { author?: string }).author!) : null,
       h("dt", {}, "Licence"), h("dd", {}, c.provenance.licence)),
     c.view_note ? h("p", { class: "hint" }, c.view_note) : null,
     c.side_basis ? h("p", { class: "hint" }, c.side_basis) : null,

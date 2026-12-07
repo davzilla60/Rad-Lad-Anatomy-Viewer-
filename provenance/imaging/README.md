@@ -135,13 +135,18 @@ outlines, kept locally outside Git.
 
 - **Storage:** stored only in `local/imaging/<case>/xray.jpg` (git-ignored). Their SHA-256 checksums, sizes and
   label points are in `data/imaging/radiographs.json`.
-- **Still needed before any use beyond development:**
-  - **Wikimedia:** the Commons file page URL, the author and the exact public-domain tag of each image. Check the
-    stated basis for public domain, because Commons tags are sometimes wrong.
-  - **Shutterstock:** the image IDs, proof that a licence was bought, and its type (Standard or Enhanced).
-    - Stock licences allow use inside a product but not passing on the image file itself, so a published app should
-      show the image without offering the file for download.
-    - Some licences restrict sensitive or medical uses. Check the licence terms for an educational anatomy app.
-  - Until then all four stay development-only.
+- **Wikimedia images:** both file pages were read on 7 December 2026.
+  - Author: Mikael Häggström, own work, 27 August 2017.
+  - Licence: **CC0 1.0** (public domain dedication). No attribution is required, but crediting the author is good
+    practice.
+  - Both pages describe the right shoulder of the same 31-year-old man with recurrent dislocation, with no
+    abnormality shown.
+  - [Grashey view](https://commons.wikimedia.org/wiki/File:Anteroposterior_glenoid_(Grashey_view)_X-ray_of_a_normal_shoulder.jpg):
+    1193 × 1800 px, the same size as the local copy.
+  - [Y view](https://commons.wikimedia.org/wiki/File:Y-projection_X-ray_of_a_normal_shoulder.jpg): 1546 × 2269 px.
+    The local copy is a reduced version (960 × 1409 px, same proportions).
+- **Shutterstock images:** the owner holds the licence and said on 7 December 2026 that these images need no source
+  reference.
+  - Shutterstock licences allow showing the image inside the app, but not offering the image file for download.
 - **Privacy:** no patient identifiers were seen on the images. The only marking is "Dx" on `shoulder-xr-y-r1`. No
   metadata was found: no EXIF, and the files are JPEGs, not DICOM. A formal check is still listed as outstanding.
