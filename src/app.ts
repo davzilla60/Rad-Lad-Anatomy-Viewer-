@@ -2,7 +2,7 @@
 // global search; fullscreen; preview banner; Wix bridge.
 import { DataStore } from "./core/data-store";
 import { isEmbedded, listenForNavigation, postState } from "./core/embed";
-import { parseUrlState, serializeUrlState, type UrlState } from "./core/url-state";
+import { lockToRegion, parseUrlState, serializeUrlState, type UrlState } from "./core/url-state";
 import type { ViewName } from "./core/types";
 import { InfoPanel } from "./education/info-panel";
 import { HubPage } from "./navigation/hub-page";
@@ -20,6 +20,8 @@ export class App {
   sidebar = document.getElementById("sidebar")!;
   infoRoot = document.getElementById("info-body")!;
   private page: Page | null = null;
+  /** Embed lock: the region this page is limited to (lock=1 with an available region), or null. */
+  lock: string | null = null;
   private navSeq = 0;
   private tip = document.getElementById("hover-tip")!;
 
@@ -55,12 +57,21 @@ export class App {
     listenForNavigation((s) => this.navigate(s));
     const { state, warnings } = parseUrlState(location.search);
     warnings.forEach((w) => toast(w));
+    if (state.lock) {
+      const r = this.data.regions.get(state.region ?? "");
+      if (r && r.status === "available" && r.viewer) {
+        this.lock = r.id;
+        document.body.classList.add("locked");
+      } else toast("lock=1 needs region= set to an available region; showing the whole body instead.");
+    }
     await this.route(state);
   }
 
   private regionPage(): RegionPage | null { return this.page instanceof RegionPage ? this.page : null; }
 
   async route(state: UrlState) {
+    if (this.lock) state = lockToRegion(state, this.lock);
+    else delete state.lock;
     const seq = ++this.navSeq;
     this.page?.unmount();
     this.page = null;
@@ -86,9 +97,13 @@ export class App {
     if (seq === this.navSeq) postState(this.currentState());
   }
 
-  currentState(): UrlState { return this.page?.state() ?? { page: "hub", mode: "explore" }; }
+  currentState(): UrlState {
+    const s = this.page?.state() ?? { page: "hub", mode: "explore" };
+    return this.lock ? { ...s, lock: true } : s;
+  }
 
   navigate(state: UrlState, replace = false) {
+    if (this.lock) state = lockToRegion(state, this.lock);
     this.setHistory(serializeUrlState(state), replace);
     this.route(state);
   }
@@ -139,6 +154,7 @@ export class App {
   setCrumbs(items: { label: string; href?: string; onClick?: () => void }[]) {
     const nav = document.getElementById("crumbs")!;
     clear(nav);
+    if (this.lock) items = items.filter((it) => it.href !== "./"); // no way out to the whole body when locked
     nav.append(h("ol", {}, items.map((it, i) => h("li", {},
       it.href ? h("a", { href: it.href, onclick: (e: Event) => { e.preventDefault(); this.navigate({ page: "hub", mode: "explore" }); } }, it.label)
         : it.onClick ? h("button", { type: "button", class: "link", onclick: it.onClick }, it.label)
@@ -202,12 +218,14 @@ export class App {
       input.value = "";
       const rp = this.regionPage();
       if (rp && rp.searchScope().has(conceptId)) rp.select(conceptId);
+      else if (this.lock) toast("That structure is not part of this region.");
       else this.navigate({ page: "viewer", mode: "explore", structure: conceptId });
     };
     input.addEventListener("input", () => {
       clear(list);
       const rp = this.regionPage();
-      const found = this.data.search(input.value, 12, rp ? undefined : undefined);
+      // Locked to a region: search only what this region shows.
+      const found = this.data.search(input.value, 12, this.lock && rp ? rp.searchScope() : undefined);
       if (!found.length) { close(); return; }
       found.forEach((c, i) => {
         const inView = rp?.searchScope().has(c.id);

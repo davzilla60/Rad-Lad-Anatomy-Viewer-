@@ -11,7 +11,7 @@ if (import.meta.env.DEV) {
   void Promise.all([import("./ui/mode-switch"), import("./core/url-state")]).then(([{ modeSwitch }, { parseUrlState }]) => {
     const sw = modeSwitch("3d", () => {
       const { state } = parseUrlState(location.search);
-      return { region: state.region, structure: state.structure, side: state.side };
+      return { region: state.region, structure: state.structure, side: state.side, lock: state.lock };
     });
     document.querySelector(".topbar .brand")?.after(sw);
     for (const ev of ["radlad:url", "popstate"]) window.addEventListener(ev, () => sw.refresh());

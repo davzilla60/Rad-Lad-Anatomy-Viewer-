@@ -39,6 +39,8 @@ export interface UrlState {
   plane?: Exclude<PlaneName, "oblique">;
   sequence?: string;
   slice?: number;
+  /** Embed lock (lock=1): the view stays inside `region` (one region per embedding page). */
+  lock?: boolean;
 }
 
 const ID = /^[a-z0-9][a-z0-9-]{0,80}$/;
@@ -95,6 +97,7 @@ export function parseUrlState(search: string): ParseResult {
   }
   state.labels = bool("labels");
   state.isolate = bool("isolate");
+  if (bool("lock")) state.lock = true;
   state.modality = oneOf("modality", MODALITIES);
   const plane = oneOf("plane", ["axial", "coronal", "sagittal"] as const);
   if (plane) state.plane = plane;
@@ -155,8 +158,20 @@ export function serializeUrlState(s: UrlState): string {
   put("plane", s.plane);
   put("sequence", s.sequence);
   put("slice", s.slice);
+  if (s.lock) put("lock", "1");
   const str = q.toString();
   return str ? `?${str}` : "";
+}
+
+/**
+ * Keep a navigation target inside the locked region (embed lock). Targets in the region pass through; structure-only
+ * links (search) are placed in the region; anything else (hub, other regions, presets elsewhere) opens the region
+ * itself. The credits page stays reachable, because it carries the licence notices.
+ */
+export function lockToRegion(s: UrlState, region: string): UrlState {
+  if (s.page === "credits") return { ...s, lock: true };
+  if (s.page === "viewer" && (s.region === region || (!s.region && !!s.structure))) return { ...s, region, lock: true };
+  return { page: "viewer", mode: s.mode, region, ...(s.side ? { side: s.side } : {}), lock: true };
 }
 
 const round = (n: number) => String(Math.round(n * 1000) / 1000);

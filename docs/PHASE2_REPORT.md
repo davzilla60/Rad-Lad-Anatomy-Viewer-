@@ -393,6 +393,24 @@ limited to what a named reviewer approved.
     - See `provenance/imaging/README.md`.
   - A radiologist needs to review the view, side and labels of every image.
 
+## Step 15: one region per embedding page (7 December 2026)
+
+- **Done:**
+  - `lock=1` keeps an embed inside one region, so each page of the Rad-Lad site can embed its own region from the same
+    site, for example `?region=shoulder&lock=1`.
+  - What it covers: the breadcrumb has no "Body" link; the logo and hub links reopen the region; search is limited to
+    the region; other-region links and parent messages are kept inside it; Copy link and the 3D/X-ray/CT/MRI switch
+    keep the lock. Credits stay reachable.
+  - Details in `docs/WIX_EMBED.md`.
+- **Checked:**
+  - A mock two-page site with shoulder and wrist frames.
+  - Logo, search, other-region links and the back button stay in the region.
+  - The X-ray page keeps the lock.
+  - A lock on an unavailable region falls back to the whole body.
+  - The unlocked app is unchanged.
+  - Two new URL tests: 33/33 tests pass.
+- **Not done:** testing inside Wix, which needs the Netlify deployment.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

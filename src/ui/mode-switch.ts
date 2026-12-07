@@ -13,6 +13,8 @@ export interface ModeContext {
   side?: string | null;
   /** On the imaging page: stay in the learner view when switching between CT and MRI. */
   learner?: boolean;
+  /** Embed lock: every link keeps lock=1, so the other views stay inside the region too. */
+  lock?: boolean;
 }
 
 const MODES: { id: ViewMode; short: string; name: string; modality?: string }[] = [
@@ -87,6 +89,7 @@ function hrefFor(mode: (typeof MODES)[number], ctx: ModeContext): string | null 
     if (ctx.region) { q.set("page", "viewer"); q.set("region", ctx.region); }
     if (ctx.region && ctx.structure) q.set("structure", ctx.structure);
     if (ctx.region && ctx.structure && ctx.side) q.set("side", ctx.side);
+    if (ctx.region && ctx.lock) q.set("lock", "1");
     return `./${q.size ? `?${q}` : ""}`;
   }
   if (mode.id === "xray") {
@@ -94,6 +97,7 @@ function hrefFor(mode: (typeof MODES)[number], ctx: ModeContext): string | null 
     if (!x) return null;
     const q = new URLSearchParams({ case: x.id });
     if (ctx.structure) q.set("structure", ctx.structure);
+    if (ctx.lock) q.set("lock", "1");
     return `./xray.html?${q}`;
   }
   const c = caseFor(mode.modality!, ctx.region, ctx.side);
@@ -102,6 +106,7 @@ function hrefFor(mode: (typeof MODES)[number], ctx: ModeContext): string | null 
   if (ctx.structure) q.set("structure", ctx.structure);
   if (ctx.structure && ctx.side) q.set("side", ctx.side);
   if (ctx.learner) q.set("learner", "1");
+  if (ctx.lock) q.set("lock", "1");
   return `./imaging.html?${q}`;
 }
 
@@ -111,6 +116,13 @@ const words = (s: string) => s.replace(/-/g, " ");
  * The switch. `getContext` is read whenever the links may be used (hover, focus, click) and on `refresh()`, so it
  * follows the page's current region and structure without reloading.
  */
+/** On the X-ray and imaging pages: when locked, the brand link goes back to the region in 3D, not the whole body. */
+export function lockBrandLink(region: string | undefined) {
+  if (!region || new URLSearchParams(location.search).get("lock") !== "1") return false;
+  document.querySelector<HTMLAnchorElement>(".topbar .brand")?.setAttribute("href", `./?${new URLSearchParams({ page: "viewer", region, lock: "1" })}`);
+  return true;
+}
+
 export function modeSwitch(active: ViewMode, getContext: () => ModeContext): HTMLElement & { refresh(): void } {
   const links = MODES.map((m) => {
     const a = h("a", { class: "mode-tile", "data-mode": m.id },

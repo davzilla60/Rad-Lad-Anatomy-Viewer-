@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { parseUrlState, serializeUrlState } from "../src/core/url-state";
+import { lockToRegion, parseUrlState, serializeUrlState } from "../src/core/url-state";
 
 describe("deep-link URL state", () => {
   it("parses the spec's example routes", () => {
@@ -32,5 +32,25 @@ describe("deep-link URL state", () => {
     const s = parseUrlState(q).state;
     expect(parseUrlState(serializeUrlState(s)).state).toEqual(s);
     expect(s).toMatchObject({ mode: "dissection", modality: "ct", plane: "coronal", sequence: "T1_FS", slice: 42 });
+  });
+
+  it("parses and keeps the embed lock", () => {
+    expect(parseUrlState("?region=shoulder&lock=1").state).toMatchObject({ page: "viewer", region: "shoulder", lock: true });
+    expect(parseUrlState("?region=shoulder&lock=0").state.lock).toBeUndefined();
+    const s = parseUrlState("?region=shoulder&structure=humerus&lock=1").state;
+    expect(serializeUrlState(s)).toContain("lock=1");
+    expect(parseUrlState(serializeUrlState(s)).state).toEqual(s);
+  });
+
+  it("keeps navigation inside the locked region", () => {
+    const hub = lockToRegion({ page: "hub", mode: "explore" }, "shoulder");
+    expect(hub).toEqual({ page: "viewer", mode: "explore", region: "shoulder", lock: true });
+    const other = lockToRegion({ page: "viewer", mode: "dissection", region: "wrist", structure: "scaphoid-bone", side: "left" }, "shoulder");
+    expect(other).toEqual({ page: "viewer", mode: "dissection", region: "shoulder", side: "left", lock: true });
+    const inside = lockToRegion({ page: "viewer", mode: "explore", region: "shoulder", structure: "humerus" }, "shoulder");
+    expect(inside).toMatchObject({ region: "shoulder", structure: "humerus", lock: true });
+    const search = lockToRegion({ page: "viewer", mode: "explore", structure: "scapula" }, "shoulder");
+    expect(search).toMatchObject({ region: "shoulder", structure: "scapula", lock: true });
+    expect(lockToRegion({ page: "credits", mode: "explore" }, "shoulder")).toEqual({ page: "credits", mode: "explore", lock: true });
   });
 });

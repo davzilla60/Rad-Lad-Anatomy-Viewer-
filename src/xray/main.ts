@@ -11,7 +11,7 @@ import "../imaging/imaging.css";
 import "./xray.css";
 import registry from "../../data/imaging/radiographs.json";
 import { clear, h } from "../ui/dom";
-import { modeSwitch } from "../ui/mode-switch";
+import { lockBrandLink, modeSwitch } from "../ui/mode-switch";
 
 interface Label { id: string; name: string; concept: string | null; point: number[]; confidence: string; note?: string }
 type XCase = (typeof registry.cases)[number] & { labels: Label[] };
@@ -56,6 +56,7 @@ function writeUrl() {
   const q = new URLSearchParams({ case: S.c.id });
   if (S.picked) q.set("label", S.picked);
   if (S.mode !== "names") q.set("labels", S.mode);
+  if (locked) q.set("lock", "1");
   history.replaceState(null, "", `?${q}`);
   sw.refresh();
 }
@@ -310,9 +311,10 @@ stage.addEventListener("keydown", (e) => {
 new ResizeObserver(() => { if (img.complete && img.naturalWidth) fit(); }).observe(stage);
 
 // ---- Start ----
+const locked = lockBrandLink(S.c.region); // embed lock: links stay inside this region
 const sw = modeSwitch("xray", () => {
   const l = pickedLabel();
-  return { region: S.c.region, structure: l?.concept ?? undefined, side: S.c.side === "left" || S.c.side === "right" ? S.c.side : null };
+  return { region: S.c.region, structure: l?.concept ?? undefined, side: S.c.side === "left" || S.c.side === "right" ? S.c.side : null, lock: locked };
 });
 document.querySelector(".topbar .brand")?.after(sw);
 openCase(S.c, params.get("structure"), params.get("label"));

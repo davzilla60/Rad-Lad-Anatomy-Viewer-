@@ -12,7 +12,7 @@ import manifest from "../../data/asset-manifest.json";
 import { parseUrlState } from "../core/url-state";
 import { clear, h } from "../ui/dom";
 import type { CtViewer, Layout, Plane } from "./ct-viewer";
-import { modeSwitch } from "../ui/mode-switch";
+import { lockBrandLink, modeSwitch } from "../ui/mode-switch";
 
 interface LabelRow {
   value: number;
@@ -73,9 +73,10 @@ async function main() {
   const ds = registry.datasets.find((d) => d.id === rec.dataset)!;
   // Viewing-mode switch (3D / CT / MRI): keeps the region, the structure last chosen here, and the learner view.
   current = { structure: state.structure, side: state.side ?? null };
+  const locked = lockBrandLink(rec.region); // embed lock: links stay inside this region
   const sw = modeSwitch(ds.modality === "MRI" ? "mri" : "ct", () => ({
     region: rec.region, structure: current.structure, side: current.side,
-    learner: new URLSearchParams(location.search).get("learner") === "1",
+    learner: new URLSearchParams(location.search).get("learner") === "1", lock: locked,
   }));
   document.querySelector(".topbar .brand")?.after(sw);
   const asset = manifest.assets.find((a) => a.id === ds.asset);
