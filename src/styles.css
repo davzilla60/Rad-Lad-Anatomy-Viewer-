@@ -34,7 +34,7 @@ a { color: var(--focus); }
 .muted { color: var(--ink-soft); }
 .small { font-size: .85rem; }
 
-/* Viewing-mode switch (3D / CT / MRI), shared by the atlas and the imaging page: src/ui/mode-switch.ts */
+/* Viewing-mode switch (3D / X-ray / CT / MRI), shared by the atlas, X-ray and imaging pages: src/ui/mode-switch.ts */
 .mode-switch { display: flex; gap: 6px; padding: 3px; background: #e6e6e2; border: 1px solid var(--line); border-radius: 12px; }
 .mode-tile {
   display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 14px 6px 10px; border-radius: 9px;
@@ -58,8 +58,8 @@ a { color: var(--focus); }
   .mode-tile[href]:not(.active):hover, .mode-tile[href]:not(.active):hover .mode-icon { transform: none; }
   .mode-tile.active .mode-icon { animation: none; }
 }
-/* Tablet and phone: the switch gets its own full-width row, three equal tiles. */
-@media (max-width: 1480px) { .mode-word { display: none; } .mode-tile { padding-right: 12px; } }
+/* Tablet and phone: the switch gets its own full-width row, equal tiles. */
+@media (max-width: 1640px) { .mode-word { display: none; } .mode-tile { padding-right: 12px; } }
 @media (max-width: 820px) {
   .mode-switch { order: 3; width: 100%; }
   .mode-tile { flex: 1; justify-content: center; }

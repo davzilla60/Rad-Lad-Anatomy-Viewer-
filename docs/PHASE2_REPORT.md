@@ -365,6 +365,33 @@ limited to what a named reviewer approved.
   - 31/31 tests, validation and the preview build pass. The preview bundle has no switch code.
 - **Not done:** the switch is not in production builds, because CT and MRI are still draft cases.
 
+## Step 14: shoulder X-rays with bone labels (7 December 2026)
+
+- **Done:**
+  - X-ray view (`xray.html`) with four shoulder radiographs supplied by Rad-Lad: scapular Y, Grashey, axillary,
+    and AP with upper chest.
+  - 35 bone labels, with Names, Test me and Off modes, pan and zoom, and image adjustments. Labels link to the 3D
+    atlas.
+  - The viewing-mode switch now has an X-ray tile and icon (3D, X-ray, CT, MRI).
+  - Records in `data/imaging/radiographs.json`, checked by `npm run validate`. Details in `src/imaging/README.md`.
+- **Found on review:**
+  - The first image is a scapular Y view, not an AP.
+  - Two images are colour-tinted and look like stock photographs.
+  - The axillary image has no side marker.
+- **Checked:**
+  - Label points drawn on every image.
+  - Desktop (1600 and 1500 px), 1024 px and phone (375 px) layouts.
+  - Test mode and reveal.
+  - Switch links in both directions (humerus and scapula, right side).
+  - 31/31 tests, validation and the preview build pass. Images are git-ignored and not in the build.
+- **Open:**
+  - **Rights:** the owner says the images come from Shutterstock and from Wikimedia (public domain).
+    - The two tinted images are from Shutterstock and the two plain radiographs from Wikimedia (confirmed by the
+      owner).
+    - Still needed: Commons file pages and tags, and the Shutterstock image IDs and licence type. See
+      `provenance/imaging/README.md`.
+  - A radiologist needs to review the view, side and labels of every image.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

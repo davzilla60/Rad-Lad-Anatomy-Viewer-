@@ -18,6 +18,7 @@ export const DATA_FILES = {
   "data/relationships/relationships.json": "relationships",
   "data/links/links.json": "links",
   "data/imaging/datasets.json": "imaging",
+  "data/imaging/radiographs.json": "imaging-radiographs",
 };
 
 export function educationFiles() {
@@ -49,6 +50,7 @@ export function loadAll() {
     relationships: d["data/relationships/relationships.json"],
     links: d["data/links/links.json"],
     imaging: d["data/imaging/datasets.json"],
+    radiographs: d["data/imaging/radiographs.json"].cases,
     education: educationFiles().map((p) => ({ path: p, doc: readJson(p) })),
   };
 }

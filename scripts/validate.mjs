@@ -85,6 +85,16 @@ for (const { path, doc } of all.education) {
   (doc.imaging_relevance.related_resources || []).forEach((x) => linkIds.has(x) || errors.push(`${path}: unknown link ${x}`));
 }
 const caseIds = new Set(all.imaging.cases.map((c) => c.id));
+// Radiographs (X-ray view): ids unique across both registries, label concepts known, points inside the image.
+dup([...all.imaging.cases.map((c) => c.id), ...all.radiographs.map((c) => c.id)], "imaging case id");
+for (const c of all.radiographs) {
+  dup(c.labels.map((l) => `${c.id}/${l.id}`), "radiograph label id");
+  for (const l of c.labels) {
+    if (l.concept) needConcept(l.concept, `radiograph ${c.id} ${l.id}`);
+    const [x, y] = l.point;
+    if (x > c.image.width || y > c.image.height) errors.push(`radiograph ${c.id} ${l.id}: point outside the ${c.image.width} x ${c.image.height} image`);
+  }
+}
 let annotationCount = 0;
 for (const p of annotationFiles()) {
   const doc = readJson(p);

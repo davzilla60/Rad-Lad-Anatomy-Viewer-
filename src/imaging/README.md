@@ -175,10 +175,10 @@ while the case is a draft.
   - This is dev only: the block sits behind `import.meta.env.DEV`, and the production bundle is unchanged.
 - The match is by concept ID only. The atlas is a generic body and is not registered to the patient (spec 5.3).
 
-## Viewing-mode switch (3D, CT, MRI)
+## Viewing-mode switch (3D, X-ray, CT, MRI)
 
 `src/ui/mode-switch.ts` adds three tiles to the top bar of the atlas and the imaging page: **3D Anatomy** (cube),
-**CT Anatomy** (gantry) and **MRI Anatomy** (scanner). Each tile is one link with an icon and a text label.
+**X-ray Anatomy** (film with a bone), **CT Anatomy** (gantry) and **MRI Anatomy** (scanner). Each tile is one link with an icon and a text label.
 
 - **What it keeps:** the region, and the structure and side where the target page supports them. CT and MRI open the
   first registered case of that region and modality, preferring the same side (or a case with both sides).
@@ -186,9 +186,38 @@ while the case is a draft.
 - **States:** the current mode is highlighted (`aria-current="page"`). A mode with no case for the region is greyed out
   and says why ("No CT scan of the wrist yet", or "Choose a region first" on the home page). It can still be focused.
 - **Keyboard:** Tab, or Left/Right/Home/End between tiles, then Enter.
-- **Sizes:** the word "Anatomy" is dropped below 1480 px wide. Below 820 px the switch takes its own full-width row.
+- **Sizes:** the word "Anatomy" is dropped below 1640 px wide. Below 820 px the switch takes its own full-width row.
   Below 420 px the icon sits above the text. Animations are off with reduced motion.
 - The links are refreshed on hover, focus and click, and the atlas fires `radlad:url` when its URL changes, so they
   follow the current selection.
 - Dev only: the atlas loads the module behind `import.meta.env.DEV`. The preview build has no switch code.
+
+## X-ray view (`xray.html`, `src/xray/`)
+
+Four shoulder radiographs with bone labels. Each case is listed in `data/imaging/radiographs.json`, with its view,
+side, image checksum and label points. The images themselves are in `local/imaging/<case>/xray.jpg` (outside Git) and
+only the dev server sends them.
+
+| Case | View | Side | Labels |
+| --- | --- | --- | --- |
+| `shoulder-xr-y-r1` | Scapular Y (lateral) | right ("Dx" marker) | 8 |
+| `shoulder-xr-grashey-r1` | Grashey (true AP) | right (display convention) | 10 |
+| `shoulder-xr-axillary-1` | Axillary (lateral), colour-tinted | not known | 6 |
+| `shoulder-xr-ap-wide-1` | AP with upper chest, colour-tinted | right (display convention) | 11 |
+
+- **Labels:** each label is a point in image pixels, a name, a `concept`, and a `confidence` ("clear" or
+  "probable"; probable labels have dashed outlines). The `concept` is the bone it belongs to, used for the 3D link;
+  ribs, the spine and the joint have none.
+- **Label modes:**
+  - **Names:** name tags in two columns at the image edges, spread so they never overlap.
+  - **Test me:** numbered pins, with the names hidden in the list until revealed.
+  - **Off:** only the label picked in the list.
+- **Image:** pan, zoom, brightness, contrast, invert and greyscale. Greyscale is on by default for the two
+  colour-tinted images.
+- **Links:** opening the page with `structure=<concept>` picks the first label for that bone. The switch carries the
+  picked label's bone to 3D, CT and MRI.
+- **Placement:** the label points were placed by Claude from the images and checked by drawing them on each image. A
+  radiologist has not reviewed them.
+- **Validation:** `npm run validate` checks the file against `imaging-radiographs.schema.json`, that case ids are
+  unique, that concepts are known, and that points are inside the image.
 

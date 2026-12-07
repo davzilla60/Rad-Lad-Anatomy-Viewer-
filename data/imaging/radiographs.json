@@ -1,0 +1,495 @@
+{
+  "$schema": "../schemas/imaging-radiographs.schema.json",
+  "note": "Phase 2. Shoulder radiographs for the X-ray view (development only). Images stay in local/imaging/<case>/xray.jpg, outside Git and builds; this file holds metadata and label points only. 'draft' cases are not shown in published builds.",
+  "cases": [
+    {
+      "id": "shoulder-xr-y-r1",
+      "region": "shoulder",
+      "side": "right",
+      "view": "Scapular Y (lateral)",
+      "view_note": "Supplied as a shoulder X-ray; on review it is a scapular Y view: the scapular body is seen edge-on as the stem of a Y, with the acromion and the coracoid as its arms, and the humeral head centred over the junction. Side marker 'Dx' (right).",
+      "side_basis": "Side marker 'Dx' (Latin dexter, right) on the image.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Supplied by the Rad-Lad project owner in the development chat on 7 December 2026.",
+        "origin": "Wikimedia Commons",
+        "licence": "Public domain (as stated by the owner; Commons tag not yet checked)",
+        "rights_status": "unreviewed",
+        "basis": "The owner said some images came from Shutterstock and the rest from Wikimedia public domain. The owner confirmed on 7 December 2026 that this image is from Wikimedia.",
+        "note": "Record the Commons file page URL, the author and the exact public-domain tag. Commons tags are sometimes wrong, so check the stated basis for public domain on the file page."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "eeb72682e414a6978bdb513477b9afcf66b0eb0835898200dfce70a0fc5c7e9c",
+        "bytes": 213566,
+        "width": 960,
+        "height": 1409,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 7 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "acromion",
+          "name": "Acromion",
+          "concept": "scapula",
+          "point": [
+            318,
+            300
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "clavicle",
+          "name": "Clavicle (lateral end)",
+          "concept": "clavicle",
+          "point": [
+            505,
+            205
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "coracoid",
+          "name": "Coracoid process",
+          "concept": "scapula",
+          "point": [
+            690,
+            95
+          ],
+          "confidence": "probable",
+          "note": "Anterior arm of the Y, projecting above the clavicle."
+        },
+        {
+          "id": "glenoid",
+          "name": "Glenoid (centre of the Y)",
+          "concept": "scapula",
+          "point": [
+            480,
+            430
+          ],
+          "confidence": "probable",
+          "note": "Hidden behind the humeral head; a head centred here is the normal position."
+        },
+        {
+          "id": "humeral-head",
+          "name": "Humeral head",
+          "concept": "humerus",
+          "point": [
+            405,
+            485
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "humeral-shaft",
+          "name": "Humeral shaft",
+          "concept": "humerus",
+          "point": [
+            440,
+            1000
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "scapular-body",
+          "name": "Scapular body (edge-on)",
+          "concept": "scapula",
+          "point": [
+            540,
+            1000
+          ],
+          "confidence": "probable",
+          "note": "Stem of the Y."
+        },
+        {
+          "id": "ribs",
+          "name": "Ribs",
+          "concept": null,
+          "point": [
+            880,
+            860
+          ],
+          "confidence": "clear"
+        }
+      ],
+      "outstanding": [
+        "Record the Wikimedia Commons file page, author and public-domain tag",
+        "Radiologist review of the view, the side and every label point",
+        "Check that the image carries no patient identifiers"
+      ]
+    },
+    {
+      "id": "shoulder-xr-grashey-r1",
+      "region": "shoulder",
+      "side": "right",
+      "view": "Grashey (true AP)",
+      "view_note": "AP view angled to show the glenoid in profile, so the glenohumeral joint space is open.",
+      "side_basis": "No side marker. Taken as right from the standard display (lateral to the viewer's left).",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Supplied by the Rad-Lad project owner in the development chat on 7 December 2026.",
+        "origin": "Wikimedia Commons",
+        "licence": "Public domain (as stated by the owner; Commons tag not yet checked)",
+        "rights_status": "unreviewed",
+        "basis": "The owner said some images came from Shutterstock and the rest from Wikimedia public domain. The owner confirmed on 7 December 2026 that this image is from Wikimedia.",
+        "note": "Record the Commons file page URL, the author and the exact public-domain tag. Commons tags are sometimes wrong, so check the stated basis for public domain on the file page."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "fe359b54a0b0ef39fac5bc3c0404d35d55497db702d560838a0c6f724af5cbdf",
+        "bytes": 321700,
+        "width": 1193,
+        "height": 1800,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 7 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "acromion",
+          "name": "Acromion",
+          "concept": "scapula",
+          "point": [
+            600,
+            225
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "spine-of-scapula",
+          "name": "Spine of scapula",
+          "concept": "scapula",
+          "point": [
+            1090,
+            205
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "coracoid",
+          "name": "Coracoid process (end-on)",
+          "concept": "scapula",
+          "point": [
+            905,
+            385
+          ],
+          "confidence": "probable",
+          "note": "Seen end-on, overlapping the upper glenoid."
+        },
+        {
+          "id": "glenoid",
+          "name": "Glenoid",
+          "concept": "scapula",
+          "point": [
+            855,
+            560
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "gh-joint",
+          "name": "Glenohumeral joint",
+          "concept": null,
+          "point": [
+            832,
+            610
+          ],
+          "confidence": "clear",
+          "note": "Joint space between the humeral head and the glenoid. A joint, so it has no single bone to link to in 3D."
+        },
+        {
+          "id": "humeral-head",
+          "name": "Humeral head",
+          "concept": "humerus",
+          "point": [
+            620,
+            520
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "greater-tuberosity",
+          "name": "Greater tuberosity",
+          "concept": "humerus",
+          "point": [
+            365,
+            560
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "surgical-neck",
+          "name": "Surgical neck",
+          "concept": "humerus",
+          "point": [
+            560,
+            800
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "humeral-shaft",
+          "name": "Humeral shaft",
+          "concept": "humerus",
+          "point": [
+            520,
+            1300
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lateral-border",
+          "name": "Lateral border of scapula",
+          "concept": "scapula",
+          "point": [
+            920,
+            1000
+          ],
+          "confidence": "probable"
+        }
+      ],
+      "outstanding": [
+        "Record the Wikimedia Commons file page, author and public-domain tag",
+        "Radiologist review of the view, the side and every label point",
+        "Check that the image carries no patient identifiers"
+      ]
+    },
+    {
+      "id": "shoulder-xr-axillary-1",
+      "region": "shoulder",
+      "side": "unknown",
+      "view": "Axillary (lateral)",
+      "view_note": "Arm abducted, beam through the axilla: humeral head on the glenoid face, coracoid anterior, acromion posterior, ribs and lung medially. Colour-tinted image.",
+      "side_basis": "No side marker and the display convention is unknown, so the side is not recorded.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Supplied by the Rad-Lad project owner in the development chat on 7 December 2026.",
+        "origin": "Shutterstock (stock photograph)",
+        "licence": "Shutterstock licence, type not recorded",
+        "rights_status": "unreviewed",
+        "basis": "The owner said some images came from Shutterstock and the rest from Wikimedia public domain. The owner confirmed on 7 December 2026 that this image is from Shutterstock.",
+        "note": "Record the Shutterstock image ID, that a licence was bought, and which licence (Standard or Enhanced). Stock licences allow use inside a product but not passing on the image file itself, and they may limit medical or educational use. Attribution text, if required, is not recorded."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "56f5a79e581d7fba860fc3ca15e65546d4e0ab2e21db7f24bc017e148a6b9f15",
+        "bytes": 200795,
+        "width": 2000,
+        "height": 1117,
+        "colour_tinted": true
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 7 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "humeral-head",
+          "name": "Humeral head",
+          "concept": "humerus",
+          "point": [
+            1000,
+            560
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "humeral-shaft",
+          "name": "Humeral shaft",
+          "concept": "humerus",
+          "point": [
+            1600,
+            590
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "glenoid",
+          "name": "Glenoid",
+          "concept": "scapula",
+          "point": [
+            775,
+            650
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "coracoid",
+          "name": "Coracoid process",
+          "concept": "scapula",
+          "point": [
+            790,
+            322
+          ],
+          "confidence": "probable",
+          "note": "Anterior, pointing laterally."
+        },
+        {
+          "id": "acromion",
+          "name": "Acromion",
+          "concept": "scapula",
+          "point": [
+            1050,
+            880
+          ],
+          "confidence": "probable",
+          "note": "Posterior, below the humeral head in this projection."
+        },
+        {
+          "id": "ribs",
+          "name": "Ribs",
+          "concept": null,
+          "point": [
+            200,
+            300
+          ],
+          "confidence": "clear"
+        }
+      ],
+      "outstanding": [
+        "Record the Shutterstock image ID and licence",
+        "Radiologist review of the view, the side and every label point",
+        "Check that the image carries no patient identifiers"
+      ]
+    },
+    {
+      "id": "shoulder-xr-ap-wide-1",
+      "region": "shoulder",
+      "side": "right",
+      "view": "AP (with upper chest)",
+      "view_note": "AP shoulder that includes the upper chest and spine. Colour-tinted and slightly blurred; no side marker.",
+      "side_basis": "No side marker. Taken as right from the standard display (spine to the viewer's right of the shoulder).",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Supplied by the Rad-Lad project owner in the development chat on 7 December 2026.",
+        "origin": "Shutterstock (stock photograph)",
+        "licence": "Shutterstock licence, type not recorded",
+        "rights_status": "unreviewed",
+        "basis": "The owner said some images came from Shutterstock and the rest from Wikimedia public domain. The owner confirmed on 7 December 2026 that this image is from Shutterstock.",
+        "note": "Record the Shutterstock image ID, that a licence was bought, and which licence (Standard or Enhanced). Stock licences allow use inside a product but not passing on the image file itself, and they may limit medical or educational use. Attribution text, if required, is not recorded."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "e1ad6a1f40b6b9f23dc6a56bd0fd88d784b0620f8a2a18fc7c6e966a1049ce26",
+        "bytes": 361633,
+        "width": 2000,
+        "height": 1333,
+        "colour_tinted": true
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 7 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "acromion",
+          "name": "Acromion",
+          "concept": "scapula",
+          "point": [
+            350,
+            315
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "clavicle",
+          "name": "Clavicle",
+          "concept": "clavicle",
+          "point": [
+            800,
+            395
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "coracoid",
+          "name": "Coracoid process",
+          "concept": "scapula",
+          "point": [
+            650,
+            470
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "glenoid",
+          "name": "Glenoid",
+          "concept": "scapula",
+          "point": [
+            520,
+            560
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "humeral-head",
+          "name": "Humeral head",
+          "concept": "humerus",
+          "point": [
+            390,
+            530
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "greater-tuberosity",
+          "name": "Greater tuberosity",
+          "concept": "humerus",
+          "point": [
+            230,
+            510
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "humeral-shaft",
+          "name": "Humeral shaft",
+          "concept": "humerus",
+          "point": [
+            360,
+            1000
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lateral-border",
+          "name": "Lateral border of scapula",
+          "concept": "scapula",
+          "point": [
+            700,
+            800
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "superior-angle",
+          "name": "Superior angle of scapula",
+          "concept": "scapula",
+          "point": [
+            1060,
+            300
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "ribs",
+          "name": "Ribs",
+          "concept": null,
+          "point": [
+            1000,
+            800
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "thoracic-spine",
+          "name": "Thoracic spine",
+          "concept": null,
+          "point": [
+            1520,
+            650
+          ],
+          "confidence": "probable"
+        }
+      ],
+      "outstanding": [
+        "Record the Shutterstock image ID and licence",
+        "Radiologist review of the view, the side and every label point",
+        "Check that the image carries no patient identifiers"
+      ]
+    }
+  ]
+}

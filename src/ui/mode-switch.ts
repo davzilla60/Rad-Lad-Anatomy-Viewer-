@@ -1,11 +1,12 @@
-// Viewing-mode switch shared by the 3D atlas and the imaging page: 3D Anatomy, CT Anatomy, MRI Anatomy.
+// Viewing-mode switch shared by the 3D atlas, the X-ray page and the imaging page: 3D, X-ray, CT and MRI Anatomy.
 // Each mode is one link (icon + text, the whole tile clickable). Switching keeps the region, and the structure and
 // side where the target page supports them: the atlas opens that structure, the imaging page jumps to its label.
-// CT and MRI exist only on the dev server for now (draft cases), so the atlas loads this module in DEV only.
+// X-ray, CT and MRI exist only on the dev server for now (draft cases), so the atlas loads this module in DEV only.
 import registry from "../../data/imaging/datasets.json";
+import radiographs from "../../data/imaging/radiographs.json";
 import { h } from "./dom";
 
-export type ViewMode = "3d" | "ct" | "mri";
+export type ViewMode = "3d" | "xray" | "ct" | "mri";
 export interface ModeContext {
   region?: string;
   structure?: string;
@@ -16,6 +17,7 @@ export interface ModeContext {
 
 const MODES: { id: ViewMode; short: string; name: string; modality?: string }[] = [
   { id: "3d", short: "3D", name: "3D model" },
+  { id: "xray", short: "X-ray", name: "X-ray" },
   { id: "ct", short: "CT", name: "CT scan", modality: "CT" },
   { id: "mri", short: "MRI", name: "MRI scan", modality: "MRI" },
 ];
@@ -27,6 +29,15 @@ const ICONS: Record<ViewMode, Shape[]> = {
   "3d": [
     ["path", { d: "M12 2.6 20.6 7.4v9.2L12 21.4 3.4 16.6V7.4Z" }],
     ["path", { d: "M3.4 7.4 12 12.2l8.6-4.8M12 12.2v9.2" }],
+  ],
+  // An X-ray: a film with a bone on it.
+  xray: [
+    ["rect", { x: 3.2, y: 2.8, width: 17.6, height: 18.4, rx: 2.6 }],
+    ["path", { d: "M9.6 14.4 14.4 9.6", "stroke-width": 2.6 }],
+    ["circle", { cx: 8.3, cy: 14.3, r: 1.75, fill: "currentColor", stroke: "none" }],
+    ["circle", { cx: 9.7, cy: 15.7, r: 1.75, fill: "currentColor", stroke: "none" }],
+    ["circle", { cx: 14.3, cy: 8.3, r: 1.75, fill: "currentColor", stroke: "none" }],
+    ["circle", { cx: 15.7, cy: 9.7, r: 1.75, fill: "currentColor", stroke: "none" }],
   ],
   // A CT gantry: a thick ring with the patient's cross-section inside, on a table.
   ct: [
@@ -63,6 +74,13 @@ export function caseFor(modality: string, region: string | undefined, side?: str
   return cases.find(fits) ?? cases[0];
 }
 
+/** The radiograph to open for a region: same side first, then registry order. */
+export function xrayFor(region: string | undefined, side?: string | null) {
+  if (!region) return undefined;
+  const cases = radiographs.cases.filter((c) => c.region === region);
+  return cases.find((c) => !side || c.side === side || c.side === "both") ?? cases[0];
+}
+
 function hrefFor(mode: (typeof MODES)[number], ctx: ModeContext): string | null {
   if (mode.id === "3d") {
     const q = new URLSearchParams();
@@ -70,6 +88,13 @@ function hrefFor(mode: (typeof MODES)[number], ctx: ModeContext): string | null 
     if (ctx.region && ctx.structure) q.set("structure", ctx.structure);
     if (ctx.region && ctx.structure && ctx.side) q.set("side", ctx.side);
     return `./${q.size ? `?${q}` : ""}`;
+  }
+  if (mode.id === "xray") {
+    const x = xrayFor(ctx.region, ctx.side);
+    if (!x) return null;
+    const q = new URLSearchParams({ case: x.id });
+    if (ctx.structure) q.set("structure", ctx.structure);
+    return `./xray.html?${q}`;
   }
   const c = caseFor(mode.modality!, ctx.region, ctx.side);
   if (!c) return null;
@@ -116,7 +141,7 @@ export function modeSwitch(active: ViewMode, getContext: () => ModeContext): HTM
       const what = ctx.structure ? ` (${words(ctx.structure)}${ctx.side ? `, ${ctx.side}` : ""})` : ctx.region ? ` (${words(ctx.region)})` : "";
       const why = isActive ? "You are here"
         : href ? `Open the ${m.name}${what}`
-          : ctx.region ? `No ${m.short} scan of the ${words(ctx.region)} yet` : `Choose a region first`;
+          : ctx.region ? `No ${m.short} ${m.id === "xray" ? "image" : "scan"} of the ${words(ctx.region)} yet` : `Choose a region first`;
       a.title = why;
       a.setAttribute("aria-label", `${m.short} Anatomy${isActive ? " (current)" : href ? "" : ` – unavailable: ${why}`}`);
     }

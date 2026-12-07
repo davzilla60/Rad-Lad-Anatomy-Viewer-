@@ -118,3 +118,30 @@ outlines, kept locally outside Git.
 - **Why the coronal is a left shoulder:** the only right-sided coronal study, s0689, is cut at an unusual angle and
   has a humerus mask only. Alternative left coronal: s0395 (T2, 50 years old).
 - Both are shoulder-only (no head or face). Pathology unknown, as for s0205.
+
+## Shoulder radiographs (X-ray view, 7 December 2026)
+
+- **Source:** four images supplied by the Rad-Lad project owner in the development chat. The owner said "some from
+  shutterstock and others from wikimedia public domain".
+- **Which is which:** the match below was inferred from how the images look, and the owner confirmed it on
+  7 December 2026.
+
+  | Case | Source | How it was first identified |
+  | --- | --- | --- |
+  | `shoulder-xr-y-r1` | Wikimedia Commons, public domain | unprocessed radiograph with a "Dx" side marker |
+  | `shoulder-xr-grashey-r1` | Wikimedia Commons, public domain | unprocessed radiograph |
+  | `shoulder-xr-axillary-1` | Shutterstock | colour-tinted, stock-style framing |
+  | `shoulder-xr-ap-wide-1` | Shutterstock | colour-tinted, stock-style framing, slightly blurred |
+
+- **Storage:** stored only in `local/imaging/<case>/xray.jpg` (git-ignored). Their SHA-256 checksums, sizes and
+  label points are in `data/imaging/radiographs.json`.
+- **Still needed before any use beyond development:**
+  - **Wikimedia:** the Commons file page URL, the author and the exact public-domain tag of each image. Check the
+    stated basis for public domain, because Commons tags are sometimes wrong.
+  - **Shutterstock:** the image IDs, proof that a licence was bought, and its type (Standard or Enhanced).
+    - Stock licences allow use inside a product but not passing on the image file itself, so a published app should
+      show the image without offering the file for download.
+    - Some licences restrict sensitive or medical uses. Check the licence terms for an educational anatomy app.
+  - Until then all four stay development-only.
+- **Privacy:** no patient identifiers were seen on the images. The only marking is "Dx" on `shoulder-xr-y-r1`. No
+  metadata was found: no EXIF, and the files are JPEGs, not DICOM. A formal check is still listed as outstanding.

@@ -9,7 +9,7 @@ import { checkMaskReviewFile, serialiseMaskReviewFile, type MaskReviewFile } fro
 // DEV server only, at /local-imaging/<case>/<file>. They are never copied into public/ or a build, because the
 // source data is not cleared for publication. Only the files export_case.py writes can be requested.
 const LOCAL_IMAGING = fileURLToPath(new URL("./local/imaging/", import.meta.url));
-const ALLOWED = /^\/local-imaging\/([a-z0-9][a-z0-9-]{0,80})\/(ct\.nii\.gz|mri\.nii\.gz|labels\.nii\.gz|case\.json)$/;
+const ALLOWED = /^\/local-imaging\/([a-z0-9][a-z0-9-]{0,80})\/(ct\.nii\.gz|mri\.nii\.gz|labels\.nii\.gz|case\.json|xray\.jpg|xray\.png)$/;
 
 function localImaging(): Plugin {
   return {
@@ -23,7 +23,8 @@ function localImaging(): Plugin {
         const file = m ? join(LOCAL_IMAGING, m[1], m[2]) : null;
         if (!file || !existsSync(file)) { res.statusCode = 404; res.end("Not found"); return; }
         // .nii.gz is sent as opaque bytes (no Content-Encoding): the NIfTI loader decompresses it itself.
-        res.setHeader("Content-Type", m![2].endsWith(".json") ? "application/json" : "application/octet-stream");
+        const type = m![2].endsWith(".json") ? "application/json" : m![2].endsWith(".jpg") ? "image/jpeg" : m![2].endsWith(".png") ? "image/png" : "application/octet-stream";
+        res.setHeader("Content-Type", type);
         res.setHeader("Content-Length", String(statSync(file).size));
         res.setHeader("Cache-Control", "no-store");
         createReadStream(file).pipe(res);

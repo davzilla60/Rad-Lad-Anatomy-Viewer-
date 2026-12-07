@@ -1,0 +1,40 @@
+/* X-ray view (development only). Layout and panels come from imaging.css; this adds the stage and the labels. */
+#xr-stage { position: relative; background: #000; min-height: 0; overflow: hidden; cursor: grab; touch-action: none; outline: none; }
+#xr-stage:focus-visible { box-shadow: inset 0 0 0 3px var(--focus); }
+#xr-stage.panning { cursor: grabbing; }
+#xr-canvas { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
+#xr-img { display: block; user-select: none; -webkit-user-drag: none; }
+#xr-overlay { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; font: 600 13px/1 system-ui, sans-serif; }
+.xr-pin { pointer-events: auto; cursor: pointer; }
+.xr-pin line { stroke: #ffd84d; stroke-width: 1.2; opacity: .85; }
+.xr-pin circle { fill: #72da7a; stroke: #1a1a1a; stroke-width: 1.5; }
+.xr-pin rect { fill: rgba(20, 24, 18, .82); stroke: #72da7a; stroke-width: 1; }
+.xr-pin text { fill: #fff; }
+.xr-pin.probable line { stroke-dasharray: 4 3; }
+.xr-pin.probable rect { stroke-dasharray: 3 2; }
+.xr-pin.hot rect, .xr-pin.picked rect { fill: #6a8060; stroke: #ffd84d; }
+.xr-pin.hot circle, .xr-pin.picked circle { fill: #ffd84d; r: 6px; }
+.xr-pin.picked line { stroke-width: 2; opacity: 1; }
+/* Test mode: numbered pins */
+.xr-pin.num circle { fill: rgba(20, 24, 18, .85); stroke: #72da7a; stroke-width: 2; r: 11px; }
+.xr-pin.num text { font-size: 12px; }
+.xr-pin.num.hot circle, .xr-pin.num.picked circle { stroke: #ffd84d; fill: #6a8060; r: 12px; }
+/* Side panels */
+.xr-cases { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.xr-cases button { width: 100%; text-align: left; display: flex; flex-direction: column; gap: 2px; padding: 7px 10px; }
+.xr-cases button span { font-size: .8rem; color: var(--ink-soft); }
+.xr-cases button.active { background: var(--olive); color: #fff; border-color: var(--olive); box-shadow: inset 3px 0 0 var(--green); }
+.xr-cases button.active span { color: #e8efe4; }
+.hint { font-size: .82rem; color: var(--ink-soft); margin: 6px 0; }
+ul.hint { padding-left: 18px; }
+.xr-title { font-size: 1.1rem; margin: 6px 0 0; }
+.xr-sub { margin: 2px 0 8px; color: var(--ink-soft); }
+.xr-labels { counter-reset: none; }
+.xr-labels li { cursor: default; }
+.xr-no { flex: none; width: 1.6em; height: 1.6em; border-radius: 50%; display: inline-grid; place-items: center; font-size: .75rem; font-weight: 700; background: #1a1a1a; color: #fff; }
+.xr-name { border: 0; background: none; padding: 2px 4px; min-height: 0; text-align: left; cursor: pointer; }
+.xr-name:hover { text-decoration: underline; }
+.xr-name.masked { color: var(--olive); font-style: italic; border: 1px dashed var(--olive); padding: 1px 8px; }
+.xr-detail { border: 1px solid var(--olive); border-radius: var(--radius); background: #fff; padding: 8px 10px; margin: 8px 0; font-size: .9rem; }
+.xr-detail p { margin: 4px 0 0; }
+@media (max-width: 900px) { #xr-stage { grid-row: 1; } }
