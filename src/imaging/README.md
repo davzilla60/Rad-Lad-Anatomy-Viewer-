@@ -221,3 +221,17 @@ only the dev server sends them.
 - **Validation:** `npm run validate` checks the file against `imaging-radiographs.schema.json`, that case ids are
   unique, that concepts are known, and that points are inside the image.
 
+## Ankle MRI (second region, imaging only)
+
+Three left-ankle MRI cases (`ankle-mri-ts-s0458` sagittal, `ankle-mri-ts-s0405` coronal, `ankle-mri-ts-s0165` axial)
+are registered in `data/imaging/datasets.json` and exported to `local/imaging/` with
+`scripts/imaging/export_case.py`. The MRI model has no ankle classes, so the label table is empty and every structure
+needs a hand annotation. Each case opens in its acquired plane and lists the other two under "Other scans of this
+region".
+
+**2D MRI is shown only in its acquired plane.** Every MRI series here is thick 2D slices, which cannot be honestly
+rebuilt in other planes, so an MRI case with an `acquisition_plane` has no three-plane layout and ignores `layout=three`
+or another `plane` in the link. The other plane buttons (marked ↗) open the region's MRI acquired in that plane,
+keeping the structure, side and learner view, or are greyed out when there is none. This applies to the shoulder MRIs
+too. CT is unchanged (three planes). There is no 3D ankle model yet, so the 3D tile is greyed out ("No 3D model of the ankle yet"); the switch
+now only links to 3D when the region has an available (or preview-available) viewer.

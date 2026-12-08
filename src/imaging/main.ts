@@ -98,14 +98,16 @@ async function main() {
   renderInfo(rec, ds, asset, exp);
   // The plane the series was acquired in (MRI): it opens there unless the link names another plane.
   const acquired = (rec.series.find((s) => s.modality !== "SEG") as { acquisition_plane?: Plane }).acquisition_plane;
-  const startPlane: Plane = (state.plane as Plane) ?? acquired ?? "axial";
+  // A 2D MRI series (thick slices in one plane) is shown only in that plane: other planes would be reconstructions
+  // it cannot support. The other plane buttons open the region's scan acquired in that plane, if there is one.
+  const acquiredOnly = isMr(exp) && !!acquired;
+  const startPlane: Plane = acquiredOnly ? acquired! : (state.plane as Plane) ?? acquired ?? "axial";
   status.textContent = "Loading Cornerstone3D…";
   const { CtViewer, PLANE_COLOURS } = await import("./ct-viewer");
   const colours = Object.fromEntries(exp.table.map((r) => [r.value, r.colour]));
   const segmentNames = Object.fromEntries(exp.table.map((r) => [r.value, labelName(r)]));
-  // An MRI series is thick-sliced in its acquisition plane, so it opens in that plane alone; three planes stay available.
   const layoutParam = new URLSearchParams(location.search).get("layout");
-  const layout: Layout = layoutParam === "single" || (!layoutParam && isMr(exp)) ? "single" : "three";
+  const layout: Layout = acquiredOnly || layoutParam === "single" || (!layoutParam && isMr(exp)) ? "single" : "three";
   const elements = Object.fromEntries(PLANES.map((p) => [p, $(`vp-${p}`) as HTMLDivElement])) as Record<Plane, HTMLDivElement>;
   showLayout(layout, startPlane);
   let viewer: CtViewer;
@@ -113,7 +115,7 @@ async function main() {
     viewer = await CtViewer.create(
       {
         id: rec.id, ctUrl: base + exp.image.file, labelsUrl: base + exp.labels.file, colours, segmentNames, elements, layout,
-        active: startPlane, gridAligned: isMr(exp), acquisitionPlane: acquired, imageName: modalityName(exp),
+        active: startPlane, gridAligned: isMr(exp), acquisitionPlane: acquired, acquiredOnly, imageName: modalityName(exp),
       },
       (s) => { status.textContent = s; });
   } catch (e) {
@@ -132,7 +134,7 @@ async function main() {
   if (state.slice !== undefined) await viewer.setSlice(state.slice);
   else if (!wanted) await viewer.setSlice(viewer.sliceCount() / 2);
   const hooks: Hooks = {};
-  const ui = buildControls(viewer, exp, rec.region, PLANE_COLOURS, hooks);
+  const ui = buildControls(viewer, exp, rec.region, PLANE_COLOURS, hooks, acquiredOnly ? planeLinks(rec, acquired!) : null);
   const learner = new URLSearchParams(location.search).get("learner") === "1";
   if (learner) { await startLearnerView(viewer, rec, exp, ui, state.structure, state.side ?? null); return; }
   if (wanted) { await viewer.jumpToLabel(wanted.value); ui.highlight(wanted.value); }
@@ -201,7 +203,31 @@ function atlasHref(region: string, concept: string, side: string | null): string
   return `./?${q}`;
 }
 
-function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeColours: Record<Plane, string>, hooks: Hooks) {
+/**
+ * For a 2D series: where each other plane button leads. The region's scan of the same modality acquired in that
+ * plane (preferring the same side), keeping the structure, side and learner view; null when there is none.
+ */
+function planeLinks(rec: (typeof registry.cases)[number], acquired: Plane): Record<Plane, string | null> {
+  const modality = registry.datasets.find((d) => d.id === rec.dataset)?.modality;
+  const here = new URLSearchParams(location.search);
+  const out = {} as Record<Plane, string | null>;
+  for (const p of PLANES) {
+    if (p === acquired) { out[p] = null; continue; }
+    const match = registry.cases
+      .filter((c) => c.region === rec.region && c.id !== rec.id
+        && registry.datasets.find((d) => d.id === c.dataset)?.modality === modality
+        && (c.series.find((s) => s.modality !== "SEG") as { acquisition_plane?: string }).acquisition_plane === p)
+      .sort((a, b) => Number(b.side === rec.side) - Number(a.side === rec.side))[0];
+    if (!match) { out[p] = null; continue; }
+    const q = new URLSearchParams({ dataset: match.id });
+    for (const k of ["structure", "side", "learner"]) { const v = here.get(k); if (v) q.set(k, v); }
+    out[p] = `?${q}`;
+  }
+  return out;
+}
+
+function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeColours: Record<Plane, string>, hooks: Hooks,
+  links: Record<Plane, string | null> | null) {
   const side = $("controls");
   clear(side);
   const byValue = new Map(exp.table.map((r) => [r.value, r]));
@@ -210,9 +236,21 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
   const layoutBtns = (["three", "single"] as Layout[]).map((l) => h("button", {
     type: "button", "data-layout": l, onclick: () => { showLayout(l, viewer.getActive()); viewer.setLayout(l); sync(); },
   }, l === "three" ? "Three planes" : "Single plane"));
-  const planeBtns = PLANES.map((p) => h("button", {
-    type: "button", "data-plane": p, onclick: () => { viewer.setActive(p); showLayout(viewer.getLayout(), p); sync(); },
-  }, words(p)));
+  const acquiredPlane = links ? viewer.getActive() : undefined; // a 2D series is held on its acquired plane
+  const planeBtns = PLANES.map((p) => {
+    if (!links || p === acquiredPlane) {
+      return h("button", {
+        type: "button", "data-plane": p, onclick: () => { viewer.setActive(p); showLayout(viewer.getLayout(), p); sync(); },
+      }, words(p));
+    }
+    // 2D series: another plane is a different scan, not a reconstruction.
+    const href = links[p];
+    return h("button", {
+      type: "button", "data-plane": p, disabled: !href,
+      title: href ? `Open the ${p} scan of this region (a different patient)` : `No ${p} scan of this region yet`,
+      onclick: () => { if (href) location.href = href; },
+    }, words(p), href ? " ↗" : "");
+  });
   const TOOL_NAMES = [["crosshairs", "Crosshair"], ["window", "Window/level"], ["landmark", "Landmark"], ["arrow", "Arrow"], ["outline", "Outline"]] as const;
   const toolBtns = TOOL_NAMES.map(([t, name]) => h("button", {
     type: "button", "data-tool": t, onclick: () => viewer.setPrimaryTool(t),
@@ -273,13 +311,15 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
           title: `Open ${words(concepts[0])} in the 3D atlas (generic model, right side only; not this patient)` +
             (concepts.length > 1 ? `. This label also covers: ${concepts.slice(1).map(words).join(", ")}` : ""),
         }, "3D ↗")
-        : h("span", { class: "muted small", title: "No matching structure in the right-shoulder atlas model (left side or outside the region)" }, "○"));
+        : h("span", { class: "muted small", title: "No matching structure in the 3D atlas model (other side, or no model of this region)" }, "○"));
   }));
 
   side.append(
-    h("section", {}, h("h3", {}, "Layout"), h("div", { class: "btn-row" }, layoutBtns)),
+    ...(links ? [] : [h("section", {}, h("h3", {}, "Layout"), h("div", { class: "btn-row" }, layoutBtns))]),
     h("section", {}, h("h3", {}, "Plane"), h("div", { class: "btn-row" }, planeBtns),
-      h("div", { class: "small muted" }, "The slider, arrow keys and link follow this plane. In three planes, clicking a plane also selects it.")),
+      h("div", { class: "small muted" }, links
+        ? "This scan was acquired as thick 2D slices in one plane, so it is shown only in that plane. The other buttons open the scan acquired in that plane (a different patient)."
+        : "The slider, arrow keys and link follow this plane. In three planes, clicking a plane also selects it.")),
     toolSection,
     h("section", {}, h("h3", {}, "Slice"), slider, h("div", { class: "small muted" }, sliceOut, " · mouse wheel scrolls")),
     h("section", {}, h("h3", {}, "Cine"),
@@ -428,7 +468,9 @@ function renderInfo(rec: (typeof registry.cases)[number], ds: (typeof registry.d
     : `${m.study_type}, ${m.manufacturer} ${m.scanner_model}, ${m.kvp} kVp`;
   info.append(
     h("h2", {}, `${words(rec.region)} ${modalityName(exp)} (draft)`),
-    h("p", { class: "warn" }, "Draft, unreviewed. Local development only: the source data is not cleared for publication. Labels are model-generated (TotalSegmentator) and have not been checked by a radiologist."),
+    h("p", { class: "warn" }, `Draft, unreviewed. Local development only: the source data is not cleared for publication. ${exp.table.length
+      ? "Labels are model-generated (TotalSegmentator) and have not been checked by a radiologist."
+      : "There are no model labels for this region: structures are shown only as hand annotations."}`),
     h("dl", {},
       h("dt", {}, "Case"), h("dd", {}, `${rec.id} (source ${rec.source_case})`),
       h("dt", {}, "Study"), h("dd", {}, study),
@@ -442,7 +484,9 @@ function renderInfo(rec: (typeof registry.cases)[number], ds: (typeof registry.d
       checks.arm_position ? h("li", {}, checks.arm_position) : null,
       checks.field_of_view ? h("li", {}, checks.field_of_view) : null,
       checks.side ? h("li", {}, checks.side) : null,
-      isMr(exp) ? h("li", {}, "One MRI series, acquired as thick slices tilted to the shoulder. It opens in the plane it was acquired in; the other two views are rebuilt from it and look coarse. Only the bones have masks: muscles, tendons and the labrum need hand annotations.") : null,
+      isMr(exp) ? h("li", {}, `One MRI series, acquired as thick slices tilted to the anatomy. It is shown only in the plane it was acquired in: the other planes cannot be rebuilt from thick 2D slices. ${exp.table.length
+        ? "Only the bones have masks: muscles, tendons and ligaments need hand annotations."
+        : "The MRI model has no masks for this region, so every structure needs a hand annotation."}`) : null,
       h("li", {}, "The 3D atlas model is a different (generic) body. Matching names link the two; the shapes and positions are not registered to this patient (spec 5.3)."),
     ),
     otherScans(rec),

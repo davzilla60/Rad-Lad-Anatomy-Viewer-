@@ -506,6 +506,285 @@
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)",
         "Soft-tissue structures (supraspinatus, deltoid, labrum) need hand annotations: there are no masks for them"
       ]
+    },
+    {
+      "id": "ankle-mri-ts-s0458",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0458",
+      "region": "ankle",
+      "side": "left",
+      "review_status": "draft",
+      "selection": "From the 24 usb ankle, Achilles-tendon and lower-leg MRI studies (meta.csv study_type), reviewed on one middle slice each (9 December 2026). Chosen as one adult study per plane: s0458 sagittal, s0405 coronal, s0165 axial. Rejected: s0422 (labelled 'achilles tendon' but it is a knee), s0482 (whole lower leg), the children's studies (s0873, s0923, s1034; open growth plates), s0091 (bright marrow, possible abnormality), s0604 (0.55 T, oblique). Alternatives: s0086 (sagittal T2, 60 F), s0136 and s0094 (axial T2, 19 M and 24 M), s0134 (coronal T1, 34 M). The side of the alternatives has not been checked.",
+      "meta": {
+        "age": 45,
+        "sex": "f",
+        "scanning_sequence": "SE, IR",
+        "repetition_time_ms": 4000,
+        "echo_time_ms": 38,
+        "sequence": "Proton-density weighted with inversion recovery (from TR/TE and the sequence flags); fat appears suppressed on review.",
+        "slice_thickness_mm": 3,
+        "split": "test",
+        "_maskset": "e9eb61e7037eb6babe3db7c468163329c69a76960e2f7ec2b98539c1baa74597",
+        "study_type": "mri ankle",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "field_strength_t": 3,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "sagittal",
+          "orientation": "Sagittal acquisition along the first voxel axis, about 10 degrees oblique to the RAS axes (sform_code 2, qform_code 0; xyzt_units unset, mm assumed). Slices 3 mm thick every 3.3 mm.",
+          "sha256": "c6861f358d2390dfef37775d1c97dbc4bff6e2c4813995290741ca7550fb07e5",
+          "bytes": 2195789,
+          "shape": [
+            22,
+            320,
+            320
+          ],
+          "spacing_mm": [
+            3.3,
+            0.5625,
+            0.5625
+          ],
+          "affine": [
+            [
+              3.2528,
+              -0.0948,
+              0.0,
+              -60.6729
+            ],
+            [
+              0.556,
+              0.5545,
+              0.0,
+              -69.9166
+            ],
+            [
+              0.0,
+              0.0,
+              0.5625,
+              -91.2172
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 1062, no scaling). No Hounsfield units."
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid; all empty: the MRI model has no labels below the knee)",
+          "mask_set_sha256": "e9eb61e7037eb6babe3db7c468163329c69a76960e2f7ec2b98539c1baa74597",
+          "alignment": "Shape and affine identical to the MRI. No mask contains any voxel on this case.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "LEFT ankle: the fibula and the lateral side of the foot lie on the slices furthest to the patient's left (x about -66 mm in RAS); the medial arch is on the slices to the right. Read from the header, which TotalSegmentator converted from DICOM; no side marker in the image.",
+        "field_of_view": "Ankle only: distal tibia and fibula, talus, calcaneus and the surrounding tendons.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the side, the anatomy and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)",
+        "No bone or soft-tissue masks exist for the ankle: every structure needs a hand annotation",
+        "No 3D ankle model yet; the scans are LEFT ankles, so a left-sided model (or a note that the model is the other side) is needed"
+      ]
+    },
+    {
+      "id": "ankle-mri-ts-s0405",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0405",
+      "region": "ankle",
+      "side": "left",
+      "review_status": "draft",
+      "selection": "From the 24 usb ankle, Achilles-tendon and lower-leg MRI studies (meta.csv study_type), reviewed on one middle slice each (9 December 2026). Chosen as one adult study per plane: s0458 sagittal, s0405 coronal, s0165 axial. Rejected: s0422 (labelled 'achilles tendon' but it is a knee), s0482 (whole lower leg), the children's studies (s0873, s0923, s1034; open growth plates), s0091 (bright marrow, possible abnormality), s0604 (0.55 T, oblique). Alternatives: s0086 (sagittal T2, 60 F), s0136 and s0094 (axial T2, 19 M and 24 M), s0134 (coronal T1, 34 M). The side of the alternatives has not been checked.",
+      "meta": {
+        "age": 59,
+        "sex": "f",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 4840,
+        "echo_time_ms": 69,
+        "sequence": "T2 weighted (from TR/TE); fat appears suppressed on review, but the metadata does not say so.",
+        "slice_thickness_mm": 3,
+        "split": "train",
+        "_maskset": "a64737fa876c279be989998fa6f875c937ba95fa31aa3c11c9e3b86d456c1c11",
+        "study_type": "mri ankle",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "field_strength_t": 3,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "coronal",
+          "orientation": "Coronal acquisition along the second voxel axis, about 21 degrees oblique to the RAS axes (sform_code 2, qform_code 0; xyzt_units unset, mm assumed). Slices 3 mm thick every 3.6 mm.",
+          "sha256": "06caf500e159204aa14301de111f09cb1fca469fe525bc8da41fdd7e1b2234ae",
+          "bytes": 4892069,
+          "shape": [
+            448,
+            29,
+            448
+          ],
+          "spacing_mm": [
+            0.3348,
+            3.6,
+            0.3348
+          ],
+          "affine": [
+            [
+              0.3122,
+              -1.2967,
+              -0.0105,
+              -87.5444
+            ],
+            [
+              0.1208,
+              3.3573,
+              0.0044,
+              -80.4516
+            ],
+            [
+              0.0082,
+              -0.0844,
+              0.3346,
+              -85.6321
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 717, no scaling). No Hounsfield units."
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid; all empty: the MRI model has no labels below the knee)",
+          "mask_set_sha256": "a64737fa876c279be989998fa6f875c937ba95fa31aa3c11c9e3b86d456c1c11",
+          "alignment": "Shape and affine identical to the MRI. No mask contains any voxel on this case.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "LEFT ankle: on the coronal slices the separate fibula (lateral malleolus) lies on the patient's left of the tibia, and the medial malleolus on the right. Read from the header; no side marker in the image.",
+        "field_of_view": "Ankle only: distal tibia and fibula, talus, calcaneus and the surrounding tendons.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the side, the anatomy and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)",
+        "No bone or soft-tissue masks exist for the ankle: every structure needs a hand annotation",
+        "No 3D ankle model yet; the scans are LEFT ankles, so a left-sided model (or a note that the model is the other side) is needed"
+      ]
+    },
+    {
+      "id": "ankle-mri-ts-s0165",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0165",
+      "region": "ankle",
+      "side": "left",
+      "review_status": "draft",
+      "selection": "From the 24 usb ankle, Achilles-tendon and lower-leg MRI studies (meta.csv study_type), reviewed on one middle slice each (9 December 2026). Chosen as one adult study per plane: s0458 sagittal, s0405 coronal, s0165 axial. Rejected: s0422 (labelled 'achilles tendon' but it is a knee), s0482 (whole lower leg), the children's studies (s0873, s0923, s1034; open growth plates), s0091 (bright marrow, possible abnormality), s0604 (0.55 T, oblique). Alternatives: s0086 (sagittal T2, 60 F), s0136 and s0094 (axial T2, 19 M and 24 M), s0134 (coronal T1, 34 M). The side of the alternatives has not been checked.",
+      "meta": {
+        "age": 39,
+        "sex": "m",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 5510,
+        "echo_time_ms": 81,
+        "sequence": "T2 weighted (from TR/TE), without fat suppression on review.",
+        "slice_thickness_mm": 3,
+        "split": "train",
+        "_maskset": "aee7d732bef431c4df71d8b26bc3e4b3b14615178e6321c39d25a8a9e84dd390",
+        "study_type": "mri ankle",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "field_strength_t": 3,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "Axial acquisition along the third voxel axis, about 16 degrees oblique to the RAS axes (sform_code 2, qform_code 0; xyzt_units unset, mm assumed). Slices 3 mm thick every 3.3 mm.",
+          "sha256": "f8856a0d60e2bff3d36ad95b2d627c2b8c5ba84a4224988d15b1407f363fe83e",
+          "bytes": 5531306,
+          "shape": [
+            448,
+            448,
+            29
+          ],
+          "spacing_mm": [
+            0.3348,
+            0.3348,
+            3.3
+          ],
+          "affine": [
+            [
+              0.3222,
+              -0.0845,
+              -0.3294,
+              -92.0777
+            ],
+            [
+              0.0845,
+              0.324,
+              -0.0487,
+              -78.5298
+            ],
+            [
+              0.0336,
+              -0.0037,
+              3.2832,
+              -69.3506
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 867, no scaling). No Hounsfield units."
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid; all empty: the MRI model has no labels below the knee)",
+          "mask_set_sha256": "aee7d732bef431c4df71d8b26bc3e4b3b14615178e6321c39d25a8a9e84dd390",
+          "alignment": "Shape and affine identical to the MRI. No mask contains any voxel on this case.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "LEFT ankle: on the axial slices the fibula lies on the patient's left of the tibia and talus. Read from the header; no side marker in the image.",
+        "field_of_view": "Ankle only: distal tibia and fibula, talus, calcaneus and the surrounding tendons.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the side, the anatomy and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)",
+        "No bone or soft-tissue masks exist for the ankle: every structure needs a hand annotation",
+        "No 3D ankle model yet; the scans are LEFT ankles, so a left-sided model (or a note that the model is the other side) is needed"
+      ]
     }
   ],
   "annotations": []

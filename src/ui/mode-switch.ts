@@ -4,6 +4,7 @@
 // X-ray, CT and MRI exist only on the dev server for now (draft cases), so the atlas loads this module in DEV only.
 import registry from "../../data/imaging/datasets.json";
 import radiographs from "../../data/imaging/radiographs.json";
+import regions from "../../data/regions/regions.json";
 import { h } from "./dom";
 
 export type ViewMode = "3d" | "xray" | "ct" | "mri";
@@ -83,8 +84,15 @@ export function xrayFor(region: string | undefined, side?: string | null) {
   return cases.find((c) => !side || c.side === side || c.side === "both") ?? cases[0];
 }
 
+/** A region the 3D atlas can open (available, or available in preview builds, which is what the dev server runs). */
+function has3d(region: string | undefined) {
+  const r = (regions.regions as { id: string; status: string; preview_status?: string; viewer?: unknown }[]).find((x) => x.id === region);
+  return !!r?.viewer && (r.status === "available" || r.preview_status === "available");
+}
+
 function hrefFor(mode: (typeof MODES)[number], ctx: ModeContext): string | null {
   if (mode.id === "3d") {
+    if (ctx.region && !has3d(ctx.region)) return null; // e.g. the ankle: scans exist, the 3D model does not yet
     const q = new URLSearchParams();
     if (ctx.region) { q.set("page", "viewer"); q.set("region", ctx.region); }
     if (ctx.region && ctx.structure) q.set("structure", ctx.structure);
@@ -153,7 +161,7 @@ export function modeSwitch(active: ViewMode, getContext: () => ModeContext): HTM
       const what = ctx.structure ? ` (${words(ctx.structure)}${ctx.side ? `, ${ctx.side}` : ""})` : ctx.region ? ` (${words(ctx.region)})` : "";
       const why = isActive ? "You are here"
         : href ? `Open the ${m.name}${what}`
-          : ctx.region ? `No ${m.short} ${m.id === "xray" ? "image" : "scan"} of the ${words(ctx.region)} yet` : `Choose a region first`;
+          : ctx.region ? (m.id === "3d" ? `No 3D model of the ${words(ctx.region)} yet` : `No ${m.short} ${m.id === "xray" ? "image" : "scan"} of the ${words(ctx.region)} yet`) : `Choose a region first`;
       a.title = why;
       a.setAttribute("aria-label", `${m.short} Anatomy${isActive ? " (current)" : href ? "" : ` – unavailable: ${why}`}`);
     }

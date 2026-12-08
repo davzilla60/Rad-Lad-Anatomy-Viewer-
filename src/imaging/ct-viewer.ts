@@ -185,6 +185,11 @@ export interface CtViewerOptions {
   gridAligned?: boolean;
   /** The plane the series was acquired in; with gridAligned it keeps the thick-slice axis for this plane. */
   acquisitionPlane?: Plane;
+  /**
+   * Show only the acquisition plane (a 2D, thick-slice series cannot be honestly reconstructed in other planes):
+   * the active plane stays on it and the layout stays single.
+   */
+  acquiredOnly?: boolean;
   /** Name of the image in status messages, e.g. "CT" or "MRI". */
   imageName?: string;
 }
@@ -334,6 +339,7 @@ export class CtViewer {
   getActive(): Plane { return this.active; }
   setActive(p: Plane) {
     if (p === this.active) return;
+    if (this.opts.acquiredOnly && this.opts.acquisitionPlane && p !== this.opts.acquisitionPlane) return;
     this.active = p;
     this.fire();
   }
@@ -341,6 +347,7 @@ export class CtViewer {
   /** The caller shows/hides the elements; this switches the crosshair on or off to match. */
   setLayout(l: Layout) {
     if (l === this.layout) return;
+    if (this.opts.acquiredOnly && l === "three") return;
     this.layout = l;
     this.applyTools();
     requestAnimationFrame(() => { this.engine.resize(true, true); this.render(); this.fire(); });

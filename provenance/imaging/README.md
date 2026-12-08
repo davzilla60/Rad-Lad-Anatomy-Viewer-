@@ -150,3 +150,27 @@ outlines, kept locally outside Git.
   - Shutterstock licences allow showing the image inside the app, but not offering the image file for download.
 - **Privacy:** no patient identifiers were seen on the images. The only marking is "Dx" on `shoulder-xr-y-r1`. No
   metadata was found: no EXIF, and the files are JPEGs, not DICOM. A formal check is still listed as outstanding.
+
+## Ankle MRI (9 December 2026)
+
+Searched both TotalSegmentator datasets for ankle imaging. Neither has any mask below the knee, so ankle structures
+can only be shown as hand annotations.
+
+- **CT:** no dedicated ankle CT. The only scans reaching the ankle are long leg angiograms: s1103 (both ankles, the
+  best candidate) and s0468 (table artefact). Rejected: s0783 (metal), s1104 (foot position), s0774 (ankle cut off).
+  None set up yet.
+- **MRI, rejected:** s0422 (labelled Achilles, but a knee), s0482 (whole leg, low detail), the children's scans,
+  s0091 (bright marrow), s0604 (0.55 T). Alternatives if needed: s0086, s0136, s0094, s0134.
+
+### Selected cases (all Siemens Skyra 3 T, all **left** ankles)
+
+- **`s0458` → `ankle-mri-ts-s0458`**: sagittal proton density with inversion recovery (TR 4000 / TE 38 ms),
+  45-year-old female, 22 slices of 3.3 mm, 0.56 mm in plane, about 10° oblique. Test split.
+- **`s0405` → `ankle-mri-ts-s0405`**: coronal T2 with fat suppression (TR 4840 / TE 69 ms), 59-year-old female,
+  29 slices of 3.6 mm, 0.33 mm in plane, about 21° oblique.
+- **`s0165` → `ankle-mri-ts-s0165`**: axial T2 (TR 5510 / TE 81 ms), 39-year-old male, 29 slices of 3.3 mm,
+  0.33 mm in plane, about 16° oblique.
+- **Side:** checked from the RAS header and the anatomy. On s0165 and s0405 the fibula lies on the patient's left of
+  the tibia; on s0458 the lateral slices with the fibula are at x ≈ -66 mm. No right-ankle study of comparable
+  quality was found.
+- Ankle only (no face or head). Pathology unknown.

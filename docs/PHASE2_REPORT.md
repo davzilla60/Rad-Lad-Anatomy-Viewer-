@@ -411,6 +411,20 @@ limited to what a named reviewer approved.
   - Two new URL tests: 33/33 tests pass.
 - **Not done:** testing inside Wix, which needs the Netlify deployment.
 
+## Step 16: ankle MRI cases (9 December 2026)
+
+- **Done:** searched both datasets for ankle CT and MRI (details in `provenance/imaging/README.md`). Set up three
+  left-ankle MRI cases, one per plane: s0458 (sagittal PD with inversion recovery), s0405 (coronal T2 fat-suppressed)
+  and s0165 (axial T2). Records in `data/imaging/datasets.json`, images in git-ignored `local/imaging/`.
+- **2D MRI in its own plane only:** MRI cases are no longer reconstructed into other planes. The axial, coronal
+  and sagittal buttons switch to the region's scan acquired in that plane (ankle and shoulder). CT keeps three planes.
+- **Viewer changes:** imaging-page warnings no longer assume the shoulder and explain when a region has no model
+  labels; the 3D tile is disabled for regions without a 3D model.
+- **Checked:** each case opens in its acquired plane with a usable window; side confirmed on the images; the mode
+  switch and "Other scans of this region" are correct. 33/33 tests, validation and the preview build pass.
+- **Not done:** no ankle labels (no masks below the knee: hand annotation needed), no 3D ankle model, no ankle X-rays,
+  no ankle CT (s1103 is the candidate). All three are left ankles.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,
