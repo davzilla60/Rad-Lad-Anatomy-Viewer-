@@ -635,6 +635,8 @@ export class CtViewer {
     return [Math.min(a, b), Math.max(a, b)];
   }
 
+  /** Move every plane through a voxel of the loaded image (e.g. a case's starting point). */
+  async goToVoxel(ijk: [number, number, number]) { await this.goTo(this.indexToWorld(ijk as Types.Point3)); }
   private indexToWorld(ijk: Types.Point3): Types.Point3 {
     const lab = cache.getVolume(this.labelVolumeId!)!;
     return utilities.transformIndexToWorld(lab.imageData, ijk) as Types.Point3;

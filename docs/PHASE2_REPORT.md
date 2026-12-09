@@ -422,8 +422,19 @@ limited to what a named reviewer approved.
   labels; the 3D tile is disabled for regions without a 3D model.
 - **Checked:** each case opens in its acquired plane with a usable window; side confirmed on the images; the mode
   switch and "Other scans of this region" are correct. 33/33 tests, validation and the preview build pass.
-- **Not done:** no ankle labels (no masks below the knee: hand annotation needed), no 3D ankle model, no ankle X-rays,
-  no ankle CT (s1103 is the candidate). All three are left ankles.
+- **Not done:** no ankle labels (no masks below the knee: hand annotation needed), no 3D ankle model, no ankle X-rays.
+  All three MRIs are left ankles.
+
+## Step 17: ankle CT and body-page summaries (9 December 2026)
+
+- **Ankle CT:** `ankle-ct-z14283402-36h`, a dual-energy CT of both feet and ankles from the Zenodo gout DECT dataset
+  (Udodov et al. 2024, doi:10.5281/zenodo.14283402, CC BY 4.0), chosen by the project owner. 0.98 mm in plane, 0.5 mm
+  slice spacing. Converted from DICOM (new `dicom_to_nifti.py`), cut to the feet (new `crop` option; no resampling).
+  Opens in three planes through the right ankle. No masks. Gout cohort: needs review before teaching use. The
+  TotalSegmentator leg angiogram s1103 was tried first and dropped as too low in quality.
+- **Body page:** clicking a region lists its 3D viewer, X-rays, CTs and MRIs with links, and the other regions with
+  content. Scans-only regions (the ankle) are blue. Dev only; builds unchanged.
+- **Checked:** ankle CT in three planes; ankle and shoulder summaries; links open the right cases.
 
 ## Next steps
 

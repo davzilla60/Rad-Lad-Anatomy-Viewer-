@@ -169,3 +169,11 @@ details.imaging summary { font-weight: 700; cursor: pointer; }
   .search input { width: 100%; }
 }
 body.embedded .footer { font-size: .75rem; }
+
+/* Body page: scans-only regions and the region summary (dev imaging catalogue) */
+.region-list button.scans { border-color: #6f9ccc; background: #eaf2fb; }
+.hub-scans { padding: 0 0 10px; }
+.hub-scans h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-soft); margin: 14px 0 4px; }
+.hub-scans h4 { font-size: .9rem; margin: 8px 0 2px; }
+.hub-scan-list { list-style: none; padding: 0; margin: 0; }
+.hub-scan-list li { padding: 3px 0; }

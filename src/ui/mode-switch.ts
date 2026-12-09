@@ -84,6 +84,28 @@ export function xrayFor(region: string | undefined, side?: string | null) {
   return cases.find((c) => !side || c.side === side || c.side === "both") ?? cases[0];
 }
 
+/**
+ * Everything registered for a region: X-rays, CTs and MRIs, with a link to each (for the body page).
+ * Links carry lock=1 when `lock` is set.
+ */
+export function regionImaging(region: string, lock = false): { kind: "xray" | "ct" | "mri"; label: string; href: string; side?: string }[] {
+  const tail = lock ? "&lock=1" : "";
+  const xr = radiographs.cases.filter((c) => c.region === region)
+    .map((c) => ({ kind: "xray" as const, label: c.view, href: `./xray.html?case=${encodeURIComponent(c.id)}${tail}`, side: c.side }));
+  const scans = (registry.cases as Case[]).filter((c) => c.region === region).map((c) => {
+    const modality = registry.datasets.find((d) => d.id === c.dataset)?.modality;
+    const img = c.series.find((s) => s.modality !== "SEG") as { acquisition_plane?: string };
+    const seq = (c.meta as { sequence?: string }).sequence?.split(/[ ,(]/)[0];
+    const plane = img.acquisition_plane ? img.acquisition_plane[0].toUpperCase() + img.acquisition_plane.slice(1) : "Three planes";
+    return {
+      kind: (modality === "CT" ? "ct" : "mri") as "ct" | "mri",
+      label: [plane, modality === "CT" ? null : seq].filter(Boolean).join(", "),
+      href: `./imaging.html?dataset=${encodeURIComponent(c.id)}${tail}`, side: c.side,
+    };
+  });
+  return [...xr, ...scans.filter((s) => s.kind === "ct"), ...scans.filter((s) => s.kind === "mri")];
+}
+
 /** A region the 3D atlas can open (available, or available in preview builds, which is what the dev server runs). */
 function has3d(region: string | undefined) {
   const r = (regions.regions as { id: string; status: string; preview_status?: string; viewer?: unknown }[]).find((x) => x.id === region);

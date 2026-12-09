@@ -24,7 +24,7 @@ interface LabelRow {
 }
 interface CaseExport {
   case: string;
-  image: { file: string; modality: "CT" | "MR"; window: { width: number; centre: number } };
+  image: { file: string; modality: "CT" | "MR"; shape: number[]; window: { width: number; centre: number } };
   labels: { file: string; sha256: string; overlapping_voxels: number };
   table: LabelRow[];
 }
@@ -131,8 +131,11 @@ async function main() {
       .sort((a, b) => Number(b.side === (state.side ?? null)) - Number(a.side === (state.side ?? null)))[0]
     : undefined;
   if (state.structure && !wanted) status.textContent = `"${state.structure}" is not labelled on this scan.`;
+  // A cropped case can name a starting voxel (e.g. one ankle, not the gap between the legs).
+  const startVoxel = (rec.series.find((s) => s.modality !== "SEG") as { crop?: { start_voxel?: [number, number, number] } }).crop?.start_voxel;
+  if (startVoxel && state.slice === undefined && !wanted) await viewer.goToVoxel(startVoxel);
   if (state.slice !== undefined) await viewer.setSlice(state.slice);
-  else if (!wanted) await viewer.setSlice(viewer.sliceCount() / 2);
+  else if (!wanted && !startVoxel) await viewer.setSlice(viewer.sliceCount() / 2);
   const hooks: Hooks = {};
   const ui = buildControls(viewer, exp, rec.region, PLANE_COLOURS, hooks, acquiredOnly ? planeLinks(rec, acquired!) : null);
   const learner = new URLSearchParams(location.search).get("learner") === "1";
@@ -140,10 +143,10 @@ async function main() {
   if (wanted) { await viewer.jumpToLabel(wanted.value); ui.highlight(wanted.value); }
 
   // Annotation editor (spec 5.4), dev only like the rest of this page.
-  const ct = rec.series.find((s) => s.modality !== "SEG") as { id: string; shape: number[]; spacing_mm: number[] };
+  const ct = rec.series.find((s) => s.modality !== "SEG") as { id: string; shape: number[]; spacing_mm: number[]; crop?: { shape: number[] } };
   const { AnnotationPanel } = await import("./annotation-panel");
   const panel = new AnnotationPanel($("annotations"), viewer,
-    { id: rec.id, series: ct.id, grid: { shape: ct.shape as [number, number, number], spacing_mm: ct.spacing_mm as [number, number, number] } },
+    { id: rec.id, series: ct.id, grid: { shape: (ct.crop?.shape ?? ct.shape) as [number, number, number], spacing_mm: ct.spacing_mm as [number, number, number] } },
     (s) => ui.setAnnotating(!!s));
   hooks.pickStructure = (concept, side) => panel.setStructure(concept, side);
   await panel.init();
@@ -465,7 +468,7 @@ function renderInfo(rec: (typeof registry.cases)[number], ds: (typeof registry.d
   const checks = rec.checks as Record<string, string | undefined>;
   const study = isMr(exp)
     ? `${m.study_type}, ${m.manufacturer} ${m.scanner_model}, ${m.field_strength_t} T, TR ${m.repetition_time_ms} / TE ${m.echo_time_ms} ms`
-    : `${m.study_type}, ${m.manufacturer} ${m.scanner_model}, ${m.kvp} kVp`;
+    : `${m.study_type}, ${m.manufacturer} ${m.scanner_model}, ${typeof m.kvp === "number" ? `${m.kvp} kVp` : m.kvp}`;
   info.append(
     h("h2", {}, `${words(rec.region)} ${modalityName(exp)} (draft)`),
     h("p", { class: "warn" }, `Draft, unreviewed. Local development only: the source data is not cleared for publication. ${exp.table.length
@@ -475,8 +478,9 @@ function renderInfo(rec: (typeof registry.cases)[number], ds: (typeof registry.d
       h("dt", {}, "Case"), h("dd", {}, `${rec.id} (source ${rec.source_case})`),
       h("dt", {}, "Study"), h("dd", {}, study),
       m.sequence ? h("dt", {}, "Sequence") : null, m.sequence ? h("dd", {}, String(m.sequence)) : null,
-      h("dt", {}, "Patient"), h("dd", {}, `${m.age}-year-old ${m.sex === "f" ? "female" : m.sex === "m" ? "male" : m.sex}`),
-      h("dt", {}, "Grid"), h("dd", {}, `${(ct as { shape: number[] }).shape.join(" × ")} voxels, ${(ct as { spacing_mm: number[] }).spacing_mm.join(" × ")} mm`),
+      h("dt", {}, "Patient"), h("dd", {}, m.age == null && m.sex == null ? "Age and sex not recorded in the source" : `${m.age}-year-old ${m.sex === "f" ? "female" : m.sex === "m" ? "male" : m.sex}`),
+      h("dt", {}, "Grid"), h("dd", {}, `${exp.image.shape.join(" × ")} voxels, ${(ct as { spacing_mm: number[] }).spacing_mm.join(" × ")} mm`,
+        (ct as { crop?: { note: string } }).crop ? h("div", { class: "small muted" }, (ct as { crop: { note: string } }).crop.note) : null),
       h("dt", {}, "Labels"), h("dd", {}, `${exp.table.length} structures${exp.labels.overlapping_voxels ? ` (${exp.labels.overlapping_voxels} voxels where masks overlap)` : ""}`),
     ),
     h("h3", {}, "Read this first"),
@@ -484,6 +488,8 @@ function renderInfo(rec: (typeof registry.cases)[number], ds: (typeof registry.d
       checks.arm_position ? h("li", {}, checks.arm_position) : null,
       checks.field_of_view ? h("li", {}, checks.field_of_view) : null,
       checks.side ? h("li", {}, checks.side) : null,
+      checks.pathology ? h("li", {}, checks.pathology) : null,
+      checks.contrast ? h("li", {}, checks.contrast) : null,
       isMr(exp) ? h("li", {}, `One MRI series, acquired as thick slices tilted to the anatomy. It is shown only in the plane it was acquired in: the other planes cannot be rebuilt from thick 2D slices. ${exp.table.length
         ? "Only the bones have masks: muscles, tendons and ligaments need hand annotations."
         : "The MRI model has no masks for this region, so every structure needs a hand annotation."}`) : null,
@@ -491,7 +497,8 @@ function renderInfo(rec: (typeof registry.cases)[number], ds: (typeof registry.d
     ),
     otherScans(rec),
     h("h3", {}, "Source and licence"),
-    h("p", { class: "small" }, asset?.required_attribution ?? ds.title),
+    h("p", { class: "small" }, asset?.required_attribution ?? ds.title,
+      asset?.source_url ? [" ", h("a", { href: asset.source_url, target: "_blank", rel: "noopener" }, "Source record ↗")] : null),
     h("p", { class: "small muted" }, `${ds.title}. Licence: ${asset?.licence ?? "see manifest"}. Viewer: Cornerstone3D (MIT).`),
   );
 }

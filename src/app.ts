@@ -13,6 +13,9 @@ import { RegionPage } from "./viewer/region-page";
 
 type Page = HubPage | RegionPage;
 
+/** One registered scan or radiograph of a region (dev only: draft imaging data). */
+export interface ImagingItem { kind: "xray" | "ct" | "mri"; label: string; href: string; side?: string }
+
 export class App {
   data = new DataStore();
   viewer!: AnatomyViewer;
@@ -22,6 +25,8 @@ export class App {
   private page: Page | null = null;
   /** Embed lock: the region this page is limited to (lock=1 with an available region), or null. */
   lock: string | null = null;
+  /** Dev only: lists a region's draft X-rays, CTs and MRIs. Null in builds (the imaging data is not published). */
+  imaging: ((region: string) => ImagingItem[]) | null = null;
   private navSeq = 0;
   private tip = document.getElementById("hover-tip")!;
 
@@ -65,6 +70,12 @@ export class App {
       } else toast("lock=1 needs region= set to an available region; showing the whole body instead.");
     }
     await this.route(state);
+  }
+
+  /** Dev only: register the imaging catalogue; the body page redraws to show it. */
+  setImaging(fn: (region: string) => ImagingItem[]) {
+    this.imaging = fn;
+    if (this.page instanceof HubPage) this.page.refresh();
   }
 
   private regionPage(): RegionPage | null { return this.page instanceof RegionPage ? this.page : null; }

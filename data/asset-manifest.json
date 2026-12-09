@@ -341,6 +341,58 @@
       "publication_status": "not-publishable"
     },
     {
+      "id": "p2-zenodo-14283402-gout-dect",
+      "title": "DICOM DECT of patients with gout (hands) - dual-energy CT studies, one per patient",
+      "type": "imaging-dataset",
+      "role": "phase-2-quarantine",
+      "distributed": false,
+      "author": "Vladimir Udodov, Maria Zamyshevskaya, Vera Zavadskaya, Tkhe Van Kim; Siberian State Medical University",
+      "copyright_holder": "Not stated in the record (authors / Siberian State Medical University)",
+      "source_url": "https://zenodo.org/records/14283402",
+      "repository": "Zenodo",
+      "version": "Published 2024-12-05 (no version number)",
+      "doi": "10.5281/zenodo.14283402",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_notice": null,
+      "required_attribution": "Udodov V, Zamyshevskaya M, Zavadskaya V, Kim TV. DICOM DECT of patients with gout (hands) [Data set]. Zenodo; 2024. doi:10.5281/zenodo.14283402. CC BY 4.0",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution and citation",
+        "Indicate changes",
+        "No additional restrictions on recipients"
+      ],
+      "additional_terms": "Record-level CC BY 4.0 only; no separate terms in the record. Clinical CT of patients with gouty arthritis: copyright permission does not settle privacy/consent (spec 8.3). The record is titled 'hands', but study '36 h' is of both feet.",
+      "contents": "DICOM CT studies (80 kV, 130 kV and blended series per patient). No segmentations.",
+      "evidence": [
+        "provenance/imaging/README.md",
+        "data/imaging/datasets.json (case ankle-ct-z14283402-36h)"
+      ],
+      "files": [
+        {
+          "path": "(Zenodo) 36 h.zip",
+          "bytes": 174881030,
+          "note": "Downloaded by the project owner from https://zenodo.org/records/14283402/files/36%20h.zip; the zip was not kept, so its checksum was not checked."
+        },
+        {
+          "path": "(local external drive, outside repo) CT/Foot or Ankle/36 h/ (extracted)",
+          "sha256": "SEE data/imaging/datasets.json series_sha256 (series 9 only)"
+        }
+      ],
+      "derived_from": [],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-09",
+        "reviewer": null,
+        "notes": "Licence and authors read from the Zenodo record (API). DICOM headers of series 9 checked: no identifiers or private tags. Outstanding: privacy sign-off, named reviewer."
+      },
+      "publication_status": "not-publishable"
+    },
+    {
       "id": "p2-totalsegmentator-mri-v3.0.0",
       "title": "TotalSegmentator MRI dataset v3.0.0 - 1296 MRI images with segmentations of 50 structures",
       "type": "imaging-dataset",

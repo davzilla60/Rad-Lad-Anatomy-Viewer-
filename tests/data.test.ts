@@ -55,9 +55,9 @@ describe("regions under review (preview_status)", () => {
   });
 
   it("every CT label-map concept marked in the model resolves to a shoulder instance", () => {
-    const reg = load<{ datasets: { label_map: { labels: { targets: { concept: string; concept_in_model: boolean }[] }[] } }[] }>("imaging/datasets.json");
+    const reg = load<{ datasets: { label_map?: { labels: { targets: { concept: string; concept_in_model: boolean }[] }[] } }[] }>("imaging/datasets.json");
     const shoulderConcepts = new Set(instances.filter((i) => i.asset === shoulder.viewer!.asset).map((i) => i.concept));
-    const missing = reg.datasets.flatMap((d) => d.label_map.labels.flatMap((l) => l.targets))
+    const missing = reg.datasets.flatMap((d) => (d.label_map?.labels ?? []).flatMap((l) => l.targets))
       .filter((t) => t.concept_in_model && !shoulderConcepts.has(t.concept)).map((t) => t.concept);
     expect(missing).toEqual([]);
   });

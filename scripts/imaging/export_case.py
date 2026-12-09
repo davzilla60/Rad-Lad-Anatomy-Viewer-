@@ -9,6 +9,10 @@ source data is not cleared for publication (asset manifest: distributed false, n
                   (1-based, 0 = background). Built from the binary TotalSegmentator masks; where masks overlap,
                   the later label wins and the overlap is counted in the report. Labels whose mask is empty on this
                   case (e.g. the other side on a one-shoulder MRI) are left out of the table; values stay k.
+                  If the series has a "crop" ({"voxels": [[i0, i1], [j0, j1], [k0, k1]]}, end-exclusive, on the source
+                  grid), the image is written cropped to that box instead (a long scan cut to one region, e.g. the
+                  ankles of a leg CT): same voxel values and spacing, affine shifted to the box. The labels are cropped
+                  the same way. case.json records the written file's SHA-256 and the source's.
   case.json       image (file, modality, starting window), label table (value, TotalSegmentator label, concept
                   targets, colour), checksums, voxel counts
 
@@ -66,13 +70,27 @@ def main():
 
     out = os.path.join(REPO, "local", "imaging", CASE_ID)
     os.makedirs(out, exist_ok=True)
-    shutil.copyfile(img_path, os.path.join(out, series["file"]))
-
     img = nib.load(img_path)
+    crop = series.get("crop")
+    # The viewer copy is always gzip-compressed (the dev server serves ct.nii.gz / mri.nii.gz).
+    out_file = series["file"].removesuffix(".gz").removesuffix(".nii") + ".nii.gz"
+    if not crop and out_file != series["file"]:
+        crop = {"voxels": [[0, n] for n in img.shape], "shape": list(img.shape)}  # whole image, recompressed
+    box = tuple(slice(a, b) for a, b in crop["voxels"]) if crop else None
+    if crop:
+        img = img.slicer[box]
+        if list(img.shape) != crop["shape"]:
+            sys.exit(f"crop shape {list(img.shape)} differs from the record {crop['shape']}")
+        nib.save(img, os.path.join(out, out_file))
+    else:
+        shutil.copyfile(img_path, os.path.join(out, out_file))
     labels = np.zeros(img.shape, dtype=np.uint8)
     table, overlap = [], 0
-    for k, entry in enumerate(ds["label_map"]["labels"], start=1):
+    # A dataset without masks (e.g. a plain CT) has no label_map: the label volume stays empty.
+    for k, entry in enumerate(ds.get("label_map", {}).get("labels", []), start=1):
         m_img = nib.load(os.path.join(src, "segmentations", f"{entry['label']}.nii.gz"))
+        if box:
+            m_img = m_img.slicer[box]
         if m_img.shape != img.shape or np.abs(m_img.affine - img.affine).max() > 1e-2:
             sys.exit(f"{entry['label']}: mask grid differs from the image")
         m = np.asarray(m_img.dataobj) > 0
@@ -101,7 +119,9 @@ def main():
         "asset": ds["asset"],
         "review_status": case["review_status"],
         "notice": "Local development copy. Not cleared for publication; do not upload or commit.",
-        "image": {"file": series["file"], "modality": series["modality"], "sha256": series["sha256"],
+        "image": {"file": out_file, "modality": series["modality"],
+                  "sha256": sha256(os.path.join(out, out_file)) if crop else series["sha256"],
+                  **({"source_sha256": series["sha256"], "crop_voxels": crop["voxels"]} if crop else {}),
                   "shape": list(img.shape), "window": starting_window(img, series["modality"])},
         "labels": {"file": "labels.nii.gz", "sha256": sha256(lab_path), "overlapping_voxels": overlap},
         "table": table,

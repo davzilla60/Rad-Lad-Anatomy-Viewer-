@@ -235,3 +235,17 @@ or another `plane` in the link. The other plane buttons (marked ↗) open the re
 keeping the structure, side and learner view, or are greyed out when there is none. This applies to the shoulder MRIs
 too. CT is unchanged (three planes). There is no 3D ankle model yet, so the 3D tile is greyed out ("No 3D model of the ankle yet"); the switch
 now only links to 3D when the region has an available (or preview-available) viewer.
+
+**Cropped cases.** A series may carry `crop` (`voxels` box on the source grid, end-exclusive, and the resulting
+`shape`). `scripts/imaging/export_case.py` then writes the image and labels cut to that box (no resampling) and records
+the written file's SHA-256 with the source's. Annotation voxel indices are on the cropped grid. `crop.start_voxel`
+sets where the crosshair starts. Used for the ankle CT (`ankle-ct-z14283402-36h`), cut to the feet. A source in DICOM is first converted with
+`scripts/imaging/dicom_to_nifti.py` (uncompressed `.nii`, so its checksum is repeatable); the export always writes a
+compressed viewer copy.
+
+## Body page: region summaries (dev only)
+
+Clicking a region on the body (or in the list) shows what exists for it: the 3D viewer, and each X-ray, CT and MRI
+with a link, plus links to the other regions that have content. Regions with scans but no 3D model are blue and
+tagged "scans only" (e.g. the ankle). The imaging list comes from `regionImaging()` in `src/ui/mode-switch.ts`, loaded
+only by the dev server (`app.setImaging`), so builds show the body page as before.

@@ -278,6 +278,15 @@
           "Same mapping as the CT label map for these six labels."
         ]
       }
+    },
+    {
+      "id": "zenodo-14283402-gout-dect",
+      "title": "DICOM DECT of patients with gout (Udodov et al., Zenodo 2024)",
+      "asset": "p2-zenodo-14283402-gout-dect",
+      "modality": "CT",
+      "format": "DICOM (one study per patient: 80 kV, 130 kV and blended series); converted locally to NIfTI with scripts/imaging/dicom_to_nifti.py",
+      "coordinate_space": "DICOM patient space converted to NIfTI world space (mm); no masks",
+      "review_status": "draft"
     }
   ],
   "cases": [
@@ -784,6 +793,121 @@
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)",
         "No bone or soft-tissue masks exist for the ankle: every structure needs a hand annotation",
         "No 3D ankle model yet; the scans are LEFT ankles, so a left-sided model (or a note that the model is the other side) is needed"
+      ]
+    },
+    {
+      "id": "ankle-ct-z14283402-36h",
+      "dataset": "zenodo-14283402-gout-dect",
+      "source_case": "36 h",
+      "region": "ankle",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "Chosen by the Rad-Lad project owner (9 December 2026) in place of the TotalSegmentator leg angiogram s1103, which was too low in quality. Study '36 h' is a dual-energy CT of both feet and ankles (the Zenodo record is titled 'hands', but this study is of the feet). Series 9, the blended ('MIX') reconstruction, is used: 0.98 mm in plane, 0.75 mm slices every 0.5 mm, smooth kernel Q30s. The owner's enhanced reformats (MPR_output_36h_hires: resampled to 0.4 mm and sharpened) are not used, because they add no real resolution and change the HU values.",
+      "meta": {
+        "study_type": "dual-energy CT, both feet (gout cohort)",
+        "manufacturer": "siemens",
+        "scanner_model": "Symbia Intevo 16 (SPECT/CT, 16-slice CT)",
+        "kvp": "80 and 130 kV, blended (series 9)",
+        "kernel": "Q30s",
+        "patient_position": "feet first, supine",
+        "pathology": "gout cohort (dataset description); findings in this patient not reviewed",
+        "age": null,
+        "sex": null
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii",
+          "dicom_series": {
+            "number": 9,
+            "files": 327,
+            "series_sha256": "9c3826be6ece7f9222657ad0caf2791db6960cec07a86af705d712e7a5debfd4",
+            "path": "(local external drive, outside repo) CT/Foot or Ankle/36 h/hand/P00001/S0001",
+            "image_type": "DERIVED\\SECONDARY\\AXIAL (dual-energy MIX)"
+          },
+          "sha256": "6cf3cc5f6383f173369cf62e049de6d8588b0f8d2993580ad2d4a7f10ae1da24",
+          "bytes": 171442528,
+          "shape": [
+            512,
+            512,
+            327
+          ],
+          "spacing_mm": [
+            0.9765625,
+            0.9765625,
+            0.5
+          ],
+          "orientation": "LPS voxel axes, not oblique (DICOM axial, feet first supine)",
+          "affine": [
+            [
+              -0.9766,
+              0.0,
+              0.0,
+              249.5117
+            ],
+            [
+              0.0,
+              -0.9766,
+              0.0,
+              400.5117
+            ],
+            [
+              0.0,
+              0.0,
+              0.5,
+              351.9
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "Hounsfield units (int16, rescale slope 1, intercept 0)",
+          "crop": {
+            "voxels": [
+              [
+                40,
+                465
+              ],
+              [
+                125,
+                420
+              ],
+              [
+                0,
+                327
+              ]
+            ],
+            "shape": [
+              425,
+              295,
+              327
+            ],
+            "start_voxel": [
+              120,
+              195,
+              265
+            ],
+            "start_note": "Opens with the crosshair through the right ankle (on the cropped grid).",
+            "note": "Cut to the width and depth of both feet (and the curved table under them); all 327 slices kept. Same voxel values and spacing; nothing is resampled."
+          }
+        }
+      ],
+      "checks": {
+        "side": "Both feet and ankles. Right and left from the DICOM patient orientation (feet first supine); no side marker in the image.",
+        "field_of_view": "Both feet and ankles with the distal tibia and fibula, 163 mm along the leg. Feet near the neutral (anatomical) position.",
+        "pathology": "Gout cohort: tophi, erosions or hallux valgus may be present (hallux valgus is visible on review). Not a normal-anatomy case: a named reviewer must check before any teaching use.",
+        "header_text": "De-identified: no patient name, ID, dates, institution or private tags in the DICOM headers checked (series 9).",
+        "image_checksum": "Series SHA-256 over the 327 DICOM files recorded above; the zip itself was not kept, so the Zenodo MD5 could not be checked."
+      },
+      "outstanding": [
+        "Named reviewer: anatomy, side, and the gout findings on this patient",
+        "Rights/privacy sign-off for p2-zenodo-14283402-gout-dect (manifest)",
+        "No masks: every structure needs a hand annotation",
+        "No 3D ankle model yet"
       ]
     }
   ],

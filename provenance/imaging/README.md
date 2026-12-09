@@ -156,8 +156,8 @@ outlines, kept locally outside Git.
 Searched both TotalSegmentator datasets for ankle imaging. Neither has any mask below the knee, so ankle structures
 can only be shown as hand annotations.
 
-- **CT:** no dedicated ankle CT. The only scans reaching the ankle are long leg angiograms: s1103 (both ankles, the
-  best candidate) and s0468 (table artefact). Rejected: s0783 (metal), s1104 (foot position), s0774 (ankle cut off).
+- **CT (TotalSegmentator):** no dedicated ankle CT. The only scans reaching the ankle are long leg angiograms: s1103 (both ankles, tried
+  and rejected as too low in quality) and s0468 (table artefact). Rejected: s0783 (metal), s1104 (foot position), s0774 (ankle cut off).
   None set up yet.
 - **MRI, rejected:** s0422 (labelled Achilles, but a knee), s0482 (whole leg, low detail), the children's scans,
   s0091 (bright marrow), s0604 (0.55 T). Alternatives if needed: s0086, s0136, s0094, s0134.
@@ -174,3 +174,21 @@ can only be shown as hand annotations.
   the tibia; on s0458 the lateral slices with the fibula are at x ≈ -66 mm. No right-ankle study of comparable
   quality was found.
 - Ankle only (no face or head). Pathology unknown.
+
+### Ankle CT: Zenodo gout DECT study "36 h" → `ankle-ct-z14283402-36h`
+
+- **Source and citation:** Udodov V, Zamyshevskaya M, Zavadskaya V, Kim TV. *DICOM DECT of patients with gout
+  (hands)* [Data set]. Zenodo; 2024. doi:[10.5281/zenodo.14283402](https://doi.org/10.5281/zenodo.14283402).
+  Licence CC BY 4.0. File `36 h.zip` (174,881,030 bytes), downloaded by the Rad-Lad project owner; the zip was not
+  kept, so its checksum was not checked. Manifest asset `p2-zenodo-14283402-gout-dect`.
+- **Why:** chosen by the project owner in place of the TotalSegmentator leg angiogram s1103, which was too low in
+  quality (1.5 mm, contrast in the arteries). s1103 is no longer used.
+- **Study:** dual-energy CT of both feet and ankles (the record is titled "hands", but this study is of the feet).
+  Siemens Symbia Intevo 16, feet first supine, kernel Q30s. Series 9 (blended "MIX"): 327 axial images, 512 × 512,
+  0.98 mm in plane, 0.75 mm slices every 0.5 mm. Converted to NIfTI with `scripts/imaging/dicom_to_nifti.py`
+  (no resampling; HU kept) and cut to the width and depth of the feet.
+- **Not used:** the owner's enhanced reformats (`MPR_output_36h_hires`, resampled to 0.4 mm and sharpened): they add
+  no real resolution and alter the HU values.
+- **Privacy:** the series 9 headers have no patient name, ID, dates, institution or private tags.
+- **Pathology:** a gout cohort. Hallux valgus is visible; tophi or erosions may be present. Not a normal-anatomy case
+  until a named reviewer has checked it.
