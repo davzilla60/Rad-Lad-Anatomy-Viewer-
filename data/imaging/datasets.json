@@ -909,6 +909,213 @@
         "No masks: every structure needs a hand annotation",
         "No 3D ankle model yet"
       ]
+    },
+    {
+      "id": "foot-ct-z14283402-36h",
+      "dataset": "zenodo-14283402-gout-dect",
+      "source_case": "36 h",
+      "region": "foot",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The same scan as ankle-ct-z14283402-36h (Zenodo study '36 h', series 9, both whole feet), registered again for the foot region at the project owner's request (9 December 2026). No TotalSegmentator CT covers the foot at diagnostic quality: of the leg angiograms only s1104 includes the whole feet, at 1.5 mm, the same quality as the s1103 rejected for the ankle. Same crop and grid as the ankle case; only the starting point and the draft labels differ.",
+      "meta": {
+        "study_type": "dual-energy CT, both feet (gout cohort)",
+        "manufacturer": "siemens",
+        "scanner_model": "Symbia Intevo 16 (SPECT/CT, 16-slice CT)",
+        "kvp": "80 and 130 kV, blended (series 9)",
+        "kernel": "Q30s",
+        "patient_position": "feet first, supine",
+        "pathology": "gout cohort (dataset description); findings in this patient not reviewed",
+        "age": null,
+        "sex": null
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii",
+          "dicom_series": {
+            "number": 9,
+            "files": 327,
+            "series_sha256": "9c3826be6ece7f9222657ad0caf2791db6960cec07a86af705d712e7a5debfd4",
+            "path": "(local external drive, outside repo) CT/Foot or Ankle/36 h/hand/P00001/S0001",
+            "image_type": "DERIVED\\SECONDARY\\AXIAL (dual-energy MIX)"
+          },
+          "sha256": "6cf3cc5f6383f173369cf62e049de6d8588b0f8d2993580ad2d4a7f10ae1da24",
+          "bytes": 171442528,
+          "shape": [
+            512,
+            512,
+            327
+          ],
+          "spacing_mm": [
+            0.9765625,
+            0.9765625,
+            0.5
+          ],
+          "orientation": "LPS voxel axes, not oblique (DICOM axial, feet first supine)",
+          "affine": [
+            [
+              -0.9766,
+              0.0,
+              0.0,
+              249.5117
+            ],
+            [
+              0.0,
+              -0.9766,
+              0.0,
+              400.5117
+            ],
+            [
+              0.0,
+              0.0,
+              0.5,
+              351.9
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "Hounsfield units (int16, rescale slope 1, intercept 0)",
+          "crop": {
+            "voxels": [
+              [
+                40,
+                465
+              ],
+              [
+                125,
+                420
+              ],
+              [
+                0,
+                327
+              ]
+            ],
+            "shape": [
+              425,
+              295,
+              327
+            ],
+            "start_voxel": [
+              125,
+              110,
+              150
+            ],
+            "start_note": "Opens on the right forefoot (on the cropped grid): the coronal slice crosses all five metatarsals and the sagittal slice runs along the first ray; both carry the draft labels.",
+            "note": "Cut to the width and depth of both feet (and the curved table under them); all 327 slices kept. Same voxel values and spacing; nothing is resampled."
+          }
+        }
+      ],
+      "checks": {
+        "side": "Both feet and ankles. Right and left from the DICOM patient orientation (feet first supine); no side marker in the image.",
+        "field_of_view": "Both feet and ankles with the distal tibia and fibula, 163 mm along the leg. Feet near the neutral (anatomical) position.",
+        "pathology": "Gout cohort: tophi, erosions or hallux valgus may be present (hallux valgus is visible on review). Not a normal-anatomy case: a named reviewer must check before any teaching use.",
+        "header_text": "De-identified: no patient name, ID, dates, institution or private tags in the DICOM headers checked (series 9).",
+        "image_checksum": "Series SHA-256 over the 327 DICOM files recorded above; the zip itself was not kept, so the Zenodo MD5 could not be checked."
+      },
+      "outstanding": [
+        "Named reviewer: anatomy, side, and the gout findings on this patient (hallux valgus is visible)",
+        "Rights/privacy sign-off for p2-zenodo-14283402-gout-dect (manifest)",
+        "No masks: every structure needs a hand annotation"
+      ]
+    },
+    {
+      "id": "foot-mri-ts-s0084",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0084",
+      "region": "foot",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "No TotalSegmentator MRI study is labelled 'foot'; the foot studies are filed as 'mri leg'. Of those reviewed on 9 December 2026, three are children (s0676, 10 M; s0709, 6 F; s0783, 4 M) and s0523 is an ankle. Adult forefoot short-axis candidates: s0084 (chosen: 76 M, fat-suppressed T2, normal-looking metatarsals), s0553 (67 M, similar), s0524 (72 F), s0102 (53 M; first metatarsal head looks abnormal) and s0141 (42 F; possible soft-tissue mass between the metatarsals). The only adult sagittal foot study, s0098 (34 M, T1), was not used: its slices are oblique and the toes point downwards on screen, and the rays could not be told apart reliably. No adult long-axis foot study exists in the dataset.",
+      "meta": {
+        "age": 76,
+        "sex": "m",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 5300,
+        "echo_time_ms": 85,
+        "sequence": "T2-weighted with fat suppression (from TR/TE; fat appears suppressed on review).",
+        "slice_thickness_mm": 3,
+        "split": "train",
+        "_maskset": "58ed037b7d2315345b2bc2638a4fb97aeb78e2832477e1e7a5b2dabfb8c06ee8",
+        "study_type": "mri leg",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "field_strength_t": 3,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "coronal",
+          "orientation": "Short-axis (across the forefoot) acquisition along the second voxel axis, which is close to the RAS anterior axis (the foot points forwards), slightly oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed). Slices 3 mm thick every 3.6 mm.",
+          "sha256": "c677598cb713878c7ac493123ce423d7fe847645c6fb3eeaf39ba1912ddfdd15",
+          "bytes": 2833975,
+          "shape": [
+            320,
+            32,
+            320
+          ],
+          "spacing_mm": [
+            0.4375,
+            3.6,
+            0.4375
+          ],
+          "affine": [
+            [
+              0.4206,
+              0.8065,
+              0.0702,
+              -34.3259
+            ],
+            [
+              -0.1038,
+              3.4884,
+              0.0301,
+              44.4112
+            ],
+            [
+              -0.0613,
+              -0.3749,
+              0.4308,
+              -111.2489
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 1824, no scaling). No Hounsfield units."
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid; all empty: the MRI model has no labels below the knee)",
+          "mask_set_sha256": "58ed037b7d2315345b2bc2638a4fb97aeb78e2832477e1e7a5b2dabfb8c06ee8",
+          "alignment": "Shape and affine identical to the MRI. No mask contains any voxel on this case.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "RIGHT foot: on the short-axis slices the first metatarsal (the largest) lies toward the patient's left (lower RAS x) and the fifth toward the right, so the medial side faces left. Confirmed in the viewer, whose orientation markers put the first metatarsal on the L side. Read from the header, which TotalSegmentator converted from DICOM; no side marker in the image.",
+        "field_of_view": "Forefoot and midfoot in short axis: from the tarsometatarsal region to the metatarsal heads and toes.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the side, the anatomy and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)",
+        "No bone or soft-tissue masks exist for the foot: every structure needs a hand annotation",
+        "Only one plane (short axis): no adult sagittal or long-axis foot MRI in the dataset"
+      ]
     }
   ],
   "annotations": []

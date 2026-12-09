@@ -473,6 +473,18 @@ limited to what a named reviewer approved.
 - **CT labels:** the CT now opens through slices that carry labels in all three planes (they were only on slices it
   did not open at).
 
+## Step 20: foot X-rays, CT and MRI (9 December 2026)
+
+- **X-rays:** dorsoplantar, oblique and weight-bearing lateral views of one normal adult right foot from Wikimedia
+  Commons (Mikael Häggström, 2017, CC0), cases `foot-xr-dp-r1`, `foot-xr-oblique-r1`, `foot-xr-lateral-r1` with 17,
+  15 and 12 draft labels. Images stay in `local/`.
+- **CT:** `foot-ct-z14283402-36h`, the ankle CT's Zenodo study registered again for the foot region. It opens on the
+  right forefoot, with draft labels on the five metatarsals (coronal) and along the first ray (sagittal).
+- **MRI:** `foot-mri-ts-s0084`, a right forefoot short-axis T2 from TotalSegmentator ("mri leg"), with the five
+  metatarsals labelled. No usable adult sagittal or long-axis foot MRI was found in the dataset.
+- **3D:** the foot uses the ankle model (`ankle-left`), which is a left foot; the scans and X-rays are right feet.
+- Search details and rejected studies: `provenance/imaging/README.md`, "Foot imaging".
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

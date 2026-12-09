@@ -855,6 +855,555 @@
         "Radiologist review of the view, the side and every label point",
         "Check that the image carries no patient identifiers"
       ]
+    },
+    {
+      "id": "foot-xr-dp-r1",
+      "region": "foot",
+      "side": "right",
+      "view": "Dorsoplantar",
+      "view_note": "Dorsoplantar (AP) view of the foot, displayed toes up with the big toe on the viewer's left. Shows the metatarsals and toes well; the midfoot bones overlap, and the talus and calcaneus overlap at the hindfoot.",
+      "side_basis": "Marked: the image carries a \"Dx\" (right) marker, and the Commons description says right foot. The three views are one series.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 9 December 2026); the owner approved the download.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 Universal Public Domain Dedication",
+        "rights_status": "cleared (CC0, checked on the file page through the Commons API on 9 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, CC0.",
+        "note": "Downloaded 9 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: a normal right foot of a 31-year-old man by dorsoplantar projection.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_dorsoplantar_projection.jpg",
+        "author": "Mikael Häggström (own work)",
+        "attribution": "Not required. Suggested credit: Mikael Häggström, \"X-ray of normal right foot\", Wikimedia Commons, 2017, CC0 1.0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "51b2160fe2b827d1e96b63baaf87ee51f892926da1a9ac725ffa86dd1c372801",
+        "bytes": 836201,
+        "width": 1061,
+        "height": 2431,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 9 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "hallux-distal-phalanx",
+          "name": "Distal phalanx of the big toe",
+          "concept": "distal-phalanx-of-first-finger-of-foot",
+          "point": [
+            230,
+            200
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "hallux-proximal-phalanx",
+          "name": "Proximal phalanx of the big toe",
+          "concept": "proximal-phalanx-of-first-finger-of-foot",
+          "point": [
+            220,
+            430
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "second-toe-proximal-phalanx",
+          "name": "Proximal phalanx of the second toe",
+          "concept": "proximal-phalanx-of-second-finger-of-foot",
+          "point": [
+            425,
+            460
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "fifth-toe-proximal-phalanx",
+          "name": "Proximal phalanx of the fifth toe",
+          "concept": "proximal-phalanx-of-fifth-finger-of-foot",
+          "point": [
+            870,
+            700
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "medial-sesamoid",
+          "name": "Medial sesamoid (seen through the 1st metatarsal head)",
+          "concept": "sesamoid-bones-of-foot",
+          "point": [
+            190,
+            710
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "first-metatarsal",
+          "name": "First metatarsal",
+          "concept": "first-metatarsal-bone",
+          "point": [
+            270,
+            950
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "second-metatarsal",
+          "name": "Second metatarsal",
+          "concept": "second-metatarsal-bone",
+          "point": [
+            440,
+            900
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "third-metatarsal",
+          "name": "Third metatarsal",
+          "concept": "third-metatarsal-bone",
+          "point": [
+            555,
+            900
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "fourth-metatarsal",
+          "name": "Fourth metatarsal",
+          "concept": "fourth-metatarsal-bone",
+          "point": [
+            665,
+            900
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "fifth-metatarsal",
+          "name": "Fifth metatarsal",
+          "concept": "fifth-metatarsal-bone",
+          "point": [
+            800,
+            1000
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "fifth-metatarsal-base",
+          "name": "Base of the fifth metatarsal (tuberosity)",
+          "concept": "fifth-metatarsal-bone",
+          "point": [
+            740,
+            1500
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "medial-cuneiform",
+          "name": "Medial cuneiform",
+          "concept": "medial-cuneiform-bone",
+          "point": [
+            260,
+            1440
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "intermediate-cuneiform",
+          "name": "Intermediate cuneiform",
+          "concept": "intermediate-cuneiform-bone",
+          "point": [
+            440,
+            1490
+          ],
+          "confidence": "probable",
+          "note": "Overlaps the bases of the 2nd and 3rd metatarsals."
+        },
+        {
+          "id": "cuboid",
+          "name": "Cuboid",
+          "concept": "cuboid-bone",
+          "point": [
+            640,
+            1620
+          ],
+          "confidence": "probable",
+          "note": "Partly overlapped by the lateral cuneiform."
+        },
+        {
+          "id": "navicular",
+          "name": "Navicular",
+          "concept": "navicular-bone",
+          "point": [
+            290,
+            1700
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "talar-head",
+          "name": "Head of the talus",
+          "concept": "talus",
+          "point": [
+            330,
+            1890
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "tmt-joint",
+          "name": "Tarsometatarsal (Lisfranc) joint line",
+          "concept": null,
+          "point": [
+            300,
+            1300
+          ],
+          "confidence": "clear",
+          "note": "A joint or space, so it has no single bone to link to in 3D."
+        }
+      ],
+      "outstanding": [
+        "Radiologist review of the view and every label point"
+      ]
+    },
+    {
+      "id": "foot-xr-oblique-r1",
+      "region": "foot",
+      "side": "right",
+      "view": "Oblique",
+      "view_note": "Medial (internal) oblique view of the foot. Separates the 3rd to 5th metatarsals and opens the joints around the cuboid and the lateral cuneiform.",
+      "side_basis": "Marked: the image carries a \"Dx\" (right) marker, and the Commons description says right foot. The three views are one series.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 9 December 2026); the owner approved the download.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 Universal Public Domain Dedication",
+        "rights_status": "cleared (CC0, checked on the file page through the Commons API on 9 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, CC0.",
+        "note": "Downloaded 9 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: a normal right foot of a 31-year-old man by oblique projection.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_oblique_projection.jpg",
+        "author": "Mikael Häggström (own work)",
+        "attribution": "Not required. Suggested credit: Mikael Häggström, \"X-ray of normal right foot\", Wikimedia Commons, 2017, CC0 1.0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "fad6242e57c74133c4915601d3eb12c1fc6ad0e9a58c38ca8901d24de6c38d56",
+        "bytes": 571297,
+        "width": 1077,
+        "height": 2029,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 9 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "hallux-distal-phalanx",
+          "name": "Distal phalanx of the big toe",
+          "concept": "distal-phalanx-of-first-finger-of-foot",
+          "point": [
+            300,
+            200
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "hallux-proximal-phalanx",
+          "name": "Proximal phalanx of the big toe",
+          "concept": "proximal-phalanx-of-first-finger-of-foot",
+          "point": [
+            260,
+            460
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "sesamoid",
+          "name": "Sesamoid of the big toe",
+          "concept": "sesamoid-bones-of-foot",
+          "point": [
+            372,
+            760
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "first-metatarsal",
+          "name": "First metatarsal",
+          "concept": "first-metatarsal-bone",
+          "point": [
+            265,
+            1000
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "second-metatarsal",
+          "name": "Second metatarsal",
+          "concept": "second-metatarsal-bone",
+          "point": [
+            449,
+            1000
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "third-metatarsal",
+          "name": "Third metatarsal",
+          "concept": "third-metatarsal-bone",
+          "point": [
+            587,
+            1000
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "fourth-metatarsal",
+          "name": "Fourth metatarsal",
+          "concept": "fourth-metatarsal-bone",
+          "point": [
+            732,
+            1000
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "fifth-metatarsal",
+          "name": "Fifth metatarsal",
+          "concept": "fifth-metatarsal-bone",
+          "point": [
+            913,
+            1100
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "fifth-metatarsal-base",
+          "name": "Base of the fifth metatarsal (tuberosity)",
+          "concept": "fifth-metatarsal-bone",
+          "point": [
+            800,
+            1600
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "medial-cuneiform",
+          "name": "Medial cuneiform",
+          "concept": "medial-cuneiform-bone",
+          "point": [
+            268,
+            1449
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "lateral-cuneiform",
+          "name": "Lateral cuneiform",
+          "concept": "lateral-cuneiform-bone",
+          "point": [
+            464,
+            1565
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "cuboid",
+          "name": "Cuboid",
+          "concept": "cuboid-bone",
+          "point": [
+            560,
+            1660
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "navicular",
+          "name": "Navicular",
+          "concept": "navicular-bone",
+          "point": [
+            275,
+            1696
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "talus",
+          "name": "Talus",
+          "concept": "talus",
+          "point": [
+            250,
+            1880
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "calcaneus",
+          "name": "Calcaneus (anterior part)",
+          "concept": "calcaneus",
+          "point": [
+            500,
+            1900
+          ],
+          "confidence": "probable"
+        }
+      ],
+      "outstanding": [
+        "Radiologist review of the view and every label point"
+      ]
+    },
+    {
+      "id": "foot-xr-lateral-r1",
+      "region": "foot",
+      "side": "right",
+      "view": "Lateral",
+      "view_note": "Weight-bearing lateral view of the foot (standing on a soft surface), toes on the viewer's left. Shows the arch, the hindfoot and the ankle; the metatarsals and toes overlap.",
+      "side_basis": "Marked: the image carries a \"Dx\" (right) marker, and the Commons description says right foot. The three views are one series.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 9 December 2026); the owner approved the download.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 Universal Public Domain Dedication",
+        "rights_status": "cleared (CC0, checked on the file page through the Commons API on 9 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, CC0.",
+        "note": "Downloaded 9 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: a normal right foot of a 31-year-old man by lateral projection. Weight-bearing, standing on a soft material. The burnt-in text at the lower left is exposure settings only.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_lateral_projection.jpg",
+        "author": "Mikael Häggström (own work)",
+        "attribution": "Not required. Suggested credit: Mikael Häggström, \"X-ray of normal right foot\", Wikimedia Commons, 2017, CC0 1.0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "1cdb87271c7c931f7853ee830df6af054e041611090423a632713399e9101e27",
+        "bytes": 678121,
+        "width": 2638,
+        "height": 1322,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 9 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "tibia",
+          "name": "Tibia (distal)",
+          "concept": "tibia",
+          "point": [
+            1950,
+            250
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "talar-dome",
+          "name": "Talar dome",
+          "concept": "talus",
+          "point": [
+            1960,
+            560
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "talar-neck",
+          "name": "Neck and head of the talus",
+          "concept": "talus",
+          "point": [
+            1800,
+            620
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "navicular",
+          "name": "Navicular",
+          "concept": "navicular-bone",
+          "point": [
+            1683,
+            688
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "cuneiforms",
+          "name": "Cuneiforms (overlapping)",
+          "concept": "medial-cuneiform-bone",
+          "point": [
+            1600,
+            700
+          ],
+          "confidence": "probable",
+          "note": "The three cuneiforms overlap on this view; linked to the medial one."
+        },
+        {
+          "id": "cuboid",
+          "name": "Cuboid",
+          "concept": "cuboid-bone",
+          "point": [
+            1700,
+            900
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "calcaneus",
+          "name": "Calcaneus",
+          "concept": "calcaneus",
+          "point": [
+            2200,
+            900
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "calcaneal-tuberosity",
+          "name": "Calcaneal tuberosity",
+          "concept": "calcaneus",
+          "point": [
+            2420,
+            1050
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "sinus-tarsi",
+          "name": "Sinus tarsi",
+          "concept": null,
+          "point": [
+            1950,
+            760
+          ],
+          "confidence": "probable",
+          "note": "A joint or space, so it has no single bone to link to in 3D."
+        },
+        {
+          "id": "fifth-metatarsal-base",
+          "name": "Base of the fifth metatarsal",
+          "concept": "fifth-metatarsal-bone",
+          "point": [
+            1520,
+            1080
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "metatarsals",
+          "name": "Metatarsals (overlapping)",
+          "concept": "first-metatarsal-bone",
+          "point": [
+            1100,
+            950
+          ],
+          "confidence": "probable",
+          "note": "The metatarsals overlap on this view; linked to the first."
+        },
+        {
+          "id": "toes",
+          "name": "Toes (phalanges, overlapping)",
+          "concept": null,
+          "point": [
+            300,
+            1030
+          ],
+          "confidence": "probable",
+          "note": "Several bones overlap, so no single 3D link."
+        }
+      ],
+      "outstanding": [
+        "Radiologist review of the view and every label point"
+      ]
     }
   ]
 }

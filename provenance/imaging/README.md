@@ -173,6 +173,47 @@ Found on Wikimedia Commons at the owner's request and downloaded with the owner'
 - **Privacy:** no patient identifiers seen. The only marking is a letter "F" near the bottom of the mortise view.
 - **Labels:** draft points placed by Claude: 8 (AP), 9 (mortise), 8 (lateral). Not checked by a radiologist.
 
+## Foot imaging (9 December 2026)
+
+### Foot radiographs
+
+Found on Wikimedia Commons at the owner's request and downloaded with the owner's approval. One normal adult right
+foot (31-year-old man), three views from the same series:
+
+| Case | View | Commons file |
+|---|---|---|
+| `foot-xr-dp-r1` | Dorsoplantar | [X-ray of normal right foot by dorsoplantar projection.jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_dorsoplantar_projection.jpg) |
+| `foot-xr-oblique-r1` | Oblique | [X-ray of normal right foot by oblique projection.jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_oblique_projection.jpg) |
+| `foot-xr-lateral-r1` | Lateral (weight-bearing) | [X-ray of normal right foot by lateral projection.jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_lateral_projection.jpg) |
+
+- **Licence:** CC0 1.0 (own work by Mikael Häggström), checked through the Commons API on 9 December 2026.
+  Attribution is not required. Suggested credit: Mikael Häggström, "X-ray of normal right foot" (dorsoplantar,
+  oblique and lateral views), Wikimedia Commons, 2017, CC0 1.0.
+- **Files:** the originals, unchanged, in `local/imaging/<case>/xray.jpg` (a copy also in
+  `local/sources/wikimedia-foot-xr/`). SHA-1 matches the Commons record; SHA-256 is in `radiographs.json`.
+- **Side:** right, from the "Dx" marker on each image and the Commons description.
+- **Privacy:** no patient identifiers seen. The lateral view has burnt-in exposure settings only (window values and
+  exposure index).
+- **Labels:** draft points placed by Claude: 17 (dorsoplantar), 15 (oblique), 12 (lateral). Not checked by a
+  radiologist.
+
+### Foot CT and MRI
+
+- **CT:** no TotalSegmentator CT is a foot study. Of the long-leg angiograms only s1104 includes both whole feet, at
+  1.5 mm (the same quality as s1103, rejected for the ankle). The Zenodo study "36 h" (both whole feet, 0.98 mm,
+  0.5 mm slices) is registered a second time as `foot-ct-z14283402-36h`: same file, crop and grid as the ankle case,
+  opening on the right forefoot, with 10 draft labels (five metatarsals across, first ray along). The other 12 Zenodo
+  studies are unlabelled zips (about 200 MB each) and were not downloaded; some may be feet.
+- **MRI:** no TotalSegmentator MRI is labelled "foot"; foot studies are filed as "mri leg". Children: s0676, s0709,
+  s0783. s0523 is an ankle. Adult forefoot short-axis studies: s0084 (chosen), s0553, s0524, s0102 (first metatarsal
+  head looks abnormal), s0141 (possible mass). The only adult sagittal foot study, s0098 (T1), was not used: oblique,
+  toes pointing down on screen, rays hard to tell apart. No adult long-axis foot study exists.
+- **`s0084` → `foot-mri-ts-s0084`**: forefoot short axis, T2 with fat suppression (TR 5300 / TE 85 ms), 76-year-old
+  male, Siemens Skyra 3 T, 32 slices of 3.6 mm, 0.44 mm in plane. **Right** foot: the first metatarsal lies toward the
+  patient's left in the RAS header, and the viewer's orientation markers agree. 5 draft labels (the metatarsals) on
+  the slice it opens at.
+- The owner's own foot MRI studies (outside the repository) were not opened or used.
+
 ## Ankle MRI (9 December 2026)
 
 Searched both TotalSegmentator datasets for ankle imaging. Neither has any mask below the knee, so ankle structures
