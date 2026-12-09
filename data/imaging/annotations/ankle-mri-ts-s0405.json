@@ -1,0 +1,185 @@
+{
+  "case": "ankle-mri-ts-s0405",
+  "grid": {
+    "shape": [
+      448,
+      29,
+      448
+    ],
+    "spacing_mm": [
+      0.3348,
+      3.6,
+      0.3348
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-8uxwlujba6",
+      "case": "ankle-mri-ts-s0405",
+      "series": "mri",
+      "concept": "tibia",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 15,
+      "view": {
+        "normal": [
+          0.3602,
+          -0.9326,
+          -0.0234
+        ],
+        "up": [
+          0.0312,
+          -0.013,
+          0.9994
+        ]
+      },
+      "points": [
+        [
+          32.09,
+          -1.41,
+          15.54
+        ]
+      ],
+      "voxels": [
+        [
+          250,
+          15,
+          300
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-ailg8e807d",
+      "case": "ankle-mri-ts-s0405",
+      "series": "mri",
+      "concept": "fibula",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 15,
+      "view": {
+        "normal": [
+          0.3602,
+          -0.9326,
+          -0.0234
+        ],
+        "up": [
+          0.0312,
+          -0.013,
+          0.9994
+        ]
+      },
+      "points": [
+        [
+          54.17,
+          7.45,
+          2.23
+        ]
+      ],
+      "voxels": [
+        [
+          178,
+          15,
+          262
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Lateral malleolus.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-hlaglpuxlr",
+      "case": "ankle-mri-ts-s0405",
+      "series": "mri",
+      "concept": "talus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 15,
+      "view": {
+        "normal": [
+          0.3602,
+          -0.9326,
+          -0.0234
+        ],
+        "up": [
+          0.0312,
+          -0.013,
+          0.9994
+        ]
+      },
+      "points": [
+        [
+          32.76,
+          -0.44,
+          -12.95
+        ]
+      ],
+      "voxels": [
+        [
+          245,
+          15,
+          215
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-y75s0stjlm",
+      "case": "ankle-mri-ts-s0405",
+      "series": "mri",
+      "concept": "calcaneus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 15,
+      "view": {
+        "normal": [
+          0.3602,
+          -0.9326,
+          -0.0234
+        ],
+        "up": [
+          0.0312,
+          -0.013,
+          0.9994
+        ]
+      },
+      "points": [
+        [
+          37.91,
+          2.44,
+          -48.25
+        ]
+      ],
+      "voxels": [
+        [
+          225,
+          15,
+          110
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    }
+  ]
+}

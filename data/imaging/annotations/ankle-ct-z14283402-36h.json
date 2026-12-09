@@ -1,0 +1,647 @@
+{
+  "case": "ankle-ct-z14283402-36h",
+  "grid": {
+    "shape": [
+      425,
+      295,
+      327
+    ],
+    "spacing_mm": [
+      0.9765625,
+      0.9765625,
+      0.5
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-2p81ysvbqm",
+      "case": "ankle-ct-z14283402-36h",
+      "series": "ct",
+      "concept": "tibia",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 130,
+      "view": {
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "points": [
+        [
+          -83.5,
+          -88.01,
+          499.4
+        ]
+      ],
+      "voxels": [
+        [
+          130,
+          195,
+          295
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-62o00tcesw",
+      "case": "ankle-ct-z14283402-36h",
+      "series": "ct",
+      "concept": "talus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 130,
+      "view": {
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "points": [
+        [
+          -83.5,
+          -92.89,
+          466.9
+        ]
+      ],
+      "voxels": [
+        [
+          130,
+          190,
+          230
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-dzjy25sdqk",
+      "case": "ankle-ct-z14283402-36h",
+      "series": "ct",
+      "concept": "calcaneus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 130,
+      "view": {
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "points": [
+        [
+          -83.5,
+          -71.41,
+          434.4
+        ]
+      ],
+      "voxels": [
+        [
+          130,
+          212,
+          165
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-5jggimy922",
+      "case": "ankle-ct-z14283402-36h",
+      "series": "ct",
+      "concept": "navicular-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 130,
+      "view": {
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "points": [
+        [
+          -83.5,
+          -139.77,
+          446.9
+        ]
+      ],
+      "voxels": [
+        [
+          130,
+          142,
+          190
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-ov45eebga2",
+      "case": "ankle-ct-z14283402-36h",
+      "series": "ct",
+      "concept": "first-metatarsal-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 130,
+      "view": {
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "points": [
+        [
+          -83.5,
+          -190.55,
+          421.9
+        ]
+      ],
+      "voxels": [
+        [
+          130,
+          90,
+          140
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-0gdewmou8h",
+      "case": "ankle-ct-z14283402-36h",
+      "series": "ct",
+      "concept": "calcaneal-tendon",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 130,
+      "view": {
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "points": [
+        [
+          -83.5,
+          -47.97,
+          479.4
+        ]
+      ],
+      "voxels": [
+        [
+          130,
+          236,
+          255
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-5li1obd0m5",
+      "case": "ankle-ct-z14283402-36h",
+      "series": "ct",
+      "concept": "tibia",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 99,
+      "view": {
+        "normal": [
+          0,
+          -1,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "points": [
+        [
+          -75.68,
+          -88.01,
+          494.4
+        ]
+      ],
+      "voxels": [
+        [
+          138,
+          195,
+          285
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-p1cly6lq1m",
+      "case": "ankle-ct-z14283402-36h",
+      "series": "ct",
+      "concept": "fibula",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 99,
+      "view": {
+        "normal": [
+          0,
+          -1,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "points": [
+        [
+          -110.84,
+          -88.01,
+          486.9
+        ]
+      ],
+      "voxels": [
+        [
+          102,
+          195,
+          270
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-m3wbj2os2a",
+      "case": "ankle-ct-z14283402-36h",
+      "series": "ct",
+      "concept": "talus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 99,
+      "view": {
+        "normal": [
+          0,
+          -1,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "points": [
+        [
+          -78.61,
+          -88.01,
+          467.9
+        ]
+      ],
+      "voxels": [
+        [
+          135,
+          195,
+          232
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-1votc3v87f",
+      "case": "ankle-ct-z14283402-36h",
+      "series": "ct",
+      "concept": "calcaneus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 99,
+      "view": {
+        "normal": [
+          0,
+          -1,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "points": [
+        [
+          -88.38,
+          -88.01,
+          439.4
+        ]
+      ],
+      "voxels": [
+        [
+          125,
+          195,
+          175
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-fonkimmsbe",
+      "case": "ankle-ct-z14283402-36h",
+      "series": "ct",
+      "concept": "tibia",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 41,
+      "view": {
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "points": [
+        [
+          -78.61,
+          -92.89,
+          494.4
+        ]
+      ],
+      "voxels": [
+        [
+          135,
+          190,
+          285
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-2pmim6q8os",
+      "case": "ankle-ct-z14283402-36h",
+      "series": "ct",
+      "concept": "fibula",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 41,
+      "view": {
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "points": [
+        [
+          -108.89,
+          -87.04,
+          494.4
+        ]
+      ],
+      "voxels": [
+        [
+          104,
+          196,
+          285
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-1lydx4gnw6",
+      "case": "ankle-ct-z14283402-36h",
+      "series": "ct",
+      "concept": "cuboid-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 92,
+      "view": {
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "points": [
+        [
+          -120.61,
+          -120.24,
+          411.9
+        ]
+      ],
+      "voxels": [
+        [
+          92,
+          162,
+          120
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-axjnk3lrlb",
+      "case": "ankle-ct-z14283402-36h",
+      "series": "ct",
+      "concept": "medial-cuneiform-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 142,
+      "view": {
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "points": [
+        [
+          -71.78,
+          -161.25,
+          435.9
+        ]
+      ],
+      "voxels": [
+        [
+          142,
+          120,
+          168
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-d6dsykeycu",
+      "case": "ankle-ct-z14283402-36h",
+      "series": "ct",
+      "concept": "fifth-metatarsal-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 74,
+      "view": {
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "points": [
+        [
+          -138.18,
+          -141.72,
+          401.9
+        ]
+      ],
+      "voxels": [
+        [
+          74,
+          140,
+          100
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Placed at the base, near the tuberosity.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ankle-left",
+  "description": "Left ankle and foot regional asset (distal leg to toes) for the Phase 2 ankle module. Left side to match the three left-ankle MRI cases. The tibia, fibula and the leg muscles whose tendons cross the ankle are taken by name, so they come in whole although their centres lie above the region. \"Right foot\" is not excluded: Z-Anatomy files the left foot bones in that collection too; the side rule keeps out right-sided objects.",
+  "side": "l",
+  "bbox_min": [0.02, -0.24, -0.01],
+  "bbox_max": [0.18, 0.13, 0.2],
+  "center_min": [0.02, -0.24, -0.01],
+  "center_max": [0.18, 0.13, 0.2],
+  "include_collections": [
+    "1: Skeletal system",
+    "3: Joints",
+    "4: Muscular system",
+    "5: Cardiovascular system",
+    "7: Nervous system & Sense organs",
+    "9: Regions of human body"
+  ],
+  "include_name_regex": "^(Tibia|Fibula|Tibialis anterior muscle|Tibialis posterior muscle|Extensor hallucis longus|Extensor digitorum longus|Flexor hallucis longus|Flexor digitorum longus|Fibularis longus muscle|Fibularis brevis muscle|Fibularis tertius muscle)\\.l$",
+  "exclude_collections_any": [
+    "Right lower limb",
+    "Upper limb",
+    "Left upper limb",
+    "Right upper limb",
+    "Trunk",
+    "Head"
+  ],
+  "exclude_name_regex": "(?i)(hairs|nail plate|perionyx)",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "max_subsurf_level": 1,
+  "output": "assets/models/regions/ankle-left.glb"
+}

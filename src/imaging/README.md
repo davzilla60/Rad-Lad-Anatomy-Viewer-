@@ -229,6 +229,10 @@ are registered in `data/imaging/datasets.json` and exported to `local/imaging/` 
 needs a hand annotation. Each case opens in its acquired plane and lists the other two under "Other scans of this
 region".
 
+Draft landmarks for the ankle CT and the three MRIs are in `data/imaging/annotations/` (step 18 of
+`docs/PHASE2_REPORT.md`). They were placed by Claude, not a radiologist, and are all "unreviewed": approve, move or
+delete them in the editor before teaching use.
+
 **2D MRI is shown only in its acquired plane.** Every MRI series here is thick 2D slices, which cannot be honestly
 rebuilt in other planes, so an MRI case with an `acquisition_plane` has no three-plane layout and ignores `layout=three`
 or another `plane` in the link. The other plane buttons (marked ↗) open the region's MRI acquired in that plane,

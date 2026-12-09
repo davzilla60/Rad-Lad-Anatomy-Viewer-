@@ -151,6 +151,28 @@ outlines, kept locally outside Git.
 - **Privacy:** no patient identifiers were seen on the images. The only marking is "Dx" on `shoulder-xr-y-r1`. No
   metadata was found: no EXIF, and the files are JPEGs, not DICOM. A formal check is still listed as outstanding.
 
+## Ankle radiographs (X-ray view, 9 December 2026)
+
+Found on Wikimedia Commons at the owner's request and downloaded with the owner's approval. One normal adult ankle
+(24-year-old man, X-rayed 3 weeks after a sprain, no injury), three views from the same series:
+
+| Case | View | Commons file |
+|---|---|---|
+| `ankle-xr-ap-l1` | AP | [X-ray of normal ankle - frontal.jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_frontal.jpg) |
+| `ankle-xr-mortise-l1` | Mortise (15° internal rotation) | [X-ray of normal ankle - 15 degrees internal rotation.jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_15_degrees_internal_rotation.jpg) |
+| `ankle-xr-lateral-l1` | Lateral | [X-ray of normal ankle - lateral.jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_lateral.jpg) |
+
+- **Licence:** CC0 1.0 (own work by Mikael Häggström, 24 October 2017), checked through the Commons API on
+  9 December 2026. Attribution is not required. Suggested credit: Mikael Häggström, "X-ray of normal ankle" (AP,
+  mortise and lateral views), Wikimedia Commons, 2017, CC0 1.0.
+- **Files:** the originals, unchanged, in `local/imaging/<case>/xray.jpg` (a copy also in
+  `local/sources/wikimedia-ankle-xr/`). SHA-1 matches the Commons record; SHA-256 is in `radiographs.json`.
+- **Side:** not marked. Taken as left from the anatomy (fibula on the viewer's right on the AP and mortise views),
+  matching the left-ankle MRIs and 3D model. Needs confirming at review.
+- **Lateral view:** the author describes it as somewhat suboptimal (not straight through the joint).
+- **Privacy:** no patient identifiers seen. The only marking is a letter "F" near the bottom of the mortise view.
+- **Labels:** draft points placed by Claude: 8 (AP), 9 (mortise), 8 (lateral). Not checked by a radiologist.
+
 ## Ankle MRI (9 December 2026)
 
 Searched both TotalSegmentator datasets for ankle imaging. Neither has any mask below the knee, so ankle structures

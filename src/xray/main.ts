@@ -18,6 +18,8 @@ type XCase = (typeof registry.cases)[number] & { labels: Label[] };
 type LabelMode = "names" | "numbers" | "off";
 
 const cases = registry.cases as XCase[];
+/** "shoulder" -> "Shoulder", "lower-leg" -> "Lower leg". */
+const regionWord = (r: string) => r.charAt(0).toUpperCase() + r.slice(1).replace(/-/g, " ");
 const params = new URLSearchParams(location.search);
 const S = {
   c: cases.find((c) => c.id === params.get("case")) ?? cases[0],
@@ -151,8 +153,8 @@ function setHot(id: string | null) {
 function renderControls() {
   clear(controls);
   controls.append(
-    h("h3", {}, "Shoulder X-rays"),
-    h("ul", { class: "xr-cases" }, cases.map((c) => h("li", {},
+    h("h3", {}, `${regionWord(S.c.region)} X-rays`),
+    h("ul", { class: "xr-cases" }, cases.filter((c) => c.region === S.c.region).map((c) => h("li", {},
       h("button", { type: "button", class: c.id === S.c.id ? "active" : "", "aria-pressed": String(c.id === S.c.id), onclick: () => openCase(c, null) },
         h("strong", {}, c.view), h("span", {}, `${sideText(c)} · ${c.labels.length} labels`))))),
     h("h3", {}, "Labels"),
@@ -210,7 +212,7 @@ function renderInfo() {
   }));
   const p = pickedLabel();
   info.append(h("div", {},
-    h("h2", { class: "xr-title" }, `Shoulder X-ray (draft)`),
+    h("h2", { class: "xr-title" }, `${regionWord(S.c.region)} X-ray (draft)`),
     h("p", { class: "xr-sub" }, caseTitle(c)),
     S.mode === "numbers" ? h("div", { class: "btn-row" },
       h("button", { type: "button", onclick: () => { c.labels.forEach((l) => S.revealed.add(l.id)); renderInfo(); } }, "Reveal all"),
@@ -221,7 +223,7 @@ function renderInfo() {
       h("p", {}, p.confidence === "probable" ? "Probable position: the outline is not clear on this image." : "Clearly seen on this image."),
       p.note ? h("p", {}, p.note) : null,
       p.concept ? h("p", {}, "Part of the ", h("a", { href: atlasHref(p.concept) }, `${p.concept.replace(/-/g, " ")} in 3D ↗`)) : h("p", {}, "No 3D model link for this label yet.")) : null,
-    h("div", { class: "warn" }, "Draft labels placed by AI from the image. Not checked by a radiologist. The image's rights are not yet cleared."),
+    h("div", { class: "warn" }, `Draft labels placed by AI from the image. Not checked by a radiologist. ${/^cleared/.test(S.c.provenance.rights_status ?? "") ? "The image is public domain (CC0)." : "The image's rights are not yet cleared."}`),
     h("h3", {}, "About this image"),
     h("dl", {},
       h("dt", {}, "View"), h("dd", {}, c.view),
@@ -253,7 +255,7 @@ function openCase(c: XCase, structure: string | null, label: string | null = nul
   status.textContent = "Loading X-ray…";
   img.style.width = `${c.image.width}px`;
   img.style.height = `${c.image.height}px`;
-  img.alt = `Shoulder X-ray, ${caseTitle(c)}`;
+  img.alt = `${regionWord(c.region)} X-ray, ${caseTitle(c)}`;
   img.onload = () => { status.hidden = true; fit(); };
   img.onerror = () => {
     status.hidden = false;

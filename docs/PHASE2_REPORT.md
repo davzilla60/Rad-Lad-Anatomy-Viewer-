@@ -436,6 +436,43 @@ limited to what a named reviewer approved.
   content. Scans-only regions (the ankle) are blue. Dev only; builds unchanged.
 - **Checked:** ankle CT in three planes; ankle and shoulder summaries; links open the right cases.
 
+## Step 18: ankle 3D model and draft scan labels (9 December 2026)
+
+- **3D model:** `assets/models/regions/ankle-left.glb`, extracted with Blender 5.3 from the same untouched
+  `Startup.blend`. Config `scripts/blender/configs/ankle.json`; sidecar `provenance/derived/ankle-left.json`.
+  - 177 structures, 151,942 triangles, 3.4 MB: all 26 foot bones plus sesamoids, tibia and fibula (whole), ankle and
+    foot ligaments, the leg muscles whose tendons cross the ankle, intrinsic foot muscles, vessels, nerves and skin
+    regions.
+  - Left side, to match the three left-ankle MRIs. Opens in lateral view on the hindfoot and midfoot.
+  - Z-Anatomy files the left foot bones in its "Right foot" collection too, so that collection is not excluded; the
+    side rule keeps right-sided objects out.
+  - Used by the Ankle and the Foot regions. 177 new concept and instance records (unreviewed; 175 with TA2 codes).
+    No existing record changed.
+- **Scan labels:** draft landmarks in `data/imaging/annotations/` (coordinates and text only):
+  - CT (right ankle), 15 labels. The CT now opens through the slices that carry them: sagittal 131 (tibia, talus,
+    calcaneus, navicular, first metatarsal, calcaneal tendon), coronal 100 (tibia, fibula, talus, calcaneus) and
+    axial 42 (tibia, fibula). Cuboid, medial cuneiform and fifth metatarsal are on their own sagittal slices ("Go to").
+  - Sagittal MRI s0458: tibia, talus, calcaneus, navicular, flexor hallucis longus.
+  - Coronal MRI s0405: tibia, fibula, talus, calcaneus.
+  - Axial MRI s0165: tibia, fibula, calcaneal tendon, flexor hallucis longus, fibularis brevis, calcaneus, talus,
+    navicular.
+  - Placed by Claude from the images and checked in all three planes; all "unreviewed", so the learner view shows
+    none until a reviewer approves them in the editor.
+  - Bone masks were tried on the CT and dropped: the marrow is too fatty for a threshold to separate bone from soft
+    tissue reliably.
+- **Checked:** 3D ankle opens on the left lateral view with all layers; every label shows on the right structure in
+  the editor. 34/34 tests (the hand bone test now counts hand phalanges only; a foot bone test was added).
+
+## Step 19: ankle X-rays and CT label placement (9 December 2026)
+
+- **X-rays:** AP, mortise and lateral views of one normal adult left ankle from Wikimedia Commons (Mikael Häggström,
+  2017, CC0), cases `ankle-xr-ap-l1`, `ankle-xr-mortise-l1`, `ankle-xr-lateral-l1` with 8, 9 and 8 draft labels.
+  Images stay in `local/`. Details and credit in `provenance/imaging/README.md`.
+- **X-ray page:** the case list shows only the current region's X-rays, and the title says the region ("Ankle X-ray"),
+  not always "Shoulder". The warning says the image is public domain when its rights are cleared as CC0.
+- **CT labels:** the CT now opens through slices that carry labels in all three planes (they were only on slices it
+  did not open at).
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

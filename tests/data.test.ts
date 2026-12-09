@@ -29,7 +29,14 @@ describe("central data model", () => {
     expect(bones).toContain("radius");
     expect(bones).toContain("ulna");
     expect(bones.filter((b) => b.includes("metacarpal")).length).toBe(5);
-    expect(bones.filter((b) => b.includes("phalanx")).length).toBe(14);
+    expect(bones.filter((b) => b.includes("phalanx") && b.endsWith("-of-hand")).length).toBe(14);
+  });
+
+  it("includes the 7 tarsal bones, tibia, fibula, 5 metatarsals and 14 foot phalanges", () => {
+    const bones = concepts.filter((c) => c.kind === "bone").map((c) => c.id);
+    for (const b of ["talus", "calcaneus", "navicular-bone", "cuboid-bone", "medial-cuneiform-bone", "intermediate-cuneiform-bone", "lateral-cuneiform-bone", "tibia", "fibula"]) expect(bones).toContain(b);
+    expect(bones.filter((b) => b.includes("metatarsal-bone")).length).toBe(5);
+    expect(bones.filter((b) => b.includes("phalanx") && b.endsWith("-of-foot")).length).toBe(14);
   });
 
   it("searches names, Latin terms and aliases", () => {

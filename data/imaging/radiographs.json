@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/imaging-radiographs.schema.json",
-  "note": "Phase 2. Shoulder radiographs for the X-ray view (development only). Images stay in local/imaging/<case>/xray.jpg, outside Git and builds; this file holds metadata and label points only. 'draft' cases are not shown in published builds.",
+  "note": "Phase 2. Shoulder and ankle radiographs for the X-ray view (development only). Images stay in local/imaging/<case>/xray.jpg, outside Git and builds; this file holds metadata and label points only. 'draft' cases are not shown in published builds.",
   "cases": [
     {
       "id": "shoulder-xr-y-r1",
@@ -488,6 +488,367 @@
             650
           ],
           "confidence": "probable"
+        }
+      ],
+      "outstanding": [
+        "Radiologist review of the view, the side and every label point",
+        "Check that the image carries no patient identifiers"
+      ]
+    },
+    {
+      "id": "ankle-xr-ap-l1",
+      "region": "ankle",
+      "side": "left",
+      "view": "AP",
+      "view_note": "Frontal (anteroposterior) view of the ankle. The fibula overlaps the lateral tibia and the lateral part of the joint is not open; the mortise view shows that.",
+      "side_basis": "Not marked on the image or the file page. Inferred as left from the anatomy: on the AP and mortise views (displayed as if facing the patient) the fibula is on the viewer's right. The three views are one series, so all are taken as left.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 9 December 2026); the owner approved the download.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 Universal Public Domain Dedication",
+        "rights_status": "cleared (CC0, checked on the file page through the Commons API on 9 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, CC0, category \"X-rays of normal ankles in adults\".",
+        "note": "Downloaded 9 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: the ankle of a 24-year-old man by frontal projection, taken because of pain 3 weeks after a sprain; no injuries seen. Same patient and date (24 October 2017) as the other two ankle views.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_frontal.jpg",
+        "author": "Mikael Häggström (own work, 24 October 2017)",
+        "attribution": "Not required. Suggested credit: Mikael Häggström, \"X-ray of normal ankle\", Wikimedia Commons, 2017, CC0 1.0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "c386843f8d030d49c2d56f4f748dda97286293888bbff15a03fbc245e60a4fac",
+        "bytes": 324767,
+        "width": 728,
+        "height": 1631,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 9 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "tibial-shaft",
+          "name": "Tibia (distal shaft)",
+          "concept": "tibia",
+          "point": [
+            380,
+            820
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "tibial-plafond",
+          "name": "Tibial plafond",
+          "concept": "tibia",
+          "point": [
+            380,
+            1070
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "medial-malleolus",
+          "name": "Medial malleolus",
+          "concept": "tibia",
+          "point": [
+            160,
+            1150
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "fibula",
+          "name": "Fibula (distal shaft)",
+          "concept": "fibula",
+          "point": [
+            542,
+            820
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "tibiofibular-overlap",
+          "name": "Tibiofibular overlap",
+          "concept": "fibula",
+          "point": [
+            535,
+            1000
+          ],
+          "confidence": "probable",
+          "note": "Fibula seen through the lateral tibia at the syndesmosis."
+        },
+        {
+          "id": "lateral-malleolus",
+          "name": "Lateral malleolus",
+          "concept": "fibula",
+          "point": [
+            635,
+            1210
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "talar-dome",
+          "name": "Talar dome",
+          "concept": "talus",
+          "point": [
+            380,
+            1130
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "ankle-joint",
+          "name": "Ankle (talocrural) joint space",
+          "concept": null,
+          "point": [
+            300,
+            1095
+          ],
+          "confidence": "clear",
+          "note": "A joint or space, so it has no single bone to link to in 3D."
+        }
+      ],
+      "outstanding": [
+        "Radiologist review of the view, the side and every label point",
+        "Check that the image carries no patient identifiers"
+      ]
+    },
+    {
+      "id": "ankle-xr-mortise-l1",
+      "region": "ankle",
+      "side": "left",
+      "view": "Mortise (15° internal rotation)",
+      "view_note": "AP with the leg turned about 15 degrees inwards so the beam is parallel to the intermalleolar line: the joint space is open all round the talus (medial, superior and lateral clear spaces). A letter \"F\" near the bottom edge is a radiographer's marker, not a side marker.",
+      "side_basis": "Not marked on the image or the file page. Inferred as left from the anatomy: on the AP and mortise views (displayed as if facing the patient) the fibula is on the viewer's right. The three views are one series, so all are taken as left.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 9 December 2026); the owner approved the download.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 Universal Public Domain Dedication",
+        "rights_status": "cleared (CC0, checked on the file page through the Commons API on 9 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, CC0, category \"X-rays of normal ankles in adults\".",
+        "note": "Downloaded 9 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: the ankle of a 24-year-old man by 15 degrees internal rotation, taken because of pain 3 weeks after a sprain; no injuries seen. Same patient and date (24 October 2017) as the other two ankle views.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_15_degrees_internal_rotation.jpg",
+        "author": "Mikael Häggström (own work, 24 October 2017)",
+        "attribution": "Not required. Suggested credit: Mikael Häggström, \"X-ray of normal ankle\", Wikimedia Commons, 2017, CC0 1.0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "f613645118488cf4e0c91bc9e280c9552c418101fa8e3c9f66ceda91c7c76e8e",
+        "bytes": 300559,
+        "width": 775,
+        "height": 1515,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 9 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "tibial-shaft",
+          "name": "Tibia (distal shaft)",
+          "concept": "tibia",
+          "point": [
+            420,
+            760
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "tibial-plafond",
+          "name": "Tibial plafond",
+          "concept": "tibia",
+          "point": [
+            420,
+            945
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "medial-malleolus",
+          "name": "Medial malleolus",
+          "concept": "tibia",
+          "point": [
+            205,
+            1040
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "fibula",
+          "name": "Fibula (distal shaft)",
+          "concept": "fibula",
+          "point": [
+            650,
+            800
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lateral-malleolus",
+          "name": "Lateral malleolus",
+          "concept": "fibula",
+          "point": [
+            715,
+            1110
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "talar-dome",
+          "name": "Talar dome",
+          "concept": "talus",
+          "point": [
+            420,
+            1010
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "medial-clear-space",
+          "name": "Medial clear space",
+          "concept": null,
+          "point": [
+            247,
+            1050
+          ],
+          "confidence": "probable",
+          "note": "Gap between the medial malleolus and the talus."
+        },
+        {
+          "id": "lateral-clear-space",
+          "name": "Lateral clear space (talofibular)",
+          "concept": null,
+          "point": [
+            588,
+            1060
+          ],
+          "confidence": "probable",
+          "note": "Gap between the talus and the lateral malleolus."
+        },
+        {
+          "id": "superior-clear-space",
+          "name": "Superior clear space",
+          "concept": null,
+          "point": [
+            330,
+            968
+          ],
+          "confidence": "clear",
+          "note": "A joint or space, so it has no single bone to link to in 3D."
+        }
+      ],
+      "outstanding": [
+        "Radiologist review of the view, the side and every label point",
+        "Check that the image carries no patient identifiers"
+      ]
+    },
+    {
+      "id": "ankle-xr-lateral-l1",
+      "region": "ankle",
+      "side": "left",
+      "view": "Lateral",
+      "view_note": "Lateral view of the ankle and hindfoot. The author notes it is somewhat suboptimal: the beam is not quite through the joint, so the talar dome shows a double outline.",
+      "side_basis": "Not marked on the image or the file page. Inferred as left from the anatomy: on the AP and mortise views (displayed as if facing the patient) the fibula is on the viewer's right. The three views are one series, so all are taken as left.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 9 December 2026); the owner approved the download.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 Universal Public Domain Dedication",
+        "rights_status": "cleared (CC0, checked on the file page through the Commons API on 9 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, CC0, category \"X-rays of normal ankles in adults\".",
+        "note": "Downloaded 9 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: the ankle of a 24-year-old man by lateral projection, taken because of pain 3 weeks after a sprain; no injuries seen. Same patient and date (24 October 2017) as the other two ankle views.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_lateral.jpg",
+        "author": "Mikael Häggström (own work, 24 October 2017)",
+        "attribution": "Not required. Suggested credit: Mikael Häggström, \"X-ray of normal ankle\", Wikimedia Commons, 2017, CC0 1.0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "21fe7a5e39ad71e37593d4b9ef522d844748bfde1ee55128b3db05aaae5336e0",
+        "bytes": 394422,
+        "width": 932,
+        "height": 1678,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 9 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "tibia",
+          "name": "Tibia (distal)",
+          "concept": "tibia",
+          "point": [
+            390,
+            720
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "talar-dome",
+          "name": "Talar dome",
+          "concept": "talus",
+          "point": [
+            380,
+            890
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "talus-body",
+          "name": "Body of talus",
+          "concept": "talus",
+          "point": [
+            420,
+            970
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "talar-head",
+          "name": "Head of talus",
+          "concept": "talus",
+          "point": [
+            180,
+            1000
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "navicular",
+          "name": "Navicular",
+          "concept": "navicular-bone",
+          "point": [
+            85,
+            1050
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "sinus-tarsi",
+          "name": "Sinus tarsi",
+          "concept": null,
+          "point": [
+            310,
+            1110
+          ],
+          "confidence": "probable",
+          "note": "Gap between the talus and the calcaneus."
+        },
+        {
+          "id": "calcaneus",
+          "name": "Calcaneus (body)",
+          "concept": "calcaneus",
+          "point": [
+            560,
+            1280
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "calcaneal-tuberosity",
+          "name": "Calcaneal tuberosity",
+          "concept": "calcaneus",
+          "point": [
+            760,
+            1380
+          ],
+          "confidence": "clear"
         }
       ],
       "outstanding": [

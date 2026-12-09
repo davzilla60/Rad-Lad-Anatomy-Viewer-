@@ -1,0 +1,353 @@
+{
+  "case": "ankle-mri-ts-s0165",
+  "grid": {
+    "shape": [
+      448,
+      448,
+      29
+    ],
+    "spacing_mm": [
+      0.3348,
+      0.3348,
+      3.3
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-dyaq6f3abd",
+      "case": "ankle-mri-ts-s0165",
+      "series": "mri",
+      "concept": "tibia",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          -0.0998,
+          -0.0148,
+          -0.9949
+        ],
+        "up": [
+          0.2525,
+          -0.9675,
+          -0.011
+        ]
+      },
+      "points": [
+        [
+          34.58,
+          -10.02,
+          7.39
+        ]
+      ],
+      "voxels": [
+        [
+          255,
+          210,
+          21
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-g4y2znpm48",
+      "case": "ankle-mri-ts-s0165",
+      "series": "mri",
+      "concept": "fibula",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          -0.0998,
+          -0.0148,
+          -0.9949
+        ],
+        "up": [
+          0.2525,
+          -0.9675,
+          -0.011
+        ]
+      },
+      "points": [
+        [
+          56.04,
+          6.68,
+          4.99
+        ]
+      ],
+      "voxels": [
+        [
+          180,
+          178,
+          21
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-0fw3ju8rxu",
+      "case": "ankle-mri-ts-s0165",
+      "series": "mri",
+      "concept": "calcaneal-tendon",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          -0.0998,
+          -0.0148,
+          -0.9949
+        ],
+        "up": [
+          0.2525,
+          -0.9675,
+          -0.011
+        ]
+      },
+      "points": [
+        [
+          38.01,
+          42.8,
+          6.26
+        ]
+      ],
+      "voxels": [
+        [
+          205,
+          60,
+          21
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-rtehrb73dh",
+      "case": "ankle-mri-ts-s0165",
+      "series": "mri",
+      "concept": "flexor-hallucis-longus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          -0.0998,
+          -0.0148,
+          -0.9949
+        ],
+        "up": [
+          0.2525,
+          -0.9675,
+          -0.011
+        ]
+      },
+      "points": [
+        [
+          31.63,
+          21.05,
+          7.22
+        ]
+      ],
+      "voxels": [
+        [
+          240,
+          118,
+          21
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Muscle belly behind the tibia.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-r664u20t4m",
+      "case": "ankle-mri-ts-s0165",
+      "series": "mri",
+      "concept": "fibularis-brevis-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          -0.0998,
+          -0.0148,
+          -0.9949
+        ],
+        "up": [
+          0.2525,
+          -0.9675,
+          -0.011
+        ]
+      },
+      "points": [
+        [
+          58,
+          25.54,
+          4.51
+        ]
+      ],
+      "voxels": [
+        [
+          160,
+          125,
+          21
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Muscle belly behind the fibula.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-ax0kkjtr09",
+      "case": "ankle-mri-ts-s0165",
+      "series": "mri",
+      "concept": "calcaneus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 22,
+      "view": {
+        "normal": [
+          -0.0998,
+          -0.0148,
+          -0.9949
+        ],
+        "up": [
+          0.2525,
+          -0.9675,
+          -0.011
+        ]
+      },
+      "points": [
+        [
+          45.43,
+          21.08,
+          -43.92
+        ]
+      ],
+      "voxels": [
+        [
+          185,
+          130,
+          6
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-22iffiyphk",
+      "case": "ankle-mri-ts-s0165",
+      "series": "mri",
+      "concept": "talus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 22,
+      "view": {
+        "normal": [
+          -0.0998,
+          -0.0148,
+          -0.9949
+        ],
+        "up": [
+          0.2525,
+          -0.9675,
+          -0.011
+        ]
+      },
+      "points": [
+        [
+          26.23,
+          -30.68,
+          -41.22
+        ]
+      ],
+      "voxels": [
+        [
+          280,
+          265,
+          6
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Head of talus.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    },
+    {
+      "id": "a-ykgpaevljb",
+      "case": "ankle-mri-ts-s0165",
+      "series": "mri",
+      "concept": "navicular-bone",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 22,
+      "view": {
+        "normal": [
+          -0.0998,
+          -0.0148,
+          -0.9949
+        ],
+        "up": [
+          0.2525,
+          -0.9675,
+          -0.011
+        ]
+      },
+      "points": [
+        [
+          32.32,
+          -47.43,
+          -41.58
+        ]
+      ],
+      "voxels": [
+        [
+          275,
+          318,
+          6
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T18:45:00Z",
+      "modified": "2026-12-09T18:45:00Z"
+    }
+  ]
+}
