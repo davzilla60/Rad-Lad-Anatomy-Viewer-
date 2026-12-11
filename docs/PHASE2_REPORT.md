@@ -485,6 +485,35 @@ limited to what a named reviewer approved.
 - **3D:** the foot uses the ankle model (`ankle-left`), which is a left foot; the scans and X-rays are right feet.
 - Search details and rejected studies: `provenance/imaging/README.md`, "Foot imaging".
 
+## Step 21: lumbar spine 3D model, X-rays, CT and MRI (9-10 December 2026)
+
+- **3D:** new model `assets/models/regions/lumbar-spine.glb` (config `scripts/blender/configs/lumbar-spine.json`,
+  manifest `rl-model-lumbar-spine`): L1-L5, sacrum, discs T12-L1 to L5-S1, cauda equina, abdominal aorta, IVC,
+  psoas and the lumbar back muscles, both sides. The region page now hides the other side's paired meshes, since its
+  layer and structure controls act on one side.
+- **Label maps:** the TotalSegmentator CT and MRI label maps gained lumbar labels (L1-L5 or the single MRI
+  `vertebrae`/`intervertebral_discs` masks, sacrum, iliopsoas, autochthon; CT also aorta and IVC). A data test now
+  checks label-map concepts against every region model, not only the shoulder.
+- **CT:** `lumbar-ct-ts-s0191` (73 F, no pathology), opening in L3, with the masks above.
+- **MRI:** `lumbar-mri-ts-s0100` (sagittal T2, 13 draft level labels) and `lumbar-mri-ts-s0424` (axial T2).
+- **X-rays:** AP and lateral of one adult from Wikimedia Commons (FitBro, 2016, **CC BY-SA 4.0, attribution
+  required**), cases `lumbar-xr-ap-r1` and `lumbar-xr-lateral-r1` with 15 and 11 draft labels (AP levels corrected after the owner's review: the first draft was one level low). Images stay in
+  `local/`. The X-ray page now says "both sides (midline)" for midline cases.
+- Levels in all hand labels are counted up from the sacrum; a reviewer should confirm there is no transitional
+  vertebra. Search details: `provenance/imaging/README.md`, "Lumbar spine imaging".
+
+## Step 22: sharper lumbar CT from VerSe (12 December 2026)
+
+- TotalSegmentator CTs are all resampled to 1.5 mm. At the owner's request the VerSe'19 validation set (TU Munich,
+  CC BY-SA 4.0, 2.2 GB) was downloaded and registered as `p2-verse19-validation`.
+- New case `lumbar-ct-verse071`: 1 mm isotropic Philips spectral CT, L1-L5 from VerSe's vertebra mask, 9 draft hand
+  labels (discs, S1, cauda equina, psoas). It sits beside `lumbar-ct-ts-s0191`, which keeps its muscle and vessel
+  masks. It has a left hip replacement below L5.
+- Export and viewer: multi-label masks (`source_value`), the viewer file always named by modality, the label notice
+  names the dataset (`label_origin`), and the start voxel is converted with the file's own affine (an LAS scan
+  opened at the mirror slice before).
+- Details: `provenance/imaging/README.md`, "Second lumbar CT: VerSe verse071".
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

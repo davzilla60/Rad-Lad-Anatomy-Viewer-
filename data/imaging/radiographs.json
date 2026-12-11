@@ -1404,6 +1404,349 @@
       "outstanding": [
         "Radiologist review of the view and every label point"
       ]
+    },
+    {
+      "id": "lumbar-xr-ap-r1",
+      "region": "lumbar-spine",
+      "side": "both",
+      "view": "AP",
+      "view_note": "Supine anteroposterior view of the lumbar spine and pelvis. The patient's right is assumed to be on the viewer's left (standard display); there is no side marker.",
+      "side_basis": "Midline region. No side marker on the image, so left and right labels follow the standard display convention, not a marker.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 9 December 2026); the owner approved the download on 10 December 2026.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International)",
+        "rights_status": "attribution and share-alike required (licence checked on the file page through the Commons API on 9 December 2026)",
+        "basis": "Commons file page: own work by the uploader FitBro, CC BY-SA 4.0, uploaded 22 February 2016.",
+        "note": "Downloaded 10 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: an AP lumbar X-ray of a 34-year-old man. The AP and lateral views are one patient. No side marker or burnt-in patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:AP_lumbar_xray.jpg",
+        "author": "FitBro (Wikimedia Commons user, own work)",
+        "attribution": "Required. Credit: FitBro, \"AP lumbar xray.jpg\", Wikimedia Commons, 2016, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adaptations must be shared under the same licence."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "6df946bc99b27df3710f999a09629967afc63c44f6d33c2c0be2bb3e64dec4f6",
+        "bytes": 745444,
+        "width": 1947,
+        "height": 2315,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 10 December 2026, in image pixels (x right, y down); vertebral levels corrected on 11 December 2026 after the project owner pointed out they were one level too low. Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "l1",
+          "name": "Vertebra L1 (body)",
+          "concept": "vertebra-l1",
+          "point": [
+            960,
+            150
+          ],
+          "confidence": "probable",
+          "note": "Level counted up from the top of the sacrum (corrected 11 December 2026 after the project owner's review: the first draft labelled the top of the sacrum as L5, so every level was one too low)."
+        },
+        {
+          "id": "l2",
+          "name": "Vertebra L2 (body)",
+          "concept": "vertebra-l2",
+          "point": [
+            960,
+            450
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "l3",
+          "name": "Vertebra L3 (body)",
+          "concept": "vertebra-l3",
+          "point": [
+            960,
+            710
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "l4",
+          "name": "Vertebra L4 (body)",
+          "concept": "vertebra-l4",
+          "point": [
+            960,
+            1020
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "l5",
+          "name": "Vertebra L5 (body)",
+          "concept": "vertebra-l5",
+          "point": [
+            965,
+            1265
+          ],
+          "confidence": "probable",
+          "note": "Level counted up from the top of the sacrum (corrected 11 December 2026 after the project owner's review: the first draft labelled the top of the sacrum as L5, so every level was one too low)."
+        },
+        {
+          "id": "l3-pedicle-right",
+          "name": "Pedicle of L3 (right)",
+          "concept": "vertebra-l3",
+          "point": [
+            860,
+            705
+          ],
+          "confidence": "probable",
+          "note": "Seen end-on as an oval ring; part of the vertebra in 3D."
+        },
+        {
+          "id": "l3-pedicle-left",
+          "name": "Pedicle of L3 (left)",
+          "concept": "vertebra-l3",
+          "point": [
+            1110,
+            705
+          ],
+          "confidence": "probable",
+          "note": "Seen end-on as an oval ring; part of the vertebra in 3D."
+        },
+        {
+          "id": "l3-spinous",
+          "name": "Spinous process of L3",
+          "concept": "vertebra-l3",
+          "point": [
+            1020,
+            790
+          ],
+          "confidence": "probable",
+          "note": "Projects over the lower body in the midline."
+        },
+        {
+          "id": "l3-transverse-right",
+          "name": "Transverse process of L3 (right)",
+          "concept": "vertebra-l3",
+          "point": [
+            770,
+            730
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "l3-transverse-left",
+          "name": "Transverse process of L3 (left)",
+          "concept": "vertebra-l3",
+          "point": [
+            1190,
+            730
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "disc-l4-l5",
+          "name": "L4-L5 disc space",
+          "concept": "intervertebral-disc-l4-l5",
+          "point": [
+            960,
+            1140
+          ],
+          "confidence": "probable",
+          "note": "The disc itself is not visible on X-ray; the point marks the space between the bodies."
+        },
+        {
+          "id": "disc-l5-s1",
+          "name": "L5-S1 disc space",
+          "concept": "intervertebral-disc-l5-s1",
+          "point": [
+            965,
+            1390
+          ],
+          "confidence": "probable",
+          "note": "The disc itself is not visible on X-ray; the point marks the space between the bodies."
+        },
+        {
+          "id": "sacrum",
+          "name": "Sacrum (S1)",
+          "concept": "sacrum",
+          "point": [
+            965,
+            1520
+          ],
+          "confidence": "probable",
+          "note": "Top of the sacrum (S1); the lower sacrum is overlapped by bowel gas."
+        },
+        {
+          "id": "si-joint-right",
+          "name": "Sacroiliac joint (right)",
+          "concept": null,
+          "point": [
+            760,
+            1700
+          ],
+          "confidence": "probable",
+          "note": "A joint, so it has no single bone to link to in 3D."
+        },
+        {
+          "id": "si-joint-left",
+          "name": "Sacroiliac joint (left)",
+          "concept": null,
+          "point": [
+            1200,
+            1700
+          ],
+          "confidence": "probable",
+          "note": "A joint, so it has no single bone to link to in 3D."
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions (levels corrected once after the owner's review; no transitional vertebra or rib checked)",
+        "Attribution text shown with the image (CC BY-SA 4.0) before any publication"
+      ]
+    },
+    {
+      "id": "lumbar-xr-lateral-r1",
+      "region": "lumbar-spine",
+      "side": "both",
+      "view": "Lateral",
+      "view_note": "Lateral view of the lumbar spine, front of the body on the viewer's right. The top of L1 is cut off at the upper edge; the sacrum and the L5-S1 disc space are included.",
+      "side_basis": "Midline region; which side was against the detector is not recorded.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 9 December 2026); the owner approved the download on 10 December 2026.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International)",
+        "rights_status": "attribution and share-alike required (licence checked on the file page through the Commons API on 9 December 2026)",
+        "basis": "Commons file page: own work by the uploader FitBro, CC BY-SA 4.0, uploaded 22 February 2016.",
+        "note": "Downloaded 10 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: a lateral lumbar X-ray of a 34-year-old man. The AP and lateral views are one patient. No side marker or burnt-in patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:Lateral_lumbar_x_ray.jpg",
+        "author": "FitBro (Wikimedia Commons user, own work)",
+        "attribution": "Required. Credit: FitBro, \"Lateral lumbar x ray.jpg\", Wikimedia Commons, 2016, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adaptations must be shared under the same licence."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "6e5558ae3d327472b5fa827bb7c602b7baeaf91aeb611a8bd70ecf158566bd65",
+        "bytes": 841480,
+        "width": 2212,
+        "height": 2536,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 10 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "l1",
+          "name": "Vertebra L1 (body)",
+          "concept": "vertebra-l1",
+          "point": [
+            990,
+            160
+          ],
+          "confidence": "probable",
+          "note": "Level counted up from the sacrum, assuming five lumbar vertebrae; no transitional vertebra checked and no rib seen to confirm T12. The top of L1 is outside the image."
+        },
+        {
+          "id": "l2",
+          "name": "Vertebra L2 (body)",
+          "concept": "vertebra-l2",
+          "point": [
+            1060,
+            390
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "l3",
+          "name": "Vertebra L3 (body)",
+          "concept": "vertebra-l3",
+          "point": [
+            1130,
+            645
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "l4",
+          "name": "Vertebra L4 (body)",
+          "concept": "vertebra-l4",
+          "point": [
+            1170,
+            965
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "l5",
+          "name": "Vertebra L5 (body)",
+          "concept": "vertebra-l5",
+          "point": [
+            1210,
+            1280
+          ],
+          "confidence": "probable",
+          "note": "Level counted up from the sacrum, assuming five lumbar vertebrae; no transitional vertebra checked and no rib seen to confirm T12. L5 is wedge-shaped (taller in front), as usual."
+        },
+        {
+          "id": "s1",
+          "name": "Sacrum (S1)",
+          "concept": "sacrum",
+          "point": [
+            1120,
+            1530
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "disc-l2-l3",
+          "name": "L2-L3 disc space",
+          "concept": "intervertebral-disc-l2-l3",
+          "point": [
+            1110,
+            510
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "disc-l3-l4",
+          "name": "L3-L4 disc space",
+          "concept": "intervertebral-disc-l3-l4",
+          "point": [
+            1170,
+            810
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "disc-l4-l5",
+          "name": "L4-L5 disc space",
+          "concept": "intervertebral-disc-l4-l5",
+          "point": [
+            1200,
+            1130
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "disc-l5-s1",
+          "name": "L5-S1 disc space",
+          "concept": "intervertebral-disc-l5-s1",
+          "point": [
+            1200,
+            1420
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "foramen-l4-l5",
+          "name": "Intervertebral foramen (L4-L5)",
+          "concept": null,
+          "point": [
+            990,
+            1060
+          ],
+          "confidence": "probable",
+          "note": "A gap between vertebrae, so it has no single bone to link to in 3D."
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions and the level count",
+        "Attribution text shown with the image (CC BY-SA 4.0) before any publication"
+      ]
     }
   ]
 }

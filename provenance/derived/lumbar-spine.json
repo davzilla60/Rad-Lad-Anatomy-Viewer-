@@ -1,0 +1,1013 @@
+{
+  "asset_output": "assets/models/regions/lumbar-spine.glb",
+  "config_id": "lumbar-spine",
+  "config": {
+    "id": "lumbar-spine",
+    "description": "Lumbar spine regional asset (T12-L1 disc to the sacrum) for the Phase 2 lumbar spine module. Both sides. The midline structures (vertebrae L1-L5, sacrum, intervertebral discs, cauda equina, abdominal aorta and inferior vena cava) are taken by name so the TotalSegmentator CT and MRI labels have matching concepts. Paired muscles, ligaments, vessels and nerves come in when their centre lies in the lumbar box; the abdominal wall, ribs, viscera and their vessels are left out.",
+    "side": "both",
+    "bbox_min": [
+      -0.09,
+      -0.04,
+      0.88
+    ],
+    "bbox_max": [
+      0.09,
+      0.12,
+      1.15
+    ],
+    "center_min": [
+      -0.062,
+      -0.03,
+      0.94
+    ],
+    "center_max": [
+      0.062,
+      0.11,
+      1.12
+    ],
+    "include_collections": [
+      "1: Skeletal system",
+      "3: Joints",
+      "4: Muscular system",
+      "5: Cardiovascular system",
+      "7: Nervous system & Sense organs"
+    ],
+    "include_name_regex": "^(Vertebra L[1-5]|Sacrum|Intervertebral disc (T12-L1|L[1-4]-L[2-5]|L5-S1)|Cauda equina|Abdominal aorta|Inferior vena cava \\(abdominal part\\))$",
+    "exclude_collections_any": [
+      "Head",
+      "Upper limb",
+      "Left upper limb",
+      "Right upper limb"
+    ],
+    "exclude_name_regex": "(?i)(hairs|nail plate|perionyx|rib|abdominal oblique|transversus abdominis|diaphragm|renal|colic|mesenteric|epigastric|gastric|hepatic|pancrea|splenic|iliac (artery|vein)|internal iliac|gluteal|sigmoid|appendic|ileocolic|suprarenal|subcostal|marginal|testicular|ovarian|fascia|linea alba|sacro-iliac|ilio-inguinal|genitofemoral|femoral cutaneous|serratus posterior)",
+    "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+    "max_subsurf_level": 1,
+    "output": "assets/models/regions/lumbar-spine.glb"
+  },
+  "source_file": "Startup.blend",
+  "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+  "blender_version": "5.3.0",
+  "output_sha256": "90abcc2b87c45370822974c5ac3b801dcdc6572c71a46a7fad9f377282e8d4ec",
+  "output_bytes": 2183976,
+  "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
+  "excluded_restricted_matches": [],
+  "node_count": 43,
+  "triangles_total": 107658,
+  "nodes": [
+    {
+      "node": "Abdominal aorta",
+      "source_object": "Abdominal aorta",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 174,
+      "triangles": 336
+    },
+    {
+      "node": "Cauda equina",
+      "source_object": "Cauda equina",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Nerves",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1260,
+      "triangles": 2304
+    },
+    {
+      "node": "Dorsal parts of lateral intertransversarii lumborum muscles.l",
+      "source_object": "Dorsal parts of lateral intertransversarii lumborum muscles.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 362,
+      "triangles": 720
+    },
+    {
+      "node": "Dorsal parts of lateral intertransversarii lumborum muscles.r",
+      "source_object": "Dorsal parts of lateral intertransversarii lumborum muscles.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 362,
+      "triangles": 720
+    },
+    {
+      "node": "Iliocostalis lumborum muscle.l",
+      "source_object": "Iliocostalis lumborum muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 5019,
+      "triangles": 10038
+    },
+    {
+      "node": "Iliocostalis lumborum muscle.r",
+      "source_object": "Iliocostalis lumborum muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 5019,
+      "triangles": 10038
+    },
+    {
+      "node": "Iliolumbar artery.l",
+      "source_object": "Iliolumbar artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Iliolumbar artery.r",
+      "source_object": "Iliolumbar artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Iliolumbar ligament.l",
+      "source_object": "Iliolumbar ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Fibrous joints of pelvic girdle",
+        "Left lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 60,
+      "triangles": 112
+    },
+    {
+      "node": "Iliolumbar ligament.r",
+      "source_object": "Iliolumbar ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Fibrous joints of pelvic girdle",
+        "Right lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 60,
+      "triangles": 112
+    },
+    {
+      "node": "Inferior vena cava (abdominal part)",
+      "source_object": "Inferior vena cava (abdominal part)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Interspinales lumborum muscles.l",
+      "source_object": "Interspinales lumborum muscles.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 291,
+      "triangles": 562
+    },
+    {
+      "node": "Interspinales lumborum muscles.r",
+      "source_object": "Interspinales lumborum muscles.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 291,
+      "triangles": 562
+    },
+    {
+      "node": "Intervertebral disc L1-L2",
+      "source_object": "Intervertebral disc L1-L2",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Intervertebral disc",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1568,
+      "triangles": 3132
+    },
+    {
+      "node": "Intervertebral disc L2-L3",
+      "source_object": "Intervertebral disc L2-L3",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Intervertebral disc",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1696,
+      "triangles": 3388
+    },
+    {
+      "node": "Intervertebral disc L3-L4",
+      "source_object": "Intervertebral disc L3-L4",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Intervertebral disc",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1560,
+      "triangles": 3116
+    },
+    {
+      "node": "Intervertebral disc L4-L5",
+      "source_object": "Intervertebral disc L4-L5",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Intervertebral disc",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1645,
+      "triangles": 3286
+    },
+    {
+      "node": "Intervertebral disc L5-S1",
+      "source_object": "Intervertebral disc L5-S1",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Intervertebral disc",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1795,
+      "triangles": 3586
+    },
+    {
+      "node": "Intervertebral disc T12-L1",
+      "source_object": "Intervertebral disc T12-L1",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1666,
+      "triangles": 3328
+    },
+    {
+      "node": "Lumbar arteries.l",
+      "source_object": "Lumbar arteries.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 912,
+      "triangles": 1776
+    },
+    {
+      "node": "Lumbar arteries.r",
+      "source_object": "Lumbar arteries.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 1008,
+      "triangles": 1968
+    },
+    {
+      "node": "Lumbar branch of iliolumbar artery.l",
+      "source_object": "Lumbar branch of iliolumbar artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 234,
+      "triangles": 432
+    },
+    {
+      "node": "Lumbar branch of iliolumbar artery.r",
+      "source_object": "Lumbar branch of iliolumbar artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 234,
+      "triangles": 432
+    },
+    {
+      "node": "Lumbar veins.l",
+      "source_object": "Lumbar veins.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 504,
+      "triangles": 960
+    },
+    {
+      "node": "Lumbar veins.r",
+      "source_object": "Lumbar veins.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 1248,
+      "triangles": 2448
+    },
+    {
+      "node": "Multifidus lumborum muscle.l",
+      "source_object": "Multifidus lumborum muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Transversospinal muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1413,
+      "triangles": 2820
+    },
+    {
+      "node": "Multifidus lumborum muscle.r",
+      "source_object": "Multifidus lumborum muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Transversospinal muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1413,
+      "triangles": 2820
+    },
+    {
+      "node": "Obturator nerve.l",
+      "source_object": "Obturator nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left lower limb",
+        "Lumbar plexus",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Obturator nerve",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 306,
+      "triangles": 576
+    },
+    {
+      "node": "Obturator nerve.r",
+      "source_object": "Obturator nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Lumbar plexus",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Obturator nerve",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 306,
+      "triangles": 576
+    },
+    {
+      "node": "Psoas major.l",
+      "source_object": "Psoas major.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2737,
+      "triangles": 5474
+    },
+    {
+      "node": "Psoas major.r",
+      "source_object": "Psoas major.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2737,
+      "triangles": 5474
+    },
+    {
+      "node": "Quadratus lumborum muscle.l",
+      "source_object": "Quadratus lumborum muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Abdominal part of muscular system",
+        "Back",
+        "Muscles",
+        "Muscles of abdomen",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1416,
+      "triangles": 2832
+    },
+    {
+      "node": "Quadratus lumborum muscle.r",
+      "source_object": "Quadratus lumborum muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Abdominal part of muscular system",
+        "Back",
+        "Muscles",
+        "Muscles of abdomen",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1416,
+      "triangles": 2832
+    },
+    {
+      "node": "Sacrum",
+      "source_object": "Sacrum",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Abdomen",
+        "Axial skeleton",
+        "Back",
+        "Bony pelvis",
+        "Pelvis",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 5832,
+      "triangles": 11676
+    },
+    {
+      "node": "Spinal branch of iliolumbar artery.l",
+      "source_object": "Spinal branch of iliolumbar artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Spinal branch of iliolumbar artery.r",
+      "source_object": "Spinal branch of iliolumbar artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Ventral parts of lateral intertransversarii lumborum muscles.l",
+      "source_object": "Ventral parts of lateral intertransversarii lumborum muscles.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 506,
+      "triangles": 996
+    },
+    {
+      "node": "Ventral parts of lateral intertransversarii lumborum muscles.r",
+      "source_object": "Ventral parts of lateral intertransversarii lumborum muscles.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 506,
+      "triangles": 996
+    },
+    {
+      "node": "Vertebra L1",
+      "source_object": "Vertebra L1",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Abdomen",
+        "Axial skeleton",
+        "Back",
+        "Lumbar vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1581,
+      "triangles": 3162
+    },
+    {
+      "node": "Vertebra L2",
+      "source_object": "Vertebra L2",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Abdomen",
+        "Axial skeleton",
+        "Back",
+        "Lumbar vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1344,
+      "triangles": 2688
+    },
+    {
+      "node": "Vertebra L3",
+      "source_object": "Vertebra L3",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Abdomen",
+        "Axial skeleton",
+        "Back",
+        "Lumbar vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1600,
+      "triangles": 3160
+    },
+    {
+      "node": "Vertebra L4",
+      "source_object": "Vertebra L4",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Abdomen",
+        "Axial skeleton",
+        "Back",
+        "Lumbar vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1902,
+      "triangles": 3804
+    },
+    {
+      "node": "Vertebra L5",
+      "source_object": "Vertebra L5",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Abdomen",
+        "Axial skeleton",
+        "Back",
+        "Lumbar vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2016,
+      "triangles": 4032
+    }
+  ]
+}

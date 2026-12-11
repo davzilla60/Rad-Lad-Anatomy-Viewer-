@@ -41,7 +41,7 @@ const controls = document.getElementById("controls")!;
 const info = document.getElementById("info")!;
 const NS = "http://www.w3.org/2000/svg";
 
-const sideText = (c: XCase) => (c.side === "left" || c.side === "right" ? c.side : "side not known");
+const sideText = (c: XCase) => (c.side === "left" || c.side === "right" ? c.side : c.side === "both" ? "both sides (midline)" : "side not known");
 const caseTitle = (c: XCase) => `${c.view}, ${sideText(c)}`;
 const labelNo = (id: string) => S.c.labels.findIndex((l) => l.id === id) + 1;
 const pickedLabel = () => S.c.labels.find((l) => l.id === S.picked) ?? null;

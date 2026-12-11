@@ -1,0 +1,27 @@
+{
+  "id": "lumbar-spine",
+  "description": "Lumbar spine regional asset (T12-L1 disc to the sacrum) for the Phase 2 lumbar spine module. Both sides. The midline structures (vertebrae L1-L5, sacrum, intervertebral discs, cauda equina, abdominal aorta and inferior vena cava) are taken by name so the TotalSegmentator CT and MRI labels have matching concepts. Paired muscles, ligaments, vessels and nerves come in when their centre lies in the lumbar box; the abdominal wall, ribs, viscera and their vessels are left out.",
+  "side": "both",
+  "bbox_min": [-0.09, -0.04, 0.88],
+  "bbox_max": [0.09, 0.12, 1.15],
+  "center_min": [-0.062, -0.03, 0.94],
+  "center_max": [0.062, 0.11, 1.12],
+  "include_collections": [
+    "1: Skeletal system",
+    "3: Joints",
+    "4: Muscular system",
+    "5: Cardiovascular system",
+    "7: Nervous system & Sense organs"
+  ],
+  "include_name_regex": "^(Vertebra L[1-5]|Sacrum|Intervertebral disc (T12-L1|L[1-4]-L[2-5]|L5-S1)|Cauda equina|Abdominal aorta|Inferior vena cava \\(abdominal part\\))$",
+  "exclude_collections_any": [
+    "Head",
+    "Upper limb",
+    "Left upper limb",
+    "Right upper limb"
+  ],
+  "exclude_name_regex": "(?i)(hairs|nail plate|perionyx|rib|abdominal oblique|transversus abdominis|diaphragm|renal|colic|mesenteric|epigastric|gastric|hepatic|pancrea|splenic|iliac (artery|vein)|internal iliac|gluteal|sigmoid|appendic|ileocolic|suprarenal|subcostal|marginal|testicular|ovarian|fascia|linea alba|sacro-iliac|ilio-inguinal|genitofemoral|femoral cutaneous|serratus posterior)",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "max_subsurf_level": 1,
+  "output": "assets/models/regions/lumbar-spine.glb"
+}

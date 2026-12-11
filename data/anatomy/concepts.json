@@ -2,6 +2,42 @@
   "$schema": "../schemas/concepts.schema.json",
   "concepts": [
     {
+      "id": "abdominal-aorta",
+      "name": "Abdominal aorta",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Abdominal aorta"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4205",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Aorta abdominalis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "abdominal-part-of-pectoralis-major-muscle",
       "name": "(Abdominal part of pectoralis major muscle)",
       "source_ids": [
@@ -2010,6 +2046,42 @@
       },
       "latin": {
         "value": "Ligamentum capitohamatum interosseum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "cauda-equina",
+      "name": "Cauda equina",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Cauda equina"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6163",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Cauda equina",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -5215,6 +5287,42 @@
       }
     },
     {
+      "id": "dorsal-parts-of-lateral-intertransversarii-lumborum-muscles",
+      "name": "Dorsal parts of lateral intertransversarii lumborum muscles",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Dorsal parts of lateral intertransversarii lumborum muscles"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2240",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Partes dors. musculorum intertransversariorum lat. lumborum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "dorsal-radio-ulnar-ligament",
       "name": "Dorsal radio-ulnar ligament",
       "source_ids": [
@@ -7484,6 +7592,44 @@
       }
     },
     {
+      "id": "iliocostalis-lumborum-muscle",
+      "name": "Iliocostalis lumborum muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Iliocostalis lumborum muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "iliocostalis-lumborum"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2258",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus iliocostalis lumborum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "iliocostalis-thoracis-muscle",
       "name": "Iliocostalis thoracis muscle",
       "source_ids": [
@@ -7518,6 +7664,78 @@
       },
       "latin": {
         "value": "Musculus iliocostalis thoracis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "iliolumbar-artery",
+      "name": "Iliolumbar artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Iliolumbar artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4304",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria iliolumbalis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "iliolumbar-ligament",
+      "name": "Iliolumbar ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Iliolumbar ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1853",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum iliolumbale",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -7773,6 +7991,32 @@
       "latin": {
         "value": "Truncus inferior plexus brachialis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-vena-cava-abdominal-part",
+      "name": "Inferior vena cava (abdominal part)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior vena cava (abdominal part)"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -8363,6 +8607,42 @@
       }
     },
     {
+      "id": "interspinales-lumborum-muscles",
+      "name": "Interspinales lumborum muscles",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Interspinales lumborum muscles"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2291",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculi interspinales lumborum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "interspinales-thoracis-muscles",
       "name": "Interspinales thoracis muscles",
       "source_ids": [
@@ -8431,6 +8711,222 @@
       },
       "latin": {
         "value": "Vagina tendinis intertubercularis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "intervertebral-disc-l1-l2",
+      "name": "Intervertebral disc L1-L2",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intervertebral disc L1-L2"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "7160",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Discus intervertebralis L1-L2",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "intervertebral-disc-l2-l3",
+      "name": "Intervertebral disc L2-L3",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intervertebral disc L2-L3"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "7161",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Discus intervertebralis L2-L3",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "intervertebral-disc-l3-l4",
+      "name": "Intervertebral disc L3-L4",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intervertebral disc L3-L4"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "7162",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Discus intervertebralis L3-L4",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "intervertebral-disc-l4-l5",
+      "name": "Intervertebral disc L4-L5",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intervertebral disc L4-L5"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "7163",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Discus intervertebralis L4-L5",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "intervertebral-disc-l5-s1",
+      "name": "Intervertebral disc L5-S1",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intervertebral disc L5-S1"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "7164",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Discus intervertebralis L5-S1",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "intervertebral-disc-t12-l1",
+      "name": "Intervertebral disc T12-L1",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intervertebral disc T12-L1"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "7176",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Discus intervertebralis T12-L1",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -9498,6 +9994,114 @@
       },
       "latin": {
         "value": "Musculus longus colli",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lumbar-arteries",
+      "name": "Lumbar arteries",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lumbar arteries"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4208",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteriae lumbales",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lumbar-branch-of-iliolumbar-artery",
+      "name": "Lumbar branch of iliolumbar artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lumbar branch of iliolumbar artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4305",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ramus lumbalis arteriae iliolumbalis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lumbar-veins",
+      "name": "Lumbar veins",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lumbar veins"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4993",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Venae lumbales",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -10832,6 +11436,44 @@
       }
     },
     {
+      "id": "multifidus-lumborum-muscle",
+      "name": "Multifidus lumborum muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Multifidus lumborum muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "multifidus-lumborum"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2277",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus multifidus lumborum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "multifidus-thoracis-muscle",
       "name": "Multifidus thoracis muscle",
       "source_ids": [
@@ -11088,6 +11730,42 @@
       },
       "latin": {
         "value": "Caput obliquum adductoris pollicis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "obturator-nerve",
+      "name": "Obturator nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Obturator nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6532",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nervus obturatorius",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -14333,6 +15011,80 @@
       }
     },
     {
+      "id": "psoas-major",
+      "name": "Psoas major",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Psoas major"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2595",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Psoas major",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "quadratus-lumborum-muscle",
+      "name": "Quadratus lumborum muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Quadratus lumborum muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "quadratus-lumborum"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2382",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus quadratus lumborum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "quadratus-plantae-muscle",
       "name": "Quadratus plantae muscle",
       "source_ids": [
@@ -14957,6 +15709,42 @@
       },
       "latin": {
         "value": "Radices plexus brachialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "sacrum",
+      "name": "Sacrum",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sacrum"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1071",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Os sacrum",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -15815,6 +16603,42 @@
       },
       "latin": {
         "value": "Planta",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "spinal-branch-of-iliolumbar-artery",
+      "name": "Spinal branch of iliolumbar artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Spinal branch of iliolumbar artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4306",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ramus spinalis arteriae iliolumbalis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -19910,6 +20734,222 @@
       },
       "latin": {
         "value": "Ligamentum ulnotriquetrum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "ventral-parts-of-lateral-intertransversarii-lumborum-muscles",
+      "name": "Ventral parts of lateral intertransversarii lumborum muscles",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Ventral parts of lateral intertransversarii lumborum muscles"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2241",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Partes vent. musculorum intertransversariorum lat. lumborum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vertebra-l1",
+      "name": "Vertebra L1",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebra L1"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1068*1",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vertebra lumborum I",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vertebra-l2",
+      "name": "Vertebra L2",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebra L2"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1068*2",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vertebra lumborum II",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vertebra-l3",
+      "name": "Vertebra L3",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebra L3"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1068*3",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vertebra lumborum III",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vertebra-l4",
+      "name": "Vertebra L4",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebra L4"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1068*4",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vertebra lumborum IV",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vertebra-l5",
+      "name": "Vertebra L5",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebra L5"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1068*5",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vertebra lumborum V",
         "source": "src-zanatomy-ta2"
       }
     },

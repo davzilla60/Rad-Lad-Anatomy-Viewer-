@@ -9,7 +9,8 @@
       "viewer": { "asset": "rl-model-shoulder-right", "sides": ["right"], "focus": ["humerus", "scapula", "clavicle"], "view": "anterior", "default_systems": ["skeletal"] }
     },
     { "id": "thoracic-spine", "name": "Thoracic spine and back", "group": "thorax", "status": "planned", "hub_node_regex": "^(Interscapular region|Infrascapular region|Vertebral region|Triangle of auscultation)" },
-    { "id": "lumbar-spine", "name": "Lumbar spine", "group": "abdomen-pelvis", "status": "planned", "hub_node_regex": "^Lumbar region" },
+    { "id": "lumbar-spine", "name": "Lumbar spine", "group": "abdomen-pelvis", "status": "planned", "preview_status": "available", "hub_node_regex": "^Lumbar region",
+      "viewer": { "asset": "rl-model-lumbar-spine", "sides": ["right", "left"], "focus": ["vertebra-l1", "vertebra-l3", "vertebra-l5", "sacrum"], "view": "left", "default_systems": ["skeletal"] } },
     { "id": "thorax", "name": "Thorax", "group": "thorax", "status": "planned", "hub_collections": ["Anterior region of thorax", "Pectoral region", "Regions of thorax"] },
     { "id": "abdomen", "name": "Abdomen", "group": "abdomen-pelvis", "status": "planned", "hub_collections": ["Regions of abdomen", "Epigastric region", "Umbilical region"] },
     { "id": "pelvis", "name": "Pelvis and perineum", "group": "abdomen-pelvis", "status": "planned", "hub_collections": ["Regions of perineum", "Anal region"], "hub_node_regex": "^(Sacral region|Pubic)" },

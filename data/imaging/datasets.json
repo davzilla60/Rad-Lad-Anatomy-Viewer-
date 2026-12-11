@@ -164,6 +164,89 @@
             "side": null,
             "targets": [{ "za_object": "Superior lobe of right lung", "concept": "superior-lobe-of-right-lung", "ta2": "3284", "concept_in_model": true, "object_in_model": true }],
             "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae_L1",
+            "side": null,
+            "targets": [{ "za_object": "Vertebra L1", "concept": "vertebra-l1", "ta2": "1068*1", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae_L2",
+            "side": null,
+            "targets": [{ "za_object": "Vertebra L2", "concept": "vertebra-l2", "ta2": "1068*2", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae_L3",
+            "side": null,
+            "targets": [{ "za_object": "Vertebra L3", "concept": "vertebra-l3", "ta2": "1068*3", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae_L4",
+            "side": null,
+            "targets": [{ "za_object": "Vertebra L4", "concept": "vertebra-l4", "ta2": "1068*4", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae_L5",
+            "side": null,
+            "targets": [{ "za_object": "Vertebra L5", "concept": "vertebra-l5", "ta2": "1068*5", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "sacrum",
+            "side": null,
+            "targets": [{ "za_object": "Sacrum", "concept": "sacrum", "ta2": "1071", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "iliopsoas_left",
+            "side": "left",
+            "targets": [{ "za_object": "Psoas major.l", "concept": "psoas-major", "ta2": "2595", "concept_in_model": true, "object_in_model": true }],
+            "note": "TotalSegmentator's iliopsoas mask also covers iliacus below the iliac crest; in the lumbar region it is psoas major.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "iliopsoas_right",
+            "side": "right",
+            "targets": [{ "za_object": "Psoas major.r", "concept": "psoas-major", "ta2": "2595", "concept_in_model": true, "object_in_model": true }],
+            "note": "TotalSegmentator's iliopsoas mask also covers iliacus below the iliac crest; in the lumbar region it is psoas major.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "autochthon_left",
+            "side": "left",
+            "targets": [
+              { "za_object": "Iliocostalis lumborum muscle.l", "concept": "iliocostalis-lumborum-muscle", "ta2": "2258", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Multifidus lumborum muscle.l", "concept": "multifidus-lumborum-muscle", "ta2": "2277", "concept_in_model": true, "object_in_model": true }
+            ],
+            "note": "TotalSegmentator's autochthon mask is all the deep (intrinsic) back muscles together; linked to the two largest lumbar ones in the model.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "autochthon_right",
+            "side": "right",
+            "targets": [
+              { "za_object": "Iliocostalis lumborum muscle.r", "concept": "iliocostalis-lumborum-muscle", "ta2": "2258", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Multifidus lumborum muscle.r", "concept": "multifidus-lumborum-muscle", "ta2": "2277", "concept_in_model": true, "object_in_model": true }
+            ],
+            "note": "TotalSegmentator's autochthon mask is all the deep (intrinsic) back muscles together; linked to the two largest lumbar ones in the model.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "aorta",
+            "side": null,
+            "targets": [{ "za_object": "Abdominal aorta", "concept": "abdominal-aorta", "ta2": "4205", "concept_in_model": true, "object_in_model": true }],
+            "note": "Whole aorta in TotalSegmentator; only its abdominal part is in the lumbar model.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "inferior_vena_cava",
+            "side": null,
+            "targets": [{ "za_object": "Inferior vena cava (abdominal part)", "concept": "inferior-vena-cava-abdominal-part", "ta2": null, "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
           }
         ],
         "not_available": "TotalSegmentator v2 has no rotator cuff, deltoid or other shoulder muscle labels, and no labels for joint capsule, labrum or ligaments.",
@@ -171,7 +254,9 @@
           "TotalSegmentator has one 'sternum' mask; Z-Anatomy splits it into manubrium, body and xiphoid process.",
           "TotalSegmentator has one 'costal_cartilages' mask for both sides; Z-Anatomy has one object per rib and side.",
           "Z-Anatomy names the subclavian arteries and brachiocephalic veins by side ('Right subclavian artery'), so left and right are separate concepts, not one concept with two sides.",
-          "The model is the right shoulder only (like the right wrist), so left-side objects are not in it."
+          "The model is the right shoulder only (like the right wrist), so left-side objects are not in it.",
+          "Lumbar spine labels (added 9 December 2026) target the lumbar spine model (assets/models/regions/lumbar-spine.glb), which has both sides; concept_in_model and object_in_model refer to that model.",
+          "TotalSegmentator's spinal_cord mask is not linked: below L1-L2 the canal holds the cauda equina, which it does not separate."
         ]
       }
     },
@@ -271,11 +356,79 @@
               }
             ],
             "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae",
+            "side": null,
+            "targets": [
+              { "za_object": "Vertebra L1", "concept": "vertebra-l1", "ta2": "1068*1", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Vertebra L2", "concept": "vertebra-l2", "ta2": "1068*2", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Vertebra L3", "concept": "vertebra-l3", "ta2": "1068*3", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Vertebra L4", "concept": "vertebra-l4", "ta2": "1068*4", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Vertebra L5", "concept": "vertebra-l5", "ta2": "1068*5", "concept_in_model": true, "object_in_model": true }
+            ],
+            "note": "One mask for every vertebra in the MRI model; linked to L1-L5, the vertebrae in the lumbar model.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "intervertebral_discs",
+            "side": null,
+            "targets": [
+              { "za_object": "Intervertebral disc T12-L1", "concept": "intervertebral-disc-t12-l1", "ta2": "7176", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Intervertebral disc L1-L2", "concept": "intervertebral-disc-l1-l2", "ta2": "7160", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Intervertebral disc L2-L3", "concept": "intervertebral-disc-l2-l3", "ta2": "7161", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Intervertebral disc L3-L4", "concept": "intervertebral-disc-l3-l4", "ta2": "7162", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Intervertebral disc L4-L5", "concept": "intervertebral-disc-l4-l5", "ta2": "7163", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Intervertebral disc L5-S1", "concept": "intervertebral-disc-l5-s1", "ta2": "7164", "concept_in_model": true, "object_in_model": true }
+            ],
+            "note": "One mask for every disc in the MRI model; linked to the lumbar discs in the model.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "sacrum",
+            "side": null,
+            "targets": [{ "za_object": "Sacrum", "concept": "sacrum", "ta2": "1071", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "iliopsoas_left",
+            "side": "left",
+            "targets": [{ "za_object": "Psoas major.l", "concept": "psoas-major", "ta2": "2595", "concept_in_model": true, "object_in_model": true }],
+            "note": "TotalSegmentator's iliopsoas mask also covers iliacus below the iliac crest; in the lumbar region it is psoas major.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "iliopsoas_right",
+            "side": "right",
+            "targets": [{ "za_object": "Psoas major.r", "concept": "psoas-major", "ta2": "2595", "concept_in_model": true, "object_in_model": true }],
+            "note": "TotalSegmentator's iliopsoas mask also covers iliacus below the iliac crest; in the lumbar region it is psoas major.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "autochthon_left",
+            "side": "left",
+            "targets": [
+              { "za_object": "Iliocostalis lumborum muscle.l", "concept": "iliocostalis-lumborum-muscle", "ta2": "2258", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Multifidus lumborum muscle.l", "concept": "multifidus-lumborum-muscle", "ta2": "2277", "concept_in_model": true, "object_in_model": true }
+            ],
+            "note": "TotalSegmentator's autochthon mask is all the deep (intrinsic) back muscles together; linked to the two largest lumbar ones in the model.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "autochthon_right",
+            "side": "right",
+            "targets": [
+              { "za_object": "Iliocostalis lumborum muscle.r", "concept": "iliocostalis-lumborum-muscle", "ta2": "2258", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Multifidus lumborum muscle.r", "concept": "multifidus-lumborum-muscle", "ta2": "2277", "concept_in_model": true, "object_in_model": true }
+            ],
+            "note": "TotalSegmentator's autochthon mask is all the deep (intrinsic) back muscles together; linked to the two largest lumbar ones in the model.",
+            "concept_status": "extracted"
           }
         ],
         "not_available": "Around the shoulder the MRI model labels only the humerus, scapula and clavicle. Rotator cuff, deltoid, biceps tendon, labrum, capsule, ligaments and vessels have no mask: they can only be shown as reviewed hand annotations.",
         "mapping_notes": [
-          "Same mapping as the CT label map for these six labels."
+          "Same mapping as the CT label map for these six labels.",
+          "Lumbar spine labels (added 9 December 2026) target the lumbar spine model, like the CT ones. The MRI model has one 'vertebrae' and one 'intervertebral_discs' mask, so each links to all the lumbar vertebrae or discs, not to one level."
         ]
       }
     },
@@ -287,6 +440,101 @@
       "format": "DICOM (one study per patient: 80 kV, 130 kV and blended series); converted locally to NIfTI with scripts/imaging/dicom_to_nifti.py",
       "coordinate_space": "DICOM patient space converted to NIfTI world space (mm); no masks",
       "review_status": "draft"
+    },
+    {
+      "id": "verse19-validation",
+      "title": "VerSe'19 validation set (Sekuboyina, Löffler, Kirschke et al., TUM)",
+      "asset": "p2-verse19-validation",
+      "modality": "CT",
+      "format": "NIfTI (one CT and one multi-label vertebra mask per case), restructured release; files of each used case extracted unchanged from the zip into one folder per case",
+      "coordinate_space": "NIfTI world space (mm); the mask shares the CT grid",
+      "label_origin": "the VerSe reference vertebra masks (made by the dataset's authors)",
+      "review_status": "draft",
+      "label_map": {
+        "note": "VerSe labels vertebrae only, as values in one mask file per case; each label here takes the voxels with its source_value. Targets match the CT label map (totalsegmentator-ct-v2.0.1), so CT, MRI and the 3D atlas share concept ids.",
+        "source_labels": "VerSe vertebra labels: 1-7 C1-C7, 8-19 T1-T12, 20-25 L1-L6, 28 T13 (26 sacrum and 27 coccyx are defined but not labelled)",
+        "labels": [
+          {
+            "label": "L1",
+            "source_value": 20,
+            "side": null,
+            "targets": [
+              {
+                "za_object": "Vertebra L1",
+                "concept": "vertebra-l1",
+                "ta2": "1068*1",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "L2",
+            "source_value": 21,
+            "side": null,
+            "targets": [
+              {
+                "za_object": "Vertebra L2",
+                "concept": "vertebra-l2",
+                "ta2": "1068*2",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "L3",
+            "source_value": 22,
+            "side": null,
+            "targets": [
+              {
+                "za_object": "Vertebra L3",
+                "concept": "vertebra-l3",
+                "ta2": "1068*3",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "L4",
+            "source_value": 23,
+            "side": null,
+            "targets": [
+              {
+                "za_object": "Vertebra L4",
+                "concept": "vertebra-l4",
+                "ta2": "1068*4",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "L5",
+            "source_value": 24,
+            "side": null,
+            "targets": [
+              {
+                "za_object": "Vertebra L5",
+                "concept": "vertebra-l5",
+                "ta2": "1068*5",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          }
+        ],
+        "not_available": "No sacrum, disc, spinal canal, muscle or vessel labels: those need hand annotations.",
+        "mapping_notes": [
+          "Only L1-L5 are mapped. An L6 (value 25) or T13 (value 28) on a case would be a variant with no object in the model and stays unmapped."
+        ]
+      }
     }
   ],
   "cases": [
@@ -1115,6 +1363,427 @@
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)",
         "No bone or soft-tissue masks exist for the foot: every structure needs a hand annotation",
         "Only one plane (short axis): no adult sagittal or long-axis foot MRI in the dataset"
+      ]
+    },
+    {
+      "id": "lumbar-ct-ts-s0191",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s0191",
+      "region": "lumbar-spine",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the 41 'ct spine' studies (meta.csv study_type), 15 have all five lumbar vertebra masks. Compared on a mid-sagittal slice (9 December 2026); s0191 chosen: no_pathology, full L1 to the upper sacrum, no metal or streak artefact (degenerative change not yet reviewed). Alternatives: s0345 (53 M, whole-body trauma CT, large field of view), s0221 (62 F, 'other, abdomen'). Rejected: s0068 and s0579 (streak artefact from metal or contrast), s0009 (85 F, contrast in the canal), s0313 (myelogram contrast), s0129 (noisy). All TotalSegmentator v2 CTs are resampled to 1.5 mm.",
+      "meta": {
+        "study_type": "ct spine",
+        "age": 73,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "sensation 64",
+        "kvp": 120,
+        "pathology": "no_pathology (dataset label, not a radiologist review)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "sha256": "49518b2b6d0b415b7aad5459c0d50a4411f6b504e13fcbda9ce3c0601e9cdd4e",
+          "bytes": 4783626,
+          "shape": [
+            98,
+            111,
+            339
+          ],
+          "spacing_mm": [
+            1.5,
+            1.5,
+            1.5
+          ],
+          "orientation": "RAS, not oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "affine": [
+            [
+              1.5,
+              0.0,
+              0.0,
+              -77.949
+            ],
+            [
+              0.0,
+              1.5,
+              0.0,
+              15.8281
+            ],
+            [
+              0.0,
+              0.0,
+              1.5,
+              69.5781
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "Hounsfield units (int16, no scaling)",
+          "crop": {
+            "voxels": [
+              [
+                0,
+                98
+              ],
+              [
+                0,
+                111
+              ],
+              [
+                0,
+                200
+              ]
+            ],
+            "shape": [
+              98,
+              111,
+              200
+            ],
+            "start_voxel": [
+              49,
+              70,
+              94
+            ],
+            "start_note": "Opens with the crosshair in the body of L3: the sagittal slice is the midline.",
+            "note": "Cut to the lumbar spine: from the lowest slice (upper sacrum) to just above T11, 300 mm. Full width and depth kept. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "820161eb0ed2c1a215ce73857618fefad56da98018d7ca75f975f339e376f057",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (kidney_left, iliopsoas_left and hip_left have smaller RAS x than the right ones)",
+        "situs": "ok (liver on the right, spleen on the left)",
+        "field_of_view": "Upper sacrum to the thoracic spine (whole scan 508 mm); the lowest slice cuts through the sacrum at about S2, so the lower sacrum and coccyx are missing. L1-L5 complete.",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: anatomy of the masks (TotalSegmentator output, model-assisted), and any degenerative change",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "lumbar-mri-ts-s0100",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0100",
+      "region": "lumbar-spine",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the 20 'mri lumbar spine' and 35 'mri spine' studies (meta.csv study_type), reviewed on one middle slice each (9 December 2026). Chosen as one adult study per plane: s0100 sagittal T2 (36 F; the youngest adult lumbar study, discs well hydrated) and s0424 axial T2 (41 F). Alternatives: sagittal T2 s0375 (52 M), s0400 (76 M), s0543 (50 M, Philips, 17 slices); axial T2 s0462 (68 M). Not used: s0297 (labelled lumbar, but a thoracic sagittal T1), the children's studies (s0865, s0886, s0956, s0970, s1147, s1156) and the 'idc' studies (s0534, s0577, s0578, s0591), whose source licence is not traced.",
+      "meta": {
+        "age": 36,
+        "sex": "f",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 2800,
+        "echo_time_ms": 98,
+        "sequence": "T2-weighted (from TR/TE).",
+        "slice_thickness_mm": 4,
+        "split": "test",
+        "_maskset": "90b217483bcedec38cad716d61058e344470e174483aacceb0c9db4aa02add15",
+        "study_type": "mri lumbar spine",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "field_strength_t": 3,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "sagittal",
+          "orientation": "Sagittal acquisition along the first voxel axis, about 3 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed). 14 slices, 4 mm thick every 4.4 mm.",
+          "sha256": "4c3c6883f3791d67b3a7d211f273911aefb442493275652f1f37da9769058fa4",
+          "bytes": 4146265,
+          "shape": [
+            14,
+            512,
+            512
+          ],
+          "spacing_mm": [
+            4.4,
+            0.5469,
+            0.5469
+          ],
+          "affine": [
+            [
+              4.3947,
+              0.0,
+              -0.0269,
+              -22.8401
+            ],
+            [
+              0.0,
+              0.5469,
+              0.0,
+              -201.4675
+            ],
+            [
+              0.2166,
+              -0.0,
+              0.5462,
+              -130.8372
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 1455, no scaling). No Hounsfield units."
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "90b217483bcedec38cad716d61058e344470e174483aacceb0c9db4aa02add15",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Midline structures; left and right masks (iliopsoas, autochthon) are named by side in the dataset. No side marker in the image.",
+        "field_of_view": "Lumbar spine and sacrum, from the lower thoracic spine to the sacrum (levels not yet counted), 61 mm side to side.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the anatomy, the masks (TotalSegmentator output, model-assisted) and any disc or other pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)",
+        "The 'vertebrae' and 'intervertebral_discs' masks are one label each for all levels: single levels (L1, L2, ...) need hand annotations"
+      ]
+    },
+    {
+      "id": "lumbar-mri-ts-s0424",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0424",
+      "region": "lumbar-spine",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the 20 'mri lumbar spine' and 35 'mri spine' studies (meta.csv study_type), reviewed on one middle slice each (9 December 2026). Chosen as one adult study per plane: s0100 sagittal T2 (36 F; the youngest adult lumbar study, discs well hydrated) and s0424 axial T2 (41 F). Alternatives: sagittal T2 s0375 (52 M), s0400 (76 M), s0543 (50 M, Philips, 17 slices); axial T2 s0462 (68 M). Not used: s0297 (labelled lumbar, but a thoracic sagittal T1), the children's studies (s0865, s0886, s0956, s0970, s1147, s1156) and the 'idc' studies (s0534, s0577, s0578, s0591), whose source licence is not traced.",
+      "meta": {
+        "age": 41,
+        "sex": "f",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 4770,
+        "echo_time_ms": 106,
+        "sequence": "T2-weighted (from TR/TE).",
+        "slice_thickness_mm": 4,
+        "split": "train",
+        "_maskset": "4584f29810ab1e6f207d2dba75f10a28b53032234e99ab2e3e7db1b3f4433af3",
+        "study_type": "mri lumbar spine",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "field_strength_t": 3,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "Axial acquisition along the third voxel axis, about 3 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed). 22 slices, 4 mm thick every 4.4 mm.",
+          "sha256": "9bd0f17e0a8ea6f3ff66c6c5eeef124a549c1cdf47173f3cff000c2052c8660d",
+          "bytes": 2284295,
+          "shape": [
+            320,
+            320,
+            22
+          ],
+          "spacing_mm": [
+            0.5938,
+            0.5938,
+            4.4
+          ],
+          "affine": [
+            [
+              0.5937,
+              0.0,
+              -0.0488,
+              -91.6065
+            ],
+            [
+              -0.0003,
+              0.5929,
+              -0.2324,
+              -173.2055
+            ],
+            [
+              0.0066,
+              0.0314,
+              4.3936,
+              81.2242
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 1513, no scaling). No Hounsfield units."
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "4584f29810ab1e6f207d2dba75f10a28b53032234e99ab2e3e7db1b3f4433af3",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Midline structures; left and right masks (iliopsoas, autochthon) are named by side in the dataset. No side marker in the image.",
+        "field_of_view": "A 97 mm block of axial slices through the upper and mid lumbar spine (kidneys in view); the sacrum is not included. Vertebral levels not yet counted.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the anatomy, the masks (TotalSegmentator output, model-assisted) and any disc or other pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)",
+        "The 'vertebrae' and 'intervertebral_discs' masks are one label each for all levels: single levels need hand annotations",
+        "Count and record which vertebral levels the axial block covers"
+      ]
+    },
+    {
+      "id": "lumbar-ct-verse071",
+      "dataset": "verse19-validation",
+      "source_case": "sub-verse071",
+      "region": "lumbar-spine",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "Added on 12 December 2026 at the owner's request as a sharper second lumbar CT (1 mm against 1.5 mm for lumbar-ct-ts-s0191). Of the 40 VerSe'19 validation CTs, 23 have L1-L5 labelled and 11 of those are 1 mm isotropic; compared on a midline sagittal slice, verse071 is the only one with the whole sacrum and no metal or streak artefact at L1-S1. It has a left hip replacement (found after selection, on the coronal view): the metal fills the lowest 65 mm of the scan, below L5, and axial slices above it show no streaks. Softer tissue is noisier than in s0191, and the lower lumbar discs look degenerated (not reviewed). Alternatives: verse124, verse073.",
+      "meta": {
+        "manufacturer": "Philips",
+        "scanner_model": "IQon - Spectral CT",
+        "kvp": 120,
+        "age": null,
+        "sex": null,
+        "pathology": "not given by the dataset (VerSe'19 includes fractures and degenerative change; none graded here)",
+        "source_json": "sub-verse071_ct.json (dataset DOI, manufacturer, model, kVp only)"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "sub-verse071_ct.nii.gz",
+          "sha256": "58e32e689dfa74dec016ec92055a5d2183332b769803f1d866975215aaaf080c",
+          "bytes": 125031701,
+          "shape": [
+            350,
+            350,
+            292
+          ],
+          "spacing_mm": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "orientation": "LAS, not oblique (qform_code 1, sform_code 0; mm)",
+          "affine": [
+            [
+              -1.0,
+              0.0,
+              0.0,
+              175.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              -336.5164
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -381.25
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "Hounsfield units as float32 (-1477 to 3612; resampled by VerSe, so values are interpolated, not raw scanner integers)",
+          "crop": {
+            "voxels": [
+              [
+                0,
+                350
+              ],
+              [
+                0,
+                350
+              ],
+              [
+                0,
+                292
+              ]
+            ],
+            "shape": [
+              350,
+              350,
+              292
+            ],
+            "start_voxel": [
+              158,
+              184,
+              205
+            ],
+            "start_note": "Opens with the crosshair in the body of L3; the sagittal slice is the midline.",
+            "note": "Whole image, not cut: the crop entry only sets where the viewer opens."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "sub-verse071_seg-vert_msk.nii.gz",
+          "sha256": "e9222e6f6e71606c3256de3c7d71ca6459adfcb37d6597b7567bb6c061ce37b7",
+          "bytes": 230792,
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "source_files": {
+        "root": "../Rad-Lad-Phase2-local/sources/verse/verse19validation-extract",
+        "from_zip": [
+          "dataset-verse19validation/rawdata/sub-verse071/sub-verse071_ct.nii.gz",
+          "dataset-verse19validation/rawdata/sub-verse071/sub-verse071_ct.json",
+          "dataset-verse19validation/derivatives/sub-verse071/sub-verse071_seg-vert_msk.nii.gz",
+          "dataset-verse19validation/derivatives/sub-verse071/sub-verse071_seg-subreg_ctd.json"
+        ]
+      },
+      "checks": {
+        "levels": "Mask values 20-24 (L1-L5) only: no L6 or T13 labelled. The centroid JSON lists the same five levels.",
+        "field_of_view": "From the top of L1 (its upper endplate touches the top slice) down through the sacrum to the bottom edge, 292 mm (whether the coccyx is complete is not checked); whole abdomen and pelvis width.",
+        "side": "Midline; RAS/LAS header checked. No left/right paired masks, so laterality is not tested by masks.",
+        "metal": "Left hip replacement (HU above 2500 in voxel rows k 0-64, patient left); no streak artefact seen from L1 to S1",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the VerSe masks and any degenerative change",
+        "Rights/privacy sign-off for p2-verse19-validation (manifest)",
+        "9 draft hand labels (lumbar discs, S1, cauda equina, psoas); aorta and IVC not labelled (non-contrast, noisy soft tissue)",
+        "Check the licence on the OSF record (only the GitHub README was read)"
       ]
     }
   ],

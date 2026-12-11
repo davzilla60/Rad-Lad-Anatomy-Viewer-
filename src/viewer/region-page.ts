@@ -55,6 +55,9 @@ export class RegionPage {
     await this.app.loadModel(asset.files[0].path);
     const missing = instances.filter((i) => !viewer.hasNode(i.node));
     if (missing.length) console.warn("Instances without mesh:", missing.map((m) => m.node));
+    // A model with both sides (e.g. the lumbar spine) shows one side's paired structures at a time; the other
+    // side's meshes are hidden, since the layer and structure controls only act on the side being viewed.
+    for (const i of data.instancesFor(asset.id)) if (i.laterality !== this.side && i.laterality !== "unsided") viewer.setVisible(i.node, false);
     this.app.setAttribution([asset.id]);
     this.bindCanvas();
 

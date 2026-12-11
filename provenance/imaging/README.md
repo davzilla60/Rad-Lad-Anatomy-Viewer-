@@ -214,6 +214,86 @@ foot (31-year-old man), three views from the same series:
   the slice it opens at.
 - The owner's own foot MRI studies (outside the repository) were not opened or used.
 
+## Lumbar spine imaging (9-10 December 2026)
+
+### Lumbar spine radiographs
+
+Found on Wikimedia Commons at the owner's request and downloaded with the owner's approval (10 December 2026).
+Commons has no normal lumbar series by Mikael Häggström; this AP and lateral pair is one adult (34-year-old man).
+
+| Case | View | Commons file |
+|---|---|---|
+| `lumbar-xr-ap-r1` | AP (spine and pelvis) | [AP lumbar xray.jpg](https://commons.wikimedia.org/wiki/File:AP_lumbar_xray.jpg) |
+| `lumbar-xr-lateral-r1` | Lateral | [Lateral lumbar x ray.jpg](https://commons.wikimedia.org/wiki/File:Lateral_lumbar_x_ray.jpg) |
+
+- **Licence:** CC BY-SA 4.0, own work by the uploader FitBro (uploaded 22 February 2016), checked through the
+  Commons API on 9 December 2026. **Attribution is required** and adaptations must be shared alike. Credit:
+  FitBro, "AP lumbar xray" / "Lateral lumbar x ray", Wikimedia Commons, 2016, CC BY-SA 4.0.
+- **Files:** the originals, unchanged, in `local/imaging/<case>/xray.jpg` (a copy also in
+  `local/sources/wikimedia-lumbar-xr/`). SHA-1 matches the Commons record; SHA-256 is in `radiographs.json`.
+- **Side:** midline region (`both`). No side marker; the AP labels for right and left follow the standard display
+  (patient's right on the viewer's left).
+- **Privacy:** no patient identifiers or burnt-in text seen.
+- **Labels:** draft points placed by Claude: 15 (AP) and 11 (lateral). On the AP the first draft called the top of the sacrum L5, so every level was one too low; the owner caught this and the levels were moved up one vertebra on 11 December 2026. Levels are counted up from the sacrum assuming
+  five lumbar vertebrae; no transitional vertebra or 12th rib was checked. Not checked by a radiologist.
+- Not used: Nevit Dilmen's lumbar X-rays (CC BY-SA 3.0): photographs of film on a light box, and the lateral views
+  show spondylolisthesis.
+
+### Lumbar spine CT
+
+- 41 TotalSegmentator CTs are "ct spine"; 15 have all five lumbar vertebra masks. **`s0191` →
+  `lumbar-ct-ts-s0191`**: 73-year-old woman, Siemens Sensation 64, "no_pathology", 1.5 mm (resampled, like every
+  TotalSegmentator v2 CT). Cropped to the lowest 200 slices (upper sacrum to just above T11); opens in the body of L3.
+- Masks shown: L1-L5 (one mask each), sacrum, iliopsoas and autochthon (left and right), aorta, inferior vena cava.
+  The `spinal_cord` mask is not linked: below L1-L2 the canal holds the cauda equina.
+- The scan ends at about S2: the lower sacrum and coccyx are missing.
+- Alternatives: s0345 (53 M, whole-body trauma CT), s0221 (62 F). Rejected: s0068, s0579 (streak artefact), s0009,
+  s0313 (contrast in the canal), s0129 (noisy), s1289 (no sacrum).
+
+### Second lumbar CT: VerSe verse071 (12 December 2026)
+
+- **Why:** the owner asked for a sharper lumbar CT. Every TotalSegmentator CT is resampled to 1.5 mm, so no
+  TotalSegmentator case can be sharper.
+- **Source:** VerSe'19 validation set (Sekuboyina, Löffler, Kirschke et al., TU Munich), downloaded with the owner's
+  approval from `s3.bonescreen.de/public/VerSe-complete/dataset-verse19validation.zip` (2,162,900,394 bytes; size
+  matches the server and the zip passes its CRC test; no published checksum). Kept outside the repository in
+  `../Rad-Lad-Phase2-local/sources/verse/`; SHA-256 in `provenance/sources/archives.json`. Manifest asset
+  `p2-verse19-validation`.
+- **Licence:** CC BY-SA 4.0 (stated in the GitHub README for the whole dataset; the OSF record is not yet checked).
+  Attribution and share-alike required; the README asks users to cite Sekuboyina et al. 2021 (Med Image Anal),
+  Löffler et al. 2020 (Radiol Artif Intell) and Liebl, Schinz et al. 2021.
+- **Search:** 40 CTs; 23 have L1-L5 labelled; 11 of those are 1 mm isotropic (the rest 2-3 mm between slices).
+  None is at scanner resolution: VerSe resampled them too. Compared on midline sagittal slices.
+- **`sub-verse071` → `lumbar-ct-verse071`:** Philips IQon spectral CT, 120 kVp, 1 mm isotropic, 350 x 350 x 292,
+  float HU. No age, sex or diagnosis in the source. L1 (its top touches the upper edge) down through the sacrum.
+  Bone edges and trabecular texture are sharper than in s0191; soft tissue is noisier; the lower lumbar discs look
+  degenerated (not reviewed). A **left hip replacement** fills the lowest 65 mm (found after selection; no streaks
+  from L1 to S1).
+- **Labels:** the VerSe vertebra mask gives L1-L5 (values 20-24). VerSe has no sacrum, disc, muscle or vessel
+  labels, so 9 draft hand labels were added: the five lumbar discs, S1, cauda equina (midline sagittal) and left and
+  right psoas (axial, L4). The aorta and IVC are not labelled: without contrast, and with this noise, they could not
+  be placed confidently.
+- **Viewer fixes found with this case:** the export now names the viewer copy `ct.nii.gz` whatever the source calls
+  it, reads labels from one value of a multi-label mask (`source_value`), and records the written file's affine. The
+  viewer converts the start voxel with that affine, because Cornerstone orders this LAS scan's slices the other way
+  from the file and opened 118 slices too low.
+- **Alternatives:** verse124, verse073 (1 mm, lumbar). Elsewhere in the set, on the thumbnails only: verse080 and verse093 appear to have hardware or
+  streaks, and verse026 a fracture at the thoracolumbar junction (not checked further).
+
+### Lumbar spine MRI
+
+- Searched the 20 "mri lumbar spine" and 35 "mri spine" studies; one adult study chosen per plane.
+- **`s0100` → `lumbar-mri-ts-s0100`**: sagittal T2 (TR 2800 / TE 98 ms), 36-year-old woman, Siemens Skyra 3 T,
+  14 slices of 4 mm (every 4.4 mm), 0.55 mm in plane.
+- **`s0424` → `lumbar-mri-ts-s0424`**: axial T2 (TR 4770 / TE 106 ms), 41-year-old woman, Siemens Skyra 3 T,
+  22 slices of 4 mm (every 4.4 mm), 0.59 mm in plane. Upper and mid lumbar spine; no sacrum. Levels not yet counted.
+- The MRI model has one `vertebrae` and one `intervertebral_discs` mask for all levels, so `s0100` also has 13 draft
+  hand labels on its opening slice (L1-L5, the discs from T12-L1 to L5-S1, sacrum, cauda equina), counted up from
+  the sacrum.
+- Alternatives: sagittal s0375 (52 M), s0400 (76 M), s0543 (50 M); axial s0462 (68 M). Not used: s0297 (labelled
+  lumbar but a thoracic T1), children's studies (s0865, s0886, s0956, s0970, s1147, s1156) and `idc` studies.
+- The owner's own spine studies (outside the repository) were not opened or used.
+
 ## Ankle MRI (9 December 2026)
 
 Searched both TotalSegmentator datasets for ankle imaging. Neither has any mask below the knee, so ankle structures

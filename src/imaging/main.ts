@@ -24,7 +24,7 @@ interface LabelRow {
 }
 interface CaseExport {
   case: string;
-  image: { file: string; modality: "CT" | "MR"; shape: number[]; window: { width: number; centre: number } };
+  image: { file: string; modality: "CT" | "MR"; shape: number[]; window: { width: number; centre: number }; affine?: number[][] };
   labels: { file: string; sha256: string; overlapping_voxels: number };
   table: LabelRow[];
 }
@@ -133,7 +133,15 @@ async function main() {
   if (state.structure && !wanted) status.textContent = `"${state.structure}" is not labelled on this scan.`;
   // A cropped case can name a starting voxel (e.g. one ankle, not the gap between the legs).
   const startVoxel = (rec.series.find((s) => s.modality !== "SEG") as { crop?: { start_voxel?: [number, number, number] } }).crop?.start_voxel;
-  if (startVoxel && state.slice === undefined && !wanted) await viewer.goToVoxel(startVoxel);
+  if (startVoxel && state.slice === undefined && !wanted) {
+    // Convert with the file's own affine when the export gives it: Cornerstone's volume can order slices the other
+    // way from the file (an LAS header, e.g. VerSe verse071), so its index-to-world would land on the mirror slice.
+    const A = exp.image.affine;
+    if (A) {
+      const ras = [0, 1, 2].map((r) => A[r][0] * startVoxel[0] + A[r][1] * startVoxel[1] + A[r][2] * startVoxel[2] + A[r][3]);
+      await viewer.goTo([-ras[0], -ras[1], ras[2]]); // NIfTI RAS -> Cornerstone LPS
+    } else await viewer.goToVoxel(startVoxel);
+  }
   if (state.slice !== undefined) await viewer.setSlice(state.slice);
   else if (!wanted && !startVoxel) await viewer.setSlice(viewer.sliceCount() / 2);
   const hooks: Hooks = {};
@@ -466,13 +474,17 @@ function renderInfo(rec: (typeof registry.cases)[number], ds: (typeof registry.d
   const m = rec.meta as Record<string, string | number | undefined>;
   const ct = rec.series.find((s) => s.modality !== "SEG")!;
   const checks = rec.checks as Record<string, string | undefined>;
-  const study = isMr(exp)
-    ? `${m.study_type}, ${m.manufacturer} ${m.scanner_model}, ${m.field_strength_t} T, TR ${m.repetition_time_ms} / TE ${m.echo_time_ms} ms`
-    : `${m.study_type}, ${m.manufacturer} ${m.scanner_model}, ${typeof m.kvp === "number" ? `${m.kvp} kVp` : m.kvp}`;
+  // Fields a source does not give (e.g. VerSe has no study type) are left out rather than shown as "undefined".
+  const study = [m.study_type, `${m.manufacturer} ${m.scanner_model}`,
+    ...(isMr(exp)
+      ? [m.field_strength_t != null ? `${m.field_strength_t} T` : undefined, m.repetition_time_ms != null ? `TR ${m.repetition_time_ms} / TE ${m.echo_time_ms} ms` : undefined]
+      : [m.kvp == null ? undefined : typeof m.kvp === "number" ? `${m.kvp} kVp` : m.kvp]),
+  ].filter((x) => x != null && x !== "").join(", ");
+  const labelOrigin = (ds as { label_origin?: string }).label_origin ?? "model-generated (TotalSegmentator)";
   info.append(
     h("h2", {}, `${words(rec.region)} ${modalityName(exp)} (draft)`),
     h("p", { class: "warn" }, `Draft, unreviewed. Local development only: the source data is not cleared for publication. ${exp.table.length
-      ? "Labels are model-generated (TotalSegmentator) and have not been checked by a radiologist."
+      ? `Labels are ${labelOrigin} and have not been checked by a radiologist.`
       : "There are no model labels for this region: structures are shown only as hand annotations."}`),
     h("dl", {},
       h("dt", {}, "Case"), h("dd", {}, `${rec.id} (source ${rec.source_case})`),

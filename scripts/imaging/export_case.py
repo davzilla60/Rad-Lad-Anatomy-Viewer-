@@ -6,7 +6,8 @@ source data is not cleared for publication (asset manifest: distributed false, n
   ct.nii.gz or    the original image (the case's CT or MR series), byte-for-byte, checked against the SHA-256 in
   mri.nii.gz      data/imaging/datasets.json
   labels.nii.gz   one uint8 label volume on the image grid; value k = the k-th label in the dataset's label_map
-                  (1-based, 0 = background). Built from the binary TotalSegmentator masks; where masks overlap,
+                  (1-based, 0 = background). Built from the binary TotalSegmentator masks, or from one value
+                  ("source_value") of a multi-label mask such as VerSe's; where masks overlap,
                   the later label wins and the overlap is counted in the report. Labels whose mask is empty on this
                   case (e.g. the other side on a one-shoulder MRI) are left out of the table; values stay k.
                   If the series has a "crop" ({"voxels": [[i0, i1], [j0, j1], [k0, k1]]}, end-exclusive, on the source
@@ -73,8 +74,9 @@ def main():
     img = nib.load(img_path)
     crop = series.get("crop")
     # The viewer copy is always gzip-compressed (the dev server serves ct.nii.gz / mri.nii.gz).
-    out_file = series["file"].removesuffix(".gz").removesuffix(".nii") + ".nii.gz"
-    if not crop and out_file != series["file"]:
+    # The viewer copy is named by modality whatever the source calls it (VerSe: sub-verse071_ct.nii.gz).
+    out_file = ("ct" if series["modality"] == "CT" else "mri") + ".nii.gz"
+    if not crop and not series["file"].endswith(".gz"):
         crop = {"voxels": [[0, n] for n in img.shape], "shape": list(img.shape)}  # whole image, recompressed
     box = tuple(slice(a, b) for a, b in crop["voxels"]) if crop else None
     if crop:
@@ -87,13 +89,28 @@ def main():
     labels = np.zeros(img.shape, dtype=np.uint8)
     table, overlap = [], 0
     # A dataset without masks (e.g. a plain CT) has no label_map: the label volume stays empty.
+    # Masks come either as one binary file per label (TotalSegmentator: segmentations/<label>.nii.gz) or, when the
+    # label has a "source_value", as that value in the case's one multi-label mask file (VerSe: the SEG series file).
+    seg = next((s for s in case["series"] if s["modality"] == "SEG"), None)
+    multi = None
     for k, entry in enumerate(ds.get("label_map", {}).get("labels", []), start=1):
-        m_img = nib.load(os.path.join(src, "segmentations", f"{entry['label']}.nii.gz"))
-        if box:
-            m_img = m_img.slicer[box]
+        if "source_value" in entry:
+            if multi is None:
+                seg_path = os.path.join(src, seg["file"])
+                if seg.get("sha256") and sha256(seg_path) != seg["sha256"]:
+                    sys.exit("Mask checksum does not match data/imaging/datasets.json; refusing to export")
+                multi = nib.load(seg_path)
+                if box:
+                    multi = multi.slicer[box]
+                multi_data = np.asarray(multi.dataobj)
+            m_img = multi
+        else:
+            m_img = nib.load(os.path.join(src, "segmentations", f"{entry['label']}.nii.gz"))
+            if box:
+                m_img = m_img.slicer[box]
         if m_img.shape != img.shape or np.abs(m_img.affine - img.affine).max() > 1e-2:
             sys.exit(f"{entry['label']}: mask grid differs from the image")
-        m = np.asarray(m_img.dataobj) > 0
+        m = (multi_data == entry["source_value"]) if "source_value" in entry else np.asarray(m_img.dataobj) > 0
         if not m.any():
             continue  # not on this scan
         overlap += int((labels[m] > 0).sum())
@@ -122,7 +139,10 @@ def main():
         "image": {"file": out_file, "modality": series["modality"],
                   "sha256": sha256(os.path.join(out, out_file)) if crop else series["sha256"],
                   **({"source_sha256": series["sha256"], "crop_voxels": crop["voxels"]} if crop else {}),
-                  "shape": list(img.shape), "window": starting_window(img, series["modality"])},
+                  "shape": list(img.shape), "window": starting_window(img, series["modality"]),
+                  # The written file's voxel-to-world affine (NIfTI RAS, mm). The viewer converts crop.start_voxel
+                  # with it: its own volume may order slices differently from the file (e.g. an LAS header).
+                  "affine": [[round(float(v), 6) for v in row] for row in img.affine]},
         "labels": {"file": "labels.nii.gz", "sha256": sha256(lab_path), "overlapping_voxels": overlap},
         "table": table,
     }

@@ -1,0 +1,563 @@
+{
+  "case": "lumbar-mri-ts-s0100",
+  "grid": {
+    "shape": [
+      14,
+      512,
+      512
+    ],
+    "spacing_mm": [
+      4.4,
+      0.5469,
+      0.5469
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-sx08rvbpmm",
+      "case": "lumbar-mri-ts-s0100",
+      "series": "mri",
+      "concept": "vertebra-l1",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.9988,
+          -0.0,
+          -0.0492
+        ],
+        "up": [
+          0.0492,
+          -0.0,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          6.89,
+          54.9,
+          81.85
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          268.0,
+          387.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T21:00:00Z",
+      "modified": "2026-12-09T21:00:00Z"
+    },
+    {
+      "id": "a-opkql1crz1",
+      "case": "lumbar-mri-ts-s0100",
+      "series": "mri",
+      "concept": "vertebra-l2",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.9988,
+          -0.0,
+          -0.0492
+        ],
+        "up": [
+          0.0492,
+          -0.0,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          5.25,
+          46.15,
+          48.53
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          284.0,
+          326.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T21:00:00Z",
+      "modified": "2026-12-09T21:00:00Z"
+    },
+    {
+      "id": "a-q0rp1j2hgn",
+      "case": "lumbar-mri-ts-s0100",
+      "series": "mri",
+      "concept": "vertebra-l3",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.9988,
+          -0.0,
+          -0.0492
+        ],
+        "up": [
+          0.0492,
+          -0.0,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          3.55,
+          40.14,
+          14.12
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          295.0,
+          263.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T21:00:00Z",
+      "modified": "2026-12-09T21:00:00Z"
+    },
+    {
+      "id": "a-ytcdla6gm8",
+      "case": "lumbar-mri-ts-s0100",
+      "series": "mri",
+      "concept": "vertebra-l4",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.9988,
+          -0.0,
+          -0.0492
+        ],
+        "up": [
+          0.0492,
+          -0.0,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          1.86,
+          39.05,
+          -20.3
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          297.0,
+          200.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T21:00:00Z",
+      "modified": "2026-12-09T21:00:00Z"
+    },
+    {
+      "id": "a-v6mxfs8zik",
+      "case": "lumbar-mri-ts-s0100",
+      "series": "mri",
+      "concept": "vertebra-l5",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.9988,
+          -0.0,
+          -0.0492
+        ],
+        "up": [
+          0.0492,
+          -0.0,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          0.13,
+          43.97,
+          -55.25
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          288.0,
+          136.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted up from the sacrum, assuming five lumbar vertebrae (no transitional vertebra checked).",
+      "created": "2026-12-09T21:00:00Z",
+      "modified": "2026-12-09T21:00:00Z"
+    },
+    {
+      "id": "a-5rgmqykcjw",
+      "case": "lumbar-mri-ts-s0100",
+      "series": "mri",
+      "concept": "intervertebral-disc-t12-l1",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.9988,
+          -0.0,
+          -0.0492
+        ],
+        "up": [
+          0.0492,
+          -0.0,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          7.7,
+          58.19,
+          98.23
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          262.0,
+          417.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T21:00:00Z",
+      "modified": "2026-12-09T21:00:00Z"
+    },
+    {
+      "id": "a-w63it9mr73",
+      "case": "lumbar-mri-ts-s0100",
+      "series": "mri",
+      "concept": "intervertebral-disc-l1-l2",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.9988,
+          -0.0,
+          -0.0492
+        ],
+        "up": [
+          0.0492,
+          -0.0,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          6.11,
+          49.44,
+          66.01
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          278.0,
+          358.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T21:00:00Z",
+      "modified": "2026-12-09T21:00:00Z"
+    },
+    {
+      "id": "a-9uvdreqhkp",
+      "case": "lumbar-mri-ts-s0100",
+      "series": "mri",
+      "concept": "intervertebral-disc-l2-l3",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.9988,
+          -0.0,
+          -0.0492
+        ],
+        "up": [
+          0.0492,
+          -0.0,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          4.42,
+          41.23,
+          31.6
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          293.0,
+          295.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T21:00:00Z",
+      "modified": "2026-12-09T21:00:00Z"
+    },
+    {
+      "id": "a-on3gm1eyyn",
+      "case": "lumbar-mri-ts-s0100",
+      "series": "mri",
+      "concept": "intervertebral-disc-l3-l4",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.9988,
+          -0.0,
+          -0.0492
+        ],
+        "up": [
+          0.0492,
+          -0.0,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          2.69,
+          38.5,
+          -3.36
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          298.0,
+          231.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T21:00:00Z",
+      "modified": "2026-12-09T21:00:00Z"
+    },
+    {
+      "id": "a-frovyb6xq0",
+      "case": "lumbar-mri-ts-s0100",
+      "series": "mri",
+      "concept": "intervertebral-disc-l4-l5",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.9988,
+          -0.0,
+          -0.0492
+        ],
+        "up": [
+          0.0492,
+          -0.0,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          0.97,
+          40.69,
+          -38.32
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          294.0,
+          167.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T21:00:00Z",
+      "modified": "2026-12-09T21:00:00Z"
+    },
+    {
+      "id": "a-357pd0hvg2",
+      "case": "lumbar-mri-ts-s0100",
+      "series": "mri",
+      "concept": "intervertebral-disc-l5-s1",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.9988,
+          -0.0,
+          -0.0492
+        ],
+        "up": [
+          0.0492,
+          -0.0,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          -0.7,
+          47.25,
+          -72.19
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          282.0,
+          105.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-09T21:00:00Z",
+      "modified": "2026-12-09T21:00:00Z"
+    },
+    {
+      "id": "a-y876zrd9ho",
+      "case": "lumbar-mri-ts-s0100",
+      "series": "mri",
+      "concept": "sacrum",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.9988,
+          -0.0,
+          -0.0492
+        ],
+        "up": [
+          0.0492,
+          -0.0,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          -1.67,
+          80.61,
+          -91.85
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          221.0,
+          69.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Body of S1-S2.",
+      "created": "2026-12-09T21:00:00Z",
+      "modified": "2026-12-09T21:00:00Z"
+    },
+    {
+      "id": "a-hgik96qvk6",
+      "case": "lumbar-mri-ts-s0100",
+      "series": "mri",
+      "concept": "cauda-equina",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.9988,
+          -0.0,
+          -0.0492
+        ],
+        "up": [
+          0.0492,
+          -0.0,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          3.58,
+          60.37,
+          14.66
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          258.0,
+          264.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Nerve roots in the CSF of the dural sac behind L3.",
+      "created": "2026-12-09T21:00:00Z",
+      "modified": "2026-12-09T21:00:00Z"
+    }
+  ]
+}
