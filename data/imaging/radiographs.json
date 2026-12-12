@@ -2543,6 +2543,469 @@
         "Named reviewer: label positions and which facet is lateral",
         "Small image (684 x 433 px)"
       ]
+    },
+    {
+      "id": "elbow-xr-ap-l1",
+      "region": "elbow",
+      "side": "left",
+      "view": "AP",
+      "view_note": "Anteroposterior view of the left elbow, straight. The lateral side (radius) is on the viewer's right.",
+      "side_basis": "Left elbow: the author's description and the 'Sin' (left) marker. The marker is back to front on the films, so the image was mirrored for display or the marker lay face down; the radius is on the viewer's right, as expected for a left elbow seen from the front.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 13 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 (public domain dedication)",
+        "rights_status": "cleared (CC0, checked on the file page 13 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, M.D., CC0 1.0, uploaded 29 October 2017. Taken at Uddevalla Hospital.",
+        "note": "Downloaded 13 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: the left side of a 31-year-old man, normal anatomy and no injuries (an AP projection). Part of his normal X-ray series (knee and foot also used here). No patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_anteroposterior_projection.jpg",
+        "author": "Mikael Häggström, M.D. (Wikimedia Commons user, own work)",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"X-ray of normal elbow by anteroposterior projection.jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "89cd1ca067ecfc2bf52f7b015b563043938b7801194df6cb993279ffae9dee38",
+        "bytes": 100160,
+        "width": 849,
+        "height": 1138,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 13 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "humeral-shaft",
+          "name": "Humerus (distal shaft)",
+          "concept": "humerus",
+          "point": [
+            510,
+            90
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "medial-epicondyle",
+          "name": "Medial epicondyle",
+          "concept": "humerus",
+          "point": [
+            160,
+            330
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lateral-epicondyle",
+          "name": "Lateral epicondyle",
+          "concept": "humerus",
+          "point": [
+            578,
+            440
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "olecranon-fossa",
+          "name": "Olecranon fossa",
+          "concept": "humerus",
+          "point": [
+            385,
+            325
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "olecranon",
+          "name": "Olecranon (seen through the humerus)",
+          "concept": "ulna",
+          "point": [
+            330,
+            400
+          ],
+          "confidence": "probable",
+          "note": "Overlaps the trochlea on this view."
+        },
+        {
+          "id": "trochlea",
+          "name": "Trochlea",
+          "concept": "humerus",
+          "point": [
+            265,
+            470
+          ],
+          "confidence": "probable",
+          "note": "Overlapped by the olecranon."
+        },
+        {
+          "id": "capitellum",
+          "name": "Capitellum",
+          "concept": "humerus",
+          "point": [
+            510,
+            490
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "radial-head",
+          "name": "Head of radius",
+          "concept": "radius",
+          "point": [
+            475,
+            605
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "radial-neck",
+          "name": "Neck of radius",
+          "concept": "radius",
+          "point": [
+            455,
+            675
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "ulna",
+          "name": "Ulna (proximal shaft)",
+          "concept": "ulna",
+          "point": [
+            320,
+            800
+          ],
+          "confidence": "clear"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
+    },
+    {
+      "id": "elbow-xr-lateral-l1",
+      "region": "elbow",
+      "side": "left",
+      "view": "Lateral",
+      "view_note": "Lateral view of the left elbow, bent to about 90 degrees; the forearm points to the viewer's left.",
+      "side_basis": "Left elbow by the author's description. No side marker on this view.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 13 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 (public domain dedication)",
+        "rights_status": "cleared (CC0, checked on the file page 13 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, M.D., CC0 1.0, uploaded 29 October 2017. Taken at Uddevalla Hospital.",
+        "note": "Downloaded 13 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: the left side of a 31-year-old man, normal anatomy and no injuries (a lateral projection). Part of his normal X-ray series (knee and foot also used here). No patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_lateral_projection.jpg",
+        "author": "Mikael Häggström, M.D. (Wikimedia Commons user, own work)",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"X-ray of normal elbow by lateral projection.jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "00f9e12ee716e59c709bd6beaf1a91ba52c6ea315394256979b65e40e7b35b63",
+        "bytes": 117916,
+        "width": 1086,
+        "height": 1103,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 13 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "humeral-shaft",
+          "name": "Humerus (distal shaft)",
+          "concept": "humerus",
+          "point": [
+            815,
+            250
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "condyles",
+          "name": "Capitellum and trochlea (overlapping)",
+          "concept": "humerus",
+          "point": [
+            750,
+            820
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "olecranon",
+          "name": "Olecranon",
+          "concept": "ulna",
+          "point": [
+            765,
+            975
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "coronoid-process",
+          "name": "Coronoid process",
+          "concept": "ulna",
+          "point": [
+            635,
+            835
+          ],
+          "confidence": "clear",
+          "note": "Overlaps the radial head on this view."
+        },
+        {
+          "id": "radial-head",
+          "name": "Head of radius",
+          "concept": "radius",
+          "point": [
+            608,
+            765
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "radial-neck",
+          "name": "Neck of radius",
+          "concept": "radius",
+          "point": [
+            530,
+            805
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "radial-tuberosity",
+          "name": "Radial tuberosity",
+          "concept": "radius",
+          "point": [
+            370,
+            775
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "ulna",
+          "name": "Ulna (proximal shaft)",
+          "concept": "ulna",
+          "point": [
+            200,
+            945
+          ],
+          "confidence": "clear"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
+    },
+    {
+      "id": "elbow-xr-external-oblique-l1",
+      "region": "elbow",
+      "side": "left",
+      "view": "External oblique",
+      "view_note": "External oblique view (30 degrees) of the left elbow: the radial head, neck and tuberosity are clear of the ulna.",
+      "side_basis": "Left elbow: the author's description and the 'Sin' (left) marker. The marker is back to front on the films, so the image was mirrored for display or the marker lay face down; the radius is on the viewer's right, as expected for a left elbow seen from the front.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 13 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 (public domain dedication)",
+        "rights_status": "cleared (CC0, checked on the file page 13 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, M.D., CC0 1.0, uploaded 29 October 2017. Taken at Uddevalla Hospital.",
+        "note": "Downloaded 13 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: the left side of a 31-year-old man, normal anatomy and no injuries (a 30-degree external oblique projection). Part of his normal X-ray series (knee and foot also used here). No patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_30_degrees_external_oblique_projection.jpg",
+        "author": "Mikael Häggström, M.D. (Wikimedia Commons user, own work)",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"X-ray of normal elbow by 30 degrees external oblique projection.jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "b36562314a58f5bd4563134a86efda77219576f6bea5cd163c0ff5a34eeb7f99",
+        "bytes": 99817,
+        "width": 770,
+        "height": 1133,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 13 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "medial-epicondyle",
+          "name": "Medial epicondyle",
+          "concept": "humerus",
+          "point": [
+            140,
+            400
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "olecranon-fossa",
+          "name": "Olecranon fossa",
+          "concept": "humerus",
+          "point": [
+            343,
+            410
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "trochlea",
+          "name": "Trochlea",
+          "concept": "humerus",
+          "point": [
+            230,
+            520
+          ],
+          "confidence": "probable",
+          "note": "Overlapped by the olecranon."
+        },
+        {
+          "id": "capitellum",
+          "name": "Capitellum",
+          "concept": "humerus",
+          "point": [
+            440,
+            540
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "radial-head",
+          "name": "Head of radius",
+          "concept": "radius",
+          "point": [
+            430,
+            680
+          ],
+          "confidence": "clear",
+          "note": "Clear of the ulna on this view."
+        },
+        {
+          "id": "radial-neck",
+          "name": "Neck of radius",
+          "concept": "radius",
+          "point": [
+            415,
+            755
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "radial-tuberosity",
+          "name": "Radial tuberosity",
+          "concept": "radius",
+          "point": [
+            365,
+            880
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "ulna",
+          "name": "Ulna (proximal shaft)",
+          "concept": "ulna",
+          "point": [
+            260,
+            800
+          ],
+          "confidence": "clear"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
+    },
+    {
+      "id": "elbow-xr-internal-oblique-l1",
+      "region": "elbow",
+      "side": "left",
+      "view": "Internal oblique",
+      "view_note": "Internal oblique view (30 degrees) of the left elbow: the coronoid process is in profile and the radius crosses the ulna.",
+      "side_basis": "Left elbow: the author's description and the 'Sin' (left) marker. The marker is back to front on the films, so the image was mirrored for display or the marker lay face down; the radius is on the viewer's right, as expected for a left elbow seen from the front.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 13 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 (public domain dedication)",
+        "rights_status": "cleared (CC0, checked on the file page 13 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, M.D., CC0 1.0, uploaded 29 October 2017. Taken at Uddevalla Hospital.",
+        "note": "Downloaded 13 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: the left side of a 31-year-old man, normal anatomy and no injuries (a 30-degree internal oblique projection). Part of his normal X-ray series (knee and foot also used here). No patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_30_degrees_internal_oblique_projection.jpg",
+        "author": "Mikael Häggström, M.D. (Wikimedia Commons user, own work)",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"X-ray of normal elbow by 30 degrees internal oblique projection.jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "1321f75aaa93f1f321427cbbbaeacefa09622adc4c1115d81cd48ff7ad8f247a",
+        "bytes": 87021,
+        "width": 693,
+        "height": 1135,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 13 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "medial-epicondyle",
+          "name": "Medial epicondyle",
+          "concept": "humerus",
+          "point": [
+            140,
+            330
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "trochlea",
+          "name": "Trochlea",
+          "concept": "humerus",
+          "point": [
+            215,
+            450
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "olecranon",
+          "name": "Olecranon (in the olecranon fossa)",
+          "concept": "ulna",
+          "point": [
+            370,
+            430
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "capitellum",
+          "name": "Capitellum",
+          "concept": "humerus",
+          "point": [
+            500,
+            450
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "coronoid-process",
+          "name": "Coronoid process",
+          "concept": "ulna",
+          "point": [
+            215,
+            535
+          ],
+          "confidence": "clear",
+          "note": "This view shows it in profile."
+        },
+        {
+          "id": "radial-head",
+          "name": "Head of radius",
+          "concept": "radius",
+          "point": [
+            485,
+            575
+          ],
+          "confidence": "clear",
+          "note": "Partly overlapped by the ulna."
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
     }
   ]
 }

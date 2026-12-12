@@ -410,6 +410,52 @@ person as his normal foot series), **CC0**.
 - On tilted scans the viewer cuts each plane along the scan's own voxel axes, so a landmark's stored view direction and
   slice number follow the viewer's grid (read back from the viewer), not the standard planes.
 
+## Elbow imaging (13 December 2026)
+
+The CT and MRI cases are right elbows and the X-rays a left elbow, so the elbow model has both sides.
+
+### Elbow radiographs
+
+Found on Wikimedia Commons at the owner's request and downloaded with the owner's approval (13 December 2026). All four
+are Mikael Häggström's normal left elbow series (31-year-old man, Uddevalla Hospital), **CC0**.
+
+| Case | View | Commons file | Draft labels |
+|---|---|---|---|
+| `elbow-xr-ap-l1` | AP | [anteroposterior](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_anteroposterior_projection.jpg) | 10 |
+| `elbow-xr-lateral-l1` | Lateral | [lateral](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_lateral_projection.jpg) | 8 |
+| `elbow-xr-external-oblique-l1` | External oblique, 30 degrees | [external oblique](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_30_degrees_external_oblique_projection.jpg) | 8 |
+| `elbow-xr-internal-oblique-l1` | Internal oblique, 30 degrees | [internal oblique](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_30_degrees_internal_oblique_projection.jpg) | 6 |
+
+- **Files:** the originals, unchanged, in `local/imaging/<case>/xray.jpg` (copies in `local/sources/wikimedia-elbow-xr/`).
+  SHA-1 matches the Commons record; SHA-256 is in `radiographs.json`.
+- **Side:** left, by the author's description and the "Sin" marker. The marker is **back to front** on the AP and oblique
+  films (mirrored for display, or the marker lay face down). The radius is on the viewer's right, as expected for a left
+  elbow seen from the front. The lateral view has no marker.
+- **Labels:** placed by Claude, not checked by a radiologist.
+
+### Elbow CT
+
+- TotalSegmentator v2 has no elbow studies and no radius or ulna masks, so CTs that happen to include a whole arm were
+  searched; twelve right elbows were compared.
+- **`s0903` → `elbow-ct-ts-s0903`**: 87-year-old man, "ct polytrauma", "no_pathology", Siemens Somatom Force, 1.5 mm
+  (resampled). Cut to the right arm, 218 mm long. Mask: humerus only. 6 draft landmarks: radial head, olecranon,
+  brachial artery (contrast-filled), brachialis, triceps, brachioradialis.
+- Alternative: s1369 (73 F, arm raised). The others were cut by the scan edge or had lines or metal over the elbow.
+
+### Elbow MRI
+
+- Adult elbows from University Hospital Basel ("usb"): right s0154, s0449, s0369; left s0076, s0457 (both axial). The
+  MRI model labels only the humerus here, so the rest are draft hand landmarks.
+- **`s0154` → `elbow-mri-ts-s0154`**: axial T1 (TR 844 / TE 12 ms), 60-year-old woman, Skyra fit 3 T. 9 landmarks.
+- **`s0449` → `elbow-mri-ts-s0449`**: gradient echo, 60-year-old woman, Philips Intera 1.5 T. The scanner plane is
+  coronal to the body, but the arm was turned, so it shows the elbow from the side and is listed as sagittal.
+  7 landmarks. The model also marked a false "femur" here; it is left out (`exclude_labels`).
+- **`s0369` → `elbow-mri-ts-s0369`**: coronal, fat-suppressed (TR 3250 / TE 64 ms), 52-year-old man, Espree 1.5 T.
+  **Not a normal elbow:** the radial head and neck are very bright and there is joint fluid, which looks like an injury
+  (AI observation, not a diagnosis). Kept as the only adult coronal study; 4 landmarks.
+- No side markers: the right side was checked from the positions of the radial head, olecranon and front of the elbow.
+- Not used: "upper limb" studies that show a shoulder (s0452, s0117) and children's studies (s0775, s0896).
+
 ## Ankle MRI (9 December 2026)
 
 Searched both TotalSegmentator datasets for ankle imaging. Neither has any mask below the knee, so ankle structures

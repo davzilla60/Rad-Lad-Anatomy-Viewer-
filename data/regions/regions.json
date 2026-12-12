@@ -15,7 +15,8 @@
     { "id": "abdomen", "name": "Abdomen", "group": "abdomen-pelvis", "status": "planned", "hub_collections": ["Regions of abdomen", "Epigastric region", "Umbilical region"] },
     { "id": "pelvis", "name": "Pelvis and perineum", "group": "abdomen-pelvis", "status": "planned", "hub_collections": ["Regions of perineum", "Anal region"], "hub_node_regex": "^(Sacral region|Pubic)" },
     { "id": "upper-arm", "name": "Upper arm", "group": "upper-limb", "status": "planned", "hub_collections": ["Anterior region of arm", "Brachial region"] },
-    { "id": "elbow", "name": "Elbow", "group": "upper-limb", "status": "planned", "hub_collections": ["Anterior region of elbow", "Cubital region"] },
+    { "id": "elbow", "name": "Elbow", "group": "upper-limb", "status": "planned", "preview_status": "available", "hub_collections": ["Anterior region of elbow", "Cubital region"],
+      "viewer": { "asset": "rl-model-elbow", "sides": ["right", "left"], "focus": ["articular-capsule-of-elbow-joint", "supinator"], "view": "anterior", "default_systems": ["skeletal"] } },
     { "id": "forearm", "name": "Forearm", "group": "upper-limb", "status": "planned", "hub_collections": ["Antebrachial region"] },
     {
       "id": "wrist", "name": "Wrist", "group": "upper-limb", "status": "available",

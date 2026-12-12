@@ -102,6 +102,9 @@ def main():
     seg = next((s for s in case["series"] if s["modality"] == "SEG"), None)
     multi = None
     for k, entry in enumerate(ds.get("label_map", {}).get("labels", []), start=1):
+        # A case can drop a mask that is plainly wrong on it (s0449: a "femur" on an elbow MRI); the record says why.
+        if entry["label"] in case.get("exclude_labels", {}):
+            continue
         if "source_value" in entry:
             if multi is None:
                 seg_path = os.path.join(src, seg["file"])

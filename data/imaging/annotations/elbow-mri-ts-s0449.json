@@ -1,0 +1,311 @@
+{
+  "case": "elbow-mri-ts-s0449",
+  "grid": {
+    "shape": [
+      256,
+      27,
+      256
+    ],
+    "spacing_mm": [
+      0.7812,
+      2.2,
+      0.7812
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-zaeawhcvfn",
+      "case": "elbow-mri-ts-s0449",
+      "series": "mri",
+      "concept": "radius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 21,
+      "view": {
+        "normal": [
+          0.0558,
+          0.9972,
+          0.0488
+        ],
+        "up": [
+          0.0073,
+          -0.0493,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          80.96,
+          -50.56,
+          34.78
+        ]
+      ],
+      "voxels": [
+        [
+          113.0,
+          5.0,
+          100.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Head of radius.",
+      "created": "2026-12-13T12:00:00Z",
+      "modified": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "a-rxmi95l4lb",
+      "case": "elbow-mri-ts-s0449",
+      "series": "mri",
+      "concept": "brachioradialis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 21,
+      "view": {
+        "normal": [
+          0.0558,
+          0.9972,
+          0.0488
+        ],
+        "up": [
+          0.0073,
+          -0.0493,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          40.43,
+          -48.5,
+          39.09
+        ]
+      ],
+      "voxels": [
+        [
+          165.0,
+          5.0,
+          105.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-13T12:00:00Z",
+      "modified": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "a-qnw9l9fcge",
+      "case": "elbow-mri-ts-s0449",
+      "series": "mri",
+      "concept": "brachial-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0558,
+          0.9972,
+          0.0488
+        ],
+        "up": [
+          0.0073,
+          -0.0493,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          63.24,
+          -70.05,
+          92.61
+        ]
+      ],
+      "voxels": [
+        [
+          135.0,
+          13.0,
+          175.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the bright vessel in front of the elbow.",
+      "created": "2026-12-13T12:00:00Z",
+      "modified": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "a-7j570iuwnv",
+      "case": "elbow-mri-ts-s0449",
+      "series": "mri",
+      "concept": "ulna",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          0.0558,
+          0.9972,
+          0.0488
+        ],
+        "up": [
+          0.0073,
+          -0.0493,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          105.48,
+          -74.0,
+          35.0
+        ]
+      ],
+      "voxels": [
+        [
+          80.0,
+          15.0,
+          102.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Olecranon.",
+      "created": "2026-12-13T12:00:00Z",
+      "modified": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "a-o85dkv6bh0",
+      "case": "elbow-mri-ts-s0449",
+      "series": "mri",
+      "concept": "ulna",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          0.0558,
+          0.9972,
+          0.0488
+        ],
+        "up": [
+          0.0073,
+          -0.0493,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          80.55,
+          -72.81,
+          39.16
+        ]
+      ],
+      "voxels": [
+        [
+          112.0,
+          15.0,
+          107.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Coronoid process.",
+      "created": "2026-12-13T12:00:00Z",
+      "modified": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "a-oswgsdda84",
+      "case": "elbow-mri-ts-s0449",
+      "series": "mri",
+      "concept": "brachialis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          0.0558,
+          0.9972,
+          0.0488
+        ],
+        "up": [
+          0.0073,
+          -0.0493,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          78.51,
+          -74.72,
+          80.54
+        ]
+      ],
+      "voxels": [
+        [
+          115.0,
+          15.0,
+          160.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-13T12:00:00Z",
+      "modified": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "a-4xmudnpdnc",
+      "case": "elbow-mri-ts-s0449",
+      "series": "mri",
+      "concept": "medial-head-of-triceps-brachii",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          0.0558,
+          0.9972,
+          0.0488
+        ],
+        "up": [
+          0.0073,
+          -0.0493,
+          0.9988
+        ]
+      },
+      "points": [
+        [
+          102.03,
+          -76.79,
+          95.91
+        ]
+      ],
+      "voxels": [
+        [
+          85.0,
+          15.0,
+          180.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the heads of triceps are not separable here.",
+      "created": "2026-12-13T12:00:00Z",
+      "modified": "2026-12-13T12:00:00Z"
+    }
+  ]
+}

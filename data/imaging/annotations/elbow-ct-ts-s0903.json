@@ -1,0 +1,269 @@
+{
+  "case": "elbow-ct-ts-s0903",
+  "grid": {
+    "shape": [
+      66,
+      74,
+      145
+    ],
+    "spacing_mm": [
+      1.5,
+      1.5,
+      1.5
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-mg3hge7ci7",
+      "case": "elbow-ct-ts-s0903",
+      "series": "ct",
+      "concept": "radius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 83,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          -0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -185.49,
+          -115.49,
+          -143.0
+        ]
+      ],
+      "voxels": [
+        [
+          40.0,
+          40.0,
+          61.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Head of radius.",
+      "created": "2026-12-13T12:00:00Z",
+      "modified": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "a-5w2i7kav7s",
+      "case": "elbow-ct-ts-s0903",
+      "series": "ct",
+      "concept": "ulna",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 30,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          -0.0
+        ],
+        "up": [
+          -0.0,
+          -0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -177.99,
+          -80.99,
+          -125.0
+        ]
+      ],
+      "voxels": [
+        [
+          35.0,
+          17.0,
+          73.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Olecranon.",
+      "created": "2026-12-13T12:00:00Z",
+      "modified": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "a-gqmx1bx01x",
+      "case": "elbow-ct-ts-s0903",
+      "series": "ct",
+      "concept": "brachial-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 49,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          -0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -143.49,
+          -122.99,
+          -92.0
+        ]
+      ],
+      "voxels": [
+        [
+          12.0,
+          45.0,
+          95.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Filled with contrast; followed down into the forearm.",
+      "created": "2026-12-13T12:00:00Z",
+      "modified": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "a-in2g732h1m",
+      "case": "elbow-ct-ts-s0903",
+      "series": "ct",
+      "concept": "brachialis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 49,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          -0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -162.99,
+          -122.99,
+          -92.0
+        ]
+      ],
+      "voxels": [
+        [
+          25.0,
+          45.0,
+          95.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-13T12:00:00Z",
+      "modified": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "a-j3olhystw0",
+      "case": "elbow-ct-ts-s0903",
+      "series": "ct",
+      "concept": "medial-head-of-triceps-brachii",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 29,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          -0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -167.49,
+          -88.49,
+          -62.0
+        ]
+      ],
+      "voxels": [
+        [
+          28.0,
+          22.0,
+          115.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the heads of triceps are not separable here.",
+      "created": "2026-12-13T12:00:00Z",
+      "modified": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "a-3ozwa7pc0m",
+      "case": "elbow-ct-ts-s0903",
+      "series": "ct",
+      "concept": "brachioradialis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 83,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          -0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -182.49,
+          -137.99,
+          -143.0
+        ]
+      ],
+      "voxels": [
+        [
+          38.0,
+          55.0,
+          61.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-13T12:00:00Z",
+      "modified": "2026-12-13T12:00:00Z"
+    }
+  ]
+}

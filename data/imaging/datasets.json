@@ -1883,6 +1883,119 @@
       ]
     },
     {
+      "id": "elbow-ct-ts-s0903",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s0903",
+      "region": "elbow",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "TotalSegmentator v2 has no elbow studies and no radius or ulna masks, so CTs that happen to include a whole arm were searched: 83 humerus masks are at least 240 mm long. Twelve right elbows were compared on projections and an axial slice (13 December 2026). s0903 chosen: whole elbow and proximal forearm in view, arm clear of the trunk and of the scan edge, no metal, 'no_pathology'. Alternative: s1369 (73 F, arm raised). Rejected: s1159, s0412, s1029, s0860 (lines or metal over the elbow), s1304, s0812, s0616, s0859, s1045 (elbow cut by the scan edge), s1016 (streaks, close to the edge). All TotalSegmentator v2 CTs are resampled to 1.5 mm.",
+      "meta": {
+        "study_type": "ct polytrauma",
+        "age": 87,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom force",
+        "kvp": 100,
+        "pathology": "no_pathology (dataset label, not a radiologist review)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, not oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "ab0a7c7866e6d7bf9e64c9f1899e5b401051aca8ec483725bea7f4fcd410dc89",
+          "bytes": 45578941,
+          "shape": [
+            333,
+            333,
+            427
+          ],
+          "spacing_mm": [
+            1.5,
+            1.5,
+            1.5
+          ],
+          "affine": [
+            [
+              1.5,
+              0.0,
+              0.0,
+              -249.5117
+            ],
+            [
+              0.0,
+              1.5,
+              0.0,
+              -91.5117
+            ],
+            [
+              0.0,
+              0.0,
+              1.5,
+              -429.5
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "Hounsfield units (int16, no scaling)",
+          "crop": {
+            "voxels": [
+              [
+                250,
+                316
+              ],
+              [
+                98,
+                172
+              ],
+              [
+                130,
+                275
+              ]
+            ],
+            "shape": [
+              66,
+              74,
+              145
+            ],
+            "start_voxel": [
+              35,
+              33,
+              67
+            ],
+            "start_note": "Opens with the crosshair in the right elbow joint.",
+            "note": "Cut to the right elbow: 218 mm from the distal arm to the proximal forearm, the arm only (the trunk is left out). Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "7db9de0c782be30add3d4d75446165a2feceb234b290198c8e1a42c8800263d6",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (humerus_right has larger RAS x than humerus_left)",
+        "field_of_view": "Distal arm to proximal forearm; skin does not touch the edge of the scan. The forearm is in a neutral position, so the radius lies in front of the ulna rather than beside it.",
+        "metal": "none near the elbow (no voxel above 2500 HU within 65 mm)",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the hand landmarks and the humerus mask (TotalSegmentator output, model-assisted), and any degenerative change (87-year-old)",
+        "Only the humerus has a mask: the radius, ulna and soft tissues need reviewed hand annotations",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
       "id": "lumbar-mri-ts-s0100",
       "dataset": "totalsegmentator-mri-v3.0.0",
       "source_case": "s0100",
@@ -2654,6 +2767,364 @@
       },
       "outstanding": [
         "Named reviewer: the draft hand landmarks, the femur mask (TotalSegmentator output, model-assisted) and any meniscal, ligament or cartilage pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "elbow-mri-ts-s0154",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0154",
+      "region": "elbow",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "Of the 'mri elbow', 'upper limb' and 'forearm' studies from University Hospital Basel ('usb'), five are adult elbows: right s0154 (axial), s0449 (side-on) and s0369 (coronal), left s0076 and s0457 (axial). The right elbows were chosen because together they cover three planes (13 December 2026). Not used: the 'upper limb' studies that show a shoulder (s0452, s0117) and the children's studies (s0775, s0896). The MRI model labels only the humerus at the elbow: the other structures are draft hand landmarks.",
+      "meta": {
+        "age": 60,
+        "sex": "f",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 844.0,
+        "echo_time_ms": 12.0,
+        "sequence": "T1-weighted (from TR/TE).",
+        "slice_thickness_mm": 3.0,
+        "split": "train",
+        "study_type": "mri elbow",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra_fit",
+        "field_strength_t": 3.0,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "Axial acquisition along the third voxel axis; the image is turned about 41 degrees in its own plane (sform_code 2, qform_code 0; xyzt_units unset, mm assumed). 29 slices, 3 mm thick every 3.6 mm.",
+          "sha256": "aaca1f53dab436c04eb92a31dfb4b81c7712ddc63ac0eb2a2e873325e4756b43",
+          "bytes": 4703140,
+          "shape": [
+            384,
+            384,
+            29
+          ],
+          "spacing_mm": [
+            0.3125,
+            0.3125,
+            3.6
+          ],
+          "affine": [
+            [
+              0.2344,
+              -0.2067,
+              0.01,
+              -5.1512
+            ],
+            [
+              0.2066,
+              0.2344,
+              0.0273,
+              -84.2676
+            ],
+            [
+              -0.0022,
+              -0.0012,
+              3.5999,
+              -53.4632
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 1619, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [
+              [
+                0,
+                384
+              ],
+              [
+                0,
+                384
+              ],
+              [
+                0,
+                29
+              ]
+            ],
+            "shape": [
+              384,
+              384,
+              29
+            ],
+            "start_voxel": [
+              225,
+              195,
+              10
+            ],
+            "start_note": "Opens through the radial head.",
+            "note": "Whole study: no cut needed. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "fd347ec53df99d5e45e92ffcafd8114ce24972721c41927f64c52e3ea2e7a261",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Right elbow: humerus_right mask, and the positions of the radial head, the olecranon and the front of the elbow fit only a right elbow. No side marker in the image.",
+        "field_of_view": "Distal humerus to the radial neck; 120 mm square.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft hand landmarks, the humerus mask (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "elbow-mri-ts-s0449",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0449",
+      "region": "elbow",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "Of the 'mri elbow', 'upper limb' and 'forearm' studies from University Hospital Basel ('usb'), five are adult elbows: right s0154 (axial), s0449 (side-on) and s0369 (coronal), left s0076 and s0457 (axial). The right elbows were chosen because together they cover three planes (13 December 2026). Not used: the 'upper limb' studies that show a shoulder (s0452, s0117) and the children's studies (s0775, s0896). The MRI model labels only the humerus at the elbow: the other structures are draft hand landmarks.",
+      "meta": {
+        "age": 60,
+        "sex": "f",
+        "scanning_sequence": "GR",
+        "repetition_time_ms": 17.7,
+        "echo_time_ms": 11.5,
+        "sequence": "Gradient echo (dataset field GR).",
+        "slice_thickness_mm": 2.2,
+        "split": "train",
+        "study_type": "mri elbow",
+        "manufacturer": "philips",
+        "scanner_model": "Intera",
+        "field_strength_t": 1.5,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "sagittal",
+          "orientation": "Slices along the second voxel axis, about 3 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed). The scanner plane is coronal to the body, but the arm was turned so the elbow is seen from the side: listed as sagittal, the plane of the elbow. 27 slices every 2.2 mm.",
+          "sha256": "a9c3e4610e9e3ebc88e100c58845d74bb071910d4bc3cd7eddc6f9cf2c7d4904",
+          "bytes": 1210041,
+          "shape": [
+            256,
+            27,
+            256
+          ],
+          "spacing_mm": [
+            0.7812,
+            2.2,
+            0.7812
+          ],
+          "affine": [
+            [
+              0.78,
+              0.1229,
+              -0.0057,
+              -169.1449
+            ],
+            [
+              -0.0433,
+              2.1939,
+              0.0385,
+              40.6301
+            ],
+            [
+              0.0078,
+              -0.1074,
+              0.7803,
+              -43.5992
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 330, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [
+              [
+                0,
+                256
+              ],
+              [
+                0,
+                27
+              ],
+              [
+                0,
+                256
+              ]
+            ],
+            "shape": [
+              256,
+              27,
+              256
+            ],
+            "start_voxel": [
+              98,
+              15,
+              115
+            ],
+            "start_note": "Opens through the trochlea and the ulna.",
+            "note": "Whole study: no cut needed. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "ff5a9279ae0c93a8d13142cd281b3dfdfb9ba23cf9b660d9f4ec9469c1db769f",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Right elbow: humerus_right mask, and the positions of the radial head, the olecranon and the front of the elbow fit only a right elbow. No side marker in the image.",
+        "field_of_view": "Distal arm to the mid forearm, elbow bent; 200 mm square.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft hand landmarks, the humerus mask (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ],
+      "exclude_labels": {
+        "femur_right": "False positive: the model marked a 'femur' on this elbow scan."
+      }
+    },
+    {
+      "id": "elbow-mri-ts-s0369",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0369",
+      "region": "elbow",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "Of the 'mri elbow', 'upper limb' and 'forearm' studies from University Hospital Basel ('usb'), five are adult elbows: right s0154 (axial), s0449 (side-on) and s0369 (coronal), left s0076 and s0457 (axial). The right elbows were chosen because together they cover three planes (13 December 2026). Not used: the 'upper limb' studies that show a shoulder (s0452, s0117) and the children's studies (s0775, s0896). The MRI model labels only the humerus at the elbow: the other structures are draft hand landmarks.",
+      "meta": {
+        "age": 52,
+        "sex": "m",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 3250.0,
+        "echo_time_ms": 64.0,
+        "sequence": "Fat-suppressed, fluid-sensitive (from TR/TE and the dark fat).",
+        "slice_thickness_mm": 4.0,
+        "split": "train",
+        "study_type": "mri elbow",
+        "manufacturer": "siemens",
+        "scanner_model": "Espree",
+        "field_strength_t": 1.5,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "coronal",
+          "orientation": "Coronal acquisition along the second voxel axis, about 40 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed). 15 slices, 4 mm thick every 4.4 mm.",
+          "sha256": "cb37a7e794b117a38186683674001d0b36cdbede730e67704fbcf9a909cd949d",
+          "bytes": 1377910,
+          "shape": [
+            320,
+            15,
+            320
+          ],
+          "spacing_mm": [
+            0.375,
+            4.4,
+            0.375
+          ],
+          "affine": [
+            [
+              0.2815,
+              -2.5491,
+              0.1191,
+              38.1004
+            ],
+            [
+              0.2374,
+              3.3795,
+              -0.0358,
+              -140.4139
+            ],
+            [
+              -0.0707,
+              1.2003,
+              0.3538,
+              -64.7155
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 575, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [
+              [
+                0,
+                320
+              ],
+              [
+                0,
+                15
+              ],
+              [
+                0,
+                320
+              ]
+            ],
+            "shape": [
+              320,
+              15,
+              320
+            ],
+            "start_voxel": [
+              160,
+              7,
+              145
+            ],
+            "start_note": "Opens at the joint line.",
+            "note": "Whole study: no cut needed. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "962233b0bd982b2193bec781b0648334859acc191fced08104bb94c2f6186f5f",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Right elbow: humerus_right mask, and the positions of the radial head, the olecranon and the front of the elbow fit only a right elbow. No side marker in the image.",
+        "field_of_view": "Not a normal elbow: the radial head and neck are very bright and there is fluid in the joint, which looks like an injury (AI observation, not a diagnosis). Distal humerus to the proximal forearm; 120 mm square.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "NOT A NORMAL ELBOW: the radial head and neck are very bright and there is fluid in the joint, which looks like an injury (AI observation, not a diagnosis). Use for the ligaments and the joint line, not as a normal radial head",
+        "Named reviewer: the draft hand landmarks, the humerus mask (TotalSegmentator output, model-assisted) and any pathology on the images",
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
       ]
     },

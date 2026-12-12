@@ -1,0 +1,185 @@
+{
+  "case": "elbow-mri-ts-s0369",
+  "grid": {
+    "shape": [
+      320,
+      15,
+      320
+    ],
+    "spacing_mm": [
+      0.375,
+      4.4,
+      0.375
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-bxl76337kt",
+      "case": "elbow-mri-ts-s0369",
+      "series": "mri",
+      "concept": "ulna",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.5793,
+          -0.7681,
+          0.2728
+        ],
+        "up": [
+          -0.3175,
+          0.0956,
+          0.9434
+        ]
+      },
+      "points": [
+        [
+          -75.05,
+          96.59,
+          -28.99
+        ]
+      ],
+      "voxels": [
+        [
+          130.0,
+          5.0,
+          110.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-13T12:00:00Z",
+      "modified": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "a-03s66dulq1",
+      "case": "elbow-mri-ts-s0369",
+      "series": "mri",
+      "concept": "radius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.5793,
+          -0.7681,
+          0.2728
+        ],
+        "up": [
+          -0.3175,
+          0.0956,
+          0.9434
+        ]
+      },
+      "points": [
+        [
+          -91.66,
+          72.2,
+          -30.12
+        ]
+      ],
+      "voxels": [
+        [
+          205.0,
+          7.0,
+          115.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Head of radius; abnormally bright on this scan.",
+      "created": "2026-12-13T12:00:00Z",
+      "modified": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "a-rd99l72tfl",
+      "case": "elbow-mri-ts-s0369",
+      "series": "mri",
+      "concept": "radial-collateral-ligament",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 8,
+      "view": {
+        "normal": [
+          0.5793,
+          -0.7681,
+          0.2728
+        ],
+        "up": [
+          -0.3175,
+          0.0956,
+          0.9434
+        ]
+      },
+      "points": [
+        [
+          -104.26,
+          60.82,
+          -19.29
+        ]
+      ],
+      "voxels": [
+        [
+          244.0,
+          8.0,
+          150.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-13T12:00:00Z",
+      "modified": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "a-zegp91idmb",
+      "case": "elbow-mri-ts-s0369",
+      "series": "mri",
+      "concept": "ulnar-collateral-ligament",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.5793,
+          -0.7681,
+          0.2728
+        ],
+        "up": [
+          -0.3175,
+          0.0956,
+          0.9434
+        ]
+      },
+      "points": [
+        [
+          -64.63,
+          105.98,
+          -8.54
+        ]
+      ],
+      "voxels": [
+        [
+          83.0,
+          6.0,
+          155.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-13T12:00:00Z",
+      "modified": "2026-12-13T12:00:00Z"
+    }
+  ]
+}

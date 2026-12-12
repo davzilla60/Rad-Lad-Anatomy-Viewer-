@@ -385,6 +385,80 @@
       }
     },
     {
+      "id": "anconeus-muscle",
+      "name": "Anconeus muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anconeus muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "anconeus"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2510",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus anconeus",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "annular-ligament-of-radius",
+      "name": "Annular ligament of radius",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Annular ligament of radius"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1778",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum anulare radii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "anserine-bursa",
       "name": "Anserine bursa",
       "source_ids": [
@@ -454,6 +528,42 @@
       },
       "latin": {
         "value": "Fascia antebrachii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-branch-of-medial-antebrachial-cutaneous-nerve",
+      "name": "Anterior branch of medial antebrachial cutaneous nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior branch of medial antebrachial cutaneous nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6447",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ramus anterior nervi cutanei medialis antebrachii",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -1310,6 +1420,42 @@
       }
     },
     {
+      "id": "articular-capsule-of-elbow-joint",
+      "name": "Articular capsule of elbow joint",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Articular capsule of elbow joint"
+        }
+      ],
+      "kind": "joint-capsule",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1772*1",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Capsula articularis articulation cubiti",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "articular-capsule-of-glenohumeral-joint",
       "name": "Articular capsule of glenohumeral joint",
       "source_ids": [
@@ -2055,7 +2201,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -2074,6 +2221,42 @@
       },
       "latin": {
         "value": "Vena basilica",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "bicipitoradial-bursa",
+      "name": "Bicipitoradial bursa",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Bicipitoradial bursa"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2567",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Bursa bicipitoradialis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -2110,6 +2293,80 @@
       },
       "latin": {
         "value": "Corpus sterni",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "brachial-artery",
+      "name": "Brachial artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Brachial artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4632",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria brachialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "brachialis-muscle",
+      "name": "Brachialis muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Brachialis muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "brachialis"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2469",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus brachialis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -2164,7 +2421,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [
@@ -2612,7 +2870,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -3180,6 +3439,42 @@
       },
       "latin": {
         "value": "Vena iliaca communis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "common-interosseous-artery",
+      "name": "Common interosseous artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Common interosseous artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4661",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria interossea communis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -4084,7 +4379,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -4239,6 +4535,42 @@
       },
       "latin": {
         "value": "Caput profundum flexoris brevis pollicis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "deep-head-of-pronator-teres",
+      "name": "Deep head of pronator teres",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Deep head of pronator teres"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2480",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Caput profundum pronatoris teretis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -6581,7 +6913,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -6618,7 +6951,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -6655,7 +6989,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -6692,7 +7027,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -7770,7 +8106,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -7955,7 +8292,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -8763,7 +9101,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -8800,7 +9139,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -8837,7 +9177,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -8873,7 +9214,8 @@
         "skeletal"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -9688,6 +10030,42 @@
       },
       "latin": {
         "value": "Truncus inferior plexus brachialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-ulnar-collateral-artery",
+      "name": "Inferior ulnar collateral artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior ulnar collateral artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4640",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria collateralis ulnaris inferior",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -11247,6 +11625,42 @@
       }
     },
     {
+      "id": "lateral-head-of-triceps-brachii",
+      "name": "Lateral head of triceps brachii",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral head of triceps brachii"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2473",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Caput laterale musculi tricipitis brachii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "lateral-malleolus",
       "name": "Lateral malleolus",
       "source_ids": [
@@ -12064,7 +12478,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -12136,7 +12551,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -13043,6 +13459,42 @@
       }
     },
     {
+      "id": "medial-head-of-triceps-brachii",
+      "name": "Medial head of triceps brachii",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial head of triceps brachii"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2474",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Caput mediale musculi tricipitis caput brachii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "medial-malleolus",
       "name": "Medial malleolus",
       "source_ids": [
@@ -13521,6 +13973,42 @@
       }
     },
     {
+      "id": "median-cubital-vein",
+      "name": "Median cubital vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Median cubital vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4980",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena mediana cubiti",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "median-nerve",
       "name": "Median nerve",
       "source_ids": [
@@ -13535,7 +14023,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -13664,6 +14153,42 @@
       },
       "latin": {
         "value": "Regio metatarsea",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "middle-collateral-artery",
+      "name": "Middle collateral artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Middle collateral artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4637",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria collateralis media",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -14249,6 +14774,114 @@
       }
     },
     {
+      "id": "muscular-branches-of-median-nerve",
+      "name": "Muscular branches of median nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Muscular branches of median nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6461",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Rami musculares nervi mediani",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "muscular-branches-of-radial-nerve",
+      "name": "Muscular branches of radial nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Muscular branches of radial nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6435",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Rami musculares nervi radialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "muscular-branches-of-ulnar-nerve",
+      "name": "Muscular branches of ulnar nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Muscular branches of ulnar nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6450",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Rami musculares nervi ulnaris",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "muscular-triangle",
       "name": "Muscular triangle",
       "source_ids": [
@@ -14396,6 +15029,42 @@
       },
       "latin": {
         "value": "Nervus musculi quadrati femoris",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "oblique-cord",
+      "name": "Oblique cord",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Oblique cord"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1762",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Chorda obliqua",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -15475,7 +16144,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [
@@ -16937,6 +17607,42 @@
       },
       "latin": {
         "value": "Nervus cutaneus posterior antebrachii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-branch-of-medial-antebrachial-cutaneous-nerve",
+      "name": "Posterior branch of medial antebrachial cutaneous nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior branch of medial antebrachial cutaneous nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6448",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ramus posterior nervi cutanei medialis antebrachii",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -18675,6 +19381,42 @@
       }
     },
     {
+      "id": "quadrate-ligament",
+      "name": "Quadrate ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Quadrate ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1779",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum quadratum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "quadratus-femoris-muscle",
       "name": "Quadratus femoris muscle",
       "source_ids": [
@@ -18804,7 +19546,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -18823,6 +19566,78 @@
       },
       "latin": {
         "value": "Arteria radialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "radial-collateral-artery",
+      "name": "Radial collateral artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Radial collateral artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4638",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria collateralis radialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "radial-collateral-ligament",
+      "name": "Radial collateral ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Radial collateral ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1777",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum collaterale radiale cubiti",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -18934,6 +19749,42 @@
       },
       "latin": {
         "value": "Caput radiale flexoris superficialis digitorum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "radial-nerve",
+      "name": "Radial nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Radial nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6431",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nervus radialis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -19136,7 +19987,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -19193,6 +20045,42 @@
       },
       "latin": {
         "value": "Musculus rectus femoris",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "recurrent-interosseous-artery",
+      "name": "Recurrent interosseous artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Recurrent interosseous artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4666",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria interossea recurrens",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -20584,7 +21472,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -21916,6 +22805,44 @@
       }
     },
     {
+      "id": "subtendinous-bursa-of-triceps-brachii-muscle",
+      "name": "Subtendinous bursa of triceps brachii muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Subtendinous bursa of triceps brachii muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "subtendinous-bursa-of-triceps-brachii"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2566",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Bursa subtendinea musculi tricipitis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "subtendinous-calcaneal-bursa",
       "name": "Subtendinous calcaneal bursa",
       "source_ids": [
@@ -22040,7 +22967,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -22159,6 +23087,42 @@
       },
       "latin": {
         "value": "Caput superficiale flexoris brevis pollicis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superficial-head-of-pronator-teres",
+      "name": "Superficial head of pronator teres",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superficial head of pronator teres"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2479",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Caput superficiale pronatoris teretis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -22923,6 +23887,78 @@
       },
       "latin": {
         "value": "Truncus superior plexus brachialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-ulnar-collateral-artery",
+      "name": "Superior ulnar collateral artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior ulnar collateral artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4639",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria collateralis ulnaris superior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "supinator",
+      "name": "Supinator",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Supinator"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2512",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Supinator",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -25420,7 +26456,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -25457,7 +26494,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -25476,6 +26514,42 @@
       },
       "latin": {
         "value": "Arteria ulnaris",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "ulnar-collateral-ligament",
+      "name": "Ulnar collateral ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Ulnar collateral ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1776",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ligamentum collaterale ulnare cubiti",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -25531,7 +26605,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -25568,7 +26643,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -25605,7 +26681,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "elbow"
       ],
       "synonyms": [],
       "aliases": [],
@@ -25625,6 +26702,32 @@
       "latin": {
         "value": "Nervus ulnaris",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "ulnar-recurrent-artery",
+      "name": "(Ulnar recurrent artery)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "(Ulnar recurrent artery)"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "elbow"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {

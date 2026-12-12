@@ -1,0 +1,28 @@
+{
+  "id": "elbow",
+  "description": "Elbow regional asset (distal arm to proximal forearm) for the Phase 2 elbow module. Both sides: the CT and MRI cases are right elbows and the X-rays are a left elbow. The humerus, radius and ulna, the elbow ligaments and capsule, the muscles that cross or cover the elbow, and the main vessels and nerves are taken by name, so they come in whole although their centres lie outside the region; other ligaments, bursae, vessels and nerves come in when their centre lies in the elbow box.",
+  "side": "both",
+  "bbox_min": [-0.30, -0.05, 1.00],
+  "bbox_max": [0.30, 0.09, 1.19],
+  "center_min": [-0.29, -0.04, 1.02],
+  "center_max": [0.29, 0.085, 1.17],
+  "include_collections": [
+    "1: Skeletal system",
+    "3: Joints",
+    "4: Muscular system",
+    "5: Cardiovascular system",
+    "7: Nervous system & Sense organs"
+  ],
+  "include_name_regex": "^(Humerus|Radius|Ulna|Articular capsule of elbow joint|Annular ligament of radius|(Radial|Ulnar) collateral ligament|(Short|Long) head of biceps brachii|(Long|Lateral|Medial) head of triceps brachii|Brachialis muscle|Brachioradialis muscle|Anconeus muscle|Supinator|(Superficial|Deep) head of pronator teres|Extensor carpi radialis (longus|brevis)|Extensor digitorum|Extensor digiti minimi|(Humeral|Ulnar) head of (extensor|flexor) carpi ulnaris|Flexor carpi radialis|Palmaris longus muscle|Humero-ulnar head of flexor digitorum superficialis|Flexor digitorum profundus|Brachial artery|Radial artery|Ulnar artery|Cephalic vein|Basilic vein|Median cubital vein|Median nerve|Ulnar nerve|Radial nerve|(Deep|Superficial) branch of radial nerve)\\.[lr]$",
+  "exclude_collections_any": [
+    "Lower limb",
+    "Left lower limb",
+    "Right lower limb",
+    "Trunk",
+    "Head"
+  ],
+  "exclude_name_regex": "(?i)(hairs|nail plate|perionyx|vertebra|intervertebral|rib|costal|thorac|mammary|breast|renal|hepat|gastr|spleen|splen|pancrea|colon|colic|duoden|jejun|lumb|abdom|diaphrag|epigastr|suprarenal|aort|vena cava|portal)",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "max_subsurf_level": 1,
+  "output": "assets/models/regions/elbow.glb"
+}

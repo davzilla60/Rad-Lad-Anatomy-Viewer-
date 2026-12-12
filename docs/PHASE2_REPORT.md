@@ -546,6 +546,19 @@ limited to what a named reviewer approved.
   grew to 0.02 mm at the crop corner and stopped the export).
 - Details: `provenance/imaging/README.md`, "Knee imaging".
 
+## Step 25: elbow 3D model, X-rays, CT and MRI (13 December 2026)
+
+- **3D:** new model `assets/models/regions/elbow.glb` (config `scripts/blender/configs/elbow.json`, manifest
+  `rl-model-elbow`): 114 structures, 57 on each side: humerus, radius, ulna, capsule, collateral and annular ligaments,
+  arm and forearm muscles, main vessels and nerves.
+- **CT:** `elbow-ct-ts-s0903` (87 M, right arm cut from a trauma CT), humerus mask and 6 draft landmarks.
+- **MRI:** `elbow-mri-ts-s0154` (axial T1), `elbow-mri-ts-s0449` (side-on gradient echo) and `elbow-mri-ts-s0369`
+  (coronal; **abnormal radial head**, flagged on the case), with 9, 7 and 4 draft landmarks.
+- **X-rays:** AP, lateral and two oblique views of Mikael Häggström's normal left elbow (CC0), with 10, 8, 8 and 6
+  draft labels.
+- **Export:** a case can leave out a mask that is plainly wrong on it (`exclude_labels`, with the reason).
+- Details: `provenance/imaging/README.md`, "Elbow imaging".
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,
