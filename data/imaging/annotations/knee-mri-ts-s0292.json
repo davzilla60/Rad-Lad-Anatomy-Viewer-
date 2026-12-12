@@ -1,0 +1,311 @@
+{
+  "case": "knee-mri-ts-s0292",
+  "grid": {
+    "shape": [
+      384,
+      384,
+      31
+    ],
+    "spacing_mm": [
+      0.4167,
+      0.4167,
+      3.6
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-ownmlbjx3c",
+      "case": "knee-mri-ts-s0292",
+      "series": "mri",
+      "concept": "patella",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 8,
+      "view": {
+        "normal": [
+          -0.0874,
+          0.0912,
+          -0.992
+        ],
+        "up": [
+          -0.1231,
+          -0.9892,
+          -0.0801
+        ]
+      },
+      "points": [
+        [
+          -90.13,
+          -94.56,
+          21.87
+        ]
+      ],
+      "voxels": [
+        [
+          150.0,
+          95.0,
+          22.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-qv3q8lyojy",
+      "case": "knee-mri-ts-s0292",
+      "series": "mri",
+      "concept": "popliteal-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 8,
+      "view": {
+        "normal": [
+          -0.0874,
+          0.0912,
+          -0.992
+        ],
+        "up": [
+          -0.1231,
+          -0.9892,
+          -0.0801
+        ]
+      },
+      "points": [
+        [
+          -80.54,
+          -17.48,
+          28.11
+        ]
+      ],
+      "voxels": [
+        [
+          150.0,
+          282.0,
+          22.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the deeper of the two flow voids.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-6s2ew1x49u",
+      "case": "knee-mri-ts-s0292",
+      "series": "mri",
+      "concept": "popliteal-vein",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 8,
+      "view": {
+        "normal": [
+          -0.0874,
+          0.0912,
+          -0.992
+        ],
+        "up": [
+          -0.1231,
+          -0.9892,
+          -0.0801
+        ]
+      },
+      "points": [
+        [
+          -83.68,
+          -9.17,
+          29.15
+        ]
+      ],
+      "voxels": [
+        [
+          140.0,
+          301.0,
+          22.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-0z8ke438na",
+      "case": "knee-mri-ts-s0292",
+      "series": "mri",
+      "concept": "medial-head-of-gastrocnemius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 8,
+      "view": {
+        "normal": [
+          -0.0874,
+          0.0912,
+          -0.992
+        ],
+        "up": [
+          -0.1231,
+          -0.9892,
+          -0.0801
+        ]
+      },
+      "points": [
+        [
+          -49.75,
+          -5.18,
+          26.53
+        ]
+      ],
+      "voxels": [
+        [
+          220.0,
+          320.0,
+          22.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-ch5abes7h9",
+      "case": "knee-mri-ts-s0292",
+      "series": "mri",
+      "concept": "tibia",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 28,
+      "view": {
+        "normal": [
+          -0.0874,
+          0.0912,
+          -0.992
+        ],
+        "up": [
+          -0.1231,
+          -0.9892,
+          -0.0801
+        ]
+      },
+      "points": [
+        [
+          -84.34,
+          -58.04,
+          -47.87
+        ]
+      ],
+      "voxels": [
+        [
+          170.0,
+          170.0,
+          2.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-6qddw12g2g",
+      "case": "knee-mri-ts-s0292",
+      "series": "mri",
+      "concept": "fibula",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 28,
+      "view": {
+        "normal": [
+          -0.0874,
+          0.0912,
+          -0.992
+        ],
+        "up": [
+          -0.1231,
+          -0.9892,
+          -0.0801
+        ]
+      },
+      "points": [
+        [
+          -115.76,
+          -25.11,
+          -42.07
+        ]
+      ],
+      "voxels": [
+        [
+          85.0,
+          240.0,
+          2.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Head of fibula.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-s45bku57f1",
+      "case": "knee-mri-ts-s0292",
+      "series": "mri",
+      "concept": "popliteus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 28,
+      "view": {
+        "normal": [
+          -0.0874,
+          0.0912,
+          -0.992
+        ],
+        "up": [
+          -0.1231,
+          -0.9892,
+          -0.0801
+        ]
+      },
+      "points": [
+        [
+          -72.51,
+          -30.15,
+          -46.34
+        ]
+      ],
+      "voxels": [
+        [
+          190.0,
+          240.0,
+          2.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    }
+  ]
+}

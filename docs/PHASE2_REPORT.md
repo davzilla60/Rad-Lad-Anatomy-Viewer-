@@ -532,6 +532,20 @@ limited to what a named reviewer approved.
   limited to cases from regions whose model holds the structure.
 - Details: `provenance/imaging/README.md`, "Hip imaging".
 
+## Step 24: knee 3D model, X-rays, CT and MRI (12 December 2026)
+
+- **3D:** new model `assets/models/regions/knee-right.glb` (config `scripts/blender/configs/knee.json`, manifest
+  `rl-model-knee-right`): 71 structures of the right knee: femur, tibia, fibula, patella, menisci, cruciate and
+  collateral ligaments, capsule, popliteal vessels, popliteus, gastrocnemius heads, quadriceps and hamstrings, bursae
+  and nerves. Z-Anatomy has no separate patellar ligament or quadriceps tendon.
+- **CT:** `knee-ct-ts-s1103` (71 M, CT angiogram, right knee crop), femur mask and 8 draft hand landmarks.
+- **MRI:** `knee-mri-ts-s0529` (sagittal PD), `knee-mri-ts-s0083` (coronal T1), `knee-mri-ts-s0292` (axial PD), with
+  8, 6 and 7 draft hand landmarks; only the femur has a mask.
+- **X-rays:** AP, lateral and skyline views of Mikael Häggström's normal right knee (CC0), with 12, 8 and 7 draft labels.
+- **Export:** mask grids are now checked against the image before cropping (an oblique CT's tiny header difference
+  grew to 0.02 mm at the crop corner and stopped the export).
+- Details: `provenance/imaging/README.md`, "Knee imaging".
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

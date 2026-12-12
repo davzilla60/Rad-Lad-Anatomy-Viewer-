@@ -1,0 +1,353 @@
+{
+  "case": "knee-mri-ts-s0529",
+  "grid": {
+    "shape": [
+      29,
+      448,
+      448
+    ],
+    "spacing_mm": [
+      3.6,
+      0.3348,
+      0.3348
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-1noa6joqtg",
+      "case": "knee-mri-ts-s0529",
+      "series": "mri",
+      "concept": "anterior-cruciate-ligament",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.9165,
+          -0.398,
+          -0.0389
+        ],
+        "up": [
+          0.0357,
+          -0.0155,
+          0.9992
+        ]
+      },
+      "points": [
+        [
+          -83.29,
+          -32.77,
+          -1.21
+        ]
+      ],
+      "voxels": [
+        [
+          15.0,
+          225.0,
+          240.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the dark oblique band in the notch.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-50ysvk3oc3",
+      "case": "knee-mri-ts-s0529",
+      "series": "mri",
+      "concept": "posterior-cruciate-ligament",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 15,
+      "view": {
+        "normal": [
+          0.9165,
+          -0.398,
+          -0.0389
+        ],
+        "up": [
+          0.0357,
+          -0.0155,
+          0.9992
+        ]
+      },
+      "points": [
+        [
+          -70.43,
+          -21.2,
+          -1.49
+        ]
+      ],
+      "voxels": [
+        [
+          13.0,
+          178.0,
+          240.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-q5vj7bj58r",
+      "case": "knee-mri-ts-s0529",
+      "series": "mri",
+      "concept": "medial-meniscus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 21,
+      "view": {
+        "normal": [
+          0.9165,
+          -0.398,
+          -0.0389
+        ],
+        "up": [
+          0.0357,
+          -0.0155,
+          0.9992
+        ]
+      },
+      "points": [
+        [
+          -46.25,
+          -18.56,
+          -14.04
+        ]
+      ],
+      "voxels": [
+        [
+          7.0,
+          142.0,
+          205.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Posterior horn.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-ljb8tuz0el",
+      "case": "knee-mri-ts-s0529",
+      "series": "mri",
+      "concept": "lateral-meniscus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 8,
+      "view": {
+        "normal": [
+          0.9165,
+          -0.398,
+          -0.0389
+        ],
+        "up": [
+          0.0357,
+          -0.0155,
+          0.9992
+        ]
+      },
+      "points": [
+        [
+          -108.53,
+          -44.8,
+          -9.88
+        ]
+      ],
+      "voxels": [
+        [
+          20.0,
+          288.0,
+          212.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: anterior horn.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-gdrhbxakdb",
+      "case": "knee-mri-ts-s0529",
+      "series": "mri",
+      "concept": "patella",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.9165,
+          -0.398,
+          -0.0389
+        ],
+        "up": [
+          0.0357,
+          -0.0155,
+          0.9992
+        ]
+      },
+      "points": [
+        [
+          -97.01,
+          -66.96,
+          25.55
+        ]
+      ],
+      "voxels": [
+        [
+          15.0,
+          335.0,
+          320.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-1qqboeqm0y",
+      "case": "knee-mri-ts-s0529",
+      "series": "mri",
+      "concept": "infrapatellar-fat-pad",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.9165,
+          -0.398,
+          -0.0389
+        ],
+        "up": [
+          0.0357,
+          -0.0155,
+          0.9992
+        ]
+      },
+      "points": [
+        [
+          -93.66,
+          -55.64,
+          -11.25
+        ]
+      ],
+      "voxels": [
+        [
+          15.0,
+          300.0,
+          210.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-1ibiuwgf1i",
+      "case": "knee-mri-ts-s0529",
+      "series": "mri",
+      "concept": "tibia",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.9165,
+          -0.398,
+          -0.0389
+        ],
+        "up": [
+          0.0357,
+          -0.0155,
+          0.9992
+        ]
+      },
+      "points": [
+        [
+          -86.73,
+          -36.75,
+          -41.36
+        ]
+      ],
+      "voxels": [
+        [
+          15.0,
+          240.0,
+          120.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-tnx6vflf23",
+      "case": "knee-mri-ts-s0529",
+      "series": "mri",
+      "concept": "medial-head-of-gastrocnemius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 21,
+      "view": {
+        "normal": [
+          0.9165,
+          -0.398,
+          -0.0389
+        ],
+        "up": [
+          0.0357,
+          -0.0155,
+          0.9992
+        ]
+      },
+      "points": [
+        [
+          -43.68,
+          -13.47,
+          -5.68
+        ]
+      ],
+      "voxels": [
+        [
+          7.0,
+          125.0,
+          230.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    }
+  ]
+}

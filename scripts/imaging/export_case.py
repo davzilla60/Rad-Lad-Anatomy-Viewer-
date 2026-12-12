@@ -58,6 +58,13 @@ def starting_window(img, modality):
     return {"width": round(float(hi - lo)), "centre": round(float(hi + lo) / 2)}
 
 
+def check_grid(m_img, shape, affine, name):
+    # Compared before cropping: a header difference of ~1e-4 in the rotation terms (seen in s1103) grows to a few
+    # hundredths of a mm at the far corner of a crop, which says nothing about the masks' alignment.
+    if m_img.shape != shape or np.abs(m_img.affine - affine).max() > 1e-2:
+        sys.exit(f"{name}: mask grid differs from the image")
+
+
 def main():
     with open(os.path.join(REPO, "data", "imaging", "datasets.json"), encoding="utf-8") as f:
         reg = json.load(f)
@@ -72,6 +79,7 @@ def main():
     out = os.path.join(REPO, "local", "imaging", CASE_ID)
     os.makedirs(out, exist_ok=True)
     img = nib.load(img_path)
+    full_shape, full_affine = img.shape, img.affine.copy()  # masks are checked against the uncropped grid
     crop = series.get("crop")
     # The viewer copy is always gzip-compressed (the dev server serves ct.nii.gz / mri.nii.gz).
     # The viewer copy is named by modality whatever the source calls it (VerSe: sub-verse071_ct.nii.gz).
@@ -100,16 +108,16 @@ def main():
                 if seg.get("sha256") and sha256(seg_path) != seg["sha256"]:
                     sys.exit("Mask checksum does not match data/imaging/datasets.json; refusing to export")
                 multi = nib.load(seg_path)
+                check_grid(multi, full_shape, full_affine, "multi-label mask")
                 if box:
                     multi = multi.slicer[box]
                 multi_data = np.asarray(multi.dataobj)
             m_img = multi
         else:
             m_img = nib.load(os.path.join(src, "segmentations", f"{entry['label']}.nii.gz"))
+            check_grid(m_img, full_shape, full_affine, entry["label"])
             if box:
                 m_img = m_img.slicer[box]
-        if m_img.shape != img.shape or np.abs(m_img.affine - img.affine).max() > 1e-2:
-            sys.exit(f"{entry['label']}: mask grid differs from the image")
         m = (multi_data == entry["source_value"]) if "source_value" in entry else np.asarray(m_img.dataobj) > 0
         if not m.any():
             continue  # not on this scan

@@ -2163,6 +2163,386 @@
         "Named reviewer: label positions",
         "No lateral (frog-leg) hip view yet: none without a prosthesis, fracture or disease was found on Commons (12 December 2026)"
       ]
+    },
+    {
+      "id": "knee-xr-ap-r1",
+      "region": "knee",
+      "side": "right",
+      "view": "AP",
+      "view_note": "Anteroposterior view of the right knee, standing or supine (not stated). The patient's right (lateral side of this knee) is on the viewer's left.",
+      "side_basis": "Right knee by the author's description and the 'Dx' marker; on the AP the fibula is on the viewer's left (lateral).",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 12 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 (public domain dedication)",
+        "rights_status": "cleared (CC0, checked on the file page 12 December 2026)",
+        "basis": "Commons file page: own work (self-examination) by Mikael Häggström, M.D., CC0 1.0. Taken at Uddevalla Hospital.",
+        "note": "Downloaded 12 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: the right knee of a 31-year-old man by AP projection, normal anatomy and no injuries. Same 31-year-old man as Häggström's normal foot series. A 'Dx' (right) side marker is on the film; no patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_knee_by_anteroposterior_projection.jpg",
+        "author": "Mikael Häggström, M.D. (Wikimedia Commons user, own work)",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"X-ray of a normal knee by anteroposterior projection.jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "12c6ea7926ce2b064208dfbb3dfa0b32212e3b966eb63b6166f5b4a210106400",
+        "bytes": 250133,
+        "width": 1067,
+        "height": 1913,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 12 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "femoral-shaft",
+          "name": "Femur (distal shaft)",
+          "concept": "femur",
+          "point": [
+            550,
+            350
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lateral-femoral-condyle",
+          "name": "Lateral femoral condyle",
+          "concept": "femur",
+          "point": [
+            300,
+            750
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "medial-femoral-condyle",
+          "name": "Medial femoral condyle",
+          "concept": "femur",
+          "point": [
+            720,
+            750
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "intercondylar-notch",
+          "name": "Intercondylar notch",
+          "concept": "femur",
+          "point": [
+            520,
+            875
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "patella",
+          "name": "Patella (seen through the femur)",
+          "concept": "patella",
+          "point": [
+            510,
+            620
+          ],
+          "confidence": "probable",
+          "note": "Overlaps the distal femur on this view."
+        },
+        {
+          "id": "lateral-joint-space",
+          "name": "Lateral joint space (lateral meniscus)",
+          "concept": "lateral-meniscus",
+          "point": [
+            300,
+            955
+          ],
+          "confidence": "probable",
+          "note": "The meniscus is not seen on X-ray; it fills this gap."
+        },
+        {
+          "id": "medial-joint-space",
+          "name": "Medial joint space (medial meniscus)",
+          "concept": "medial-meniscus",
+          "point": [
+            700,
+            962
+          ],
+          "confidence": "probable",
+          "note": "The meniscus is not seen on X-ray; it fills this gap."
+        },
+        {
+          "id": "intercondylar-eminence",
+          "name": "Intercondylar eminence (tibial spines)",
+          "concept": "tibia",
+          "point": [
+            545,
+            935
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lateral-tibial-plateau",
+          "name": "Lateral tibial plateau",
+          "concept": "tibia",
+          "point": [
+            300,
+            990
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "medial-tibial-plateau",
+          "name": "Medial tibial plateau",
+          "concept": "tibia",
+          "point": [
+            700,
+            1003
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "fibular-head",
+          "name": "Head of fibula",
+          "concept": "fibula",
+          "point": [
+            160,
+            1230
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "tibial-shaft",
+          "name": "Tibia (proximal shaft)",
+          "concept": "tibia",
+          "point": [
+            500,
+            1400
+          ],
+          "confidence": "clear"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
+    },
+    {
+      "id": "knee-xr-lateral-r1",
+      "region": "knee",
+      "side": "right",
+      "view": "Lateral",
+      "view_note": "Lateral view of the right knee, slightly flexed; anterior is on the viewer's left.",
+      "side_basis": "Right knee by the author's description and the 'Dx' marker; on the AP the fibula is on the viewer's left (lateral).",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 12 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 (public domain dedication)",
+        "rights_status": "cleared (CC0, checked on the file page 12 December 2026)",
+        "basis": "Commons file page: own work (self-examination) by Mikael Häggström, M.D., CC0 1.0. Taken at Uddevalla Hospital.",
+        "note": "Downloaded 12 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: the right knee of a 31-year-old man by lateral projection, no injuries; a minimal osteophyte at the superior rim of the patellofemoral joint. Same 31-year-old man as Häggström's normal foot series. A 'Dx' (right) side marker is on the film; no patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_knee_by_lateral_projection.jpg",
+        "author": "Mikael Häggström, M.D. (Wikimedia Commons user, own work)",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"X-ray of a normal knee by lateral projection.jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "47d94c6770b3dfe1eef7553e8723e829dfb1b4d7e92b425c366f064d2936d64f",
+        "bytes": 292935,
+        "width": 1133,
+        "height": 1939,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 12 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "femoral-shaft",
+          "name": "Femur (distal shaft)",
+          "concept": "femur",
+          "point": [
+            580,
+            350
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "femoral-condyles",
+          "name": "Femoral condyles",
+          "concept": "femur",
+          "point": [
+            560,
+            720
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "patella",
+          "name": "Patella",
+          "concept": "patella",
+          "point": [
+            200,
+            740
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "infrapatellar-fat-pad",
+          "name": "Infrapatellar fat pad",
+          "concept": "infrapatellar-fat-pad",
+          "point": [
+            350,
+            930
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "patellar-tendon",
+          "name": "Patellar tendon (ligament)",
+          "concept": null,
+          "point": [
+            310,
+            1000
+          ],
+          "confidence": "probable",
+          "note": "No separate patellar ligament in the 3D model yet."
+        },
+        {
+          "id": "tibial-plateau",
+          "name": "Tibial plateau",
+          "concept": "tibia",
+          "point": [
+            650,
+            950
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "tibial-tuberosity",
+          "name": "Tibial tuberosity",
+          "concept": "tibia",
+          "point": [
+            430,
+            1110
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "fibular-head",
+          "name": "Head of fibula",
+          "concept": "fibula",
+          "point": [
+            860,
+            1120
+          ],
+          "confidence": "clear"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions",
+        "The author notes a minimal patellar osteophyte (not labelled)"
+      ]
+    },
+    {
+      "id": "knee-xr-skyline-r1",
+      "region": "knee",
+      "side": "right",
+      "view": "Skyline (patella)",
+      "view_note": "Axial (skyline) view of the right patella and femoral trochlea, slightly skewed (the author's description). Which edge is lateral is inferred from the facet shapes, not a marker.",
+      "side_basis": "Right patella by the author's description. No side marker visible on this view; medial and lateral are inferred from the longer lateral facet.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 12 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 (public domain dedication)",
+        "rights_status": "cleared (CC0, checked on the file page 12 December 2026)",
+        "basis": "Commons file page: own work (self-examination) by Mikael Häggström, M.D., CC0 1.0. Taken at Uddevalla Hospital.",
+        "note": "Downloaded 12 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: the right patella of a 31-year-old man by a slightly skew skyline view, normal anatomy and no injuries. The current file is a re-crop uploaded 31 July 2019. Same 31-year-old man as Häggström's normal foot series. No side marker on this view; no patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_patella.jpg",
+        "author": "Mikael Häggström, M.D. (Wikimedia Commons user, own work)",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"X-ray of a normal patella.jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "58191b70934860106ffcf6cd00bb1f2a7a84448528710b2675e369c92f61f627",
+        "bytes": 35015,
+        "width": 684,
+        "height": 433,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 12 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "patella",
+          "name": "Patella",
+          "concept": "patella",
+          "point": [
+            330,
+            140
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lateral-patellar-facet",
+          "name": "Lateral facet of patella",
+          "concept": "patella",
+          "point": [
+            240,
+            215
+          ],
+          "confidence": "probable",
+          "note": "Taken as the longer facet; the film has no side marker on this view."
+        },
+        {
+          "id": "medial-patellar-facet",
+          "name": "Medial facet of patella",
+          "concept": "patella",
+          "point": [
+            440,
+            200
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "patellofemoral-joint",
+          "name": "Patellofemoral joint",
+          "concept": null,
+          "point": [
+            330,
+            280
+          ],
+          "confidence": "probable",
+          "note": "A joint, so it has no single bone to link to in 3D."
+        },
+        {
+          "id": "trochlear-groove",
+          "name": "Femoral trochlear groove",
+          "concept": "femur",
+          "point": [
+            375,
+            320
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lateral-femoral-condyle",
+          "name": "Lateral femoral condyle",
+          "concept": "femur",
+          "point": [
+            180,
+            370
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "medial-femoral-condyle",
+          "name": "Medial femoral condyle",
+          "concept": "femur",
+          "point": [
+            560,
+            370
+          ],
+          "confidence": "probable"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions and which facet is lateral",
+        "Small image (684 x 433 px)"
+      ]
     }
   ]
 }

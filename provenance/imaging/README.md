@@ -355,6 +355,61 @@ diseased hip, so the second view is a close-up AP of one normal hip.
 - The structure panel's "On a real scan" list now shows only cases from regions whose model holds the structure (it
   listed every case of the dataset, e.g. the femur on shoulder CTs).
 
+## Knee imaging (12 December 2026)
+
+The knee model is a right knee, so every case below is a right knee.
+
+### Knee radiographs
+
+Found on Wikimedia Commons at the owner's request and downloaded with the owner's approval (12 December 2026). All
+three are Mikael Häggström's own normal right knee (31-year-old man, self-examination at Uddevalla Hospital, the same
+person as his normal foot series), **CC0**.
+
+| Case | View | Commons file |
+|---|---|---|
+| `knee-xr-ap-r1` | AP | [X-ray of a normal knee by anteroposterior projection.jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_knee_by_anteroposterior_projection.jpg) |
+| `knee-xr-lateral-r1` | Lateral | [X-ray of a normal knee by lateral projection.jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_knee_by_lateral_projection.jpg) |
+| `knee-xr-skyline-r1` | Skyline (patella) | [X-ray of a normal patella.jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_patella.jpg) |
+
+- **Files:** the originals, unchanged, in `local/imaging/<case>/xray.jpg` (copies in `local/sources/wikimedia-knee-xr/`).
+  SHA-1 matches the Commons record; SHA-256 is in `radiographs.json`.
+- **Side:** right, by the author's description and the "Dx" marker on the AP and lateral films. The skyline view has no
+  marker: which facet is lateral is inferred from the longer lateral facet.
+- **Labels:** draft points placed by Claude: 12 (AP), 8 (lateral), 7 (skyline). Not checked by a radiologist. The author
+  notes a minimal patellar osteophyte on the lateral view (not labelled). The skyline file is small (684 x 433 px).
+
+### Knee CT
+
+- TotalSegmentator v2 has no tibia, fibula or patella masks, so only CTs reaching below the knee help. Seven leg,
+  whole-body or polytrauma CTs extend at least 9 cm below the right femur; their right knees were compared.
+- **`s1103` → `knee-ct-ts-s1103`**: 71-year-old man, CT angiogram of the pelvis and legs (Siemens Somatom Force, 80 kV),
+  dataset label "vascular, abdomen and pelvis". Cut to the right knee (300 mm, right leg only). The popliteal artery is
+  bright with contrast. The skin just touches the scan edge laterally and behind the knee; the bones are inside.
+- Masks: only `femur_right`. 8 draft hand landmarks: patella, medial and lateral tibial plateau, fibular head,
+  popliteal artery, infrapatellar fat pad, medial and lateral heads of gastrocnemius.
+- Alternatives: s1104 (57 M, "inflammation, extremity"), s0468 (76 M). Rejected: s1121 (knee cut off), s1226 (femur
+  mask wrong), s0774, s0287.
+
+### Knee MRI
+
+- Searched the 67 University Hospital Basel ("usb") "mri knee" studies; one adult right knee chosen per plane. The MRI
+  model labels only the femur at the knee, so the other structures are draft hand landmarks.
+- **`s0529` → `knee-mri-ts-s0529`**: sagittal proton density (TR 3500 / TE 42 ms), 56-year-old man, Siemens Skyra 3 T,
+  29 slices of 3 mm, tilted about 24 degrees (oblique sagittal along the ACL). 8 landmarks: ACL, PCL, medial meniscus
+  (posterior horn), lateral meniscus (anterior horn), patella, infrapatellar fat pad, tibia, medial gastrocnemius.
+- **`s0083` → `knee-mri-ts-s0083`**: coronal T1 (TR 499 / TE 15 ms), 38-year-old man, GE SIGNA Pioneer 3 T, 27 slices
+  of 3 mm. 6 landmarks: medial and lateral meniscus, PCL, medial collateral ligament, tibia, fibular head.
+- **`s0292` → `knee-mri-ts-s0292`**: axial proton density (TR 3490 / TE 40 ms), 42-year-old man, Siemens Prisma 3 T,
+  31 slices of 3 mm. 7 landmarks: patella, popliteal artery and vein, medial gastrocnemius, tibia, fibular head,
+  popliteus.
+- Alternatives: sagittal s0562, s0475, s0488; coronal s0103, s0105, s0082; axial s0380, s0440. Not used: left knees,
+  children's studies and `idc` studies.
+
+### Notes on the hand landmarks
+
+- On tilted scans the viewer cuts each plane along the scan's own voxel axes, so a landmark's stored view direction and
+  slice number follow the viewer's grid (read back from the viewer), not the standard planes.
+
 ## Ankle MRI (9 December 2026)
 
 Searched both TotalSegmentator datasets for ankle imaging. Neither has any mask below the knee, so ankle structures

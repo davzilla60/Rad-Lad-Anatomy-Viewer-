@@ -1,0 +1,353 @@
+{
+  "case": "knee-ct-ts-s1103",
+  "grid": {
+    "shape": [
+      143,
+      162,
+      200
+    ],
+    "spacing_mm": [
+      1.5,
+      1.5,
+      1.5
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-7zk500jt98",
+      "case": "knee-ct-ts-s1103",
+      "series": "ct",
+      "concept": "patella",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          0.017,
+          0.0571,
+          -0.9982
+        ],
+        "up": [
+          -0.03,
+          -0.9979,
+          -0.0576
+        ]
+      },
+      "points": [
+        [
+          -73.48,
+          -174.97,
+          -97.8
+        ]
+      ],
+      "voxels": [
+        [
+          62.0,
+          125.0,
+          128.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-m5zda4nl1g",
+      "case": "knee-ct-ts-s1103",
+      "series": "ct",
+      "concept": "tibia",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 100,
+      "view": {
+        "normal": [
+          -0.03,
+          -0.9979,
+          -0.0576
+        ],
+        "up": [
+          -0.017,
+          -0.0571,
+          0.9982
+        ]
+      },
+      "points": [
+        [
+          -45.67,
+          -123.54,
+          -143.98
+        ]
+      ],
+      "voxels": [
+        [
+          45.0,
+          92.0,
+          95.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Medial tibial plateau.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-4ki6ij7qjl",
+      "case": "knee-ct-ts-s1103",
+      "series": "ct",
+      "concept": "tibia",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 99,
+      "view": {
+        "normal": [
+          -0.03,
+          -0.9979,
+          -0.0576
+        ],
+        "up": [
+          -0.017,
+          -0.0571,
+          0.9982
+        ]
+      },
+      "points": [
+        [
+          -90.64,
+          -122.14,
+          -144.66
+        ]
+      ],
+      "voxels": [
+        [
+          75.0,
+          92.0,
+          95.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Lateral tibial plateau.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-lc6lot8jls",
+      "case": "knee-ct-ts-s1103",
+      "series": "ct",
+      "concept": "fibula",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 119,
+      "view": {
+        "normal": [
+          0.017,
+          0.0571,
+          -0.9982
+        ],
+        "up": [
+          -0.03,
+          -0.9979,
+          -0.0576
+        ]
+      },
+      "points": [
+        [
+          -99.8,
+          -85.04,
+          -157.72
+        ]
+      ],
+      "voxels": [
+        [
+          82.0,
+          68.0,
+          85.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Head of fibula.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-9metf2ctgu",
+      "case": "knee-ct-ts-s1103",
+      "series": "ct",
+      "concept": "popliteal-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 76,
+      "view": {
+        "normal": [
+          0.017,
+          0.0571,
+          -0.9982
+        ],
+        "up": [
+          -0.03,
+          -0.9979,
+          -0.0576
+        ]
+      },
+      "points": [
+        [
+          -77.14,
+          -96.95,
+          -93.4
+        ]
+      ],
+      "voxels": [
+        [
+          66.0,
+          73.0,
+          128.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Filled with contrast (CT angiogram).",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-g53kmv0rj1",
+      "case": "knee-ct-ts-s1103",
+      "series": "ct",
+      "concept": "infrapatellar-fat-pad",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 87,
+      "view": {
+        "normal": [
+          0.9994,
+          -0.0311,
+          0.0153
+        ],
+        "up": [
+          -0.017,
+          -0.0571,
+          0.9982
+        ]
+      },
+      "points": [
+        [
+          -66.28,
+          -154.97,
+          -135.61
+        ]
+      ],
+      "voxels": [
+        [
+          58.0,
+          113.0,
+          102.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-44g0wbyv49",
+      "case": "knee-ct-ts-s1103",
+      "series": "ct",
+      "concept": "medial-head-of-gastrocnemius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 108,
+      "view": {
+        "normal": [
+          0.017,
+          0.0571,
+          -0.9982
+        ],
+        "up": [
+          -0.03,
+          -0.9979,
+          -0.0576
+        ]
+      },
+      "points": [
+        [
+          -44.0,
+          -68.16,
+          -140.78
+        ]
+      ],
+      "voxels": [
+        [
+          45.0,
+          55.0,
+          95.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-l6tyd1hsgz",
+      "case": "knee-ct-ts-s1103",
+      "series": "ct",
+      "concept": "lateral-head-of-gastrocnemius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 108,
+      "view": {
+        "normal": [
+          0.017,
+          0.0571,
+          -0.9982
+        ],
+        "up": [
+          -0.03,
+          -0.9979,
+          -0.0576
+        ]
+      },
+      "points": [
+        [
+          -93.47,
+          -66.62,
+          -141.54
+        ]
+      ],
+      "voxels": [
+        [
+          78.0,
+          55.0,
+          95.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    }
+  ]
+}

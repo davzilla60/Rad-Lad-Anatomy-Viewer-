@@ -1769,6 +1769,120 @@
       ]
     },
     {
+      "id": "knee-ct-ts-s1103",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s1103",
+      "region": "knee",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "TotalSegmentator v2 has no tibia, fibula or patella masks, so only CTs reaching below the knee help. Of the leg, whole-body and polytrauma CTs, seven extend at least 9 cm below the right femur; their right knees were compared on coronal and sagittal slices (12 December 2026). s1103 chosen: full right knee with patella, proximal tibia and fibula, no metal near the knee, arterial contrast (popliteal artery bright). Alternatives: s1104 (57 M; dataset label 'inflammation, extremity'), s0468 (76 M, 'unclear'). Rejected: s1121 (knee cut off by the field of view), s1226 (femur mask wrong), s0774 and s0287 (oblique or noisy knees). All TotalSegmentator v2 CTs are resampled to 1.5 mm.",
+      "meta": {
+        "study_type": "ct angiography pelvis-leg",
+        "age": 71,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom force",
+        "kvp": 80,
+        "pathology": "vascular, abdomen and pelvis (dataset label, not a radiologist review)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "sha256": "6adb3d2c8a6579e00a9b9ac41c5438c1e9866aa398dbd353b8d0b394e7e6fc45",
+          "bytes": 43232899,
+          "shape": [
+            283,
+            162,
+            851
+          ],
+          "spacing_mm": [
+            1.5,
+            1.5,
+            1.5
+          ],
+          "orientation": "RAS, about 3 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "affine": [
+            [
+              1.4991,
+              0.045,
+              0.0256,
+              -243.9109
+            ],
+            [
+              -0.0466,
+              1.4968,
+              0.0856,
+              -32.6771
+            ],
+            [
+              -0.0229,
+              -0.0864,
+              1.4973,
+              -606.4415
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "Hounsfield units (int16, no scaling); arterial contrast",
+          "crop": {
+            "voxels": [
+              [
+                140,
+                283
+              ],
+              [
+                0,
+                162
+              ],
+              [
+                222,
+                422
+              ]
+            ],
+            "shape": [
+              143,
+              162,
+              200
+            ],
+            "start_voxel": [
+            58,
+            92,
+            98
+          ],
+            "start_note": "Opens with the crosshair in the right knee joint, between the femoral condyles and the tibial plateau.",
+            "note": "Cut to the right knee: 300 mm from the mid thigh to the upper leg, the right leg only (the left leg is left out). Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "5904d97d884c2008900a4125f1d5e65baf225e857b2190c8421e1d80acc2de22",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (femur_right has larger RAS x than femur_left)",
+        "situs": "not checked (abdomen outside the crop)",
+        "field_of_view": "Mid thigh to the upper leg; the skin on the outer side of the knee and at the back just touches the edge of the scan, the bones are inside.",
+        "metal": "none in the crop (the only voxels above 2500 HU are far above the knee)",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: hand labels and the femur mask (TotalSegmentator output, model-assisted), and any degenerative change in the knee",
+        "Only the femur has a mask: the tibia, fibula, patella and soft tissues need reviewed hand annotations",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
       "id": "lumbar-mri-ts-s0100",
       "dataset": "totalsegmentator-mri-v3.0.0",
       "source_case": "s0100",
@@ -2186,6 +2300,360 @@
       },
       "outstanding": [
         "Named reviewer: the anatomy, the masks (TotalSegmentator output, model-assisted) and any hip or other pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "knee-mri-ts-s0529",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0529",
+      "region": "knee",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "From the 67 'mri knee' studies from University Hospital Basel ('usb'; meta.csv study_type), the adult right knees (the knee model is a right knee) were compared on a slice through the joint (12 December 2026). One adult study chosen per plane: s0529 sagittal proton density (56 M), s0083 coronal T1 (38 M) and s0292 axial proton density (42 M). Alternatives: sagittal s0562 (51 M, fat-suppressed), s0475 (31 M, 3D gradient echo), s0488 (28 F); coronal s0103, s0105, s0082 (fat-suppressed proton density); axial s0380 (50 F), s0440 (69 M). Not used: the left knees, the children's studies and the 'idc' studies, whose source licence is not traced. The MRI model labels only the femur at the knee: the other structures are draft hand landmarks.",
+      "meta": {
+        "age": 56,
+        "sex": "m",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 3500,
+        "echo_time_ms": 42.0,
+        "sequence": "Proton density (from TR/TE).",
+        "slice_thickness_mm": 3,
+        "split": "train",
+        "study_type": "mri knee",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "field_strength_t": 3,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "sagittal",
+          "orientation": "Sagittal acquisition along the first voxel axis, tilted about 24 degrees (an oblique sagittal along the ACL; sform_code 2, qform_code 0; xyzt_units unset, mm assumed). 29 slices, 3 mm thick every 3.6 mm.",
+          "sha256": "54f1335e2bcdce1ef87236074c6522962bf9bbc365478225fbf0b61efd3df1da",
+          "bytes": 8238270,
+          "shape": [
+            29,
+            448,
+            448
+          ],
+          "spacing_mm": [
+            3.6,
+            0.3348,
+            0.3348
+          ],
+          "affine": [
+            [
+              3.2996,
+              0.1334,
+              -0.012,
+              6.6605
+            ],
+            [
+              -1.4329,
+              0.3071,
+              0.0052,
+              -16.0856
+            ],
+            [
+              0.1401,
+              -0.0,
+              0.3346,
+              -83.6119
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 2936, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [
+              [
+                0,
+                29
+              ],
+              [
+                0,
+                448
+              ],
+              [
+                0,
+                448
+              ]
+            ],
+            "shape": [
+              29,
+              448,
+              448
+            ],
+            "start_voxel": [
+              15,
+              240,
+              210
+            ],
+            "start_note": "Opens through the intercondylar notch, near the anterior cruciate ligament.",
+            "note": "Whole study: no cut needed. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "8a74f86f78be1f56efe0208a25f9c0cfebc478d16553804fc5cd368278ab1ea6",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Right knee: only the femur_right mask is filled; the fibula lies on the lateral side, consistent with a right knee. No side marker in the image.",
+        "field_of_view": "Distal femur to the proximal tibia and fibular head, medial to lateral; 150 mm square.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft hand landmarks, the femur mask (TotalSegmentator output, model-assisted) and any meniscal, ligament or cartilage pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "knee-mri-ts-s0083",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0083",
+      "region": "knee",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "From the 67 'mri knee' studies from University Hospital Basel ('usb'; meta.csv study_type), the adult right knees (the knee model is a right knee) were compared on a slice through the joint (12 December 2026). One adult study chosen per plane: s0529 sagittal proton density (56 M), s0083 coronal T1 (38 M) and s0292 axial proton density (42 M). Alternatives: sagittal s0562 (51 M, fat-suppressed), s0475 (31 M, 3D gradient echo), s0488 (28 F); coronal s0103, s0105, s0082 (fat-suppressed proton density); axial s0380 (50 F), s0440 (69 M). Not used: the left knees, the children's studies and the 'idc' studies, whose source licence is not traced. The MRI model labels only the femur at the knee: the other structures are draft hand landmarks.",
+      "meta": {
+        "age": 38,
+        "sex": "m",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 499,
+        "echo_time_ms": 15.36,
+        "sequence": "T1-weighted (from TR/TE).",
+        "slice_thickness_mm": 3,
+        "split": "train",
+        "study_type": "mri knee",
+        "manufacturer": "ge",
+        "scanner_model": "SIGNA Pioneer",
+        "field_strength_t": 3,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "coronal",
+          "orientation": "Coronal acquisition along the second voxel axis, about 2 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed). 27 slices, 3 mm thick every 3.5 mm.",
+          "sha256": "38c0edde909f470da2a37ecfaf538f6ebd80ca2fe8df74102b9c2f10f3f1e1db",
+          "bytes": 9257485,
+          "shape": [
+            512,
+            27,
+            512
+          ],
+          "spacing_mm": [
+            0.3125,
+            3.5,
+            0.3125
+          ],
+          "affine": [
+            [
+              0.3123,
+              -0.133,
+              0.0022,
+              -9.8427
+            ],
+            [
+              0.0119,
+              3.4974,
+              -0.0013,
+              -13.7175
+            ],
+            [
+              -0.0021,
+              0.0159,
+              0.3125,
+              -77.1862
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 3335, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [
+              [
+                0,
+                512
+              ],
+              [
+                0,
+                27
+              ],
+              [
+                0,
+                512
+              ]
+            ],
+            "shape": [
+              512,
+              27,
+              512
+            ],
+            "start_voxel": [
+              250,
+              9,
+              215
+            ],
+            "start_note": "Opens at the joint line through the intercondylar notch.",
+            "note": "Whole study: no cut needed. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "587e0d2c3738996167a8a4e438209ceee578e651953a626f87cefaa1c4ad58cf",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Right knee: only the femur_right mask is filled; the fibula lies on the lateral side, consistent with a right knee. No side marker in the image.",
+        "field_of_view": "From behind the femoral condyles to the patella; 160 mm square.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft hand landmarks, the femur mask (TotalSegmentator output, model-assisted) and any meniscal, ligament or cartilage pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "knee-mri-ts-s0292",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0292",
+      "region": "knee",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "From the 67 'mri knee' studies from University Hospital Basel ('usb'; meta.csv study_type), the adult right knees (the knee model is a right knee) were compared on a slice through the joint (12 December 2026). One adult study chosen per plane: s0529 sagittal proton density (56 M), s0083 coronal T1 (38 M) and s0292 axial proton density (42 M). Alternatives: sagittal s0562 (51 M, fat-suppressed), s0475 (31 M, 3D gradient echo), s0488 (28 F); coronal s0103, s0105, s0082 (fat-suppressed proton density); axial s0380 (50 F), s0440 (69 M). Not used: the left knees, the children's studies and the 'idc' studies, whose source licence is not traced. The MRI model labels only the femur at the knee: the other structures are draft hand landmarks.",
+      "meta": {
+        "age": 42,
+        "sex": "m",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 3490,
+        "echo_time_ms": 40.0,
+        "sequence": "Proton density (from TR/TE).",
+        "slice_thickness_mm": 3,
+        "split": "train",
+        "study_type": "mri knee",
+        "manufacturer": "siemens",
+        "scanner_model": "Prisma",
+        "field_strength_t": 3,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "Axial acquisition along the third voxel axis, about 7 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed). 31 slices, 3 mm thick every 3.6 mm.",
+          "sha256": "d8e4607b81d3c3377f7ee98938ebc89b57f60e4eba4b6ea27d6bb4559a2e7ba7",
+          "bytes": 4784090,
+          "shape": [
+            384,
+            384,
+            31
+          ],
+          "spacing_mm": [
+            0.4167,
+            0.4167,
+            3.6
+          ],
+          "affine": [
+            [
+              -0.4119,
+              -0.0513,
+              -0.3147,
+              163.7191
+            ],
+            [
+              0.048,
+              -0.4122,
+              0.3283,
+              119.2999
+            ],
+            [
+              -0.0407,
+              0.0334,
+              3.5712,
+              -53.7598
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 1389, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [
+              [
+                0,
+                384
+              ],
+              [
+                0,
+                384
+              ],
+              [
+                0,
+                31
+              ]
+            ],
+            "shape": [
+              384,
+              384,
+              31
+            ],
+            "start_voxel": [
+              160,
+              180,
+              22
+            ],
+            "start_note": "Opens at the level of the patella.",
+            "note": "Whole study: no cut needed. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "ec444df0dc724d2cef8acf375d93f9298837c57e500d567a07d47a1f10332ea6",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Right knee: only the femur_right mask is filled; the fibula lies on the lateral side, consistent with a right knee. No side marker in the image.",
+        "field_of_view": "From the upper tibia and fibular head to above the patella; 160 mm square.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft hand landmarks, the femur mask (TotalSegmentator output, model-assisted) and any meniscal, ligament or cartilage pathology on the images",
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
       ]
     },

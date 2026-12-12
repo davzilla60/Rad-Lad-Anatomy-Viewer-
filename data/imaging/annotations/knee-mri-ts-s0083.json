@@ -1,0 +1,269 @@
+{
+  "case": "knee-mri-ts-s0083",
+  "grid": {
+    "shape": [
+      512,
+      27,
+      512
+    ],
+    "spacing_mm": [
+      0.3125,
+      3.5,
+      0.3125
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-9r13082fl2",
+      "case": "knee-mri-ts-s0083",
+      "series": "mri",
+      "concept": "medial-meniscus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.038,
+          -0.9993,
+          0.0045
+        ],
+        "up": [
+          -0.007,
+          0.0043,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -30.64,
+          -19.05,
+          -11.08
+        ]
+      ],
+      "voxels": [
+        [
+          132.0,
+          9.0,
+          212.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Body.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-tfwn5tm3mt",
+      "case": "knee-mri-ts-s0083",
+      "series": "mri",
+      "concept": "lateral-meniscus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.038,
+          -0.9993,
+          0.0045
+        ],
+        "up": [
+          -0.007,
+          0.0043,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -102.47,
+          -21.79,
+          -10.63
+        ]
+      ],
+      "voxels": [
+        [
+          362.0,
+          9.0,
+          215.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Body.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-3gxc6f6bou",
+      "case": "knee-mri-ts-s0083",
+      "series": "mri",
+      "concept": "posterior-cruciate-ligament",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.038,
+          -0.9993,
+          0.0045
+        ],
+        "up": [
+          -0.007,
+          0.0043,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -67.98,
+          -9.91,
+          2.06
+        ]
+      ],
+      "voxels": [
+        [
+          250.0,
+          6.0,
+          255.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-at0ep4otto",
+      "case": "knee-mri-ts-s0083",
+      "series": "mri",
+      "concept": "superficial-part-of-tibial-collateral-ligament",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.038,
+          -0.9993,
+          0.0045
+        ],
+        "up": [
+          -0.007,
+          0.0043,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -23.78,
+          -18.78,
+          -10.09
+        ]
+      ],
+      "voxels": [
+        [
+          110.0,
+          9.0,
+          215.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the thin dark band on the medial side.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-okf04ahrrc",
+      "case": "knee-mri-ts-s0083",
+      "series": "mri",
+      "concept": "tibia",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.038,
+          -0.9993,
+          0.0045
+        ],
+        "up": [
+          -0.007,
+          0.0043,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -70.45,
+          -20.67,
+          -33.85
+        ]
+      ],
+      "voxels": [
+        [
+          260.0,
+          9.0,
+          140.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    },
+    {
+      "id": "a-a18942q27l",
+      "case": "knee-mri-ts-s0083",
+      "series": "mri",
+      "concept": "fibula",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.038,
+          -0.9993,
+          0.0045
+        ],
+        "up": [
+          -0.007,
+          0.0043,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -106.67,
+          -11.62,
+          -48.2
+        ]
+      ],
+      "voxels": [
+        [
+          375.0,
+          6.0,
+          95.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Head of fibula.",
+      "created": "2026-12-12T12:00:00Z",
+      "modified": "2026-12-12T12:00:00Z"
+    }
+  ]
+}
