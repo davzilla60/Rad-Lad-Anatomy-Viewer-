@@ -1,0 +1,43 @@
+{
+  "id": "hip",
+  "description": "Hip and gluteal regional asset (iliac crest to the lesser trochanter, whole femur) for the Phase 2 hip module. Both sides, like the TotalSegmentator pelvis CTs. The bones (hip bone, femur, sacrum, coccyx), gluteal muscles, iliacus, psoas major and the femoral and sciatic neurovascular structures are taken by name so the CT and MRI labels have matching concepts; other muscles, ligaments, vessels and nerves come in when their centre lies in the hip box. Pelvic viscera, the pelvic floor, the lumbar spine and the abdominal wall are left out. The common iliac vessels are taken by name to match TotalSegmentator's iliac artery and vein masks.",
+  "side": "both",
+  "bbox_min": [
+    -0.17,
+    -0.07,
+    0.74
+  ],
+  "bbox_max": [
+    0.17,
+    0.12,
+    1.02
+  ],
+  "center_min": [
+    -0.16,
+    -0.065,
+    0.76
+  ],
+  "center_max": [
+    0.16,
+    0.115,
+    1.0
+  ],
+  "include_collections": [
+    "1: Skeletal system",
+    "3: Joints",
+    "4: Muscular system",
+    "5: Cardiovascular system",
+    "7: Nervous system & Sense organs"
+  ],
+  "include_name_regex": "^(Hip bone|Femur|Gluteus (maximus|medius|minimus) muscle|Iliacus muscle|Psoas major|Femoral (artery|vein|nerve)|Sciatic nerve|Piriformis muscle|Obturator (internus|externus)|Quadratus femoris muscle|Tensor fasciae latae( muscle)?|Common iliac (artery|vein))(\\.[lr])?$|^(Sacrum|Coccyx|Pubic symphysis)$",
+  "exclude_collections_any": [
+    "Head",
+    "Upper limb",
+    "Left upper limb",
+    "Right upper limb"
+  ],
+  "exclude_name_regex": "(?i)(hairs|nail plate|perionyx|vertebra|intervertebral|cauda|rib|abdominal oblique|transversus abdominis|rectus abdominis|pyramidalis|quadratus lumborum|bladder|vesical|rect(um|al)|uter|ovar|prostat|vagin|penis|penile|clitor|scrot|testi|urethr|ureter|sigmoid|colon|colic|ile(um|al)|c(a)?ecum|append|mesenteric|levator ani|coccygeus|anal |anus|ischioanal|pudend|perine|bulbospongiosus|ischiocavernosus|sphincter|fascia(?!e latae)|aponeurosis|inguinal|spermatic|round ligament|epigastric|lumbar (artery|vein)|iliolumbar|renal|gonad|saphenous|pubo-analis|genital branch|triradiate|biceps femoris)",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "max_subsurf_level": 1,
+  "output": "assets/models/regions/hip.glb"
+}

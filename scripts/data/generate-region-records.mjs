@@ -40,7 +40,7 @@ export function classify(node) {
   }
   if (cols.includes("7: Nervous system")) return { kind: "nerve", system: "nervous-peripheral" };
   if (cols.includes("4: Muscular system")) {
-    if (/fascia|aponeurosis/.test(name)) return { kind: "fascia", system: "fascial" };
+    if (/fascia(?!e latae)|aponeurosis/.test(name)) return { kind: "fascia", system: "fascial" }; // not tensor fasciae latae, a muscle
     if (/retinaculum/.test(name)) return { kind: "retinaculum", system: "fascial" };
     if (/sheath/.test(name)) return { kind: "tendon-sheath", system: "fascial" };
     if (/ligament/.test(name)) return { kind: "ligament", system: "fascial" };
@@ -113,8 +113,15 @@ function main() {
         if (!concept.regions.includes(r.id)) concept.regions.push(r.id);
       }
       const side = SIDE[n.laterality] ?? "unsided";
-      const instId = `${concept.id}.${side}@za-adult`;
-      const prev = instById.get(instId);
+      // One instance per concept, side and model. The plain id stays with the model that first had it; a structure
+      // that is also in another regional model (e.g. psoas major in both the lumbar spine and hip models) gets a
+      // second instance whose id names that model, so neither model loses it.
+      let instId = `${concept.id}.${side}@za-adult`;
+      let prev = instById.get(instId);
+      if (prev && prev.asset !== asset.id) {
+        instId = `${concept.id}.${side}@za-adult-${asset.id.replace(/^rl-model-/, "")}`;
+        prev = instById.get(instId);
+      }
       const inst = {
         id: instId,
         concept: concept.id,

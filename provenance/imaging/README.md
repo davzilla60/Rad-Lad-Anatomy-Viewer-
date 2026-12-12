@@ -294,6 +294,67 @@ Commons has no normal lumbar series by Mikael Häggström; this AP and lateral p
   lumbar but a thoracic T1), children's studies (s0865, s0886, s0956, s0970, s1147, s1156) and `idc` studies.
 - The owner's own spine studies (outside the repository) were not opened or used.
 
+## Hip imaging (12 December 2026)
+
+### Hip radiographs
+
+Found on Wikimedia Commons at the owner's request and downloaded with the owner's approval (12 December 2026).
+No normal lateral (frog-leg) hip film was found on Commons: the laterals there show a prosthesis, a fracture or a
+diseased hip, so the second view is a close-up AP of one normal hip.
+
+| Case | View | Commons file |
+|---|---|---|
+| `hip-xr-ap-pelvis-r1` | AP pelvis, both hips | [Medical X-Ray imaging TTY07 nevit.jpg](https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_TTY07_nevit.jpg) |
+| `hip-xr-ap-r1` | AP right hip (detail) | [X-ray of a normal hip.jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_hip.jpg) |
+
+- **Licences:** the pelvis film is own work by Nevit Dilmen (2011), CC BY-SA 3.0 Unported or GFDL 1.2+:
+  **attribution is required** and adaptations must be shared alike. Credit: © Nevit Dilmen, "Medical X-Ray imaging
+  TTY07 nevit", Wikimedia Commons, 2011, CC BY-SA 3.0. The hip detail is own work by Mikael Häggström (2019), CC0,
+  with a recorded note that written informed consent was obtained, including online publication.
+- **Files:** the originals, unchanged, in `local/imaging/<case>/xray.jpg` (copies in
+  `local/sources/wikimedia-hip-xr/`). SHA-1 matches the Commons record; SHA-256 is in `radiographs.json`.
+- **Side:** the pelvis film has an "R" marker on the viewer's left; paired labels carry their own `side`, which the
+  X-ray page now uses for the label's 3D link. The detail is the right hip of a 51-year-old woman whose left femoral
+  head has avascular necrosis (the author's description).
+- **Privacy:** no patient identifiers or burnt-in text seen (the pelvis film has a 4 cm scale bar).
+- **Labels:** draft points placed by Claude: 22 (pelvis) and 10 (hip detail). Not checked by a radiologist. The
+  right lesser trochanter on the pelvis film is less prominent than the left (the leg is probably slightly rotated).
+- Not used: the other Nevit Dilmen pelvis films (SQB07 is a child, TVF07 cuts the iliac crests, TRI07 has metal
+  objects beside the pelvis, TJC07 cuts the femurs); "Normal adult male human pelvis" (a 27 MB photograph of film,
+  shown in negative).
+
+### Hip CT
+
+- 55 "ct pelvis" and 4 "ct hip right" TotalSegmentator CTs; 57 have all 17 hip masks. Seven "no_pathology" scans
+  with no voxel above 2500 HU were compared on a coronal slice through the femoral heads.
+- **`s0971` → `hip-ct-ts-s0971`**: 67-year-old man, Siemens Somatom Force, 1.5 mm (resampled), whole scan (L3 to just
+  below the lesser trochanters); both iliac crests inside. Opens in the right femoral head.
+- Masks shown (25 on this scan): femurs, hip bones, gluteus maximus, medius and minimus, iliopsoas, iliac arteries and
+  veins (each side), sacrum, L3-L5, aorta, IVC.
+- Alternatives: s0442 (74 M), s0426 (42 M; the left iliac crest is cut by the top slice). Rejected: s0381, s1009,
+  s0611 (noisy), s0074 (bowel gas over the pelvis).
+
+### Hip MRI
+
+- Searched the University Hospital Basel ("usb") "mri hip", "mri pelvis hip" and "mri pelvis" studies; 50 have all
+  12 hip masks, most of them children's. One adult study chosen per plane.
+- **`s0668` → `hip-mri-ts-s0668`**: coronal T1 (TR 689 / TE 23 ms), 25-year-old man, Siemens Skyra 3 T, 32 slices
+  of 3 mm (every 3.3 mm), 0.63 mm in plane. The slab is 105 mm front to back, so most of the iliac vessels are
+  outside it.
+- **`s0208` → `hip-mri-ts-s0208`**: axial T2 (TR 8500 / TE 104 ms), 28-year-old woman, Siemens Skyra 3 T, 55 slices
+  of 3 mm, 0.63 mm in plane, tilted about 13 degrees. The hip bone masks reach the top slice, so the iliac crests are
+  probably cut.
+- Both open in the right femoral head. Alternatives: coronal s0200 (64 M, fat-suppressed T2), s0218 (64 F); axial
+  s0191 (23 M), s0298 (31 M, T1). Not used: s0160 (0.55 T, noisier), s0220 (artefact), children's and `idc` studies.
+
+### Label map changes
+
+- The CT and MRI label maps gained `femur`, `hip`, `gluteus_maximus/medius/minimus`, `iliac_artery` and `iliac_vena`
+  (left and right). Each iliac vessel mask maps to the common and external iliac vessels; the `iliopsoas` masks now
+  also map to iliacus.
+- The structure panel's "On a real scan" list now shows only cases from regions whose model holds the structure (it
+  listed every case of the dataset, e.g. the femur on shoulder CTs).
+
 ## Ankle MRI (9 December 2026)
 
 Searched both TotalSegmentator datasets for ankle imaging. Neither has any mask below the knee, so ankle structures

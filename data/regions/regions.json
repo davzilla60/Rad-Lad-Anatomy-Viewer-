@@ -27,7 +27,8 @@
       "hub_collections": ["Palm", "Region of hand", "Region of digits of hand", "Nail plate", "Nail"],
       "viewer": { "asset": "rl-model-wrist-hand-right", "sides": ["right"], "focus": ["third-metacarpal-bone", "proximal-phalanx-of-third-finger-of-hand", "first-metacarpal-bone", "fifth-metacarpal-bone"], "view": "anterior", "default_systems": ["skeletal"] }
     },
-    { "id": "hip", "name": "Hip and gluteal region", "group": "lower-limb", "status": "planned", "hub_collections": ["Gluteal region"], "hub_node_regex": "^Hip region" },
+    { "id": "hip", "name": "Hip and gluteal region", "group": "lower-limb", "status": "planned", "preview_status": "available", "hub_collections": ["Gluteal region"], "hub_node_regex": "^Hip region",
+      "viewer": { "asset": "rl-model-hip", "sides": ["right", "left"], "focus": ["hip-bone", "sacrum"], "view": "anterior", "default_systems": ["skeletal"] } },
     { "id": "thigh", "name": "Thigh", "group": "lower-limb", "status": "planned", "hub_collections": ["Anterior region of thigh", "Femoral region"] },
     { "id": "knee", "name": "Knee", "group": "lower-limb", "status": "planned", "hub_collections": ["Knee region", "Posterior region of knee"] },
     { "id": "lower-leg", "name": "Lower leg", "group": "lower-limb", "status": "planned", "hub_collections": ["Leg region", "Posterior region of leg"] },

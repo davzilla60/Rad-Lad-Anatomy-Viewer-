@@ -158,6 +158,13 @@
                     "probable"
                   ]
                 },
+                "side": {
+                  "description": "For a paired structure on a film that shows both sides: which side this label is. Used for the label's link to the 3D model.",
+                  "enum": [
+                    "left",
+                    "right"
+                  ]
+                },
                 "note": {
                   "type": "string"
                 }

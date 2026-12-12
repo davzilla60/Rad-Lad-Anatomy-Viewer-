@@ -1747,6 +1747,422 @@
         "Named reviewer: label positions and the level count",
         "Attribution text shown with the image (CC BY-SA 4.0) before any publication"
       ]
+    },
+    {
+      "id": "hip-xr-ap-pelvis-r1",
+      "region": "hip",
+      "side": "both",
+      "view": "AP pelvis",
+      "view_note": "Anteroposterior view of the pelvis and both hips, from the iliac crests to below the lesser trochanters. An 'R' marker is on the viewer's left, the patient's right (standard display).",
+      "side_basis": "Both sides on one film. The 'R' side marker on the image confirms the patient's right is on the viewer's left; paired labels carry their own side.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 12 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC BY-SA 3.0 (Creative Commons Attribution-ShareAlike 3.0 Unported); also offered under GFDL 1.2+",
+        "rights_status": "attribution and share-alike required (licence checked on the file page 12 December 2026)",
+        "basis": "Commons file page: own work by Nevit Dilmen, dual-licensed CC BY-SA 3.0 Unported and GFDL 1.2 or later, uploaded 21 December 2011.",
+        "note": "Downloaded 12 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: a medical X-ray image, may not be to scale; no age, sex or history given. Appears to be an adult (no open growth plates) with no metal. A 4 cm scale bar is burnt into the right edge; no patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_TTY07_nevit.jpg",
+        "author": "Nevit Dilmen (Wikimedia Commons user, own work)",
+        "attribution": "Required. Credit: © Nevit Dilmen, \"Medical X-Ray imaging TTY07 nevit.jpg\", Wikimedia Commons, 2011, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Adaptations must be shared under the same licence."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "7e6a4bacf0ac999f101877a2144f4c1a895544c7b98f6059d0cd6882b83f33c1",
+        "bytes": 1156799,
+        "width": 2486,
+        "height": 2035,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 12 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "iliac-crest-right",
+          "name": "Iliac crest (right)",
+          "concept": "hip-bone",
+          "point": [
+            408,
+            90
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "iliac-crest-left",
+          "name": "Iliac crest (left)",
+          "concept": "hip-bone",
+          "point": [
+            1883,
+            107
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "ilium-right",
+          "name": "Ilium, wing (right)",
+          "concept": "hip-bone",
+          "point": [
+            533,
+            444
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "ilium-left",
+          "name": "Ilium, wing (left)",
+          "concept": "hip-bone",
+          "point": [
+            1776,
+            444
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "sacrum",
+          "name": "Sacrum",
+          "concept": "sacrum",
+          "point": [
+            1208,
+            710
+          ],
+          "confidence": "probable",
+          "note": "Overlapped by bowel gas."
+        },
+        {
+          "id": "si-joint-right",
+          "name": "Sacroiliac joint (right)",
+          "concept": null,
+          "point": [
+            835,
+            550
+          ],
+          "confidence": "probable",
+          "note": "A joint, so it has no single bone to link to in 3D."
+        },
+        {
+          "id": "si-joint-left",
+          "name": "Sacroiliac joint (left)",
+          "concept": null,
+          "point": [
+            1403,
+            550
+          ],
+          "confidence": "probable",
+          "note": "A joint, so it has no single bone to link to in 3D."
+        },
+        {
+          "id": "acetabular-roof-right",
+          "name": "Acetabular roof (right)",
+          "concept": "hip-bone",
+          "point": [
+            550,
+            930
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "acetabular-roof-left",
+          "name": "Acetabular roof (left)",
+          "concept": "hip-bone",
+          "point": [
+            1650,
+            975
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "femoral-head-right",
+          "name": "Femoral head (right)",
+          "concept": "femur",
+          "point": [
+            540,
+            1090
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "femoral-head-left",
+          "name": "Femoral head (left)",
+          "concept": "femur",
+          "point": [
+            1650,
+            1150
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "femoral-neck-right",
+          "name": "Femoral neck (right)",
+          "concept": "femur",
+          "point": [
+            400,
+            1180
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "femoral-neck-left",
+          "name": "Femoral neck (left)",
+          "concept": "femur",
+          "point": [
+            1820,
+            1300
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "greater-trochanter-right",
+          "name": "Greater trochanter (right)",
+          "concept": "femur",
+          "point": [
+            160,
+            1130
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "greater-trochanter-left",
+          "name": "Greater trochanter (left)",
+          "concept": "femur",
+          "point": [
+            2050,
+            1250
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "lesser-trochanter-right",
+          "name": "Lesser trochanter (right)",
+          "concept": "femur",
+          "point": [
+            440,
+            1480
+          ],
+          "confidence": "probable",
+          "side": "right",
+          "note": "Less prominent than the left one: the right leg is probably slightly externally rotated."
+        },
+        {
+          "id": "lesser-trochanter-left",
+          "name": "Lesser trochanter (left)",
+          "concept": "femur",
+          "point": [
+            1735,
+            1530
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "obturator-foramen-right",
+          "name": "Obturator foramen (right)",
+          "concept": "hip-bone",
+          "point": [
+            870,
+            1400
+          ],
+          "confidence": "clear",
+          "side": "right",
+          "note": "A gap in the hip bone; the link opens the hip bone."
+        },
+        {
+          "id": "obturator-foramen-left",
+          "name": "Obturator foramen (left)",
+          "concept": "hip-bone",
+          "point": [
+            1323,
+            1350
+          ],
+          "confidence": "clear",
+          "side": "left",
+          "note": "A gap in the hip bone; the link opens the hip bone."
+        },
+        {
+          "id": "pubic-symphysis",
+          "name": "Pubic symphysis",
+          "concept": "pubic-symphysis",
+          "point": [
+            1092,
+            1350
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "ischial-tuberosity-right",
+          "name": "Ischial tuberosity (right)",
+          "concept": "hip-bone",
+          "point": [
+            800,
+            1560
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "ischial-tuberosity-left",
+          "name": "Ischial tuberosity (left)",
+          "concept": "hip-bone",
+          "point": [
+            1403,
+            1527
+          ],
+          "confidence": "clear",
+          "side": "left"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions, and whether the film is normal",
+        "Attribution text shown with the image (CC BY-SA 3.0) before any publication"
+      ]
+    },
+    {
+      "id": "hip-xr-ap-r1",
+      "region": "hip",
+      "side": "right",
+      "view": "AP hip",
+      "view_note": "Anteroposterior detail of the right hip, cropped by the author from an AP pelvis film. Patient's right is on the viewer's left.",
+      "side_basis": "The author states this is the normal contralateral (right) hip of a patient with avascular necrosis of the left femoral head; the full film carries 'Dx' and 'Sin' side markers.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 12 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 (public domain dedication)",
+        "rights_status": "cleared (CC0, checked on the file page 12 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, M.D., CC0 1.0, uploaded 22 July 2019. Consent note on the page: written informed consent was obtained from the individual, including online publication.",
+        "note": "Downloaded 12 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: the normal right hip of a 51-year-old woman (a nurse) with idiopathic avascular necrosis of the left femoral head. Pelvic phleboliths are visible. No patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_hip.jpg",
+        "author": "Mikael Häggström, M.D. (Wikimedia Commons user, own work)",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"X-ray of a normal hip.jpg\", Wikimedia Commons, 2019, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "c2a06c9fc97eaf8043478cd78dbf31b1585260efb0a3899a372f9168b0c6b013",
+        "bytes": 425056,
+        "width": 1263,
+        "height": 1071,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 12 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "acetabular-roof",
+          "name": "Acetabular roof",
+          "concept": "hip-bone",
+          "point": [
+            620,
+            95
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "femoral-head",
+          "name": "Femoral head",
+          "concept": "femur",
+          "point": [
+            640,
+            230
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "femoral-neck",
+          "name": "Femoral neck",
+          "concept": "femur",
+          "point": [
+            430,
+            320
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "greater-trochanter",
+          "name": "Greater trochanter",
+          "concept": "femur",
+          "point": [
+            180,
+            330
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lesser-trochanter",
+          "name": "Lesser trochanter",
+          "concept": "femur",
+          "point": [
+            515,
+            720
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "femoral-shaft",
+          "name": "Femoral shaft",
+          "concept": "femur",
+          "point": [
+            260,
+            920
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "teardrop",
+          "name": "Teardrop (acetabular floor)",
+          "concept": "hip-bone",
+          "point": [
+            750,
+            420
+          ],
+          "confidence": "probable",
+          "note": "A radiographic landmark: the medial wall of the acetabulum seen end-on."
+        },
+        {
+          "id": "superior-pubic-ramus",
+          "name": "Superior pubic ramus",
+          "concept": "hip-bone",
+          "point": [
+            1080,
+            420
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "obturator-foramen",
+          "name": "Obturator foramen",
+          "concept": "hip-bone",
+          "point": [
+            990,
+            500
+          ],
+          "confidence": "clear",
+          "note": "A gap in the hip bone; the link opens the hip bone."
+        },
+        {
+          "id": "ischial-tuberosity",
+          "name": "Ischial tuberosity",
+          "concept": "hip-bone",
+          "point": [
+            970,
+            730
+          ],
+          "confidence": "probable"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions",
+        "No lateral (frog-leg) hip view yet: none without a prosthesis, fracture or disease was found on Commons (12 December 2026)"
+      ]
     }
   ]
 }

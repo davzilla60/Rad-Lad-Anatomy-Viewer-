@@ -14,7 +14,7 @@ export function effectiveRegion(r: Region, buildMode: BuildInfo["mode"]): Region
 
 interface ImagingRegistry {
   datasets: { id: string; modality?: string; label_map?: { labels: { label: string; side: string | null; targets?: { concept: string }[] }[] } }[];
-  cases: { id: string; dataset: string; review_status: string }[];
+  cases: { id: string; dataset: string; review_status: string; region?: string }[];
 }
 
 export class DataStore {
@@ -132,7 +132,10 @@ export class DataStore {
       const labels = (ds.label_map?.labels ?? []).filter((l) => l.targets?.some((t) => t.concept === conceptId));
       if (!labels.length) continue;
       const best = [...labels].sort((a, b) => Number(b.side === side) - Number(a.side === side))[0];
-      for (const c of reg.cases.filter((c) => c.dataset === ds.id)) {
+      // A dataset's label map serves several regions (one TotalSegmentator map for shoulder, lumbar and hip scans), so
+      // list only the cases from regions whose model holds this structure: no femur on a shoulder CT.
+      const regions = this.concepts.get(conceptId)?.regions ?? [];
+      for (const c of reg.cases.filter((c) => c.dataset === ds.id && (!c.region || !regions.length || regions.includes(c.region)))) {
         out.push({ caseId: c.id, label: best.label, side: best.side, reviewStatus: c.review_status, modality: ds.modality ?? "CT" });
       }
     }

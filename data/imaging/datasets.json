@@ -204,15 +204,15 @@
           {
             "label": "iliopsoas_left",
             "side": "left",
-            "targets": [{ "za_object": "Psoas major.l", "concept": "psoas-major", "ta2": "2595", "concept_in_model": true, "object_in_model": true }],
-            "note": "TotalSegmentator's iliopsoas mask also covers iliacus below the iliac crest; in the lumbar region it is psoas major.",
+            "targets": [{ "za_object": "Psoas major.l", "concept": "psoas-major", "ta2": "2595", "concept_in_model": true, "object_in_model": true }, { "za_object": "Iliacus muscle.l", "concept": "iliacus-muscle", "ta2": "2594", "concept_in_model": true, "object_in_model": true }],
+            "note": "TotalSegmentator's iliopsoas mask is psoas major above the iliac crest and psoas major plus iliacus below it.",
             "concept_status": "extracted"
           },
           {
             "label": "iliopsoas_right",
             "side": "right",
-            "targets": [{ "za_object": "Psoas major.r", "concept": "psoas-major", "ta2": "2595", "concept_in_model": true, "object_in_model": true }],
-            "note": "TotalSegmentator's iliopsoas mask also covers iliacus below the iliac crest; in the lumbar region it is psoas major.",
+            "targets": [{ "za_object": "Psoas major.r", "concept": "psoas-major", "ta2": "2595", "concept_in_model": true, "object_in_model": true }, { "za_object": "Iliacus muscle.r", "concept": "iliacus-muscle", "ta2": "2594", "concept_in_model": true, "object_in_model": true }],
+            "note": "TotalSegmentator's iliopsoas mask is psoas major above the iliac crest and psoas major plus iliacus below it.",
             "concept_status": "extracted"
           },
           {
@@ -247,6 +247,94 @@
             "side": null,
             "targets": [{ "za_object": "Inferior vena cava (abdominal part)", "concept": "inferior-vena-cava-abdominal-part", "ta2": null, "concept_in_model": true, "object_in_model": true }],
             "concept_status": "extracted"
+          },
+          {
+            "label": "femur_left",
+            "side": "left",
+            "targets": [{ "za_object": "Femur.l", "concept": "femur", "ta2": "1360", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "hip_left",
+            "side": "left",
+            "targets": [{ "za_object": "Hip bone.l", "concept": "hip-bone", "ta2": "1307", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "gluteus_maximus_left",
+            "side": "left",
+            "targets": [{ "za_object": "Gluteus maximus muscle.l", "concept": "gluteus-maximus-muscle", "ta2": "2598", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "gluteus_medius_left",
+            "side": "left",
+            "targets": [{ "za_object": "Gluteus medius muscle.l", "concept": "gluteus-medius-muscle", "ta2": "2599", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "gluteus_minimus_left",
+            "side": "left",
+            "targets": [{ "za_object": "Gluteus minimus muscle.l", "concept": "gluteus-minimus-muscle", "ta2": "2600", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "iliac_artery_left",
+            "side": "left",
+            "targets": [{ "za_object": "Common iliac artery.l", "concept": "common-iliac-artery", "ta2": "4301", "concept_in_model": true, "object_in_model": true }, { "za_object": "External iliac artery.l", "concept": "external-iliac-artery", "ta2": "4357", "concept_in_model": true, "object_in_model": true }],
+            "note": "TotalSegmentator's iliac artery mask runs from the aortic bifurcation to the inguinal ligament: the common and external iliac arteries.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "iliac_vena_left",
+            "side": "left",
+            "targets": [{ "za_object": "Common iliac vein.l", "concept": "common-iliac-vein", "ta2": "5021", "concept_in_model": true, "object_in_model": true }, { "za_object": "External iliac vein.l", "concept": "external-iliac-vein", "ta2": "5050", "concept_in_model": true, "object_in_model": true }],
+            "note": "TotalSegmentator's iliac vein mask covers the common and external iliac veins.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "femur_right",
+            "side": "right",
+            "targets": [{ "za_object": "Femur.r", "concept": "femur", "ta2": "1360", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "hip_right",
+            "side": "right",
+            "targets": [{ "za_object": "Hip bone.r", "concept": "hip-bone", "ta2": "1307", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "gluteus_maximus_right",
+            "side": "right",
+            "targets": [{ "za_object": "Gluteus maximus muscle.r", "concept": "gluteus-maximus-muscle", "ta2": "2598", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "gluteus_medius_right",
+            "side": "right",
+            "targets": [{ "za_object": "Gluteus medius muscle.r", "concept": "gluteus-medius-muscle", "ta2": "2599", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "gluteus_minimus_right",
+            "side": "right",
+            "targets": [{ "za_object": "Gluteus minimus muscle.r", "concept": "gluteus-minimus-muscle", "ta2": "2600", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "iliac_artery_right",
+            "side": "right",
+            "targets": [{ "za_object": "Common iliac artery.r", "concept": "common-iliac-artery", "ta2": "4301", "concept_in_model": true, "object_in_model": true }, { "za_object": "External iliac artery.r", "concept": "external-iliac-artery", "ta2": "4357", "concept_in_model": true, "object_in_model": true }],
+            "note": "TotalSegmentator's iliac artery mask runs from the aortic bifurcation to the inguinal ligament: the common and external iliac arteries.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "iliac_vena_right",
+            "side": "right",
+            "targets": [{ "za_object": "Common iliac vein.r", "concept": "common-iliac-vein", "ta2": "5021", "concept_in_model": true, "object_in_model": true }, { "za_object": "External iliac vein.r", "concept": "external-iliac-vein", "ta2": "5050", "concept_in_model": true, "object_in_model": true }],
+            "note": "TotalSegmentator's iliac vein mask covers the common and external iliac veins.",
+            "concept_status": "extracted"
           }
         ],
         "not_available": "TotalSegmentator v2 has no rotator cuff, deltoid or other shoulder muscle labels, and no labels for joint capsule, labrum or ligaments.",
@@ -256,7 +344,8 @@
           "Z-Anatomy names the subclavian arteries and brachiocephalic veins by side ('Right subclavian artery'), so left and right are separate concepts, not one concept with two sides.",
           "The model is the right shoulder only (like the right wrist), so left-side objects are not in it.",
           "Lumbar spine labels (added 9 December 2026) target the lumbar spine model (assets/models/regions/lumbar-spine.glb), which has both sides; concept_in_model and object_in_model refer to that model.",
-          "TotalSegmentator's spinal_cord mask is not linked: below L1-L2 the canal holds the cauda equina, which it does not separate."
+          "TotalSegmentator's spinal_cord mask is not linked: below L1-L2 the canal holds the cauda equina, which it does not separate.",
+          "Hip labels (added 12 December 2026) target the hip model (assets/models/regions/hip.glb), which has both sides. The iliac artery and vein masks each map to the common and external iliac vessels, and the iliopsoas masks now also map to iliacus."
         ]
       }
     },
@@ -393,15 +482,15 @@
           {
             "label": "iliopsoas_left",
             "side": "left",
-            "targets": [{ "za_object": "Psoas major.l", "concept": "psoas-major", "ta2": "2595", "concept_in_model": true, "object_in_model": true }],
-            "note": "TotalSegmentator's iliopsoas mask also covers iliacus below the iliac crest; in the lumbar region it is psoas major.",
+            "targets": [{ "za_object": "Psoas major.l", "concept": "psoas-major", "ta2": "2595", "concept_in_model": true, "object_in_model": true }, { "za_object": "Iliacus muscle.l", "concept": "iliacus-muscle", "ta2": "2594", "concept_in_model": true, "object_in_model": true }],
+            "note": "TotalSegmentator's iliopsoas mask is psoas major above the iliac crest and psoas major plus iliacus below it.",
             "concept_status": "extracted"
           },
           {
             "label": "iliopsoas_right",
             "side": "right",
-            "targets": [{ "za_object": "Psoas major.r", "concept": "psoas-major", "ta2": "2595", "concept_in_model": true, "object_in_model": true }],
-            "note": "TotalSegmentator's iliopsoas mask also covers iliacus below the iliac crest; in the lumbar region it is psoas major.",
+            "targets": [{ "za_object": "Psoas major.r", "concept": "psoas-major", "ta2": "2595", "concept_in_model": true, "object_in_model": true }, { "za_object": "Iliacus muscle.r", "concept": "iliacus-muscle", "ta2": "2594", "concept_in_model": true, "object_in_model": true }],
+            "note": "TotalSegmentator's iliopsoas mask is psoas major above the iliac crest and psoas major plus iliacus below it.",
             "concept_status": "extracted"
           },
           {
@@ -423,12 +512,101 @@
             ],
             "note": "TotalSegmentator's autochthon mask is all the deep (intrinsic) back muscles together; linked to the two largest lumbar ones in the model.",
             "concept_status": "extracted"
+          },
+          {
+            "label": "femur_left",
+            "side": "left",
+            "targets": [{ "za_object": "Femur.l", "concept": "femur", "ta2": "1360", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "hip_left",
+            "side": "left",
+            "targets": [{ "za_object": "Hip bone.l", "concept": "hip-bone", "ta2": "1307", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "gluteus_maximus_left",
+            "side": "left",
+            "targets": [{ "za_object": "Gluteus maximus muscle.l", "concept": "gluteus-maximus-muscle", "ta2": "2598", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "gluteus_medius_left",
+            "side": "left",
+            "targets": [{ "za_object": "Gluteus medius muscle.l", "concept": "gluteus-medius-muscle", "ta2": "2599", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "gluteus_minimus_left",
+            "side": "left",
+            "targets": [{ "za_object": "Gluteus minimus muscle.l", "concept": "gluteus-minimus-muscle", "ta2": "2600", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "iliac_artery_left",
+            "side": "left",
+            "targets": [{ "za_object": "Common iliac artery.l", "concept": "common-iliac-artery", "ta2": "4301", "concept_in_model": true, "object_in_model": true }, { "za_object": "External iliac artery.l", "concept": "external-iliac-artery", "ta2": "4357", "concept_in_model": true, "object_in_model": true }],
+            "note": "TotalSegmentator's iliac artery mask runs from the aortic bifurcation to the inguinal ligament: the common and external iliac arteries.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "iliac_vena_left",
+            "side": "left",
+            "targets": [{ "za_object": "Common iliac vein.l", "concept": "common-iliac-vein", "ta2": "5021", "concept_in_model": true, "object_in_model": true }, { "za_object": "External iliac vein.l", "concept": "external-iliac-vein", "ta2": "5050", "concept_in_model": true, "object_in_model": true }],
+            "note": "TotalSegmentator's iliac vein mask covers the common and external iliac veins.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "femur_right",
+            "side": "right",
+            "targets": [{ "za_object": "Femur.r", "concept": "femur", "ta2": "1360", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "hip_right",
+            "side": "right",
+            "targets": [{ "za_object": "Hip bone.r", "concept": "hip-bone", "ta2": "1307", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "gluteus_maximus_right",
+            "side": "right",
+            "targets": [{ "za_object": "Gluteus maximus muscle.r", "concept": "gluteus-maximus-muscle", "ta2": "2598", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "gluteus_medius_right",
+            "side": "right",
+            "targets": [{ "za_object": "Gluteus medius muscle.r", "concept": "gluteus-medius-muscle", "ta2": "2599", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "gluteus_minimus_right",
+            "side": "right",
+            "targets": [{ "za_object": "Gluteus minimus muscle.r", "concept": "gluteus-minimus-muscle", "ta2": "2600", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "iliac_artery_right",
+            "side": "right",
+            "targets": [{ "za_object": "Common iliac artery.r", "concept": "common-iliac-artery", "ta2": "4301", "concept_in_model": true, "object_in_model": true }, { "za_object": "External iliac artery.r", "concept": "external-iliac-artery", "ta2": "4357", "concept_in_model": true, "object_in_model": true }],
+            "note": "TotalSegmentator's iliac artery mask runs from the aortic bifurcation to the inguinal ligament: the common and external iliac arteries.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "iliac_vena_right",
+            "side": "right",
+            "targets": [{ "za_object": "Common iliac vein.r", "concept": "common-iliac-vein", "ta2": "5021", "concept_in_model": true, "object_in_model": true }, { "za_object": "External iliac vein.r", "concept": "external-iliac-vein", "ta2": "5050", "concept_in_model": true, "object_in_model": true }],
+            "note": "TotalSegmentator's iliac vein mask covers the common and external iliac veins.",
+            "concept_status": "extracted"
           }
         ],
         "not_available": "Around the shoulder the MRI model labels only the humerus, scapula and clavicle. Rotator cuff, deltoid, biceps tendon, labrum, capsule, ligaments and vessels have no mask: they can only be shown as reviewed hand annotations.",
         "mapping_notes": [
           "Same mapping as the CT label map for these six labels.",
-          "Lumbar spine labels (added 9 December 2026) target the lumbar spine model, like the CT ones. The MRI model has one 'vertebrae' and one 'intervertebral_discs' mask, so each links to all the lumbar vertebrae or discs, not to one level."
+          "Lumbar spine labels (added 9 December 2026) target the lumbar spine model, like the CT ones. The MRI model has one 'vertebrae' and one 'intervertebral_discs' mask, so each links to all the lumbar vertebrae or discs, not to one level.",
+          "Hip labels (added 12 December 2026) use the same mapping as the CT label map: they target the hip model, the iliac artery and vein masks map to the common and external iliac vessels, and the iliopsoas masks now also map to iliacus."
         ]
       }
     },
@@ -1478,6 +1656,119 @@
       ]
     },
     {
+      "id": "hip-ct-ts-s0971",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s0971",
+      "region": "hip",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the 55 'ct pelvis' and 4 'ct hip right' studies (meta.csv study_type), 57 have all 17 hip masks (both femurs, hip bones, gluteus maximus, medius and minimus, iliopsoas, iliac arteries and veins, and the sacrum). Of the 'no_pathology' studies with no voxel above 2500 HU (no metal), seven were compared on a coronal slice through the femoral heads (12 December 2026). s0971 chosen: both iliac crests and the lesser trochanters inside the scan, low noise, no metal. Alternatives: s0442 (74 M, also full coverage), s0426 (42 M, left iliac crest cut by the top slice). Rejected: s0381, s1009 and s0611 (noisy), s0074 (bowel gas over the pelvis on the chosen slice; otherwise usable). All TotalSegmentator v2 CTs are resampled to 1.5 mm.",
+      "meta": {
+        "study_type": "ct pelvis",
+        "age": 67,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom force",
+        "kvp": 150,
+        "pathology": "no_pathology (dataset label, not a radiologist review)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "sha256": "ee8f3aad79e06e919caed3fed8057c3acc66f64bcd8bf0066de026b344365837",
+          "bytes": 12054071,
+          "shape": [
+            285,
+            285,
+            183
+          ],
+          "spacing_mm": [
+            1.5,
+            1.5,
+            1.5
+          ],
+          "orientation": "RAS, not oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "affine": [
+            [
+              1.5,
+              0.0,
+              0.0,
+              -224.582
+            ],
+            [
+              0.0,
+              1.5,
+              0.0,
+              -83.082
+            ],
+            [
+              0.0,
+              0.0,
+              1.5,
+              30.1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "Hounsfield units (int16, no scaling)",
+          "crop": {
+            "voxels": [
+              [
+                0,
+                285
+              ],
+              [
+                0,
+                285
+              ],
+              [
+                0,
+                183
+              ]
+            ],
+            "shape": [
+              285,
+              285,
+              183
+            ],
+            "start_voxel": [
+              224,
+              148,
+              60
+            ],
+            "start_note": "Opens with the crosshair in the right femoral head.",
+            "note": "Whole scan (274 mm, from the upper thighs below the lesser trochanters to L3): no cut needed. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "db4444cc793eee948524bdd9dccc0c434998411f9c44b9e090d0bfc54e4572b8",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (femur_left, hip_left and gluteus_maximus_left have smaller RAS x than the right ones)",
+        "situs": "not checked on this scan (liver and spleen are above the field of view)",
+        "field_of_view": "Upper thighs (just below the lesser trochanters) to the L3-L4 level; both iliac crests, both hip joints, the sacrum and coccyx region and the bladder are inside.",
+        "metal": "none (no voxel above 2500 HU)",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: anatomy of the masks (TotalSegmentator output, model-assisted), and any degenerative change in the hips",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
       "id": "lumbar-mri-ts-s0100",
       "dataset": "totalsegmentator-mri-v3.0.0",
       "source_case": "s0100",
@@ -1660,6 +1951,242 @@
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)",
         "The 'vertebrae' and 'intervertebral_discs' masks are one label each for all levels: single levels need hand annotations",
         "Count and record which vertebral levels the axial block covers"
+      ]
+    },
+    {
+      "id": "hip-mri-ts-s0668",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0668",
+      "region": "hip",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the 7 'mri hip', 10 'mri pelvis hip' and 53 'mri pelvis' studies from University Hospital Basel ('usb'; meta.csv study_type), 50 have all 12 hip masks (both femurs, hip bones, gluteus maximus, medius and minimus, and iliopsoas). Most are children's studies; the adult ones were compared on a slice through the femoral heads (12 December 2026). Chosen as one adult study per plane: s0668 coronal T1 (25 M, sharp, iliac wings to the upper thighs) and s0208 axial T2 (28 F, both femoral heads clear and symmetric). Alternatives: coronal s0200 (64 M, fat-suppressed T2, noisier), s0218 (64 F, 1.56 mm pixels); axial s0191 (23 M, T2), s0298 (31 M, T1). Not used: s0160 (0.55 T, noisier), s0220 (artefact over the pelvis), the children's studies and the 'idc' studies, whose source licence is not traced.",
+      "meta": {
+        "age": 25,
+        "sex": "m",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 689,
+        "echo_time_ms": 23,
+        "sequence": "T1-weighted (from TR/TE).",
+        "slice_thickness_mm": 3,
+        "split": "train",
+        "study_type": "mri pelvis",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "field_strength_t": 3,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "coronal",
+          "orientation": "Coronal acquisition along the second voxel axis, about 2 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed). 32 slices, 3 mm thick every 3.3 mm.",
+          "sha256": "c7ace808d7f542648f1b5c30617c9df376d4d508df724c024c2d2f7ce448c06f",
+          "bytes": 4550808,
+          "shape": [
+            320,
+            32,
+            320
+          ],
+          "spacing_mm": [
+            0.625,
+            3.3,
+            0.625
+          ],
+          "affine": [
+            [
+              0.6239,
+              0.0,
+              -0.0371,
+              -66.2068
+            ],
+            [
+              0.0,
+              3.3,
+              0.0,
+              -128.5655
+            ],
+            [
+              0.0371,
+              0.0,
+              0.6239,
+              -485.8422
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 3486, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [
+              [
+                0,
+                320
+              ],
+              [
+                0,
+                32
+              ],
+              [
+                0,
+                320
+              ]
+            ],
+            "shape": [
+              320,
+              32,
+              320
+            ],
+            "start_voxel": [
+              229,
+              16,
+              173
+            ],
+            "start_note": "Opens with the crosshair in the right femoral head.",
+            "note": "Whole study (105 mm front to back): no cut needed. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "bc9a8ee01a1df4a496c52cbea5ad3b242c562b09094535f4423ceb9badf7816f",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (femur_left, hip_left and gluteus_maximus_left have smaller RAS x than the right ones). No side marker in the image.",
+        "field_of_view": "Iliac wings and lower lumbar spine to the upper thighs; 105 mm front to back, so the front of the pubis and the back of gluteus maximus are at the edges. The iliac vessels are mostly outside the slab (left iliac masks empty).",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the anatomy, the masks (TotalSegmentator output, model-assisted) and any hip or other pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "hip-mri-ts-s0208",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0208",
+      "region": "hip",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the 7 'mri hip', 10 'mri pelvis hip' and 53 'mri pelvis' studies from University Hospital Basel ('usb'; meta.csv study_type), 50 have all 12 hip masks (both femurs, hip bones, gluteus maximus, medius and minimus, and iliopsoas). Most are children's studies; the adult ones were compared on a slice through the femoral heads (12 December 2026). Chosen as one adult study per plane: s0668 coronal T1 (25 M, sharp, iliac wings to the upper thighs) and s0208 axial T2 (28 F, both femoral heads clear and symmetric). Alternatives: coronal s0200 (64 M, fat-suppressed T2, noisier), s0218 (64 F, 1.56 mm pixels); axial s0191 (23 M, T2), s0298 (31 M, T1). Not used: s0160 (0.55 T, noisier), s0220 (artefact over the pelvis), the children's studies and the 'idc' studies, whose source licence is not traced.",
+      "meta": {
+        "age": 28,
+        "sex": "f",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 8500,
+        "echo_time_ms": 104,
+        "sequence": "T2-weighted (from TR/TE).",
+        "slice_thickness_mm": 3,
+        "split": "train",
+        "study_type": "mri pelvis",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "field_strength_t": 3,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "Axial acquisition along the third voxel axis, about 13 degrees oblique (tilted in the sagittal plane; sform_code 2, qform_code 0; xyzt_units unset, mm assumed). 55 slices, 3 mm.",
+          "sha256": "4f817a4a34c230dd36eb3a23d5d2e3bb363187f99e2c796fa955950c7ca43011",
+          "bytes": 9661113,
+          "shape": [
+            384,
+            384,
+            55
+          ],
+          "spacing_mm": [
+            0.625,
+            0.625,
+            3.0
+          ],
+          "affine": [
+            [
+              0.625,
+              0.0,
+              0.0,
+              -131.3422
+            ],
+            [
+              0.0,
+              0.6097,
+              -0.6595,
+              -143.0805
+            ],
+            [
+              0.0,
+              0.1374,
+              2.9266,
+              -223.9231
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 1505, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [
+              [
+                0,
+                384
+              ],
+              [
+                0,
+                384
+              ],
+              [
+                0,
+                55
+              ]
+            ],
+            "shape": [
+              384,
+              384,
+              55
+            ],
+            "start_voxel": [
+              300,
+              240,
+              22
+            ],
+            "start_note": "Opens with the crosshair in the right femoral head.",
+            "note": "Whole study (165 mm of slices): no cut needed. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "edc1c37fe155319009ba48f9100159b7b1bf78da9dc8878dce349edcb27a584f",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (femur_left, hip_left and gluteus_maximus_left have smaller RAS x than the right ones). No side marker in the image.",
+        "field_of_view": "Upper thighs to the iliac wings; the hip bone masks reach the top slice, so the iliac crests are probably cut off (not yet checked by eye).",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the anatomy, the masks (TotalSegmentator output, model-assisted) and any hip or other pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
       ]
     },
     {

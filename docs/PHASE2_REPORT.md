@@ -514,6 +514,24 @@ limited to what a named reviewer approved.
   opened at the mirror slice before).
 - Details: `provenance/imaging/README.md`, "Second lumbar CT: VerSe verse071".
 
+## Step 23: hip 3D model, X-rays, CT and MRI (12 December 2026)
+
+- **3D:** new model `assets/models/regions/hip.glb` (config `scripts/blender/configs/hip.json`, manifest
+  `rl-model-hip`): 157 structures, both sides: hip bones, femurs, sacrum, coccyx, pubic symphysis, gluteal and deep
+  hip muscles, tensor fasciae latae, iliacus, psoas, hip ligaments and bursae, iliac and femoral vessels, femoral,
+  obturator and sciatic nerves.
+- **Records:** `generate-region-records.mjs` dropped a structure from the second model that held it (psoas major,
+  sacrum and obturator nerve are in both the lumbar and hip models). Such a structure now gets a second instance whose
+  id names the model (`psoas-major.right@za-adult-hip`).
+- **CT:** `hip-ct-ts-s0971` (67 M, no pathology, no metal), 25 masks.
+- **MRI:** `hip-mri-ts-s0668` (coronal T1) and `hip-mri-ts-s0208` (axial T2).
+- **X-rays:** `hip-xr-ap-pelvis-r1` (Nevit Dilmen, **CC BY-SA 3.0, attribution required**, 22 draft labels) and
+  `hip-xr-ap-r1` (Mikael Häggström, CC0, 10 draft labels). No normal lateral hip film was found. Labels can now carry
+  a `side`, used for their 3D link on films that show both sides.
+- Label maps: hip labels added to the CT and MRI maps; iliopsoas also maps to iliacus. The "On a real scan" list is
+  limited to cases from regions whose model holds the structure.
+- Details: `provenance/imaging/README.md`, "Hip imaging".
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,
