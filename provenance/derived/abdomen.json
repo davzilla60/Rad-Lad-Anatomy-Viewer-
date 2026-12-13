@@ -1,0 +1,2645 @@
+{
+  "asset_output": "assets/models/regions/abdomen.glb",
+  "config_id": "abdomen",
+  "config": {
+    "id": "abdomen",
+    "description": "Abdomen: the abdominal organs, their main vessels and the abdominal wall, for the Phase 2 abdomen module. Everything is taken by name. Each organ also has its own preset, so it can be opened as a separate 3D view. Licence rule: nothing named kidney or renal is taken from Z-Anatomy, because it includes a non-commercial kidney (Lissie Cowley, CC BY-NC 4.0) and does not say which meshes use it. The kidneys, suprarenal glands, ureters and renal arteries come straight from BodyParts3D 4.0 (CC BY 4.0), as do the jejunum and ileum, which Z-Anatomy draws as one tube, and the stomach, whose Z-Anatomy mesh has a round window cut in its front wall. Neither source has a separate caecum, and neither has renal veins that can be used.",
+    "side": "both",
+    "bbox_min": [
+      -0.2,
+      -0.2,
+      0.75
+    ],
+    "bbox_max": [
+      0.2,
+      0.2,
+      1.5
+    ],
+    "include_collections": [],
+    "include_name_regex": "^(Liver|(Posterior|Left posterior lateral|Left anterior lateral|Left medial|Anterior medial|Anterior lateral|Posterior lateral|Posterior medial) segment of liver \\([IV]+\\)|Gallbladder|Bile duct|Pancreas|Pancreatic duct|Accessory pancreatic duct|Spleen|Oesophagus|Duodenum|Ascending colon|Transverse colon|Descending colon|Sigmoid colon|Vermiform appendix|Greater omentum|Lesser omentum|Mesocolon|Meso-appendix|Urinary bladder|Abdominal aorta|Coeliac trunk|Common hepatic artery|Proper hepatic artery|Gastroduodenal artery|Left gastric artery|Splenic artery|Superior mesenteric artery|Inferior mesenteric artery|(Right|Middle|Left) colic artery|Ileocolic artery|Marginal artery|Sigmoid arteries|Common iliac artery|Hepatic portal vein|Hepatic veins|Splenic vein|Superior mesenteric vein|Inferior mesenteric vein|Inferior vena cava \\((abdominal|thoracic) part\\)|Common iliac vein|Diaphragm|Rectus abdominis muscle|(External|Internal) abdominal oblique muscle|Transversus abdominis muscle|Linea alba|Psoas major|Quadratus lumborum muscle|Vertebra (T12|L[1-5])|Sacrum|Hip bone|(Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth) rib)(\\.[lr])?$",
+    "exclude_collections_any": [
+      "Head"
+    ],
+    "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+    "max_subsurf_level": 1,
+    "output": "assets/models/regions/abdomen.glb",
+    "no_subsurf_name_regex": "^(Diaphragm|Transversus abdominis|External abdominal|Internal abdominal|Rectus abdominis|Psoas|Quadratus)",
+    "concept_names": {
+      "Sigmoid colon": "Rectum",
+      "Descending colon": "Descending and sigmoid colon"
+    },
+    "bodyparts3d": {
+      "source": "src-bodyparts3d-4.0",
+      "archive": "partof_BP3D_4.0_obj_99.zip",
+      "archive_sha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+      "transform": {
+        "scale": [
+          1,
+          1,
+          1.0757
+        ],
+        "offset_m": [
+          0,
+          0.0982,
+          -0.0153
+        ]
+      },
+      "transform_basis": "Z-Anatomy stretched the same BodyParts3D body by 7.6% in height. Measured from the gallbladder and duodenum, which are in both: after this transform the duodenum matches within 0.1 mm (median) and the gallbladder within 1.3 mm.",
+      "structures": [
+        {
+          "name": "Kidney.r",
+          "fma": "FMA7204",
+          "files": [
+            "FJ3147"
+          ],
+          "tissue": "Kidney",
+          "kind": "organ",
+          "system": "urinary"
+        },
+        {
+          "name": "Kidney.l",
+          "fma": "FMA7205",
+          "files": [
+            "FJ3145"
+          ],
+          "tissue": "Kidney",
+          "kind": "organ",
+          "system": "urinary"
+        },
+        {
+          "name": "Ureter.r",
+          "fma": "FMA15571",
+          "files": [
+            "FJ3146"
+          ],
+          "tissue": "Urinary",
+          "kind": "duct",
+          "system": "urinary"
+        },
+        {
+          "name": "Ureter.l",
+          "fma": "FMA15572",
+          "files": [
+            "FJ3144"
+          ],
+          "tissue": "Urinary",
+          "kind": "duct",
+          "system": "urinary"
+        },
+        {
+          "name": "Suprarenal gland.r",
+          "fma": "FMA15629",
+          "files": [
+            "FJ3130"
+          ],
+          "tissue": "Suprarenal",
+          "kind": "organ",
+          "system": "endocrine"
+        },
+        {
+          "name": "Suprarenal gland.l",
+          "fma": "FMA15630",
+          "files": [
+            "FJ3129"
+          ],
+          "tissue": "Suprarenal",
+          "kind": "organ",
+          "system": "endocrine"
+        },
+        {
+          "name": "Renal artery.r",
+          "fma": "FMA14752",
+          "files": [
+            "FJ2038"
+          ],
+          "tissue": "Artery",
+          "kind": "artery",
+          "system": "cardiovascular-arterial"
+        },
+        {
+          "name": "Renal artery.l",
+          "fma": "FMA14753",
+          "files": [
+            "FJ2046"
+          ],
+          "tissue": "Artery",
+          "kind": "artery",
+          "system": "cardiovascular-arterial"
+        },
+        {
+          "name": "Jejunum",
+          "fma": "FMA7207",
+          "files": [
+            "FJ2606",
+            "FJ2607",
+            "FJ2608",
+            "FJ2609",
+            "FJ2610",
+            "FJ2611",
+            "FJ2612",
+            "FJ2613",
+            "FJ2614",
+            "FJ2615",
+            "FJ2616",
+            "FJ2617",
+            "FJ2618",
+            "FJ2619",
+            "FJ2620",
+            "FJ2621",
+            "FJ2622",
+            "FJ2623",
+            "FJ2624",
+            "FJ2625",
+            "FJ2626",
+            "FJ2627",
+            "FJ2628"
+          ],
+          "tissue": "SmallBowel",
+          "kind": "organ",
+          "system": "digestive"
+        },
+        {
+          "name": "Ileum",
+          "fma": "FMA7208",
+          "files": [
+            "FJ2574",
+            "FJ2575",
+            "FJ2576",
+            "FJ2577",
+            "FJ2578",
+            "FJ2579",
+            "FJ2580",
+            "FJ2581",
+            "FJ2582",
+            "FJ2583",
+            "FJ2584",
+            "FJ2585",
+            "FJ2586",
+            "FJ2587",
+            "FJ2588",
+            "FJ2589",
+            "FJ2590",
+            "FJ2591",
+            "FJ2592",
+            "FJ2593",
+            "FJ2594",
+            "FJ2595",
+            "FJ2596",
+            "FJ2597",
+            "FJ2598",
+            "FJ2599",
+            "FJ2600",
+            "FJ2601",
+            "FJ2602",
+            "FJ2603",
+            "FJ2604",
+            "FJ2605"
+          ],
+          "tissue": "Ileum",
+          "kind": "organ",
+          "system": "digestive"
+        },
+        {
+          "name": "Stomach",
+          "fma": "FMA7148",
+          "files": [
+            "FJ2564"
+          ],
+          "tissue": "Stomach",
+          "kind": "organ",
+          "system": "digestive"
+        }
+      ]
+    }
+  },
+  "source_file": "Startup.blend",
+  "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+  "blender_version": "5.3.0",
+  "output_sha256": "9d16c837be6d9fa6db8da35af89ed24f0b260acb27d33698ad2412525249c515",
+  "output_bytes": 13499280,
+  "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
+  "excluded_restricted_matches": [],
+  "node_count": 99,
+  "triangles_total": 532586,
+  "nodes": [
+    {
+      "node": "Abdominal aorta",
+      "source_object": "Abdominal aorta",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 174,
+      "triangles": 336
+    },
+    {
+      "node": "Accessory pancreatic duct",
+      "source_object": "Accessory pancreatic duct",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "Gallbladder"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1020,
+      "triangles": 2040
+    },
+    {
+      "node": "Anterior lateral segment of liver (VI)",
+      "source_object": "Anterior lateral segment of liver (VI)",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive system",
+        "Liver",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Organ-6"
+      ],
+      "tissues": [
+        "LiverSegment6"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1678,
+      "triangles": 3352
+    },
+    {
+      "node": "Anterior medial segment of liver (V)",
+      "source_object": "Anterior medial segment of liver (V)",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive system",
+        "Liver",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Organ-5"
+      ],
+      "tissues": [
+        "LiverSegment5"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1773,
+      "triangles": 3538
+    },
+    {
+      "node": "Ascending colon",
+      "source_object": "Ascending colon",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive canal",
+        "Digestive system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Intestine"
+      ],
+      "tissues": [
+        "Colon"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2202,
+      "triangles": 4400
+    },
+    {
+      "node": "Bile duct",
+      "source_object": "Bile duct",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Gallbladder"
+      ],
+      "tissues": [
+        "Gallbladder"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 174,
+      "triangles": 336
+    },
+    {
+      "node": "Coeliac trunk",
+      "source_object": "Coeliac trunk",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Common hepatic artery",
+      "source_object": "Common hepatic artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Common iliac artery.l",
+      "source_object": "Common iliac artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Common iliac artery.r",
+      "source_object": "Common iliac artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Common iliac vein.l",
+      "source_object": "Common iliac vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Common iliac vein.r",
+      "source_object": "Common iliac vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Descending colon",
+      "source_object": "Descending colon",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive canal",
+        "Digestive system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Intestine"
+      ],
+      "tissues": [
+        "Colon"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3116,
+      "triangles": 6232,
+      "concept_name": "Descending and sigmoid colon"
+    },
+    {
+      "node": "Diaphragm",
+      "source_object": "Diaphragm",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Diaphragm",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 4796,
+      "triangles": 9592
+    },
+    {
+      "node": "Duodenum",
+      "source_object": "Duodenum",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive canal",
+        "Digestive system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Intestine"
+      ],
+      "tissues": [
+        "SmallBowel"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 887,
+      "triangles": 1750
+    },
+    {
+      "node": "Eighth rib.l",
+      "source_object": "Eighth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 4137,
+      "triangles": 8270
+    },
+    {
+      "node": "Eighth rib.r",
+      "source_object": "Eighth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 4137,
+      "triangles": 8270
+    },
+    {
+      "node": "Eleventh rib.l",
+      "source_object": "Eleventh rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Floating ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 2519,
+      "triangles": 5034
+    },
+    {
+      "node": "Eleventh rib.r",
+      "source_object": "Eleventh rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Floating ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 2519,
+      "triangles": 5034
+    },
+    {
+      "node": "External abdominal oblique muscle.l",
+      "source_object": "External abdominal oblique muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Abdominal part of muscular system",
+        "Muscles",
+        "Muscles of abdomen",
+        "Superficial muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 14811,
+      "triangles": 29622
+    },
+    {
+      "node": "External abdominal oblique muscle.r",
+      "source_object": "External abdominal oblique muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Abdominal part of muscular system",
+        "Muscles",
+        "Muscles of abdomen",
+        "Superficial muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 14811,
+      "triangles": 29622
+    },
+    {
+      "node": "Gallbladder",
+      "source_object": "Gallbladder",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Gallbladder"
+      ],
+      "tissues": [
+        "Gallbladder"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 363,
+      "triangles": 722
+    },
+    {
+      "node": "Gastroduodenal artery",
+      "source_object": "Gastroduodenal artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Greater omentum",
+      "source_object": "Greater omentum",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Peritoneal structures",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Peritoneum"
+      ],
+      "tissues": [
+        "Peritoneum"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 9882,
+      "triangles": 19760
+    },
+    {
+      "node": "Hepatic portal vein",
+      "source_object": "Hepatic portal vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Hepatic veins",
+      "source_object": "Hepatic veins",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 60,
+      "triangles": 96
+    },
+    {
+      "node": "Hip bone.l",
+      "source_object": "Hip bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Bony pelvis",
+        "Left lower limb",
+        "Pelvis"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Bone-6",
+        "Bone-7",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 1894,
+      "triangles": 3788
+    },
+    {
+      "node": "Hip bone.r",
+      "source_object": "Hip bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Bony pelvis",
+        "Pelvis",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Bone-6",
+        "Bone-7",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 1894,
+      "triangles": 3788
+    },
+    {
+      "node": "Ileocolic artery",
+      "source_object": "Ileocolic artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Inferior mesenteric artery",
+      "source_object": "Inferior mesenteric artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "node": "Inferior mesenteric vein",
+      "source_object": "Inferior mesenteric vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 174,
+      "triangles": 336
+    },
+    {
+      "node": "Inferior vena cava (abdominal part)",
+      "source_object": "Inferior vena cava (abdominal part)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Inferior vena cava (thoracic part)",
+      "source_object": "Inferior vena cava (thoracic part)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Internal abdominal oblique muscle.l",
+      "source_object": "Internal abdominal oblique muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Abdominal part of muscular system",
+        "Muscles",
+        "Muscles of abdomen",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 14411,
+      "triangles": 28869
+    },
+    {
+      "node": "Internal abdominal oblique muscle.r",
+      "source_object": "Internal abdominal oblique muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Abdominal part of muscular system",
+        "Muscles",
+        "Muscles of abdomen",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 14411,
+      "triangles": 28869
+    },
+    {
+      "node": "Left anterior lateral segment of liver (III)",
+      "source_object": "Left anterior lateral segment of liver (III)",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive system",
+        "Liver",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Organ-3"
+      ],
+      "tissues": [
+        "LiverSegment3"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1724,
+      "triangles": 3444
+    },
+    {
+      "node": "Left colic artery",
+      "source_object": "Left colic artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Left gastric artery",
+      "source_object": "Left gastric artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 132,
+      "triangles": 240
+    },
+    {
+      "node": "Left medial segment of liver (IV)",
+      "source_object": "Left medial segment of liver (IV)",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive system",
+        "Liver",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Organ-4"
+      ],
+      "tissues": [
+        "LiverSegment4"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2410,
+      "triangles": 4772
+    },
+    {
+      "node": "Left posterior lateral segment of liver (II)",
+      "source_object": "Left posterior lateral segment of liver (II)",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive system",
+        "Liver",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Organ-2"
+      ],
+      "tissues": [
+        "LiverSegment2"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1660,
+      "triangles": 3316
+    },
+    {
+      "node": "Lesser omentum",
+      "source_object": "Lesser omentum",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Peritoneal structures",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Peritoneum"
+      ],
+      "tissues": [
+        "Peritoneum"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 634,
+      "triangles": 1264
+    },
+    {
+      "node": "Linea alba",
+      "source_object": "Linea alba",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Abdominal part of muscular system",
+        "Muscles",
+        "Muscles of abdomen",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 171,
+      "triangles": 338
+    },
+    {
+      "node": "Liver",
+      "source_object": "Liver",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Organ",
+        "Ligament"
+      ],
+      "tissues": [
+        "Liver"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 6200,
+      "triangles": 12270
+    },
+    {
+      "node": "Marginal artery",
+      "source_object": "Marginal artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 822,
+      "triangles": 1584
+    },
+    {
+      "node": "Meso-appendix",
+      "source_object": "Meso-appendix",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Peritoneum"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 236,
+      "triangles": 468
+    },
+    {
+      "node": "Mesocolon",
+      "source_object": "Mesocolon",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Peritoneal structures",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Peritoneum"
+      ],
+      "tissues": [
+        "Peritoneum"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2038,
+      "triangles": 4072
+    },
+    {
+      "node": "Middle colic artery",
+      "source_object": "Middle colic artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 204,
+      "triangles": 384
+    },
+    {
+      "node": "Ninth rib.l",
+      "source_object": "Ninth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 3891,
+      "triangles": 7778
+    },
+    {
+      "node": "Ninth rib.r",
+      "source_object": "Ninth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 3891,
+      "triangles": 7778
+    },
+    {
+      "node": "Oesophagus",
+      "source_object": "Oesophagus",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive canal",
+        "Digestive system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Oesophagus"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2784,
+      "triangles": 5568
+    },
+    {
+      "node": "Pancreas",
+      "source_object": "Pancreas",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "Pancreas"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2613,
+      "triangles": 5222
+    },
+    {
+      "node": "Pancreatic duct",
+      "source_object": "Pancreatic duct",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "Gallbladder"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 4932,
+      "triangles": 9864
+    },
+    {
+      "node": "Posterior lateral segment of liver (VII)",
+      "source_object": "Posterior lateral segment of liver (VII)",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive system",
+        "Liver",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Organ-7"
+      ],
+      "tissues": [
+        "LiverSegment7"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1196,
+      "triangles": 2388
+    },
+    {
+      "node": "Posterior medial segment of liver (VIII)",
+      "source_object": "Posterior medial segment of liver (VIII)",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive system",
+        "Liver",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Organ-8"
+      ],
+      "tissues": [
+        "LiverSegment8"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1782,
+      "triangles": 3560
+    },
+    {
+      "node": "Posterior segment of liver (I)",
+      "source_object": "Posterior segment of liver (I)",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive system",
+        "Liver",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Organ-1"
+      ],
+      "tissues": [
+        "LiverSegment1"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1306,
+      "triangles": 2608
+    },
+    {
+      "node": "Proper hepatic artery",
+      "source_object": "Proper hepatic artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 378,
+      "triangles": 720
+    },
+    {
+      "node": "Psoas major.l",
+      "source_object": "Psoas major.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2737,
+      "triangles": 5474
+    },
+    {
+      "node": "Psoas major.r",
+      "source_object": "Psoas major.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2737,
+      "triangles": 5474
+    },
+    {
+      "node": "Quadratus lumborum muscle.l",
+      "source_object": "Quadratus lumborum muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Abdominal part of muscular system",
+        "Back",
+        "Muscles",
+        "Muscles of abdomen",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1416,
+      "triangles": 2832
+    },
+    {
+      "node": "Quadratus lumborum muscle.r",
+      "source_object": "Quadratus lumborum muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Abdominal part of muscular system",
+        "Back",
+        "Muscles",
+        "Muscles of abdomen",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1416,
+      "triangles": 2832
+    },
+    {
+      "node": "Rectus abdominis muscle.l",
+      "source_object": "Rectus abdominis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Abdominal part of muscular system",
+        "Muscles",
+        "Muscles of abdomen",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 10304,
+      "triangles": 20604
+    },
+    {
+      "node": "Rectus abdominis muscle.r",
+      "source_object": "Rectus abdominis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Abdominal part of muscular system",
+        "Muscles",
+        "Muscles of abdomen",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 10304,
+      "triangles": 20604
+    },
+    {
+      "node": "Right colic artery",
+      "source_object": "Right colic artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 276,
+      "triangles": 528
+    },
+    {
+      "node": "Sacrum",
+      "source_object": "Sacrum",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Abdomen",
+        "Axial skeleton",
+        "Back",
+        "Bony pelvis",
+        "Pelvis",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 5832,
+      "triangles": 11676
+    },
+    {
+      "node": "Seventh rib.l",
+      "source_object": "Seventh rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 4890,
+      "triangles": 9776
+    },
+    {
+      "node": "Seventh rib.r",
+      "source_object": "Seventh rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 4890,
+      "triangles": 9776
+    },
+    {
+      "node": "Sigmoid arteries",
+      "source_object": "Sigmoid arteries",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 774,
+      "triangles": 1488
+    },
+    {
+      "node": "Sigmoid colon",
+      "source_object": "Sigmoid colon",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive canal",
+        "Digestive system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Intestine"
+      ],
+      "tissues": [
+        "Colon"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1716,
+      "triangles": 3432,
+      "concept_name": "Rectum"
+    },
+    {
+      "node": "Spleen",
+      "source_object": "Spleen",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Lymphoid system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Organ"
+      ],
+      "tissues": [
+        "Spleen"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 667,
+      "triangles": 1330
+    },
+    {
+      "node": "Splenic artery",
+      "source_object": "Splenic artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 762,
+      "triangles": 1440
+    },
+    {
+      "node": "Splenic vein",
+      "source_object": "Splenic vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 834,
+      "triangles": 1584
+    },
+    {
+      "node": "Superior mesenteric artery",
+      "source_object": "Superior mesenteric artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1080,
+      "triangles": 2064
+    },
+    {
+      "node": "Superior mesenteric vein",
+      "source_object": "Superior mesenteric vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 486,
+      "triangles": 960
+    },
+    {
+      "node": "Tenth rib.l",
+      "source_object": "Tenth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 3515,
+      "triangles": 7026
+    },
+    {
+      "node": "Tenth rib.r",
+      "source_object": "Tenth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 3515,
+      "triangles": 7026
+    },
+    {
+      "node": "Transverse colon",
+      "source_object": "Transverse colon",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive canal",
+        "Digestive system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Intestine"
+      ],
+      "tissues": [
+        "Colon"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2100,
+      "triangles": 4200
+    },
+    {
+      "node": "Transversus abdominis muscle.l",
+      "source_object": "Transversus abdominis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Abdominal part of muscular system",
+        "Muscles",
+        "Muscles of abdomen",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 17164,
+      "triangles": 34328
+    },
+    {
+      "node": "Transversus abdominis muscle.r",
+      "source_object": "Transversus abdominis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Abdominal part of muscular system",
+        "Muscles",
+        "Muscles of abdomen",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 17164,
+      "triangles": 34328
+    },
+    {
+      "node": "Twelfth rib.l",
+      "source_object": "Twelfth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Floating ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 1503,
+      "triangles": 3002
+    },
+    {
+      "node": "Twelfth rib.r",
+      "source_object": "Twelfth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Floating ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 1503,
+      "triangles": 3002
+    },
+    {
+      "node": "Urinary bladder",
+      "source_object": "Urinary bladder",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Pelvis",
+        "Trunk",
+        "Urinary system"
+      ],
+      "source_materials": [
+        "Organ"
+      ],
+      "tissues": [
+        "Urinary"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1520,
+      "triangles": 3036
+    },
+    {
+      "node": "Vermiform appendix",
+      "source_object": "Vermiform appendix",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Intestine"
+      ],
+      "tissues": [
+        "Colon"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 223,
+      "triangles": 442
+    },
+    {
+      "node": "Vertebra L1",
+      "source_object": "Vertebra L1",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Abdomen",
+        "Axial skeleton",
+        "Back",
+        "Lumbar vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1581,
+      "triangles": 3162
+    },
+    {
+      "node": "Vertebra L2",
+      "source_object": "Vertebra L2",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Abdomen",
+        "Axial skeleton",
+        "Back",
+        "Lumbar vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1344,
+      "triangles": 2688
+    },
+    {
+      "node": "Vertebra L3",
+      "source_object": "Vertebra L3",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Abdomen",
+        "Axial skeleton",
+        "Back",
+        "Lumbar vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1600,
+      "triangles": 3160
+    },
+    {
+      "node": "Vertebra L4",
+      "source_object": "Vertebra L4",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Abdomen",
+        "Axial skeleton",
+        "Back",
+        "Lumbar vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1902,
+      "triangles": 3804
+    },
+    {
+      "node": "Vertebra L5",
+      "source_object": "Vertebra L5",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Abdomen",
+        "Axial skeleton",
+        "Back",
+        "Lumbar vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2016,
+      "triangles": 4032
+    },
+    {
+      "node": "Vertebra T12",
+      "source_object": "Vertebra T12",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1293,
+      "triangles": 2586
+    },
+    {
+      "node": "Kidney.r",
+      "source": "src-bodyparts3d-4.0",
+      "source_object": "Kidney.r",
+      "source_ids": [
+        "FMA7204"
+      ],
+      "source_files": [
+        {
+          "file": "FJ3147.obj",
+          "sha256": "d3c03d2b6e9fbc9d4c0cc2076f3be1e38b548f77a1e13c501ada79b37efc47ab"
+        }
+      ],
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "organ",
+      "system": "urinary",
+      "tissues": [
+        "Kidney"
+      ],
+      "laterality": "right",
+      "vertices": 1157,
+      "triangles": 2310
+    },
+    {
+      "node": "Kidney.l",
+      "source": "src-bodyparts3d-4.0",
+      "source_object": "Kidney.l",
+      "source_ids": [
+        "FMA7205"
+      ],
+      "source_files": [
+        {
+          "file": "FJ3145.obj",
+          "sha256": "4e899aa3cbfdcca06bb329123fccfbce5227fedeb6038a064e65a4b0a9db0c7d"
+        }
+      ],
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "organ",
+      "system": "urinary",
+      "tissues": [
+        "Kidney"
+      ],
+      "laterality": "left",
+      "vertices": 1493,
+      "triangles": 2982
+    },
+    {
+      "node": "Ureter.r",
+      "source": "src-bodyparts3d-4.0",
+      "source_object": "Ureter.r",
+      "source_ids": [
+        "FMA15571"
+      ],
+      "source_files": [
+        {
+          "file": "FJ3146.obj",
+          "sha256": "72328b8bf65ae1103fc0b4e11ef2b2c689f2dcf421c62876a0feb3c4501d4bab"
+        }
+      ],
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "duct",
+      "system": "urinary",
+      "tissues": [
+        "Urinary"
+      ],
+      "laterality": "right",
+      "vertices": 964,
+      "triangles": 1924
+    },
+    {
+      "node": "Ureter.l",
+      "source": "src-bodyparts3d-4.0",
+      "source_object": "Ureter.l",
+      "source_ids": [
+        "FMA15572"
+      ],
+      "source_files": [
+        {
+          "file": "FJ3144.obj",
+          "sha256": "1d18fa6fb23c41d25cc9a78e8587a128489f4eb2af1dfd46c55c024b8b55b4c5"
+        }
+      ],
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "duct",
+      "system": "urinary",
+      "tissues": [
+        "Urinary"
+      ],
+      "laterality": "left",
+      "vertices": 1033,
+      "triangles": 2062
+    },
+    {
+      "node": "Suprarenal gland.r",
+      "source": "src-bodyparts3d-4.0",
+      "source_object": "Suprarenal gland.r",
+      "source_ids": [
+        "FMA15629"
+      ],
+      "source_files": [
+        {
+          "file": "FJ3130.obj",
+          "sha256": "cb51da37c71aa4379f8edb810f50394f265491f04d7b33477a218598c7ec6abb"
+        }
+      ],
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "organ",
+      "system": "endocrine",
+      "tissues": [
+        "Suprarenal"
+      ],
+      "laterality": "right",
+      "vertices": 1146,
+      "triangles": 2288
+    },
+    {
+      "node": "Suprarenal gland.l",
+      "source": "src-bodyparts3d-4.0",
+      "source_object": "Suprarenal gland.l",
+      "source_ids": [
+        "FMA15630"
+      ],
+      "source_files": [
+        {
+          "file": "FJ3129.obj",
+          "sha256": "9440f4f1a3dad422f3094aefbba6706f45947605bb928843b63bcec91866bb9a"
+        }
+      ],
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "organ",
+      "system": "endocrine",
+      "tissues": [
+        "Suprarenal"
+      ],
+      "laterality": "left",
+      "vertices": 1998,
+      "triangles": 3992
+    },
+    {
+      "node": "Renal artery.r",
+      "source": "src-bodyparts3d-4.0",
+      "source_object": "Renal artery.r",
+      "source_ids": [
+        "FMA14752"
+      ],
+      "source_files": [
+        {
+          "file": "FJ2038.obj",
+          "sha256": "31fabe27d8dda3a22d05ada3b3232aa02b527cfea54f08363be6a385aa2da7f5"
+        }
+      ],
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "artery",
+      "system": "cardiovascular-arterial",
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 105,
+      "triangles": 206
+    },
+    {
+      "node": "Renal artery.l",
+      "source": "src-bodyparts3d-4.0",
+      "source_object": "Renal artery.l",
+      "source_ids": [
+        "FMA14753"
+      ],
+      "source_files": [
+        {
+          "file": "FJ2046.obj",
+          "sha256": "40d442a808a7ae9fb727a7c8d494a1afef8b407e93ecdac142bc224ae803440c"
+        }
+      ],
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "artery",
+      "system": "cardiovascular-arterial",
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 146,
+      "triangles": 288
+    },
+    {
+      "node": "Jejunum",
+      "source": "src-bodyparts3d-4.0",
+      "source_object": "Jejunum",
+      "source_ids": [
+        "FMA7207"
+      ],
+      "source_files": [
+        {
+          "file": "FJ2606.obj",
+          "sha256": "484e14e425eeaaf0bced05a223ef2f54a5262f5dfa6b65be15bb675ee66410dc"
+        },
+        {
+          "file": "FJ2607.obj",
+          "sha256": "3cf285d55c2cf529b98bc4e96d2e077990ce833103414a732ea902b2ee026e48"
+        },
+        {
+          "file": "FJ2608.obj",
+          "sha256": "0b9244208ace728f371a47ce4553d0d9988d1d71911bc963d04218cf4a8c1b73"
+        },
+        {
+          "file": "FJ2609.obj",
+          "sha256": "8743e36dab226954ee5816790bb86dbfdddcb250c17c74d7b7ebf94320f1bcaf"
+        },
+        {
+          "file": "FJ2610.obj",
+          "sha256": "cfd2e43fbec685cf5ce5568830087a387a8fbd1419e6669e4a70e6fbae5adace"
+        },
+        {
+          "file": "FJ2611.obj",
+          "sha256": "fa4991b7eef0f8e0973aedfa712eef8263b5f3b0db5ad6389ddea2ac592481c3"
+        },
+        {
+          "file": "FJ2612.obj",
+          "sha256": "b11ad5ec162d5f4dafba15aa41bd22c3ce26797d7dcf18d34c62eb2ba52a36bd"
+        },
+        {
+          "file": "FJ2613.obj",
+          "sha256": "aa2a5cfa3190af5ac3a5f1f0596d8bd3574cba1f065e833a3f9125e25a27dbc6"
+        },
+        {
+          "file": "FJ2614.obj",
+          "sha256": "7166060c465214e1669b2d84ddb2a992d7c8ae1e953c4a866f8e92371d26b275"
+        },
+        {
+          "file": "FJ2615.obj",
+          "sha256": "245385ea9d5bc0acca667dcf907ae46608805d54a70a0b4f3843e313cd2f7f7f"
+        },
+        {
+          "file": "FJ2616.obj",
+          "sha256": "627928c556c3ee094b61bf04f94c9c7d505ba0eb1551e34d9dd2e84ad6770e0d"
+        },
+        {
+          "file": "FJ2617.obj",
+          "sha256": "54d59db19840e8c9ddb349d5ba110ca4da7f587583ab7e28f70f346599360e24"
+        },
+        {
+          "file": "FJ2618.obj",
+          "sha256": "2ea8bfb598fc9f67a8213091353dd0e18400a3129d64d111e40ac8f0f7138339"
+        },
+        {
+          "file": "FJ2619.obj",
+          "sha256": "814f5574c3b628a09be833bc905039c23cde5d37660bdd44d283a63a72647b91"
+        },
+        {
+          "file": "FJ2620.obj",
+          "sha256": "acf33007b323ce808c74db7c3c4115894f9f0829610e3b3abf86a8ba84f745f8"
+        },
+        {
+          "file": "FJ2621.obj",
+          "sha256": "aa8388e2333b60e634a7de9f235b579648cf9b45f07b072c1137fd0faac454f5"
+        },
+        {
+          "file": "FJ2622.obj",
+          "sha256": "69a83bc7fccf510effd450b589ccb1e0b3e0b50ad10d0d2b82384e2b71862d45"
+        },
+        {
+          "file": "FJ2623.obj",
+          "sha256": "139efbecfb922551092dd4ca4e168409103497a2a4dba056f0471476dbaffda3"
+        },
+        {
+          "file": "FJ2624.obj",
+          "sha256": "0dea4a3f46b6db34226d7ff5bb8c2af8376c7114df63f90acde4f1161fef75f5"
+        },
+        {
+          "file": "FJ2625.obj",
+          "sha256": "c80f98d57e12371609a988806fca36079dc4080b09fd206a6f6c114286a3d3bf"
+        },
+        {
+          "file": "FJ2626.obj",
+          "sha256": "ad296632223db93e49f24019f8d818ec241c7838b78cedac205883dc9213021f"
+        },
+        {
+          "file": "FJ2627.obj",
+          "sha256": "1464e5009f3592aac2df9aa9f6e3d1c1c33827c2ef4a2fb9fb829f143f9416ed"
+        },
+        {
+          "file": "FJ2628.obj",
+          "sha256": "d9ddfaef7b76460ab5c91ea20bc1e689e463ce3bce12c2d259dd28c81c111955"
+        }
+      ],
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "organ",
+      "system": "digestive",
+      "tissues": [
+        "SmallBowel"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3059,
+      "triangles": 6026
+    },
+    {
+      "node": "Ileum",
+      "source": "src-bodyparts3d-4.0",
+      "source_object": "Ileum",
+      "source_ids": [
+        "FMA7208"
+      ],
+      "source_files": [
+        {
+          "file": "FJ2574.obj",
+          "sha256": "e3c915e19ea6e6400be2aa35cb212606eec2d23114cfeb628617789964b8dbb4"
+        },
+        {
+          "file": "FJ2575.obj",
+          "sha256": "7200abacfd3e5a8f45f400e396240a4f232033aa1b884c065772a4ff92dd3e5c"
+        },
+        {
+          "file": "FJ2576.obj",
+          "sha256": "675ec8ad2cf0d68f322ec6c17925bef2bf786f198901336eeaa525067da2c1bc"
+        },
+        {
+          "file": "FJ2577.obj",
+          "sha256": "c84c395c714adb10fa72fcb9c79c91dee5d6d93567046070ce37888a816886c1"
+        },
+        {
+          "file": "FJ2578.obj",
+          "sha256": "e6305a16c9ee5eb6b66fba0b42fffb09d68c85c448b883ce44f534c0df69d55a"
+        },
+        {
+          "file": "FJ2579.obj",
+          "sha256": "d504455be8c49bb790aa0f835ce14d104e88e6052051be71779ebf1cc96a5235"
+        },
+        {
+          "file": "FJ2580.obj",
+          "sha256": "cd6618a2d4c40d2f1f809bb1d00b42f3df31bf5e3c6c58d1da3a7e5a321a24a0"
+        },
+        {
+          "file": "FJ2581.obj",
+          "sha256": "e45abef81b18c2d1e09dcea2ac7a96ae306bc7dd389bfbc50a61c0f9ab8b0ffe"
+        },
+        {
+          "file": "FJ2582.obj",
+          "sha256": "bde29a809ee000e0e1850513417543835361a1e82f83cffbbf9e450757c52091"
+        },
+        {
+          "file": "FJ2583.obj",
+          "sha256": "38b2da6c0386ef7face25d0df6908cff33683818d955510ab3f0f28a08e2ac19"
+        },
+        {
+          "file": "FJ2584.obj",
+          "sha256": "8a169e77e3d2b147883103a43dd951727af8609146baf52e821a7125b5015050"
+        },
+        {
+          "file": "FJ2585.obj",
+          "sha256": "812bca5070dc84b9ad65b974d958ca9f96ff0fa5066fe0d6a4b74f4c063e5424"
+        },
+        {
+          "file": "FJ2586.obj",
+          "sha256": "1a4bbda360135f95c9e668095c011f13ff63650e7269a13205b55e81a0532a9a"
+        },
+        {
+          "file": "FJ2587.obj",
+          "sha256": "578572f4b81280c14d03dcadd37b4f30b740371c2bbb14558b788e84135fb838"
+        },
+        {
+          "file": "FJ2588.obj",
+          "sha256": "b944cb5e90ab9eb8bc51a61a80f74e42fc37ee809c7d0bec6c03ed8880e67db8"
+        },
+        {
+          "file": "FJ2589.obj",
+          "sha256": "84e96a780799919284d231180e1e7ce28ebc61882d1c8e7655ec76dc1c2335c9"
+        },
+        {
+          "file": "FJ2590.obj",
+          "sha256": "abe7eba69d356a19b3ed1e0f10a6f9833a41a21a5f24f7c910a93131da425d16"
+        },
+        {
+          "file": "FJ2591.obj",
+          "sha256": "4425446c7db1b3e3d47bf6aba6fcf9bd82492b62b87f0dccd9c71148ad980a14"
+        },
+        {
+          "file": "FJ2592.obj",
+          "sha256": "c4c1f18a9c758ca46653d3306eace3365a72795ab8a26ff8ebc89581764a9888"
+        },
+        {
+          "file": "FJ2593.obj",
+          "sha256": "0486d28ee2857e36d0c52185102c5b53b3202730e32c5553bb0825dbc83118c4"
+        },
+        {
+          "file": "FJ2594.obj",
+          "sha256": "e72fc455923dbf6793c4154029fb6bc9b964e9c73b53cfdf4294c7f2f1eab938"
+        },
+        {
+          "file": "FJ2595.obj",
+          "sha256": "bc55b73b374f92d348aed1121e8b9e81905938b1baa84d5d196c2561a066f5ab"
+        },
+        {
+          "file": "FJ2596.obj",
+          "sha256": "db713c3ab2164f84601903c7d17f1b22f8d63b73e42388a65c80451f272b0ef0"
+        },
+        {
+          "file": "FJ2597.obj",
+          "sha256": "5bdf99f3591fc41bc0fa9314675480478f7853bbc209605b3e34f2da51a844d5"
+        },
+        {
+          "file": "FJ2598.obj",
+          "sha256": "1c0cf3b4be497ce2c2caa617de6af3372620dfa0bc6eeeb1b3003f26e2113f87"
+        },
+        {
+          "file": "FJ2599.obj",
+          "sha256": "9fe171a9aec43aae6dbb61ffa6b1f53db2d3fc0770f1c57469f0e4b4fb57762f"
+        },
+        {
+          "file": "FJ2600.obj",
+          "sha256": "84729e980750e7476725f0a2a31dc16877d031d814dbdd9912a307ef372bf966"
+        },
+        {
+          "file": "FJ2601.obj",
+          "sha256": "7b0f678ba106e7b993c8879324d2dfb04fbf1a3d9f2bcfbbd96b84da284d4fb3"
+        },
+        {
+          "file": "FJ2602.obj",
+          "sha256": "05b76a8613f8bd99c6c790c290b1c946b80f61a74a14dd801c468c184d49e216"
+        },
+        {
+          "file": "FJ2603.obj",
+          "sha256": "9b4c42c8f937f814714ef89b83b43d195a28fea08a2ec4f692c01c3ad68fac1d"
+        },
+        {
+          "file": "FJ2604.obj",
+          "sha256": "badce862ddad8a5561a628d2fd562d9fd5d66f9941a2db2a318eba9d98b85e8f"
+        },
+        {
+          "file": "FJ2605.obj",
+          "sha256": "4f925240091bf35deff804953d6db40a8465232750d9011d970f690579efcc7d"
+        }
+      ],
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "organ",
+      "system": "digestive",
+      "tissues": [
+        "Ileum"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 4150,
+      "triangles": 8172
+    },
+    {
+      "node": "Stomach",
+      "source": "src-bodyparts3d-4.0",
+      "source_object": "Stomach",
+      "source_ids": [
+        "FMA7148"
+      ],
+      "source_files": [
+        {
+          "file": "FJ2564.obj",
+          "sha256": "279c5db153eb940e4ce5381ea766bc5bf4959d0282bdc99cbf52d45114011f25"
+        }
+      ],
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "organ",
+      "system": "digestive",
+      "tissues": [
+        "Stomach"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 907,
+      "triangles": 1810
+    }
+  ]
+}

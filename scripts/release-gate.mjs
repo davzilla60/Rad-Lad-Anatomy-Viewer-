@@ -48,6 +48,7 @@ export function runGate({ preview = false } = {}) {
   }
 
   // Derived files: checksums must match the provenance sidecar; no restricted structures.
+  // Kidneys taken straight from BodyParts3D 4.0 (CC BY 4.0) are allowed: only Z-Anatomy's may be the non-commercial one.
   const restricted = /inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal/i;
   for (const id of closure) {
     const a = byId.get(id);
@@ -60,7 +61,7 @@ export function runGate({ preview = false } = {}) {
       const sidecar = sidecarPath ? readJson(sidecarPath) : null;
       const expected = f.sha256 === "SEE_SIDECAR" ? sidecar?.output_sha256 : f.sha256;
       if (sha !== expected) blockers.push(`${id}: checksum mismatch for ${f.path} (re-run extraction or update provenance)`);
-      for (const n of sidecar?.nodes || []) if (restricted.test(n.node)) blockers.push(`${id}: restricted-source structure '${n.node}' present`);
+      for (const n of sidecar?.nodes || []) if (restricted.test(n.node) && n.source !== "src-bodyparts3d-4.0") blockers.push(`${id}: restricted-source structure '${n.node}' present`);
     }
   }
   if (!existsSync(join(ROOT, "LICENSE"))) blockers.push("LICENSE missing");

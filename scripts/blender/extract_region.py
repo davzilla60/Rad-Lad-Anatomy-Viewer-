@@ -18,6 +18,10 @@ What it does (reproducibly, from the original source file):
   6. Writes a sidecar JSON listing every exported node with its source object name,
      source collections, tissue, laterality and vertex/triangle counts.
 
+Optionally (config key "bodyparts3d") it also adds named meshes straight from the BodyParts3D 4.0
+archive (CC BY 4.0, --bodyparts3d <folder of FJ*.obj files>), scaled and moved onto the Z-Anatomy body.
+They are used where Z-Anatomy's own mesh is licence-restricted (kidneys) or missing (ileum).
+
 The sidecar is the provenance link between the derived asset and the original atlas.
 """
 from __future__ import annotations
@@ -29,6 +33,7 @@ import re
 import sys
 from pathlib import Path
 
+import bmesh
 import bpy
 import mathutils
 
@@ -44,7 +49,54 @@ TISSUE_COLOURS = {
     "Nerve": (0.95, 0.85, 0.25, 1.0),
     "Skin": (0.90, 0.72, 0.62, 1.0),
     "Other": (0.70, 0.70, 0.70, 1.0),
+    # Organs (Z-Anatomy "8: Visceral systems" and the spleen): told apart by object name, see ORGAN_RULES.
+    "Liver": (0.50, 0.20, 0.15, 1.0),
+    "LiverSegment1": (0.80, 0.45, 0.35, 1.0),
+    "LiverSegment2": (0.90, 0.70, 0.35, 1.0),
+    "LiverSegment3": (0.60, 0.72, 0.38, 1.0),
+    "LiverSegment4": (0.35, 0.65, 0.58, 1.0),
+    "LiverSegment5": (0.38, 0.55, 0.78, 1.0),
+    "LiverSegment6": (0.55, 0.45, 0.75, 1.0),
+    "LiverSegment7": (0.78, 0.45, 0.65, 1.0),
+    "LiverSegment8": (0.65, 0.55, 0.45, 1.0),
+    "Gallbladder": (0.25, 0.50, 0.28, 1.0),
+    "Pancreas": (0.88, 0.68, 0.42, 1.0),
+    "Spleen": (0.45, 0.20, 0.36, 1.0),
+    "Stomach": (0.85, 0.58, 0.52, 1.0),
+    "SmallBowel": (0.90, 0.66, 0.58, 1.0),
+    "Ileum": (0.82, 0.54, 0.52, 1.0),
+    "Colon": (0.74, 0.52, 0.42, 1.0),
+    "Oesophagus": (0.80, 0.50, 0.46, 1.0),
+    "Kidney": (0.58, 0.26, 0.22, 1.0),
+    "Suprarenal": (0.90, 0.74, 0.35, 1.0),
+    "Urinary": (0.88, 0.78, 0.50, 1.0),
+    "Peritoneum": (0.92, 0.84, 0.62, 1.0),
 }
+
+ORGAN_RULES = [
+    (r"segment of liver \(I\)", "LiverSegment1"),
+    (r"segment of liver \(II\)", "LiverSegment2"),
+    (r"segment of liver \(III\)", "LiverSegment3"),
+    (r"segment of liver \(IV\)", "LiverSegment4"),
+    (r"segment of liver \(V\)", "LiverSegment5"),
+    (r"segment of liver \(VI\)", "LiverSegment6"),
+    (r"segment of liver \(VII\)", "LiverSegment7"),
+    (r"segment of liver \(VIII\)", "LiverSegment8"),
+    (r"^Liver$", "Liver"),
+    (r"Gallbladder|Bile duct", "Gallbladder"),
+    (r"^Pancreas$", "Pancreas"),
+    (r"pancreatic duct", "Gallbladder"),
+    (r"^Spleen$", "Spleen"),
+    (r"omentum|Mesocolon|Meso-appendix", "Peritoneum"),
+    (r"taenia", "Ligament"),
+    (r"Stomach", "Stomach"),
+    (r"Duodenum|Jejunum", "SmallBowel"),
+    (r"colon|appendix", "Colon"),
+    (r"Oesophagus", "Oesophagus"),
+    (r"^Suprarenal gland", "Suprarenal"),
+    (r"^Kidney", "Kidney"),
+    (r"Ureter|Urinary bladder|Renal pelvis", "Urinary"),
+]
 
 TISSUE_RULES = [
     (r"cartil", "Cartilage"),
@@ -63,7 +115,11 @@ SIDE_SUFFIX = re.compile(r"\.(l|r)$")
 TOP_LEVEL = re.compile(r"^\d+: ")
 
 
-def tissue_for(material_name: str | None, object_cols: list[str]) -> str:
+def tissue_for(material_name: str | None, object_cols: list[str], object_name: str = "") -> str:
+    if {"8: Visceral systems", "6: Lymphoid organs"} & set(object_cols):
+        for pattern, tissue in ORGAN_RULES:
+            if re.search(pattern, object_name, re.IGNORECASE):
+                return tissue
     probe = (material_name or "").lower()
     for pattern, tissue in TISSUE_RULES:
         if re.search(pattern, probe):
@@ -150,14 +206,40 @@ def select_objects(cfg: dict) -> list:
     return chosen, rejected_restricted
 
 
-def cap_subsurf(objs, max_level: int, curve_resolution: int, curve_bevel_resolution: int):
+def cap_subsurf(objs, max_level: int, curve_resolution: int, curve_bevel_resolution: int, plain: str | None = None):
+    """plain: names whose subdivision is switched off (large sheets that are dense enough already)."""
     for obj in objs:
         if obj.type == "CURVE":
             obj.data.resolution_u = min(obj.data.resolution_u, curve_resolution)
             obj.data.bevel_resolution = min(obj.data.bevel_resolution, curve_bevel_resolution)
         for mod in obj.modifiers:
             if mod.type == "SUBSURF":
-                mod.levels = min(mod.levels, max_level)
+                mod.levels = 0 if plain and re.search(plain, obj.name) else min(mod.levels, max_level)
+
+
+def bodyparts3d_mesh(folder: Path, spec: dict, transform: dict):
+    """One structure from one or more BodyParts3D OBJ files (mm), moved onto the Z-Anatomy body (m)."""
+    verts, faces, files = [], [], []
+    for file_id in spec["files"]:
+        raw = (folder / f"{file_id}.obj").read_bytes()
+        files.append({"file": f"{file_id}.obj", "sha256": hashlib.sha256(raw).hexdigest()})
+        start = len(verts)
+        for line in raw.decode("ascii", "replace").splitlines():
+            if line.startswith("v "):
+                co = [float(v) / 1000 for v in line.split()[1:4]]
+                verts.append(tuple(co[i] * transform["scale"][i] + transform["offset_m"][i] for i in range(3)))
+            elif line.startswith("f "):
+                faces.append(tuple(int(v.split("/")[0]) - 1 + start for v in line.split()[1:]))
+    mesh = bpy.data.meshes.new(spec["name"])
+    mesh.from_pydata(verts, [], faces)
+    mesh.validate()
+    bm = bmesh.new()
+    bm.from_mesh(mesh)
+    bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=0.0002)  # joins the segments of one bowel loop
+    bm.to_mesh(mesh)
+    bm.free()
+    mesh.polygons.foreach_set("use_smooth", [True] * len(mesh.polygons))
+    return mesh, files
 
 
 def main():
@@ -166,6 +248,7 @@ def main():
     ap.add_argument("--source", required=True)
     ap.add_argument("--config", required=True)
     ap.add_argument("--repo", default=".")
+    ap.add_argument("--bodyparts3d", help="folder with the BodyParts3D 4.0 OBJ files (only for configs that use them)")
     args = ap.parse_args(argv)
 
     cfg = json.loads(Path(args.config).read_text())
@@ -176,7 +259,7 @@ def main():
     bpy.ops.wm.open_mainfile(filepath=str(source), load_ui=False)
     objs, restricted = select_objects(cfg)
     cap_subsurf(objs, cfg.get("max_subsurf_level", 1), cfg.get("curve_resolution", 4),
-                cfg.get("curve_bevel_resolution", 1))
+                cfg.get("curve_bevel_resolution", 1), cfg.get("no_subsurf_name_regex"))
     dg = bpy.context.evaluated_depsgraph_get()
 
     tissue_mats: dict[str, bpy.types.Material] = {}
@@ -206,7 +289,7 @@ def main():
         mesh.materials.clear()
         tissues = []
         for name in src_mats:
-            t = tissue_for(name, cols)
+            t = tissue_for(name, cols, src_name)
             tissues.append(t)
             mesh.materials.append(tissue_mat(t))
         obj.name = src_name + ".__source"  # free the name so the export node keeps it exactly
@@ -229,6 +312,40 @@ def main():
             "laterality": new["laterality"],
             "vertices": len(mesh.vertices),
             "triangles": tris,
+        })
+        if src_name in cfg.get("concept_names", {}):
+            records[-1]["concept_name"] = cfg["concept_names"][src_name]
+
+    bp3d = cfg.get("bodyparts3d")
+    if bp3d and not args.bodyparts3d:
+        sys.exit("this config needs --bodyparts3d <folder of OBJ files>")
+    for spec in bp3d["structures"] if bp3d else []:
+        mesh, files = bodyparts3d_mesh(Path(args.bodyparts3d), spec, bp3d["transform"])
+        mesh.materials.append(tissue_mat(spec["tissue"]))
+        if spec["name"] in bpy.data.objects:  # the atlas's own object of that name, which is not exported
+            bpy.data.objects[spec["name"]].name = spec["name"] + ".__source"
+        new = bpy.data.objects.new(spec["name"], mesh)
+        export_col.objects.link(new)
+        assert new.name == spec["name"], new.name
+        side = SIDE_SUFFIX.search(spec["name"])
+        new["source_object"] = spec["name"]
+        new["laterality"] = {"l": "left", "r": "right"}.get(side.group(1)) if side else "midline_or_unsided"
+        new["tissue"] = spec["tissue"]
+        records.append({
+            "node": new.name,
+            "source": bp3d["source"],
+            "source_object": spec["name"],
+            "source_ids": [spec["fma"]],
+            "source_files": files,
+            "source_type": "OBJ",
+            "source_collections": [],
+            "source_materials": [],
+            "kind": spec["kind"],
+            "system": spec["system"],
+            "tissues": [spec["tissue"]],
+            "laterality": new["laterality"],
+            "vertices": len(mesh.vertices),
+            "triangles": sum(len(p.vertices) - 2 for p in mesh.polygons),
         })
 
     # Remove everything else from the scene so only the export collection remains.

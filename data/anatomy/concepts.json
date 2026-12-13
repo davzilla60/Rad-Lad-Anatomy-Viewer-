@@ -15,7 +15,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "lumbar-spine"
+        "lumbar-spine",
+        "abdomen"
       ],
       "synonyms": [],
       "aliases": [],
@@ -245,6 +246,42 @@
       },
       "latin": {
         "value": "Abductor longus pollicis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "accessory-pancreatic-duct",
+      "name": "Accessory pancreatic duct",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Accessory pancreatic duct"
+        }
+      ],
+      "kind": "duct",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3131",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ductus pancreaticus accessorius",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -857,6 +894,32 @@
       }
     },
     {
+      "id": "anterior-lateral-segment-of-liver-vi",
+      "name": "Anterior lateral segment of liver (VI)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior lateral segment of liver (VI)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "anterior-ligament-of-fibular-head",
       "name": "Anterior ligament of fibular head",
       "source_ids": [
@@ -890,6 +953,32 @@
       "latin": {
         "value": "Ligamentum anterius capitis fibulae",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-medial-segment-of-liver-v",
+      "name": "Anterior medial segment of liver (V)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior medial segment of liver (V)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -2041,6 +2130,42 @@
       }
     },
     {
+      "id": "ascending-colon",
+      "name": "Ascending colon",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Ascending colon"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2982",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Colon ascendens",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "ascending-part-of-trapezius-muscle",
       "name": "Ascending part of trapezius muscle",
       "source_ids": [
@@ -2257,6 +2382,42 @@
       },
       "latin": {
         "value": "Bursa bicipitoradialis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "bile-duct",
+      "name": "Bile duct",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Bile duct"
+        }
+      ],
+      "kind": "duct",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3103",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ductus biliaris",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -3150,6 +3311,42 @@
       }
     },
     {
+      "id": "coeliac-trunk",
+      "name": "Coeliac trunk",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Coeliac trunk"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4211",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Truncus coeiiacus",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "collateral-interphalangeal-ligaments-of-foot",
       "name": "Collateral interphalangeal ligaments of foot",
       "source_ids": [
@@ -3371,6 +3568,42 @@
       }
     },
     {
+      "id": "common-hepatic-artery",
+      "name": "Common hepatic artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Common hepatic artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4214",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria hepatica communis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "common-iliac-artery",
       "name": "Common iliac artery",
       "source_ids": [
@@ -3384,7 +3617,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "abdomen"
       ],
       "synonyms": [],
       "aliases": [],
@@ -3420,7 +3654,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "abdomen"
       ],
       "synonyms": [],
       "aliases": [],
@@ -4940,6 +5175,35 @@
       }
     },
     {
+      "id": "descending-and-sigmoid-colon",
+      "name": "Descending and sigmoid colon",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Descending colon"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [
+        "Descending colon",
+        "Sigmoid colon"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "descending-part-of-iliofemoral-ligament",
       "name": "Descending part of iliofemoral ligament",
       "source_ids": [
@@ -5010,6 +5274,42 @@
       },
       "latin": {
         "value": "Pars descendens musculi trapezii",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "diaphragm",
+      "name": "Diaphragm",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Diaphragm"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2327",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Diaphragma",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -6899,6 +7199,114 @@
       }
     },
     {
+      "id": "duodenum",
+      "name": "Duodenum",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Duodenum"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2944",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Duodenum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "eighth-rib",
+      "name": "Eighth rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Eighth rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1113*8",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Octava costa",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "eleventh-rib",
+      "name": "Eleventh rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Eleventh rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1114*11",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Undecima costa",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "extensor-carpi-radialis-brevis",
       "name": "Extensor carpi radialis brevis",
       "source_ids": [
@@ -7343,6 +7751,44 @@
       },
       "latin": {
         "value": "Retinaculum extensorium carpi",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "external-abdominal-oblique-muscle",
+      "name": "External abdominal oblique muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "External abdominal oblique muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "external-abdominal-oblique"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2364",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus obliquus externus abdominis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -8604,6 +9050,42 @@
       }
     },
     {
+      "id": "gallbladder",
+      "name": "Gallbladder",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Gallbladder"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3081",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vesica biliaris",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "ganglia-of-sympathetic-trunk",
       "name": "Ganglia of sympathetic trunk",
       "source_ids": [
@@ -8636,6 +9118,42 @@
       },
       "latin": {
         "value": "Ganglia trunci sympathici",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "gastroduodenal-artery",
+      "name": "Gastroduodenal artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Gastroduodenal artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4215",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria gastroduodenalis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -8900,6 +9418,42 @@
       }
     },
     {
+      "id": "greater-omentum",
+      "name": "Greater omentum",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Greater omentum"
+        }
+      ],
+      "kind": "peritoneum",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3757",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Omentum maius",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "greater-supraclavicular-fossa",
       "name": "Greater supraclavicular fossa",
       "source_ids": [
@@ -9049,6 +9603,78 @@
       }
     },
     {
+      "id": "hepatic-portal-vein",
+      "name": "Hepatic portal vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Hepatic portal vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "5092",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena portae hepatis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "hepatic-veins",
+      "name": "Hepatic veins",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Hepatic veins"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4994",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Venae hepaticae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "hip-bone",
       "name": "Hip bone",
       "source_ids": [
@@ -9062,7 +9688,8 @@
         "skeletal"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "abdomen"
       ],
       "synonyms": [],
       "aliases": [
@@ -9234,6 +9861,80 @@
       },
       "latin": {
         "value": "Humerus",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "ileocolic-artery",
+      "name": "Ileocolic artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Ileocolic artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4258",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria ileocolica",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "ileum",
+      "name": "Ileum",
+      "source_ids": [
+        {
+          "source": "src-bodyparts3d-4.0",
+          "id": "FMA7208"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [
+        "Small bowel"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2959",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ileum",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -9852,6 +10553,78 @@
       }
     },
     {
+      "id": "inferior-mesenteric-artery",
+      "name": "Inferior mesenteric artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior mesenteric artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4291",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria mesenterica inferior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-mesenteric-vein",
+      "name": "Inferior mesenteric vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior mesenteric vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "5127",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena mesenterica inferior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "inferior-subscapular-nerve",
       "name": "Inferior subscapular nerve",
       "source_ids": [
@@ -10083,7 +10856,34 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "lumbar-spine"
+        "lumbar-spine",
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "inferior-vena-cava-thoracic-part",
+      "name": "Inferior vena cava (thoracic part)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior vena cava (thoracic part)"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "abdomen"
       ],
       "synonyms": [],
       "aliases": [],
@@ -10496,6 +11296,44 @@
       },
       "latin": {
         "value": "Bursae intermusculares gluteae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "internal-abdominal-oblique-muscle",
+      "name": "Internal abdominal oblique muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Internal abdominal oblique muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "internal-abdominal-oblique"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2373",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus obliquus internus abdominis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -11327,6 +12165,84 @@
       },
       "latin": {
         "value": "Ligamentum ischiofemorale",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "jejunum",
+      "name": "Jejunum",
+      "source_ids": [
+        {
+          "source": "src-bodyparts3d-4.0",
+          "id": "FMA7207"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [
+        "Small bowel"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2958",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Jejunum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "kidney",
+      "name": "Kidney",
+      "source_ids": [
+        {
+          "source": "src-bodyparts3d-4.0",
+          "id": "FMA7204"
+        },
+        {
+          "source": "src-bodyparts3d-4.0",
+          "id": "FMA7205"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "urinary"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3358",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ren",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -12285,6 +13201,192 @@
       }
     },
     {
+      "id": "left-anterior-lateral-segment-of-liver-iii",
+      "name": "Left anterior lateral segment of liver (III)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left anterior lateral segment of liver (III)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "left-colic-artery",
+      "name": "Left colic artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left colic artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4292",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria colica sinistra",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "left-gastric-artery",
+      "name": "Left gastric artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left gastric artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4212",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria gastrica sinistra",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "left-medial-segment-of-liver-iv",
+      "name": "Left medial segment of liver (IV)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left medial segment of liver (IV)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "left-posterior-lateral-segment-of-liver-ii",
+      "name": "Left posterior lateral segment of liver (II)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left posterior lateral segment of liver (II)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "lesser-omentum",
+      "name": "Lesser omentum",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lesser omentum"
+        }
+      ],
+      "kind": "peritoneum",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3750",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Omentum minus",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "lesser-supraclavicular-fossa",
       "name": "Lesser supraclavicular fossa",
       "source_ids": [
@@ -12461,6 +13563,78 @@
       },
       "latin": {
         "value": "Ligamentum capitis femoris",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "linea-alba",
+      "name": "Linea alba",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Linea alba"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2377",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Linea alba",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "liver",
+      "name": "Liver",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Liver"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3023",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Hepar",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -13088,6 +14262,42 @@
       },
       "latin": {
         "value": "Manubrium sterni",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "marginal-artery",
+      "name": "Marginal artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Marginal artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4266",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria marginalis coli",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -14083,6 +15293,78 @@
       }
     },
     {
+      "id": "meso-appendix",
+      "name": "Meso-appendix",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Meso-appendix"
+        }
+      ],
+      "kind": "peritoneum",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3749",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Mesoappendix",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "mesocolon",
+      "name": "Mesocolon",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Mesocolon"
+        }
+      ],
+      "kind": "peritoneum",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3744",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Mesocolon",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "metatarsal-interosseous-ligaments",
       "name": "Metatarsal interosseous ligaments",
       "source_ids": [
@@ -14153,6 +15435,42 @@
       },
       "latin": {
         "value": "Regio metatarsea",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "middle-colic-artery",
+      "name": "Middle colic artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Middle colic artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4265",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria colica media",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -15033,6 +16351,42 @@
       }
     },
     {
+      "id": "ninth-rib",
+      "name": "Ninth rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Ninth rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1113*9",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nona costa",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "oblique-cord",
       "name": "Oblique cord",
       "source_ids": [
@@ -15356,6 +16710,42 @@
       },
       "latin": {
         "value": "Nervus obturatorius",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "oesophagus",
+      "name": "Oesophagus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Oesophagus"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2887",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Oesophagus",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -16166,6 +17556,78 @@
       },
       "latin": {
         "value": "Musculus palmaris longus",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "pancreas",
+      "name": "Pancreas",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Pancreas"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3114",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Pancreas",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "pancreatic-duct",
+      "name": "Pancreatic duct",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Pancreatic duct"
+        }
+      ],
+      "kind": "duct",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3129",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ductus pancreaticus",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -18044,6 +19506,32 @@
       }
     },
     {
+      "id": "posterior-lateral-segment-of-liver-vii",
+      "name": "Posterior lateral segment of liver (VII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior lateral segment of liver (VII)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "posterior-ligament-of-fibular-head",
       "name": "Posterior ligament of fibular head",
       "source_ids": [
@@ -18077,6 +19565,32 @@
       "latin": {
         "value": "Ligamentum posterius capitis fibulae",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-medial-segment-of-liver-viii",
+      "name": "Posterior medial segment of liver (VIII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior medial segment of liver (VIII)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -18386,6 +19900,32 @@
       }
     },
     {
+      "id": "posterior-segment-of-liver-i",
+      "name": "Posterior segment of liver (I)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior segment of liver (I)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "posterior-sternoclavicular-ligament",
       "name": "Posterior sternoclavicular ligament",
       "source_ids": [
@@ -18639,6 +20179,42 @@
       },
       "latin": {
         "value": "Pronator quadratus",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "proper-hepatic-artery",
+      "name": "Proper hepatic artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Proper hepatic artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4227",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria hepatica propria",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -19286,7 +20862,8 @@
       ],
       "regions": [
         "lumbar-spine",
-        "hip"
+        "hip",
+        "abdomen"
       ],
       "synonyms": [],
       "aliases": [],
@@ -19468,7 +21045,8 @@
         "muscular"
       ],
       "regions": [
-        "lumbar-spine"
+        "lumbar-spine",
+        "abdomen"
       ],
       "synonyms": [],
       "aliases": [
@@ -20011,6 +21589,80 @@
       }
     },
     {
+      "id": "rectum",
+      "name": "Rectum",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sigmoid colon"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2998",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Rectum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "rectus-abdominis-muscle",
+      "name": "Rectus abdominis muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Rectus abdominis muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "rectus-abdominis"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2357",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus rectus abdominis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "rectus-femoris-muscle",
       "name": "Rectus femoris muscle",
       "source_ids": [
@@ -20081,6 +21733,46 @@
       },
       "latin": {
         "value": "Arteria interossea recurrens",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "renal-artery",
+      "name": "Renal artery",
+      "source_ids": [
+        {
+          "source": "src-bodyparts3d-4.0",
+          "id": "FMA14752"
+        },
+        {
+          "source": "src-bodyparts3d-4.0",
+          "id": "FMA14753"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4269",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria renalis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -20193,6 +21885,42 @@
       },
       "latin": {
         "value": "Vena brachiocephalica dextra",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "right-colic-artery",
+      "name": "Right colic artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right colic artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4264",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria colica dextra",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -20391,7 +22119,8 @@
       ],
       "regions": [
         "lumbar-spine",
-        "hip"
+        "hip",
+        "abdomen"
       ],
       "synonyms": [],
       "aliases": [],
@@ -21436,7 +23165,8 @@
         "skeletal"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "abdomen"
       ],
       "synonyms": [],
       "aliases": [],
@@ -21528,6 +23258,42 @@
       },
       "latin": {
         "value": "Caput breve musculi bicipitis femoris",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "sigmoid-arteries",
+      "name": "Sigmoid arteries",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sigmoid arteries"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4295",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteriae sigmoideae",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -21711,6 +23477,114 @@
       },
       "latin": {
         "value": "Musculus spinalis colli",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "spleen",
+      "name": "Spleen",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Spleen"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "5159",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Lien",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "splenic-artery",
+      "name": "Splenic artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Splenic artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4239",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria splenica",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "splenic-vein",
+      "name": "Splenic vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Splenic vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "5123",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena splenica",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -21975,6 +23849,42 @@
       },
       "latin": {
         "value": "Musculus sternothyreoideus",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "stomach",
+      "name": "Stomach",
+      "source_ids": [
+        {
+          "source": "src-bodyparts3d-4.0",
+          "id": "FMA7148"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2901",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Gaster",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -23747,6 +25657,78 @@
       }
     },
     {
+      "id": "superior-mesenteric-artery",
+      "name": "Superior mesenteric artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior mesenteric artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4252",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria mesenteries superior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-mesenteric-vein",
+      "name": "Superior mesenteric vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior mesenteric vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "5113",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena mesenterica superior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "superior-subscapular-nerve",
       "name": "Superior subscapular nerve",
       "source_ids": [
@@ -23995,6 +25977,48 @@
       },
       "latin": {
         "value": "Bursa suprapatellaris",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "suprarenal-gland",
+      "name": "Suprarenal gland",
+      "source_ids": [
+        {
+          "source": "src-bodyparts3d-4.0",
+          "id": "FMA15629"
+        },
+        {
+          "source": "src-bodyparts3d-4.0",
+          "id": "FMA15630"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "endocrine"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [
+        "Adrenal gland"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3874",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Glandula suprarenalis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -25000,6 +27024,42 @@
       }
     },
     {
+      "id": "tenth-rib",
+      "name": "Tenth rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Tenth rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1113*10",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Decima costa",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "teres-major-muscle",
       "name": "Teres major muscle",
       "source_ids": [
@@ -25706,6 +27766,42 @@
       }
     },
     {
+      "id": "transverse-colon",
+      "name": "Transverse colon",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Transverse colon"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2984",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Colon transversum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "transverse-head-of-adductor-hallucis",
       "name": "Transverse head of adductor hallucis",
       "source_ids": [
@@ -25959,6 +28055,44 @@
       },
       "latin": {
         "value": "Ligamentum tibiofibulare transversum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "transversus-abdominis-muscle",
+      "name": "Transversus abdominis muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Transversus abdominis muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "transversus-abdominis"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2375",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus transversus abdominis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -26442,6 +28576,42 @@
       }
     },
     {
+      "id": "twelfth-rib",
+      "name": "Twelfth rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Twelfth rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1114*12",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Duodecima costa",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "ulna",
       "name": "Ulna",
       "source_ids": [
@@ -26879,6 +29049,84 @@
       }
     },
     {
+      "id": "ureter",
+      "name": "Ureter",
+      "source_ids": [
+        {
+          "source": "src-bodyparts3d-4.0",
+          "id": "FMA15571"
+        },
+        {
+          "source": "src-bodyparts3d-4.0",
+          "id": "FMA15572"
+        }
+      ],
+      "kind": "duct",
+      "systems": [
+        "urinary"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [
+        "Renal pelvis"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3394",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ureter",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "urinary-bladder",
+      "name": "Urinary bladder",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Urinary bladder"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "urinary"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3401",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vesica urinaria",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "vastus-intermedius-muscle",
       "name": "Vastus intermedius muscle",
       "source_ids": [
@@ -27029,6 +29277,42 @@
       }
     },
     {
+      "id": "vermiform-appendix",
+      "name": "Vermiform appendix",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vermiform appendix"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2976",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Appendix vermiformis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "vertebra-l1",
       "name": "Vertebra L1",
       "source_ids": [
@@ -27042,7 +29326,8 @@
         "skeletal"
       ],
       "regions": [
-        "lumbar-spine"
+        "lumbar-spine",
+        "abdomen"
       ],
       "synonyms": [],
       "aliases": [],
@@ -27078,7 +29363,8 @@
         "skeletal"
       ],
       "regions": [
-        "lumbar-spine"
+        "lumbar-spine",
+        "abdomen"
       ],
       "synonyms": [],
       "aliases": [],
@@ -27114,7 +29400,8 @@
         "skeletal"
       ],
       "regions": [
-        "lumbar-spine"
+        "lumbar-spine",
+        "abdomen"
       ],
       "synonyms": [],
       "aliases": [],
@@ -27150,7 +29437,8 @@
         "skeletal"
       ],
       "regions": [
-        "lumbar-spine"
+        "lumbar-spine",
+        "abdomen"
       ],
       "synonyms": [],
       "aliases": [],
@@ -27186,7 +29474,8 @@
         "skeletal"
       ],
       "regions": [
-        "lumbar-spine"
+        "lumbar-spine",
+        "abdomen"
       ],
       "synonyms": [],
       "aliases": [],
@@ -27205,6 +29494,42 @@
       },
       "latin": {
         "value": "Vertebra lumborum V",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vertebra-t12",
+      "name": "Vertebra T12",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebra T12"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "abdomen"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1065*12",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vertebra thoracis XII",
         "source": "src-zanatomy-ta2"
       }
     },

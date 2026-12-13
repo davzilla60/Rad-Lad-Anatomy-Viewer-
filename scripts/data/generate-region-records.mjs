@@ -23,6 +23,7 @@ export const slug = (s) =>
   s.toLowerCase().replace(/\(|\)/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 export function classify(node) {
+  if (node.kind && node.system) return { kind: node.kind, system: node.system }; // set in the config (BodyParts3D meshes)
   const cols = node.source_collections.join("|");
   const name = baseName(node.source_object).toLowerCase();
   const t = node.tissues;
@@ -46,7 +47,15 @@ export function classify(node) {
     if (/ligament/.test(name)) return { kind: "ligament", system: "fascial" };
     return { kind: "muscle", system: "muscular" };
   }
-  if (cols.includes("8: Visceral systems") && cols.includes("Respiratory system")) return { kind: "organ", system: "respiratory" };
+  if (cols.includes("8: Visceral systems") || cols.includes("6: Lymphoid organs")) {
+    const kind = /segment of liver/.test(name) ? "organ-segment" : /duct|ureter/.test(name) ? "duct"
+      : /omentum|mesocolon|meso-appendix/.test(name) ? "peritoneum" : /taenia/.test(name) ? "muscle-band" : "organ";
+    if (cols.includes("Respiratory system")) return { kind: "organ", system: "respiratory" };
+    if (cols.includes("Urinary system")) return { kind, system: "urinary" };
+    if (cols.includes("Endocrine glands")) return { kind, system: "endocrine" };
+    if (cols.includes("Digestive system") || kind === "peritoneum") return { kind, system: "digestive" };
+    if (/spleen/.test(name)) return { kind, system: "lymphatic" };
+  }
   return { kind: "other", system: "other" };
 }
 
@@ -72,6 +81,8 @@ function main() {
   const regions = read("data/regions/regions.json").regions;
 
   const bySource = new Map(conceptsDoc.concepts.map((c) => [c.source_ids?.find((s) => s.source === "z-anatomy")?.id, c]));
+  // Structures taken straight from BodyParts3D are matched by their FMA ids (left and right are separate ids there).
+  const byFma = new Map(conceptsDoc.concepts.flatMap((c) => (c.source_ids ?? []).filter((s) => s.source !== "z-anatomy").map((s) => [`${s.source}:${s.id}`, c])));
   const usedIds = new Set(conceptsDoc.concepts.map((c) => c.id));
   const instById = new Map(instancesDoc.instances.map((i) => [i.id, i]));
   const hubMap = [];
@@ -92,16 +103,25 @@ function main() {
     }
 
     for (const n of sidecar.nodes) {
-      const name = baseName(n.source_object);
-      let concept = bySource.get(name);
+      const sourceName = baseName(n.source_object);
+      const name = n.concept_name ?? sourceName; // concept_name: the atlas's own name is wrong for this mesh
+      const direct = n.source && n.source !== "z-anatomy";
+      const ids = direct ? n.source_ids.map((id) => ({ source: n.source, id })) : [{ source: "z-anatomy", id: sourceName }];
+      let concept = direct
+        ? byFma.get(`${ids[0].source}:${ids[0].id}`) ?? conceptsDoc.concepts.find((c) => c.name === name && c.source_ids.some((s) => s.source === n.source))
+        : bySource.get(sourceName);
       const { kind, system } = classify(n);
       if (!concept) {
         let id = slug(name);
         if (usedIds.has(id)) id = `${id}-${kind}`;
         usedIds.add(id);
-        concept = { id, name, source_ids: [{ source: "z-anatomy", id: name }] };
+        concept = { id, name, source_ids: ids };
         conceptsDoc.concepts.push(concept);
-        bySource.set(name, concept);
+        if (!direct) bySource.set(sourceName, concept);
+      }
+      if (direct) for (const s of ids) {
+        if (!concept.source_ids.some((x) => x.source === s.source && x.id === s.id)) concept.source_ids.push(s);
+        byFma.set(`${s.source}:${s.id}`, concept);
       }
       concept.kind ??= kind;
       concept.systems ??= [system];

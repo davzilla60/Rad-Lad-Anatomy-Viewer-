@@ -47,7 +47,10 @@ describe("central data model", () => {
 
   it("excludes licence-restricted structures from derived assets", () => {
     const restricted = /inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal/i;
-    expect(instances.filter((i) => restricted.test(i.node))).toEqual([]);
+    // Z-Anatomy's kidney may be the non-commercial one, so any kidney or renal structure must come from BodyParts3D 4.0.
+    const fromZAnatomy = (i: { concept: string }) => concepts.find((c) => c.id === i.concept)!.source_ids.some((s) => s.source === "z-anatomy");
+    expect(instances.filter((i) => restricted.test(i.node) && fromZAnatomy(i))).toEqual([]);
+    expect(instances.filter((i) => i.concept === "kidney").length).toBe(2);
   });
 });
 

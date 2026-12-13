@@ -6,6 +6,7 @@ The asset manifest (`data/asset-manifest.json`) is the authoritative register. S
 |---|---|---|---|---|
 | src-zanatomy-template | Z-Anatomy Blender template, commit 4b9e36c7 | CC BY-SA 4.0 (mixed source) | Under review | via derived models |
 | src-bodyparts3d | BodyParts3D (DBCLS), upstream of Z-Anatomy | CC BY-SA 2.1 JP | Under review | via derived models |
+| src-bodyparts3d-4.0 | BodyParts3D 4.0 (DBCLS), original meshes | CC BY 4.0 | Under review | via the abdomen model |
 | src-zanatomy-ta2 | TA2.csv terminology table | Unclear | Unverified | Latin terms / TA2 IDs |
 | rl-model-wrist-hand-right | Derived right wrist/hand GLB (175 structures) | CC BY-SA 4.0 | Under review | yes (preview) |
 | rl-model-body-hub | Derived full-body skin-region GLB (242 patches) | CC BY-SA 4.0 | Under review | yes (preview) |

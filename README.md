@@ -69,6 +69,8 @@ python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startu
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/hip.json
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/knee.json
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/elbow.json
+# abdomen: also needs the OBJ files from BodyParts3D 4.0 (partof_BP3D_4.0_obj_99.zip), unpacked into one folder
+python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/abdomen.json --bodyparts3d ../sources/bp3d/obj
 # or with an installed Blender: blender -b --factory-startup --python scripts/blender/extract_region.py -- --source ... --config ...
 # Phase 2 imaging (development only; data stays in git-ignored local/): see src/imaging/README.md
 python -I scripts/imaging/export_case.py <TotalSegmentator v2.0.1 folder> . shoulder-ct-ts-s0197   # then npm run dev, open /imaging.html

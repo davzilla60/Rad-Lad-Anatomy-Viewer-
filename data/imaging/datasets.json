@@ -335,6 +335,98 @@
             "targets": [{ "za_object": "Common iliac vein.r", "concept": "common-iliac-vein", "ta2": "5021", "concept_in_model": true, "object_in_model": true }, { "za_object": "External iliac vein.r", "concept": "external-iliac-vein", "ta2": "5050", "concept_in_model": true, "object_in_model": true }],
             "note": "TotalSegmentator's iliac vein mask covers the common and external iliac veins.",
             "concept_status": "extracted"
+          },
+          {
+            "label": "liver",
+            "side": null,
+            "targets": [{ "za_object": "Liver", "concept": "liver", "ta2": "3023", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "gallbladder",
+            "side": null,
+            "targets": [{ "za_object": "Gallbladder", "concept": "gallbladder", "ta2": "3081", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "spleen",
+            "side": null,
+            "targets": [{ "za_object": "Spleen", "concept": "spleen", "ta2": "5159", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "pancreas",
+            "side": null,
+            "targets": [{ "za_object": "Pancreas", "concept": "pancreas", "ta2": "3114", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "esophagus",
+            "side": null,
+            "targets": [{ "za_object": "Oesophagus", "concept": "oesophagus", "ta2": "2887", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "stomach",
+            "side": null,
+            "targets": [{ "za_object": "Stomach", "concept": "stomach", "ta2": "2901", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "duodenum",
+            "side": null,
+            "targets": [{ "za_object": "Duodenum", "concept": "duodenum", "ta2": "2944", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "small_bowel",
+            "side": null,
+            "targets": [{ "za_object": "Jejunum", "concept": "jejunum", "ta2": "2958", "concept_in_model": true, "object_in_model": true }, { "za_object": "Ileum", "concept": "ileum", "ta2": "2959", "concept_in_model": true, "object_in_model": true }],
+            "note": "The mask is the jejunum and ileum together.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "colon",
+            "side": null,
+            "targets": [{ "za_object": "Ascending colon", "concept": "ascending-colon", "ta2": "2982", "concept_in_model": true, "object_in_model": true }, { "za_object": "Transverse colon", "concept": "transverse-colon", "ta2": "2984", "concept_in_model": true, "object_in_model": true }, { "za_object": "Descending colon", "concept": "descending-and-sigmoid-colon", "ta2": null, "concept_in_model": true, "object_in_model": true }, { "za_object": "Sigmoid colon", "concept": "rectum", "ta2": "2998", "concept_in_model": true, "object_in_model": true }],
+            "note": "One mask for the whole large bowel, including the caecum and rectum. Z-Anatomy's 'Descending colon' also covers the sigmoid, and its 'Sigmoid colon' is the rectum, so both are renamed in this project.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "kidney_right",
+            "side": "right",
+            "targets": [{ "za_object": "Kidney.r", "concept": "kidney", "ta2": "3358", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "kidney_left",
+            "side": "left",
+            "targets": [{ "za_object": "Kidney.l", "concept": "kidney", "ta2": "3358", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "adrenal_gland_right",
+            "side": "right",
+            "targets": [{ "za_object": "Suprarenal gland.r", "concept": "suprarenal-gland", "ta2": "3874", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "adrenal_gland_left",
+            "side": "left",
+            "targets": [{ "za_object": "Suprarenal gland.l", "concept": "suprarenal-gland", "ta2": "3874", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "urinary_bladder",
+            "side": null,
+            "targets": [{ "za_object": "Urinary bladder", "concept": "urinary-bladder", "ta2": "3401", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "portal_vein_and_splenic_vein",
+            "side": null,
+            "targets": [{ "za_object": "Hepatic portal vein", "concept": "hepatic-portal-vein", "ta2": "5092", "concept_in_model": true, "object_in_model": true }, { "za_object": "Splenic vein", "concept": "splenic-vein", "ta2": "5123", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
           }
         ],
         "not_available": "TotalSegmentator v2 has no rotator cuff, deltoid or other shoulder muscle labels, and no labels for joint capsule, labrum or ligaments.",
@@ -345,7 +437,8 @@
           "The model is the right shoulder only (like the right wrist), so left-side objects are not in it.",
           "Lumbar spine labels (added 9 December 2026) target the lumbar spine model (assets/models/regions/lumbar-spine.glb), which has both sides; concept_in_model and object_in_model refer to that model.",
           "TotalSegmentator's spinal_cord mask is not linked: below L1-L2 the canal holds the cauda equina, which it does not separate.",
-          "Hip labels (added 12 December 2026) target the hip model (assets/models/regions/hip.glb), which has both sides. The iliac artery and vein masks each map to the common and external iliac vessels, and the iliopsoas masks now also map to iliacus."
+          "Hip labels (added 12 December 2026) target the hip model (assets/models/regions/hip.glb), which has both sides. The iliac artery and vein masks each map to the common and external iliac vessels, and the iliopsoas masks now also map to iliacus.",
+          "Abdominal organ labels (added 13 December 2026) target the abdomen model (assets/models/regions/abdomen.glb). The kidneys, suprarenal glands, jejunum and ileum in that model come from BodyParts3D 4.0, not Z-Anatomy; za_object gives their node names."
         ]
       }
     },
@@ -600,13 +693,119 @@
             "targets": [{ "za_object": "Common iliac vein.r", "concept": "common-iliac-vein", "ta2": "5021", "concept_in_model": true, "object_in_model": true }, { "za_object": "External iliac vein.r", "concept": "external-iliac-vein", "ta2": "5050", "concept_in_model": true, "object_in_model": true }],
             "note": "TotalSegmentator's iliac vein mask covers the common and external iliac veins.",
             "concept_status": "extracted"
+          },
+          {
+            "label": "liver",
+            "side": null,
+            "targets": [{ "za_object": "Liver", "concept": "liver", "ta2": "3023", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "gallbladder",
+            "side": null,
+            "targets": [{ "za_object": "Gallbladder", "concept": "gallbladder", "ta2": "3081", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "spleen",
+            "side": null,
+            "targets": [{ "za_object": "Spleen", "concept": "spleen", "ta2": "5159", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "pancreas",
+            "side": null,
+            "targets": [{ "za_object": "Pancreas", "concept": "pancreas", "ta2": "3114", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "esophagus",
+            "side": null,
+            "targets": [{ "za_object": "Oesophagus", "concept": "oesophagus", "ta2": "2887", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "stomach",
+            "side": null,
+            "targets": [{ "za_object": "Stomach", "concept": "stomach", "ta2": "2901", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "duodenum",
+            "side": null,
+            "targets": [{ "za_object": "Duodenum", "concept": "duodenum", "ta2": "2944", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "small_bowel",
+            "side": null,
+            "targets": [{ "za_object": "Jejunum", "concept": "jejunum", "ta2": "2958", "concept_in_model": true, "object_in_model": true }, { "za_object": "Ileum", "concept": "ileum", "ta2": "2959", "concept_in_model": true, "object_in_model": true }],
+            "note": "The mask is the jejunum and ileum together.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "colon",
+            "side": null,
+            "targets": [{ "za_object": "Ascending colon", "concept": "ascending-colon", "ta2": "2982", "concept_in_model": true, "object_in_model": true }, { "za_object": "Transverse colon", "concept": "transverse-colon", "ta2": "2984", "concept_in_model": true, "object_in_model": true }, { "za_object": "Descending colon", "concept": "descending-and-sigmoid-colon", "ta2": null, "concept_in_model": true, "object_in_model": true }, { "za_object": "Sigmoid colon", "concept": "rectum", "ta2": "2998", "concept_in_model": true, "object_in_model": true }],
+            "note": "One mask for the whole large bowel, including the caecum and rectum. Z-Anatomy's 'Descending colon' also covers the sigmoid, and its 'Sigmoid colon' is the rectum, so both are renamed in this project.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "kidney_right",
+            "side": "right",
+            "targets": [{ "za_object": "Kidney.r", "concept": "kidney", "ta2": "3358", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "kidney_left",
+            "side": "left",
+            "targets": [{ "za_object": "Kidney.l", "concept": "kidney", "ta2": "3358", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "adrenal_gland_right",
+            "side": "right",
+            "targets": [{ "za_object": "Suprarenal gland.r", "concept": "suprarenal-gland", "ta2": "3874", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "adrenal_gland_left",
+            "side": "left",
+            "targets": [{ "za_object": "Suprarenal gland.l", "concept": "suprarenal-gland", "ta2": "3874", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "urinary_bladder",
+            "side": null,
+            "targets": [{ "za_object": "Urinary bladder", "concept": "urinary-bladder", "ta2": "3401", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "portal_vein_and_splenic_vein",
+            "side": null,
+            "targets": [{ "za_object": "Hepatic portal vein", "concept": "hepatic-portal-vein", "ta2": "5092", "concept_in_model": true, "object_in_model": true }, { "za_object": "Splenic vein", "concept": "splenic-vein", "ta2": "5123", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "aorta",
+            "side": null,
+            "targets": [{ "za_object": "Abdominal aorta", "concept": "abdominal-aorta", "ta2": "4205", "concept_in_model": true, "object_in_model": true }],
+            "note": "Whole aorta in TotalSegmentator; only its abdominal part is in the lumbar model.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "inferior_vena_cava",
+            "side": null,
+            "targets": [{ "za_object": "Inferior vena cava (abdominal part)", "concept": "inferior-vena-cava-abdominal-part", "ta2": null, "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
           }
         ],
         "not_available": "Around the shoulder the MRI model labels only the humerus, scapula and clavicle. Rotator cuff, deltoid, biceps tendon, labrum, capsule, ligaments and vessels have no mask: they can only be shown as reviewed hand annotations.",
         "mapping_notes": [
           "Same mapping as the CT label map for these six labels.",
           "Lumbar spine labels (added 9 December 2026) target the lumbar spine model, like the CT ones. The MRI model has one 'vertebrae' and one 'intervertebral_discs' mask, so each links to all the lumbar vertebrae or discs, not to one level.",
-          "Hip labels (added 12 December 2026) use the same mapping as the CT label map: they target the hip model, the iliac artery and vein masks map to the common and external iliac vessels, and the iliopsoas masks now also map to iliacus."
+          "Hip labels (added 12 December 2026) use the same mapping as the CT label map: they target the hip model, the iliac artery and vein masks map to the common and external iliac vessels, and the iliopsoas masks now also map to iliacus.",
+          "Abdominal organ labels (added 13 December 2026) target the abdomen model (assets/models/regions/abdomen.glb). The kidneys, suprarenal glands, jejunum and ileum in that model come from BodyParts3D 4.0, not Z-Anatomy; za_object gives their node names."
         ]
       }
     },
@@ -1996,6 +2195,119 @@
       ]
     },
     {
+      "id": "abdomen-ct-ts-s1070",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s1070",
+      "region": "abdomen",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "Of the 'no_pathology' abdominal CTs in adults up to 65 (meta.csv), 46 contain every one of 17 abdominal organ masks with the liver, spleen and bladder uncut. Six were compared on an axial and a coronal slice (13 December 2026). s1070 chosen: venous-phase contrast, sharp organs, no metal. Alternatives: s0082 (39 F), s0574 (51 M), s0010 (63 M), s0174 (59 F), s0227 (65 F; a large fluid-filled stomach). All TotalSegmentator v2 CTs are resampled to 1.5 mm.",
+      "meta": {
+        "study_type": "ct thorax-abdomen-pelvis",
+        "age": 37,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom force",
+        "kvp": 100,
+        "pathology": "no_pathology (dataset label, not a radiologist review)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "a13d208451a4dbce29fc08b30941e22247a7554d8484f8e87301881a35ee6ef2",
+          "bytes": 31706694,
+          "shape": [
+            247,
+            247,
+            428
+          ],
+          "spacing_mm": [
+            1.5,
+            1.5,
+            1.5
+          ],
+          "affine": [
+            [
+              1.5,
+              0.0,
+              0.0,
+              -195.6387
+            ],
+            [
+              0.0,
+              1.5,
+              0.0,
+              -37.6387
+            ],
+            [
+              0.0,
+              0.0,
+              1.5,
+              91.5
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "Hounsfield units (int16, no scaling); venous-phase contrast",
+          "crop": {
+            "voxels": [
+              [
+                0,
+                247
+              ],
+              [
+                0,
+                247
+              ],
+              [
+                0,
+                295
+              ]
+            ],
+            "shape": [
+              247,
+              247,
+              295
+            ],
+            "start_voxel": [
+              107,
+              137,
+              225
+            ],
+            "start_note": "Opens with the crosshair in the pancreas.",
+            "note": "Cut to the abdomen and pelvis: from the lowest slice to just above the liver (442 mm); the chest is left out. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "ca7dad05b28ae6223cdbb32143908eed08d7c25e7b30d8512392ff23512cb5d8",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (kidney_left has smaller RAS x than kidney_right)",
+        "situs": "ok (liver on the right, spleen on the left)",
+        "field_of_view": "Top of the liver to the pelvis.",
+        "metal": "none (no voxel above 2500 HU)",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the organ masks (TotalSegmentator output, model-assisted) and any pathology",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
       "id": "lumbar-mri-ts-s0100",
       "dataset": "totalsegmentator-mri-v3.0.0",
       "source_case": "s0100",
@@ -3125,6 +3437,242 @@
       "outstanding": [
         "NOT A NORMAL ELBOW: the radial head and neck are very bright and there is fluid in the joint, which looks like an injury (AI observation, not a diagnosis). Use for the ligaments and the joint line, not as a normal radial head",
         "Named reviewer: the draft hand landmarks, the humerus mask (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "abdomen-mri-ts-s0260",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0260",
+      "region": "abdomen",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the 46 adult (18-65) abdominal MRIs from University Hospital Basel ('usb') that state an age, those with all 15 upper abdominal organ masks were compared (13 December 2026). One study chosen per plane: s0260 axial contrast-enhanced T1 (46 M) and s0173 coronal T2 (48 F). Alternatives: axial s0293 (51 F, no contrast), s0197 (18 M), s0241 (20 M); coronal s0188 (22 M, gradient echo). Children's and 'idc' studies were not used.",
+      "meta": {
+        "age": 46,
+        "sex": "m",
+        "scanning_sequence": "GR",
+        "repetition_time_ms": 3.97,
+        "echo_time_ms": 1.29,
+        "sequence": "T1-weighted gradient echo, fat-suppressed, with contrast (bright kidneys and vessels).",
+        "slice_thickness_mm": 3,
+        "split": "train",
+        "study_type": "mri abdomen",
+        "manufacturer": "siemens",
+        "scanner_model": "MAGNETOM Vida",
+        "field_strength_t": 3,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "Axial acquisition along the third voxel axis, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed). 74 slices every 3.0 mm.",
+          "sha256": "f4fa8f61340d89cbc477ebfa4df9f9fd94e0d0e0be0c71dd473140d908871ea2",
+          "bytes": 6516521,
+          "shape": [
+            320,
+            260,
+            74
+          ],
+          "spacing_mm": [
+            1.1875,
+            1.1875,
+            3.0
+          ],
+          "affine": [
+            [
+              1.1875,
+              0.0,
+              0.0,
+              -180.0955
+            ],
+            [
+              0.0,
+              1.1875,
+              0.0,
+              -155.0965
+            ],
+            [
+              0.0,
+              0.0,
+              3.0,
+              37.6199
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 797, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [
+              [
+                0,
+                320
+              ],
+              [
+                0,
+                260
+              ],
+              [
+                0,
+                74
+              ]
+            ],
+            "shape": [
+              320,
+              260,
+              74
+            ],
+            "start_voxel": [
+              150,
+              146,
+              23
+            ],
+            "start_note": "Opens at the level of the pancreas.",
+            "note": "Whole study: no cut needed. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "d314be6e3d7a230aa5bdfdc9bdffc6baa3704ecb8614fa58e9ed52814620a74a",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (liver on the right, spleen on the left)",
+        "field_of_view": "Upper abdomen: liver to the lower kidneys.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the organ masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "abdomen-mri-ts-s0173",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0173",
+      "region": "abdomen",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the 46 adult (18-65) abdominal MRIs from University Hospital Basel ('usb') that state an age, those with all 15 upper abdominal organ masks were compared (13 December 2026). One study chosen per plane: s0260 axial contrast-enhanced T1 (46 M) and s0173 coronal T2 (48 F). Alternatives: axial s0293 (51 F, no contrast), s0197 (18 M), s0241 (20 M); coronal s0188 (22 M, gradient echo). Children's and 'idc' studies were not used.",
+      "meta": {
+        "age": 48,
+        "sex": "f",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 1400,
+        "echo_time_ms": 87,
+        "sequence": "T2-weighted, single-shot type (from TR/TE).",
+        "slice_thickness_mm": 5,
+        "split": "train",
+        "study_type": "mri abdomen",
+        "manufacturer": "siemens",
+        "scanner_model": "MAGNETOM Vida",
+        "field_strength_t": 3,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "coronal",
+          "orientation": "Coronal acquisition along the second voxel axis, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed). 32 slices every 6.0 mm.",
+          "sha256": "fd9acfdc413f3b297d16632cc1962bcce394562b94beaa423746414c3126a6d6",
+          "bytes": 6453833,
+          "shape": [
+            384,
+            32,
+            384
+          ],
+          "spacing_mm": [
+            1.0417,
+            6.0,
+            1.0417
+          ],
+          "affine": [
+            [
+              1.0417,
+              0.0,
+              0.0,
+              -185.0876
+            ],
+            [
+              0.0,
+              6.0,
+              0.0,
+              -122.4988
+            ],
+            [
+              0.0,
+              0.0,
+              1.0417,
+              -164.5556
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 2731, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [
+              [
+                0,
+                384
+              ],
+              [
+                0,
+                32
+              ],
+              [
+                0,
+                384
+              ]
+            ],
+            "shape": [
+              384,
+              32,
+              384
+            ],
+            "start_voxel": [
+              172,
+              18,
+              199
+            ],
+            "start_note": "Opens through the pancreas.",
+            "note": "Whole study: no cut needed. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "03dc3d25df46d17a27f50acc3702df29c80702c469d10e15a63a9ff991df2bc8",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (liver on the right, spleen on the left)",
+        "field_of_view": "Lower chest to the upper pelvis, front to back of the abdomen.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the organ masks (TotalSegmentator output, model-assisted) and any pathology on the images",
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
       ]
     },

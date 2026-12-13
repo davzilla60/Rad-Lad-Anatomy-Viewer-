@@ -1,0 +1,211 @@
+{
+  "id": "abdomen",
+  "description": "Abdomen: the abdominal organs, their main vessels and the abdominal wall, for the Phase 2 abdomen module. Everything is taken by name. Each organ also has its own preset, so it can be opened as a separate 3D view. Licence rule: nothing named kidney or renal is taken from Z-Anatomy, because it includes a non-commercial kidney (Lissie Cowley, CC BY-NC 4.0) and does not say which meshes use it. The kidneys, suprarenal glands, ureters and renal arteries come straight from BodyParts3D 4.0 (CC BY 4.0), as do the jejunum and ileum, which Z-Anatomy draws as one tube, and the stomach, whose Z-Anatomy mesh has a round window cut in its front wall. Neither source has a separate caecum, and neither has renal veins that can be used.",
+  "side": "both",
+  "bbox_min": [
+    -0.2,
+    -0.2,
+    0.75
+  ],
+  "bbox_max": [
+    0.2,
+    0.2,
+    1.5
+  ],
+  "include_collections": [],
+  "include_name_regex": "^(Liver|(Posterior|Left posterior lateral|Left anterior lateral|Left medial|Anterior medial|Anterior lateral|Posterior lateral|Posterior medial) segment of liver \\([IV]+\\)|Gallbladder|Bile duct|Pancreas|Pancreatic duct|Accessory pancreatic duct|Spleen|Oesophagus|Duodenum|Ascending colon|Transverse colon|Descending colon|Sigmoid colon|Vermiform appendix|Greater omentum|Lesser omentum|Mesocolon|Meso-appendix|Urinary bladder|Abdominal aorta|Coeliac trunk|Common hepatic artery|Proper hepatic artery|Gastroduodenal artery|Left gastric artery|Splenic artery|Superior mesenteric artery|Inferior mesenteric artery|(Right|Middle|Left) colic artery|Ileocolic artery|Marginal artery|Sigmoid arteries|Common iliac artery|Hepatic portal vein|Hepatic veins|Splenic vein|Superior mesenteric vein|Inferior mesenteric vein|Inferior vena cava \\((abdominal|thoracic) part\\)|Common iliac vein|Diaphragm|Rectus abdominis muscle|(External|Internal) abdominal oblique muscle|Transversus abdominis muscle|Linea alba|Psoas major|Quadratus lumborum muscle|Vertebra (T12|L[1-5])|Sacrum|Hip bone|(Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth) rib)(\\.[lr])?$",
+  "exclude_collections_any": [
+    "Head"
+  ],
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "max_subsurf_level": 1,
+  "output": "assets/models/regions/abdomen.glb",
+  "no_subsurf_name_regex": "^(Diaphragm|Transversus abdominis|External abdominal|Internal abdominal|Rectus abdominis|Psoas|Quadratus)",
+  "concept_names": {
+    "Sigmoid colon": "Rectum",
+    "Descending colon": "Descending and sigmoid colon"
+  },
+  "bodyparts3d": {
+    "source": "src-bodyparts3d-4.0",
+    "archive": "partof_BP3D_4.0_obj_99.zip",
+    "archive_sha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "transform": {
+      "scale": [
+        1,
+        1,
+        1.0757
+      ],
+      "offset_m": [
+        0,
+        0.0982,
+        -0.0153
+      ]
+    },
+    "transform_basis": "Z-Anatomy stretched the same BodyParts3D body by 7.6% in height. Measured from the gallbladder and duodenum, which are in both: after this transform the duodenum matches within 0.1 mm (median) and the gallbladder within 1.3 mm.",
+    "structures": [
+      {
+        "name": "Kidney.r",
+        "fma": "FMA7204",
+        "files": [
+          "FJ3147"
+        ],
+        "tissue": "Kidney",
+        "kind": "organ",
+        "system": "urinary"
+      },
+      {
+        "name": "Kidney.l",
+        "fma": "FMA7205",
+        "files": [
+          "FJ3145"
+        ],
+        "tissue": "Kidney",
+        "kind": "organ",
+        "system": "urinary"
+      },
+      {
+        "name": "Ureter.r",
+        "fma": "FMA15571",
+        "files": [
+          "FJ3146"
+        ],
+        "tissue": "Urinary",
+        "kind": "duct",
+        "system": "urinary"
+      },
+      {
+        "name": "Ureter.l",
+        "fma": "FMA15572",
+        "files": [
+          "FJ3144"
+        ],
+        "tissue": "Urinary",
+        "kind": "duct",
+        "system": "urinary"
+      },
+      {
+        "name": "Suprarenal gland.r",
+        "fma": "FMA15629",
+        "files": [
+          "FJ3130"
+        ],
+        "tissue": "Suprarenal",
+        "kind": "organ",
+        "system": "endocrine"
+      },
+      {
+        "name": "Suprarenal gland.l",
+        "fma": "FMA15630",
+        "files": [
+          "FJ3129"
+        ],
+        "tissue": "Suprarenal",
+        "kind": "organ",
+        "system": "endocrine"
+      },
+      {
+        "name": "Renal artery.r",
+        "fma": "FMA14752",
+        "files": [
+          "FJ2038"
+        ],
+        "tissue": "Artery",
+        "kind": "artery",
+        "system": "cardiovascular-arterial"
+      },
+      {
+        "name": "Renal artery.l",
+        "fma": "FMA14753",
+        "files": [
+          "FJ2046"
+        ],
+        "tissue": "Artery",
+        "kind": "artery",
+        "system": "cardiovascular-arterial"
+      },
+      {
+        "name": "Jejunum",
+        "fma": "FMA7207",
+        "files": [
+          "FJ2606",
+          "FJ2607",
+          "FJ2608",
+          "FJ2609",
+          "FJ2610",
+          "FJ2611",
+          "FJ2612",
+          "FJ2613",
+          "FJ2614",
+          "FJ2615",
+          "FJ2616",
+          "FJ2617",
+          "FJ2618",
+          "FJ2619",
+          "FJ2620",
+          "FJ2621",
+          "FJ2622",
+          "FJ2623",
+          "FJ2624",
+          "FJ2625",
+          "FJ2626",
+          "FJ2627",
+          "FJ2628"
+        ],
+        "tissue": "SmallBowel",
+        "kind": "organ",
+        "system": "digestive"
+      },
+      {
+        "name": "Ileum",
+        "fma": "FMA7208",
+        "files": [
+          "FJ2574",
+          "FJ2575",
+          "FJ2576",
+          "FJ2577",
+          "FJ2578",
+          "FJ2579",
+          "FJ2580",
+          "FJ2581",
+          "FJ2582",
+          "FJ2583",
+          "FJ2584",
+          "FJ2585",
+          "FJ2586",
+          "FJ2587",
+          "FJ2588",
+          "FJ2589",
+          "FJ2590",
+          "FJ2591",
+          "FJ2592",
+          "FJ2593",
+          "FJ2594",
+          "FJ2595",
+          "FJ2596",
+          "FJ2597",
+          "FJ2598",
+          "FJ2599",
+          "FJ2600",
+          "FJ2601",
+          "FJ2602",
+          "FJ2603",
+          "FJ2604",
+          "FJ2605"
+        ],
+        "tissue": "Ileum",
+        "kind": "organ",
+        "system": "digestive"
+      },
+      {
+        "name": "Stomach",
+        "fma": "FMA7148",
+        "files": [
+          "FJ2564"
+        ],
+        "tissue": "Stomach",
+        "kind": "organ",
+        "system": "digestive"
+      }
+    ]
+  }
+}

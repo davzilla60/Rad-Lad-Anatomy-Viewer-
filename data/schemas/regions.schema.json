@@ -83,6 +83,22 @@
                 "items": {
                   "type": "string"
                 }
+              },
+              "both_sides": {
+                "description": "Show left and right structures together. Selecting one switches to its side.",
+                "type": "boolean"
+              },
+              "default_hidden": {
+                "description": "Structures that start hidden (e.g. liver segments inside the whole liver). Presets and the structure list can show them.",
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9-]*$"
+                }
+              },
+              "presets_title": {
+                "description": "Heading for the region's preset buttons (default: Presets). With a title the panel comes first in the sidebar.",
+                "type": "string"
               }
             }
           }

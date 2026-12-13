@@ -12,6 +12,16 @@
       "triangles": 336
     },
     {
+      "id": "abdominal-aorta.unsided@za-adult-abdomen",
+      "concept": "abdominal-aorta",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Abdominal aorta",
+      "depth": 4,
+      "triangles": 336
+    },
+    {
       "id": "abdominal-part-of-pectoralis-major-muscle.right@za-adult",
       "concept": "abdominal-part-of-pectoralis-major-muscle",
       "laterality": "right",
@@ -70,6 +80,16 @@
       "node": "Abductor pollicis longus.r",
       "depth": 3,
       "triangles": 2462
+    },
+    {
+      "id": "accessory-pancreatic-duct.unsided@za-adult",
+      "concept": "accessory-pancreatic-duct",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Accessory pancreatic duct",
+      "depth": 4,
+      "triangles": 2040
     },
     {
       "id": "acetabular-labrum.left@za-adult",
@@ -302,6 +322,16 @@
       "triangles": 240
     },
     {
+      "id": "anterior-lateral-segment-of-liver-vi.unsided@za-adult",
+      "concept": "anterior-lateral-segment-of-liver-vi",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Anterior lateral segment of liver (VI)",
+      "depth": 4,
+      "triangles": 3352
+    },
+    {
       "id": "anterior-ligament-of-fibular-head.right@za-adult",
       "concept": "anterior-ligament-of-fibular-head",
       "laterality": "right",
@@ -310,6 +340,16 @@
       "node": "Anterior ligament of fibular head.r",
       "depth": 5,
       "triangles": 104
+    },
+    {
+      "id": "anterior-medial-segment-of-liver-v.unsided@za-adult",
+      "concept": "anterior-medial-segment-of-liver-v",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Anterior medial segment of liver (V)",
+      "depth": 4,
+      "triangles": 3538
     },
     {
       "id": "anterior-meniscotibial-ligament-lateral-meniscus.right@za-adult",
@@ -672,6 +712,16 @@
       "triangles": 56
     },
     {
+      "id": "ascending-colon.unsided@za-adult",
+      "concept": "ascending-colon",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Ascending colon",
+      "depth": 4,
+      "triangles": 4400
+    },
+    {
       "id": "ascending-part-of-trapezius-muscle.right@za-adult",
       "concept": "ascending-part-of-trapezius-muscle",
       "laterality": "right",
@@ -760,6 +810,16 @@
       "node": "Bicipitoradial bursa.r",
       "depth": 3,
       "triangles": 1472
+    },
+    {
+      "id": "bile-duct.unsided@za-adult",
+      "concept": "bile-duct",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Bile duct",
+      "depth": 4,
+      "triangles": 336
     },
     {
       "id": "body-of-sternum.unsided@za-adult",
@@ -1072,6 +1132,16 @@
       "triangles": 1166
     },
     {
+      "id": "coeliac-trunk.unsided@za-adult",
+      "concept": "coeliac-trunk",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Coeliac trunk",
+      "depth": 4,
+      "triangles": 96
+    },
+    {
       "id": "collateral-interphalangeal-ligaments-of-foot.left@za-adult",
       "concept": "collateral-interphalangeal-ligaments-of-foot",
       "laterality": "left",
@@ -1132,11 +1202,31 @@
       "triangles": 3492
     },
     {
+      "id": "common-hepatic-artery.unsided@za-adult",
+      "concept": "common-hepatic-artery",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Common hepatic artery",
+      "depth": 4,
+      "triangles": 96
+    },
+    {
       "id": "common-iliac-artery.left@za-adult",
       "concept": "common-iliac-artery",
       "laterality": "left",
       "reference_body": "za-adult",
       "asset": "rl-model-hip",
+      "node": "Common iliac artery.l",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
+      "id": "common-iliac-artery.left@za-adult-abdomen",
+      "concept": "common-iliac-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
       "node": "Common iliac artery.l",
       "depth": 4,
       "triangles": 48
@@ -1152,6 +1242,16 @@
       "triangles": 96
     },
     {
+      "id": "common-iliac-artery.right@za-adult-abdomen",
+      "concept": "common-iliac-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Common iliac artery.r",
+      "depth": 4,
+      "triangles": 96
+    },
+    {
       "id": "common-iliac-vein.left@za-adult",
       "concept": "common-iliac-vein",
       "laterality": "left",
@@ -1162,11 +1262,31 @@
       "triangles": 96
     },
     {
+      "id": "common-iliac-vein.left@za-adult-abdomen",
+      "concept": "common-iliac-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Common iliac vein.l",
+      "depth": 2,
+      "triangles": 96
+    },
+    {
       "id": "common-iliac-vein.right@za-adult",
       "concept": "common-iliac-vein",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-hip",
+      "node": "Common iliac vein.r",
+      "depth": 2,
+      "triangles": 48
+    },
+    {
+      "id": "common-iliac-vein.right@za-adult-abdomen",
+      "concept": "common-iliac-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
       "node": "Common iliac vein.r",
       "depth": 2,
       "triangles": 48
@@ -1632,6 +1752,16 @@
       "triangles": 88
     },
     {
+      "id": "descending-and-sigmoid-colon.unsided@za-adult",
+      "concept": "descending-and-sigmoid-colon",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Descending colon",
+      "depth": 4,
+      "triangles": 6232
+    },
+    {
       "id": "descending-part-of-iliofemoral-ligament.left@za-adult",
       "concept": "descending-part-of-iliofemoral-ligament",
       "laterality": "left",
@@ -1660,6 +1790,16 @@
       "node": "Descending part of trapezius muscle.r",
       "depth": 3,
       "triangles": 6760
+    },
+    {
+      "id": "diaphragm.unsided@za-adult",
+      "concept": "diaphragm",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Diaphragm",
+      "depth": 3,
+      "triangles": 9592
     },
     {
       "id": "distal-phalanx-of-fifth-finger-of-foot.left@za-adult",
@@ -2182,6 +2322,56 @@
       "triangles": 712
     },
     {
+      "id": "duodenum.unsided@za-adult",
+      "concept": "duodenum",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Duodenum",
+      "depth": 4,
+      "triangles": 1750
+    },
+    {
+      "id": "eighth-rib.left@za-adult",
+      "concept": "eighth-rib",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Eighth rib.l",
+      "depth": 6,
+      "triangles": 8270
+    },
+    {
+      "id": "eighth-rib.right@za-adult",
+      "concept": "eighth-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Eighth rib.r",
+      "depth": 6,
+      "triangles": 8270
+    },
+    {
+      "id": "eleventh-rib.left@za-adult",
+      "concept": "eleventh-rib",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Eleventh rib.l",
+      "depth": 6,
+      "triangles": 5034
+    },
+    {
+      "id": "eleventh-rib.right@za-adult",
+      "concept": "eleventh-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Eleventh rib.r",
+      "depth": 6,
+      "triangles": 5034
+    },
+    {
       "id": "extensor-carpi-radialis-brevis.left@za-adult",
       "concept": "extensor-carpi-radialis-brevis",
       "laterality": "left",
@@ -2380,6 +2570,26 @@
       "node": "Extensor retinaculum of wrist.r",
       "depth": 1,
       "triangles": 368
+    },
+    {
+      "id": "external-abdominal-oblique-muscle.left@za-adult",
+      "concept": "external-abdominal-oblique-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "External abdominal oblique muscle.l",
+      "depth": 3,
+      "triangles": 29622
+    },
+    {
+      "id": "external-abdominal-oblique-muscle.right@za-adult",
+      "concept": "external-abdominal-oblique-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "External abdominal oblique muscle.r",
+      "depth": 3,
+      "triangles": 29622
     },
     {
       "id": "external-iliac-artery.left@za-adult",
@@ -2862,6 +3072,16 @@
       "triangles": 864
     },
     {
+      "id": "gallbladder.unsided@za-adult",
+      "concept": "gallbladder",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Gallbladder",
+      "depth": 4,
+      "triangles": 722
+    },
+    {
       "id": "ganglia-of-sympathetic-trunk.right@za-adult",
       "concept": "ganglia-of-sympathetic-trunk",
       "laterality": "right",
@@ -2870,6 +3090,16 @@
       "node": "Ganglia of sympathetic trunk.r",
       "depth": 4,
       "triangles": 6336
+    },
+    {
+      "id": "gastroduodenal-artery.unsided@za-adult",
+      "concept": "gastroduodenal-artery",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Gastroduodenal artery",
+      "depth": 4,
+      "triangles": 144
     },
     {
       "id": "genicular-veins.right@za-adult",
@@ -2972,6 +3202,16 @@
       "triangles": 1392
     },
     {
+      "id": "greater-omentum.unsided@za-adult",
+      "concept": "greater-omentum",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Greater omentum",
+      "depth": 4,
+      "triangles": 19760
+    },
+    {
       "id": "greater-supraclavicular-fossa.right@za-adult",
       "concept": "greater-supraclavicular-fossa",
       "laterality": "right",
@@ -3012,6 +3252,26 @@
       "triangles": 624
     },
     {
+      "id": "hepatic-portal-vein.unsided@za-adult",
+      "concept": "hepatic-portal-vein",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Hepatic portal vein",
+      "depth": 2,
+      "triangles": 96
+    },
+    {
+      "id": "hepatic-veins.unsided@za-adult",
+      "concept": "hepatic-veins",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Hepatic veins",
+      "depth": 2,
+      "triangles": 96
+    },
+    {
       "id": "hip-bone.left@za-adult",
       "concept": "hip-bone",
       "laterality": "left",
@@ -3022,11 +3282,31 @@
       "triangles": 3788
     },
     {
+      "id": "hip-bone.left@za-adult-abdomen",
+      "concept": "hip-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Hip bone.l",
+      "depth": 6,
+      "triangles": 3788
+    },
+    {
       "id": "hip-bone.right@za-adult",
       "concept": "hip-bone",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-hip",
+      "node": "Hip bone.r",
+      "depth": 6,
+      "triangles": 3788
+    },
+    {
+      "id": "hip-bone.right@za-adult-abdomen",
+      "concept": "hip-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
       "node": "Hip bone.r",
       "depth": 6,
       "triangles": 3788
@@ -3150,6 +3430,26 @@
       "node": "Humerus.r",
       "depth": 6,
       "triangles": 4280
+    },
+    {
+      "id": "ileocolic-artery.unsided@za-adult",
+      "concept": "ileocolic-artery",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Ileocolic artery",
+      "depth": 4,
+      "triangles": 144
+    },
+    {
+      "id": "ileum.unsided@za-adult",
+      "concept": "ileum",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Ileum",
+      "depth": 4,
+      "triangles": 8172
     },
     {
       "id": "iliacus-muscle.left@za-adult",
@@ -3412,6 +3712,26 @@
       "triangles": 336
     },
     {
+      "id": "inferior-mesenteric-artery.unsided@za-adult",
+      "concept": "inferior-mesenteric-artery",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Inferior mesenteric artery",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
+      "id": "inferior-mesenteric-vein.unsided@za-adult",
+      "concept": "inferior-mesenteric-vein",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Inferior mesenteric vein",
+      "depth": 2,
+      "triangles": 336
+    },
+    {
       "id": "inferior-subscapular-nerve.right@za-adult",
       "concept": "inferior-subscapular-nerve",
       "laterality": "right",
@@ -3490,6 +3810,26 @@
       "node": "Inferior vena cava (abdominal part)",
       "depth": 2,
       "triangles": 96
+    },
+    {
+      "id": "inferior-vena-cava-abdominal-part.unsided@za-adult-abdomen",
+      "concept": "inferior-vena-cava-abdominal-part",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Inferior vena cava (abdominal part)",
+      "depth": 2,
+      "triangles": 96
+    },
+    {
+      "id": "inferior-vena-cava-thoracic-part.unsided@za-adult",
+      "concept": "inferior-vena-cava-thoracic-part",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Inferior vena cava (thoracic part)",
+      "depth": 2,
+      "triangles": 144
     },
     {
       "id": "infraclavicular-fossa.right@za-adult",
@@ -3620,6 +3960,26 @@
       "node": "Intermuscular gluteal bursae.r",
       "depth": 3,
       "triangles": 1240
+    },
+    {
+      "id": "internal-abdominal-oblique-muscle.left@za-adult",
+      "concept": "internal-abdominal-oblique-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Internal abdominal oblique muscle.l",
+      "depth": 3,
+      "triangles": 28869
+    },
+    {
+      "id": "internal-abdominal-oblique-muscle.right@za-adult",
+      "concept": "internal-abdominal-oblique-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Internal abdominal oblique muscle.r",
+      "depth": 3,
+      "triangles": 28869
     },
     {
       "id": "internal-iliac-artery.left@za-adult",
@@ -3900,6 +4260,36 @@
       "node": "Ischiofemoral ligament.r",
       "depth": 5,
       "triangles": 672
+    },
+    {
+      "id": "jejunum.unsided@za-adult",
+      "concept": "jejunum",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Jejunum",
+      "depth": 4,
+      "triangles": 6026
+    },
+    {
+      "id": "kidney.left@za-adult",
+      "concept": "kidney",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Kidney.l",
+      "depth": 5,
+      "triangles": 2982
+    },
+    {
+      "id": "kidney.right@za-adult",
+      "concept": "kidney",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Kidney.r",
+      "depth": 5,
+      "triangles": 2310
     },
     {
       "id": "lateral-border-of-foot.left@za-adult",
@@ -4212,6 +4602,66 @@
       "triangles": 21580
     },
     {
+      "id": "left-anterior-lateral-segment-of-liver-iii.unsided@za-adult",
+      "concept": "left-anterior-lateral-segment-of-liver-iii",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Left anterior lateral segment of liver (III)",
+      "depth": 4,
+      "triangles": 3444
+    },
+    {
+      "id": "left-colic-artery.unsided@za-adult",
+      "concept": "left-colic-artery",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Left colic artery",
+      "depth": 4,
+      "triangles": 144
+    },
+    {
+      "id": "left-gastric-artery.unsided@za-adult",
+      "concept": "left-gastric-artery",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Left gastric artery",
+      "depth": 4,
+      "triangles": 240
+    },
+    {
+      "id": "left-medial-segment-of-liver-iv.unsided@za-adult",
+      "concept": "left-medial-segment-of-liver-iv",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Left medial segment of liver (IV)",
+      "depth": 4,
+      "triangles": 4772
+    },
+    {
+      "id": "left-posterior-lateral-segment-of-liver-ii.unsided@za-adult",
+      "concept": "left-posterior-lateral-segment-of-liver-ii",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Left posterior lateral segment of liver (II)",
+      "depth": 4,
+      "triangles": 3316
+    },
+    {
+      "id": "lesser-omentum.unsided@za-adult",
+      "concept": "lesser-omentum",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Lesser omentum",
+      "depth": 4,
+      "triangles": 1264
+    },
+    {
       "id": "lesser-supraclavicular-fossa.right@za-adult",
       "concept": "lesser-supraclavicular-fossa",
       "laterality": "right",
@@ -4270,6 +4720,26 @@
       "node": "Ligament of head of femur.r",
       "depth": 5,
       "triangles": 780
+    },
+    {
+      "id": "linea-alba.unsided@za-adult",
+      "concept": "linea-alba",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Linea alba",
+      "depth": 3,
+      "triangles": 338
+    },
+    {
+      "id": "liver.unsided@za-adult",
+      "concept": "liver",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Liver",
+      "depth": 4,
+      "triangles": 12270
     },
     {
       "id": "long-head-of-biceps-brachii.left@za-adult",
@@ -4510,6 +4980,16 @@
       "node": "Manubrium of sternum",
       "depth": 6,
       "triangles": 2662
+    },
+    {
+      "id": "marginal-artery.unsided@za-adult",
+      "concept": "marginal-artery",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Marginal artery",
+      "depth": 4,
+      "triangles": 1584
     },
     {
       "id": "medial-antebrachial-cutaneous-nerve.right@za-adult",
@@ -4842,6 +5322,26 @@
       "triangles": 152
     },
     {
+      "id": "meso-appendix.unsided@za-adult",
+      "concept": "meso-appendix",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Meso-appendix",
+      "depth": 4,
+      "triangles": 468
+    },
+    {
+      "id": "mesocolon.unsided@za-adult",
+      "concept": "mesocolon",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Mesocolon",
+      "depth": 4,
+      "triangles": 4072
+    },
+    {
       "id": "metatarsal-interosseous-ligaments.left@za-adult",
       "concept": "metatarsal-interosseous-ligaments",
       "laterality": "left",
@@ -4860,6 +5360,16 @@
       "node": "Metatarsal region.l",
       "depth": 0,
       "triangles": 492
+    },
+    {
+      "id": "middle-colic-artery.unsided@za-adult",
+      "concept": "middle-colic-artery",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Middle colic artery",
+      "depth": 4,
+      "triangles": 384
     },
     {
       "id": "middle-collateral-artery.left@za-adult",
@@ -5172,6 +5682,26 @@
       "triangles": 720
     },
     {
+      "id": "ninth-rib.left@za-adult",
+      "concept": "ninth-rib",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Ninth rib.l",
+      "depth": 6,
+      "triangles": 7778
+    },
+    {
+      "id": "ninth-rib.right@za-adult",
+      "concept": "ninth-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Ninth rib.r",
+      "depth": 6,
+      "triangles": 7778
+    },
+    {
       "id": "oblique-cord.left@za-adult",
       "concept": "oblique-cord",
       "laterality": "left",
@@ -5340,6 +5870,16 @@
       "node": "Obturator nerve.r",
       "depth": 4,
       "triangles": 576
+    },
+    {
+      "id": "oesophagus.unsided@za-adult",
+      "concept": "oesophagus",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Oesophagus",
+      "depth": 4,
+      "triangles": 5568
     },
     {
       "id": "omohyoid-muscle.right@za-adult",
@@ -5580,6 +6120,26 @@
       "node": "Palmaris longus muscle.r",
       "depth": 3,
       "triangles": 4374
+    },
+    {
+      "id": "pancreas.unsided@za-adult",
+      "concept": "pancreas",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Pancreas",
+      "depth": 4,
+      "triangles": 5222
+    },
+    {
+      "id": "pancreatic-duct.unsided@za-adult",
+      "concept": "pancreatic-duct",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Pancreatic duct",
+      "depth": 4,
+      "triangles": 9864
     },
     {
       "id": "patella.right@za-adult",
@@ -6152,6 +6712,16 @@
       "triangles": 288
     },
     {
+      "id": "posterior-lateral-segment-of-liver-vii.unsided@za-adult",
+      "concept": "posterior-lateral-segment-of-liver-vii",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Posterior lateral segment of liver (VII)",
+      "depth": 4,
+      "triangles": 2388
+    },
+    {
       "id": "posterior-ligament-of-fibular-head.right@za-adult",
       "concept": "posterior-ligament-of-fibular-head",
       "laterality": "right",
@@ -6160,6 +6730,16 @@
       "node": "Posterior ligament of fibular head.r",
       "depth": 5,
       "triangles": 176
+    },
+    {
+      "id": "posterior-medial-segment-of-liver-viii.unsided@za-adult",
+      "concept": "posterior-medial-segment-of-liver-viii",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Posterior medial segment of liver (VIII)",
+      "depth": 4,
+      "triangles": 3560
     },
     {
       "id": "posterior-meniscotibial-ligament-lateral-meniscus.right@za-adult",
@@ -6272,6 +6852,16 @@
       "triangles": 1508
     },
     {
+      "id": "posterior-segment-of-liver-i.unsided@za-adult",
+      "concept": "posterior-segment-of-liver-i",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Posterior segment of liver (I)",
+      "depth": 4,
+      "triangles": 2608
+    },
+    {
       "id": "posterior-sternoclavicular-ligament.right@za-adult",
       "concept": "posterior-sternoclavicular-ligament",
       "laterality": "right",
@@ -6340,6 +6930,16 @@
       "node": "Pronator quadratus.r",
       "depth": 3,
       "triangles": 1020
+    },
+    {
+      "id": "proper-hepatic-artery.unsided@za-adult",
+      "concept": "proper-hepatic-artery",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Proper hepatic artery",
+      "depth": 4,
+      "triangles": 720
     },
     {
       "id": "proper-palmar-digital-arteries.right@za-adult",
@@ -6522,6 +7122,16 @@
       "triangles": 5474
     },
     {
+      "id": "psoas-major.left@za-adult-abdomen",
+      "concept": "psoas-major",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Psoas major.l",
+      "depth": 3,
+      "triangles": 5474
+    },
+    {
       "id": "psoas-major.left@za-adult-hip",
       "concept": "psoas-major",
       "laterality": "left",
@@ -6537,6 +7147,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-lumbar-spine",
+      "node": "Psoas major.r",
+      "depth": 3,
+      "triangles": 5474
+    },
+    {
+      "id": "psoas-major.right@za-adult-abdomen",
+      "concept": "psoas-major",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
       "node": "Psoas major.r",
       "depth": 3,
       "triangles": 5474
@@ -6632,11 +7252,31 @@
       "triangles": 2832
     },
     {
+      "id": "quadratus-lumborum-muscle.left@za-adult-abdomen",
+      "concept": "quadratus-lumborum-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Quadratus lumborum muscle.l",
+      "depth": 3,
+      "triangles": 2832
+    },
+    {
       "id": "quadratus-lumborum-muscle.right@za-adult",
       "concept": "quadratus-lumborum-muscle",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-lumbar-spine",
+      "node": "Quadratus lumborum muscle.r",
+      "depth": 3,
+      "triangles": 2832
+    },
+    {
+      "id": "quadratus-lumborum-muscle.right@za-adult-abdomen",
+      "concept": "quadratus-lumborum-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
       "node": "Quadratus lumborum muscle.r",
       "depth": 3,
       "triangles": 2832
@@ -6852,6 +7492,36 @@
       "triangles": 784
     },
     {
+      "id": "rectum.unsided@za-adult",
+      "concept": "rectum",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Sigmoid colon",
+      "depth": 4,
+      "triangles": 3432
+    },
+    {
+      "id": "rectus-abdominis-muscle.left@za-adult",
+      "concept": "rectus-abdominis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Rectus abdominis muscle.l",
+      "depth": 3,
+      "triangles": 20604
+    },
+    {
+      "id": "rectus-abdominis-muscle.right@za-adult",
+      "concept": "rectus-abdominis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Rectus abdominis muscle.r",
+      "depth": 3,
+      "triangles": 20604
+    },
+    {
       "id": "rectus-femoris-muscle.right@za-adult",
       "concept": "rectus-femoris-muscle",
       "laterality": "right",
@@ -6882,6 +7552,26 @@
       "triangles": 288
     },
     {
+      "id": "renal-artery.left@za-adult",
+      "concept": "renal-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Renal artery.l",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
+      "id": "renal-artery.right@za-adult",
+      "concept": "renal-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Renal artery.r",
+      "depth": 4,
+      "triangles": 206
+    },
+    {
       "id": "rhomboid-major-muscle.right@za-adult",
       "concept": "rhomboid-major-muscle",
       "laterality": "right",
@@ -6910,6 +7600,16 @@
       "node": "Right brachiocephalic vein",
       "depth": 2,
       "triangles": 96
+    },
+    {
+      "id": "right-colic-artery.unsided@za-adult",
+      "concept": "right-colic-artery",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Right colic artery",
+      "depth": 4,
+      "triangles": 528
     },
     {
       "id": "right-subclavian-artery.unsided@za-adult",
@@ -6987,6 +7687,16 @@
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-lumbar-spine",
+      "node": "Sacrum",
+      "depth": 6,
+      "triangles": 11676
+    },
+    {
+      "id": "sacrum.unsided@za-adult-abdomen",
+      "concept": "sacrum",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
       "node": "Sacrum",
       "depth": 6,
       "triangles": 11676
@@ -7302,11 +8012,31 @@
       "triangles": 290
     },
     {
+      "id": "seventh-rib.left@za-adult",
+      "concept": "seventh-rib",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Seventh rib.l",
+      "depth": 6,
+      "triangles": 9776
+    },
+    {
       "id": "seventh-rib.right@za-adult",
       "concept": "seventh-rib",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Seventh rib.r",
+      "depth": 6,
+      "triangles": 9776
+    },
+    {
+      "id": "seventh-rib.right@za-adult-abdomen",
+      "concept": "seventh-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
       "node": "Seventh rib.r",
       "depth": 6,
       "triangles": 9776
@@ -7350,6 +8080,16 @@
       "node": "Short head of biceps femoris.r",
       "depth": 3,
       "triangles": 2476
+    },
+    {
+      "id": "sigmoid-arteries.unsided@za-adult",
+      "concept": "sigmoid-arteries",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Sigmoid arteries",
+      "depth": 4,
+      "triangles": 1488
     },
     {
       "id": "sixth-rib.right@za-adult",
@@ -7410,6 +8150,36 @@
       "node": "Spinalis colli muscle.r",
       "depth": 3,
       "triangles": 596
+    },
+    {
+      "id": "spleen.unsided@za-adult",
+      "concept": "spleen",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Spleen",
+      "depth": 5,
+      "triangles": 1330
+    },
+    {
+      "id": "splenic-artery.unsided@za-adult",
+      "concept": "splenic-artery",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Splenic artery",
+      "depth": 4,
+      "triangles": 1440
+    },
+    {
+      "id": "splenic-vein.unsided@za-adult",
+      "concept": "splenic-vein",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Splenic vein",
+      "depth": 2,
+      "triangles": 1584
     },
     {
       "id": "splenius-capitis-muscle.right@za-adult",
@@ -7480,6 +8250,16 @@
       "node": "Sternothyroid muscle.r",
       "depth": 3,
       "triangles": 1088
+    },
+    {
+      "id": "stomach.unsided@za-adult",
+      "concept": "stomach",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Stomach",
+      "depth": 4,
+      "triangles": 1810
     },
     {
       "id": "subacromial-bursa.right@za-adult",
@@ -8082,6 +8862,26 @@
       "triangles": 816
     },
     {
+      "id": "superior-mesenteric-artery.unsided@za-adult",
+      "concept": "superior-mesenteric-artery",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Superior mesenteric artery",
+      "depth": 4,
+      "triangles": 2064
+    },
+    {
+      "id": "superior-mesenteric-vein.unsided@za-adult",
+      "concept": "superior-mesenteric-vein",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Superior mesenteric vein",
+      "depth": 2,
+      "triangles": 960
+    },
+    {
       "id": "superior-subscapular-nerve.right@za-adult",
       "concept": "superior-subscapular-nerve",
       "laterality": "right",
@@ -8170,6 +8970,26 @@
       "node": "Suprapatellar bursa.r",
       "depth": 3,
       "triangles": 1296
+    },
+    {
+      "id": "suprarenal-gland.left@za-adult",
+      "concept": "suprarenal-gland",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Suprarenal gland.l",
+      "depth": 5,
+      "triangles": 3992
+    },
+    {
+      "id": "suprarenal-gland.right@za-adult",
+      "concept": "suprarenal-gland",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Suprarenal gland.r",
+      "depth": 5,
+      "triangles": 2288
     },
     {
       "id": "suprascapular-artery.right@za-adult",
@@ -8462,6 +9282,26 @@
       "triangles": 1862
     },
     {
+      "id": "tenth-rib.left@za-adult",
+      "concept": "tenth-rib",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Tenth rib.l",
+      "depth": 6,
+      "triangles": 7026
+    },
+    {
+      "id": "tenth-rib.right@za-adult",
+      "concept": "tenth-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Tenth rib.r",
+      "depth": 6,
+      "triangles": 7026
+    },
+    {
       "id": "teres-major-muscle.right@za-adult",
       "concept": "teres-major-muscle",
       "laterality": "right",
@@ -8672,6 +9512,16 @@
       "triangles": 528
     },
     {
+      "id": "transverse-colon.unsided@za-adult",
+      "concept": "transverse-colon",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Transverse colon",
+      "depth": 4,
+      "triangles": 4200
+    },
+    {
       "id": "transverse-head-of-adductor-hallucis.left@za-adult",
       "concept": "transverse-head-of-adductor-hallucis",
       "laterality": "left",
@@ -8750,6 +9600,26 @@
       "node": "Transverse tibiofibular ligament.l",
       "depth": 5,
       "triangles": 104
+    },
+    {
+      "id": "transversus-abdominis-muscle.left@za-adult",
+      "concept": "transversus-abdominis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Transversus abdominis muscle.l",
+      "depth": 3,
+      "triangles": 34328
+    },
+    {
+      "id": "transversus-abdominis-muscle.right@za-adult",
+      "concept": "transversus-abdominis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Transversus abdominis muscle.r",
+      "depth": 3,
+      "triangles": 34328
     },
     {
       "id": "transversus-thoracis-muscle.right@za-adult",
@@ -8910,6 +9780,26 @@
       "node": "Trochanteric bursa of gluteus minimus muscle.r",
       "depth": 3,
       "triangles": 1472
+    },
+    {
+      "id": "twelfth-rib.left@za-adult",
+      "concept": "twelfth-rib",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Twelfth rib.l",
+      "depth": 6,
+      "triangles": 3002
+    },
+    {
+      "id": "twelfth-rib.right@za-adult",
+      "concept": "twelfth-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Twelfth rib.r",
+      "depth": 6,
+      "triangles": 3002
     },
     {
       "id": "ulna.left@za-adult",
@@ -9152,6 +10042,36 @@
       "triangles": 56
     },
     {
+      "id": "ureter.left@za-adult",
+      "concept": "ureter",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Ureter.l",
+      "depth": 5,
+      "triangles": 2062
+    },
+    {
+      "id": "ureter.right@za-adult",
+      "concept": "ureter",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Ureter.r",
+      "depth": 5,
+      "triangles": 1924
+    },
+    {
+      "id": "urinary-bladder.unsided@za-adult",
+      "concept": "urinary-bladder",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Urinary bladder",
+      "depth": 5,
+      "triangles": 3036
+    },
+    {
       "id": "vastus-intermedius-muscle.right@za-adult",
       "concept": "vastus-intermedius-muscle",
       "laterality": "right",
@@ -9202,11 +10122,31 @@
       "triangles": 996
     },
     {
+      "id": "vermiform-appendix.unsided@za-adult",
+      "concept": "vermiform-appendix",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Vermiform appendix",
+      "depth": 4,
+      "triangles": 442
+    },
+    {
       "id": "vertebra-l1.unsided@za-adult",
       "concept": "vertebra-l1",
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-lumbar-spine",
+      "node": "Vertebra L1",
+      "depth": 6,
+      "triangles": 3162
+    },
+    {
+      "id": "vertebra-l1.unsided@za-adult-abdomen",
+      "concept": "vertebra-l1",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
       "node": "Vertebra L1",
       "depth": 6,
       "triangles": 3162
@@ -9222,11 +10162,31 @@
       "triangles": 2688
     },
     {
+      "id": "vertebra-l2.unsided@za-adult-abdomen",
+      "concept": "vertebra-l2",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Vertebra L2",
+      "depth": 6,
+      "triangles": 2688
+    },
+    {
       "id": "vertebra-l3.unsided@za-adult",
       "concept": "vertebra-l3",
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-lumbar-spine",
+      "node": "Vertebra L3",
+      "depth": 6,
+      "triangles": 3160
+    },
+    {
+      "id": "vertebra-l3.unsided@za-adult-abdomen",
+      "concept": "vertebra-l3",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
       "node": "Vertebra L3",
       "depth": 6,
       "triangles": 3160
@@ -9242,6 +10202,16 @@
       "triangles": 3804
     },
     {
+      "id": "vertebra-l4.unsided@za-adult-abdomen",
+      "concept": "vertebra-l4",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Vertebra L4",
+      "depth": 6,
+      "triangles": 3804
+    },
+    {
       "id": "vertebra-l5.unsided@za-adult",
       "concept": "vertebra-l5",
       "laterality": "unsided",
@@ -9250,6 +10220,26 @@
       "node": "Vertebra L5",
       "depth": 6,
       "triangles": 4032
+    },
+    {
+      "id": "vertebra-l5.unsided@za-adult-abdomen",
+      "concept": "vertebra-l5",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Vertebra L5",
+      "depth": 6,
+      "triangles": 4032
+    },
+    {
+      "id": "vertebra-t12.unsided@za-adult",
+      "concept": "vertebra-t12",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-abdomen",
+      "node": "Vertebra T12",
+      "depth": 6,
+      "triangles": 2586
     },
     {
       "id": "vertebral-vein.right@za-adult",

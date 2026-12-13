@@ -559,6 +559,21 @@ limited to what a named reviewer approved.
 - **Export:** a case can leave out a mask that is plainly wrong on it (`exclude_labels`, with the reason).
 - Details: `provenance/imaging/README.md`, "Elbow imaging".
 
+## Step 26: abdomen 3D model, X-rays, CT and MRI (13 December 2026)
+
+- **3D:** new model `assets/models/regions/abdomen.glb` (config `scripts/blender/configs/abdomen.json`, manifest
+  `rl-model-abdomen`): 99 structures, with an **Organs** panel of 11 views, each with its own link. 11 structures (kidneys,
+  adrenals, ureters, renal arteries, stomach, jejunum, ileum) come straight from BodyParts3D 4.0 (CC BY 4.0).
+- **Viewer:** regions can show both sides together (`both_sides`), hide structures at first (`default_hidden`) and title
+  the presets panel. In a `both_sides` region, a link to one structure fades the others.
+- **Records:** digestive, urinary, endocrine and lymphatic systems are in use. Concepts can come from a source other than
+  Z-Anatomy. The kidney/renal ban now applies to Z-Anatomy meshes only.
+- **CT and MRI:** `abdomen-ct-ts-s1070`, `abdomen-mri-ts-s0260` and `abdomen-mri-ts-s0173`, with 44, 24 and 35 ready-made
+  organ outlines.
+- **X-rays:** plain, upright and two kidney contrast films (Nevit Dilmen, CC BY-SA 3.0), with 13, 11, 14 and 12 draft
+  labels.
+- Details: `provenance/imaging/README.md`, "Abdomen imaging".
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

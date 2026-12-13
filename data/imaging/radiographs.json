@@ -3006,6 +3006,686 @@
       "outstanding": [
         "Named reviewer: label positions"
       ]
+    },
+    {
+      "id": "abdomen-xr-plain",
+      "region": "abdomen",
+      "side": "both",
+      "view": "Plain abdomen",
+      "view_note": "Frontal view of the whole abdomen and pelvis, from the lower ribs to the hips. Stool and gas outline the large bowel. Commons files it under upright abdominal X-rays, but no air-fluid levels are visible, so the position is not certain.",
+      "side_basis": "Both sides on one film. The 'R' marker is on the viewer's left, the patient's right (standard display); the liver shadow is on the same side.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 13 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC BY-SA 3.0 (Creative Commons Attribution-ShareAlike 3.0 Unported); also offered under GFDL",
+        "rights_status": "attribution and share-alike required (licence checked through the Commons API 13 December 2026)",
+        "basis": "Commons file page: own work by Nevit Dilmen, CC BY-SA 3.0 and GFDL, uploaded 12 November 2011.",
+        "note": "Downloaded 13 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: only \"Medical X-rays.\"; no age, sex or history given. A 4 cm scale bar is burnt into the right edge; no patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_AJX02_nevit.jpg",
+        "author": "Nevit Dilmen (Wikimedia Commons user, own work)",
+        "attribution": "Required. Credit: © Nevit Dilmen, \"Medical X-Ray imaging AJX02 nevit.jpg\", Wikimedia Commons, 2011, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Adaptations must be shared under the same licence."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "ca84f54fea7b69a0c875cc39749a63472869c6a87925c091125f97260996b397",
+        "bytes": 440541,
+        "width": 2043,
+        "height": 2494,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 13 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "liver",
+          "name": "Liver (shadow)",
+          "concept": "liver",
+          "point": [
+            471,
+            518
+          ],
+          "confidence": "probable",
+          "note": "Seen only as an even grey area with no bowel gas."
+        },
+        {
+          "id": "ascending-colon",
+          "name": "Ascending colon (stool and gas)",
+          "concept": "ascending-colon",
+          "point": [
+            541,
+            1012
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "caecum",
+          "name": "Caecum (stool and gas)",
+          "concept": "ascending-colon",
+          "point": [
+            400,
+            1342
+          ],
+          "confidence": "probable",
+          "note": "Part of the ascending colon in the 3D model."
+        },
+        {
+          "id": "splenic-flexure",
+          "name": "Colon near the splenic flexure (stool)",
+          "concept": "transverse-colon",
+          "point": [
+            1495,
+            388
+          ],
+          "confidence": "probable",
+          "note": "Overlaps the stomach."
+        },
+        {
+          "id": "rectum",
+          "name": "Rectum (gas)",
+          "concept": "rectum",
+          "point": [
+            847,
+            2059
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "rib-12-right",
+          "name": "Twelfth rib (right)",
+          "concept": "twelfth-rib",
+          "point": [
+            706,
+            530
+          ],
+          "confidence": "probable",
+          "side": "right"
+        },
+        {
+          "id": "rib-12-left",
+          "name": "Twelfth rib (left)",
+          "concept": "twelfth-rib",
+          "point": [
+            1353,
+            506
+          ],
+          "confidence": "probable",
+          "side": "left"
+        },
+        {
+          "id": "l1",
+          "name": "Vertebra L1 (body)",
+          "concept": "vertebra-l1",
+          "point": [
+            1051,
+            547
+          ],
+          "confidence": "probable",
+          "note": "Level counted from the lowest rib (taken as the twelfth) and up from the sacrum."
+        },
+        {
+          "id": "l3",
+          "name": "Vertebra L3 (body)",
+          "concept": "vertebra-l3",
+          "point": [
+            1047,
+            977
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "l5",
+          "name": "Vertebra L5 (body)",
+          "concept": "vertebra-l5",
+          "point": [
+            1003,
+            1353
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "sacrum",
+          "name": "Sacrum",
+          "concept": "sacrum",
+          "point": [
+            977,
+            1565
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "iliac-crest-right",
+          "name": "Iliac crest (right)",
+          "concept": "hip-bone",
+          "point": [
+            388,
+            1177
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "iliac-crest-left",
+          "name": "Iliac crest (left)",
+          "concept": "hip-bone",
+          "point": [
+            1542,
+            1222
+          ],
+          "confidence": "clear",
+          "side": "left"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
+    },
+    {
+      "id": "abdomen-xr-upright",
+      "region": "abdomen",
+      "side": "both",
+      "view": "Upright abdomen",
+      "view_note": "Upright frontal view from the mid chest to the iliac crests. It shows both domes of the diaphragm, where free gas would collect under the diaphragm if the bowel had leaked.",
+      "side_basis": "Both sides on one film. The 'R' marker is on the viewer's left, the patient's right (standard display); the heart points to the other side.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 13 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC BY-SA 3.0 (Creative Commons Attribution-ShareAlike 3.0 Unported); also offered under GFDL",
+        "rights_status": "attribution and share-alike required (licence checked through the Commons API 13 December 2026)",
+        "basis": "Commons file page: own work by Nevit Dilmen, CC BY-SA 3.0 and GFDL, uploaded 12 November 2011.",
+        "note": "Downloaded 13 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: only \"Medical X-rays.\"; no age, sex or history given. A 4 cm scale bar is burnt into the right edge; no patient details are visible. A bead necklace or chain crosses the upper chest.",
+        "url": "https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_AKX02_nevit.jpg",
+        "author": "Nevit Dilmen (Wikimedia Commons user, own work)",
+        "attribution": "Required. Credit: © Nevit Dilmen, \"Medical X-Ray imaging AKX02 nevit.jpg\", Wikimedia Commons, 2011, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Adaptations must be shared under the same licence."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "d7bd38c92adbb7aa2bb5bd6a26834673abaa29fbee8ebd7989d5d16df9649cd1",
+        "bytes": 416411,
+        "width": 2043,
+        "height": 2494,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 13 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "diaphragm-right",
+          "name": "Right dome of the diaphragm",
+          "concept": "diaphragm",
+          "point": [
+            635,
+            916
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "diaphragm-left",
+          "name": "Left dome of the diaphragm",
+          "concept": "diaphragm",
+          "point": [
+            1565,
+            1038
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "liver",
+          "name": "Liver (shadow)",
+          "concept": "liver",
+          "point": [
+            565,
+            1353
+          ],
+          "confidence": "clear",
+          "note": "The even grey area under the right dome."
+        },
+        {
+          "id": "heart",
+          "name": "Heart (shadow)",
+          "concept": null,
+          "point": [
+            1412,
+            800
+          ],
+          "confidence": "clear",
+          "note": "Not in the 3D model yet."
+        },
+        {
+          "id": "stomach",
+          "name": "Stomach (gas)",
+          "concept": "stomach",
+          "point": [
+            1436,
+            1159
+          ],
+          "confidence": "probable",
+          "note": "Could be overlapped by the colon."
+        },
+        {
+          "id": "splenic-flexure",
+          "name": "Colon at the splenic flexure (gas)",
+          "concept": "transverse-colon",
+          "point": [
+            1695,
+            1142
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "hepatic-flexure",
+          "name": "Colon near the hepatic flexure (gas)",
+          "concept": "transverse-colon",
+          "point": [
+            800,
+            1636
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "left-bowel-gas",
+          "name": "Bowel gas, left side",
+          "concept": null,
+          "point": [
+            1648,
+            1636
+          ],
+          "confidence": "probable",
+          "note": "Colon or small bowel: the folds do not settle it."
+        },
+        {
+          "id": "caecum",
+          "name": "Caecum and ascending colon (stool)",
+          "concept": "ascending-colon",
+          "point": [
+            424,
+            2154
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "iliac-crest-right",
+          "name": "Iliac crest (right)",
+          "concept": "hip-bone",
+          "point": [
+            588,
+            2132
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "iliac-crest-left",
+          "name": "Iliac crest (left)",
+          "concept": "hip-bone",
+          "point": [
+            1742,
+            2118
+          ],
+          "confidence": "clear",
+          "side": "left"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
+    },
+    {
+      "id": "abdomen-xr-ivp-5min",
+      "region": "abdomen",
+      "side": "both",
+      "view": "Kidney contrast study, 5 min",
+      "view_note": "Intravenous urogram (IVP), marked 5 MIN. Contrast injected into a vein has been filtered by the kidneys and fills the calyces, renal pelvis and ureters. There is a small bright spot at the top of the right ureter; its cause is not known.",
+      "side_basis": "Both sides on one film. The 'R' marker is on the viewer's left, the patient's right, and the anatomy agrees: the liver shadow is on that side and that kidney is the lower one. The lead number marker (89) reads back to front, so it lay face down or the film was turned for display.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 13 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC BY-SA 3.0 (Creative Commons Attribution-ShareAlike 3.0 Unported); also offered under GFDL",
+        "rights_status": "attribution and share-alike required (licence checked through the Commons API 13 December 2026)",
+        "basis": "Commons file page: own work by Nevit Dilmen, CC BY-SA 3.0 and GFDL, uploaded 12 November 2011.",
+        "note": "Downloaded 13 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: only \"Medical X-rays.\"; no age, sex or history given. A 4 cm scale bar is burnt into the right edge; no patient details are visible. Filed under intravenous pyelogram. The 5 and 15 minute films look like one patient.",
+        "url": "https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_BBD02_nevit.jpg",
+        "author": "Nevit Dilmen (Wikimedia Commons user, own work)",
+        "attribution": "Required. Credit: © Nevit Dilmen, \"Medical X-Ray imaging BBD02 nevit.jpg\", Wikimedia Commons, 2011, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Adaptations must be shared under the same licence."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "04fc45d3a69889f1e81d42fb1b8a3891e4ba457908f63ca44d5259c1ac22837a",
+        "bytes": 470988,
+        "width": 2043,
+        "height": 2494,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 13 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "kidney-right",
+          "name": "Kidney (right)",
+          "concept": "kidney",
+          "point": [
+            435,
+            459
+          ],
+          "confidence": "probable",
+          "side": "right",
+          "note": "Faint outline."
+        },
+        {
+          "id": "kidney-left",
+          "name": "Kidney (left)",
+          "concept": "kidney",
+          "point": [
+            1742,
+            530
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "upper-calyx-right",
+          "name": "Upper calyces (right)",
+          "concept": "kidney",
+          "point": [
+            665,
+            382
+          ],
+          "confidence": "clear",
+          "side": "right",
+          "note": "Drawn as part of the kidney in 3D."
+        },
+        {
+          "id": "lower-calyx-right",
+          "name": "Lower calyces (right)",
+          "concept": "kidney",
+          "point": [
+            550,
+            683
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "renal-pelvis-right",
+          "name": "Renal pelvis (right)",
+          "concept": "ureter",
+          "point": [
+            630,
+            571
+          ],
+          "confidence": "clear",
+          "side": "right",
+          "note": "Part of the ureter in the 3D model."
+        },
+        {
+          "id": "ureter-right",
+          "name": "Ureter (right)",
+          "concept": "ureter",
+          "point": [
+            873,
+            847
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "upper-calyx-left",
+          "name": "Upper calyces (left)",
+          "concept": "kidney",
+          "point": [
+            1453,
+            253
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "lower-calyx-left",
+          "name": "Lower calyces (left)",
+          "concept": "kidney",
+          "point": [
+            1603,
+            647
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "renal-pelvis-left",
+          "name": "Renal pelvis (left)",
+          "concept": "ureter",
+          "point": [
+            1539,
+            441
+          ],
+          "confidence": "clear",
+          "side": "left",
+          "note": "Part of the ureter in the 3D model."
+        },
+        {
+          "id": "ureter-left",
+          "name": "Ureter (left)",
+          "concept": "ureter",
+          "point": [
+            1416,
+            824
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "distal-ureter-left",
+          "name": "Lower ureter (left)",
+          "concept": "ureter",
+          "point": [
+            1347,
+            1930
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "l1",
+          "name": "Vertebra L1 (body)",
+          "concept": "vertebra-l1",
+          "point": [
+            1065,
+            318
+          ],
+          "confidence": "probable",
+          "note": "Level counted from the lowest rib (taken as the twelfth) and up from the sacrum."
+        },
+        {
+          "id": "l5",
+          "name": "Vertebra L5 (body)",
+          "concept": "vertebra-l5",
+          "point": [
+            1071,
+            1253
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "sacrum",
+          "name": "Sacrum",
+          "concept": "sacrum",
+          "point": [
+            1065,
+            1495
+          ],
+          "confidence": "probable"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions",
+        "Named reviewer: the small bright spot at the top of the right ureter on the 5 minute film (a stone, or the ureter seen end-on?)"
+      ]
+    },
+    {
+      "id": "abdomen-xr-ivp-15min",
+      "region": "abdomen",
+      "side": "both",
+      "view": "Kidney contrast study, 15 min",
+      "view_note": "Intravenous urogram (IVP), marked 15 MIN. The kidneys still hold some contrast and the bladder has now filled.",
+      "side_basis": "Both sides on one film. The 'R' marker is on the viewer's left, the patient's right, and the anatomy agrees: the liver shadow is on that side and that kidney is the lower one. The lead number marker (89) reads back to front, so it lay face down or the film was turned for display.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 13 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC BY-SA 3.0 (Creative Commons Attribution-ShareAlike 3.0 Unported); also offered under GFDL",
+        "rights_status": "attribution and share-alike required (licence checked through the Commons API 13 December 2026)",
+        "basis": "Commons file page: own work by Nevit Dilmen, CC BY-SA 3.0 and GFDL, uploaded 12 November 2011.",
+        "note": "Downloaded 13 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: only \"Medical X-rays.\"; no age, sex or history given. A 4 cm scale bar is burnt into the right edge; no patient details are visible. Filed under intravenous pyelogram. The 5 and 15 minute films look like one patient.",
+        "url": "https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_BBE02_nevit.jpg",
+        "author": "Nevit Dilmen (Wikimedia Commons user, own work)",
+        "attribution": "Required. Credit: © Nevit Dilmen, \"Medical X-Ray imaging BBE02 nevit.jpg\", Wikimedia Commons, 2011, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Adaptations must be shared under the same licence."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "2e5506ab1638a388188e900568933498218e6665f76f189e8e607edaea53c6ec",
+        "bytes": 497844,
+        "width": 2043,
+        "height": 2494,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 13 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "kidney-right",
+          "name": "Kidney (right)",
+          "concept": "kidney",
+          "point": [
+            471,
+            424
+          ],
+          "confidence": "probable",
+          "side": "right",
+          "note": "Faint outline."
+        },
+        {
+          "id": "kidney-left",
+          "name": "Kidney (left)",
+          "concept": "kidney",
+          "point": [
+            1753,
+            471
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "renal-pelvis-right",
+          "name": "Renal pelvis (right)",
+          "concept": "ureter",
+          "point": [
+            635,
+            468
+          ],
+          "confidence": "clear",
+          "side": "right",
+          "note": "Part of the ureter in the 3D model."
+        },
+        {
+          "id": "ureter-right",
+          "name": "Ureter (right)",
+          "concept": "ureter",
+          "point": [
+            812,
+            588
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "renal-pelvis-left",
+          "name": "Renal pelvis (left)",
+          "concept": "ureter",
+          "point": [
+            1565,
+            388
+          ],
+          "confidence": "clear",
+          "side": "left",
+          "note": "Part of the ureter in the 3D model."
+        },
+        {
+          "id": "ureter-left",
+          "name": "Ureter (left)",
+          "concept": "ureter",
+          "point": [
+            1442,
+            577
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "bladder",
+          "name": "Urinary bladder (filled with contrast)",
+          "concept": "urinary-bladder",
+          "point": [
+            1042,
+            1930
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "ascending-colon",
+          "name": "Ascending colon (gas)",
+          "concept": "ascending-colon",
+          "point": [
+            494,
+            871
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "l5",
+          "name": "Vertebra L5 (body)",
+          "concept": "vertebra-l5",
+          "point": [
+            1083,
+            1130
+          ],
+          "confidence": "probable",
+          "note": "Level counted from the lowest rib (taken as the twelfth) and up from the sacrum."
+        },
+        {
+          "id": "sacrum",
+          "name": "Sacrum",
+          "concept": "sacrum",
+          "point": [
+            1077,
+            1424
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "iliac-crest-right",
+          "name": "Iliac crest (right)",
+          "concept": "hip-bone",
+          "point": [
+            447,
+            994
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "iliac-crest-left",
+          "name": "Iliac crest (left)",
+          "concept": "hip-bone",
+          "point": [
+            1683,
+            1047
+          ],
+          "confidence": "clear",
+          "side": "left"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions",
+        "Named reviewer: the small bright spot at the top of the right ureter on the 5 minute film (a stone, or the ureter seen end-on?)"
+      ]
     }
   ]
 }

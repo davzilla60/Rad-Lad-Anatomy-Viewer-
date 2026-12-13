@@ -456,6 +456,50 @@ are Mikael Häggström's normal left elbow series (31-year-old man, Uddevalla Ho
 - No side markers: the right side was checked from the positions of the radial head, olecranon and front of the elbow.
 - Not used: "upper limb" studies that show a shoulder (s0452, s0117) and children's studies (s0775, s0896).
 
+## Abdomen imaging (13 December 2026)
+
+### Abdomen model
+
+- 99 structures, both sides shown together. 88 come from Z-Anatomy, 11 straight from **BodyParts3D 4.0** (CC BY 4.0,
+  `partof_BP3D_4.0_obj_99.zip`, 64,785,437 bytes, downloaded with the owner's approval): kidneys, suprarenal glands,
+  ureters (with the renal pelvis), renal arteries, stomach, jejunum and ileum.
+- **Why:** Z-Anatomy includes a non-commercial kidney (Lissie Cowley, CC BY-NC 4.0) without saying which meshes use it, so
+  nothing named kidney or renal is taken from it. Its jejunum and ileum are one tube, and its stomach has a window cut in
+  the front wall.
+- **Fit:** Z-Anatomy stretched the same BodyParts3D body by 7.57% in height. With that scale and one shift, the duodenum
+  (in both) matches within 0.1 mm (median) and the gallbladder within 1.3 mm.
+- **Names corrected:** Z-Anatomy's "Sigmoid colon" is the rectum (same mesh as BodyParts3D "Rectum", in front of the
+  sacrum), and its "Descending colon" also covers the sigmoid. They are shown as "Rectum" and "Descending and sigmoid
+  colon".
+- **Missing:** a separate caecum, and the renal veins.
+
+### Abdomen radiographs
+
+Found on Wikimedia Commons at the owner's request and downloaded with the owner's approval. All by Nevit Dilmen,
+**CC BY-SA 3.0** / GFDL: credit and share-alike required.
+
+| Case | View | Commons file | Draft labels |
+|---|---|---|---|
+| `abdomen-xr-plain` | Plain abdomen | [AJX02](https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_AJX02_nevit.jpg) | 13 |
+| `abdomen-xr-upright` | Upright abdomen | [AKX02](https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_AKX02_nevit.jpg) | 11 |
+| `abdomen-xr-ivp-5min` | Kidney contrast study (IVP), 5 min | [BBD02](https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_BBD02_nevit.jpg) | 14 |
+| `abdomen-xr-ivp-15min` | Kidney contrast study (IVP), 15 min | [BBE02](https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_BBE02_nevit.jpg) | 12 |
+
+- **Files:** the originals, unchanged, in `local/imaging/<case>/xray.jpg`. SHA-1 matches the Commons record.
+- **Side:** an R marker on every film, and the anatomy agrees. On the two contrast films the lead number marker reads
+  back to front.
+- **To check:** a small bright spot at the top of the right ureter on the 5 minute film (a stone, or the ureter seen
+  end-on?); AJX02 is filed as upright but shows no fluid levels.
+- **Labels:** placed by Claude, not checked by a radiologist.
+
+### Abdomen CT and MRI
+
+- **`s1070` → `abdomen-ct-ts-s1070`**: 37-year-old woman, venous-phase contrast, "no_pathology", 1.5 mm. 44 outlines.
+- **`s0260` → `abdomen-mri-ts-s0260`**: 46-year-old man, axial contrast T1. 24 outlines.
+- **`s0173` → `abdomen-mri-ts-s0173`**: 48-year-old woman, coronal T2. 35 outlines.
+- The outlines are TotalSegmentator's own masks, including the kidneys and adrenal glands. They still need review. How
+  each case was chosen, and the alternatives, are in `data/imaging/datasets.json`.
+
 ## Ankle MRI (9 December 2026)
 
 Searched both TotalSegmentator datasets for ankle imaging. Neither has any mask below the knee, so ankle structures

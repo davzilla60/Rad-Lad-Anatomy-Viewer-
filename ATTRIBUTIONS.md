@@ -12,10 +12,14 @@ The 3D models in `assets/models/` are **derived works**. They are distributed un
   Jadwiga Palosz, Shariar Ahmadpour (translations).
 - **BodyParts3D – The Database Center for Life Science – CC-BY-SA 2.1 Japan**
   Kousaku Okubo (original model). https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html
+- **BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International**
+  Version 4.0, taken directly from the archive above for the kidneys, suprarenal glands, ureters, renal arteries,
+  stomach, jejunum and ileum in the abdomen model.
 
 **Changes made by Rad-Lad:** structures were selected by region, modifiers evaluated (subdivision
 capped, curve detail reduced), world transforms baked, materials replaced with plain tissue
-colours, and the result exported to GLB. The geometry itself was not edited. Exact details for
+colours, and the result exported to GLB. The geometry itself was not edited, except that the BodyParts3D 4.0 meshes were stretched and moved to fit the
+Z-Anatomy body. Exact details for
 each file are in `provenance/derived/*.json` and `data/asset-manifest.json`.
 
 ## Terminology

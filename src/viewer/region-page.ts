@@ -13,6 +13,10 @@ export class RegionPage {
   private side: "left" | "right" = "right";
   private byNode = new Map<string, Instance>();
   private byConcept = new Map<string, Instance>();
+  /** A structure opened from a link is shown solid with the rest faded (see setFaded). */
+  private faded = false;
+  /** both_sides regions: the other side's instance of each paired structure. */
+  private mirror = new Map<string, Instance>();
   private items: LayerItem[] = [];
   private vis!: VisibilityState;
   private selected: string | null = null;
@@ -46,6 +50,9 @@ export class RegionPage {
     const asset = data.manifest.get(region.viewer.asset)!;
     const instances = data.instancesFor(asset.id).filter((i) => i.laterality === this.side || i.laterality === "unsided");
     for (const i of instances) { this.byNode.set(i.node, i); this.byConcept.set(i.concept, i); }
+    if (region.viewer.both_sides) for (const i of data.instancesFor(asset.id)) {
+      if (i.laterality !== this.side && i.laterality !== "unsided") { this.byNode.set(i.node, i); this.mirror.set(i.concept, i); }
+    }
     this.items = instances.map((i) => ({ id: i.concept, depth: i.depth, systems: data.concepts.get(i.concept)?.systems ?? [] }));
     this.vis = new VisibilityState(this.items, () => this.applyVisibility());
 
@@ -57,7 +64,8 @@ export class RegionPage {
     if (missing.length) console.warn("Instances without mesh:", missing.map((m) => m.node));
     // A model with both sides (e.g. the lumbar spine) shows one side's paired structures at a time; the other
     // side's meshes are hidden, since the layer and structure controls only act on the side being viewed.
-    for (const i of data.instancesFor(asset.id)) if (i.laterality !== this.side && i.laterality !== "unsided") viewer.setVisible(i.node, false);
+    // Regions with both_sides show the two together instead.
+    if (!region.viewer.both_sides) for (const i of data.instancesFor(asset.id)) if (i.laterality !== this.side && i.laterality !== "unsided") viewer.setVisible(i.node, false);
     this.app.setAttribution([asset.id]);
     this.bindCanvas();
 
@@ -71,7 +79,7 @@ export class RegionPage {
           this.vis.commit(() => others.forEach((s) => this.vis.systemsOff.add(s)));
         } else toast(`System "${state.system}" has no structures in this region.`);
       } else this.applyDefaultSystems();
-      viewer.frame(this.focusNodes(region.viewer.focus), state.view ?? region.viewer.view ?? "anterior", false, 0.05);
+      viewer.frame(this.bothNodes(region.viewer.focus), state.view ?? region.viewer.view ?? "anterior", false, 0.05);
     }
     if (state.labels !== undefined) this.labels = state.labels;
     if (state.clip) this.setClip(state.clip);
@@ -83,6 +91,8 @@ export class RegionPage {
     this.applyVisibility();
     if (state.structure) {
       if (requested && this.byConcept.has(requested.id)) {
+        // Organs lie behind one another: a link to one (e.g. the kidney, from a scan) fades the rest so it can be seen.
+        if (region.viewer.both_sides && !state.preset && !state.isolate) this.setFaded(true);
         this.select(requested.id, false);
         if (state.isolate) this.vis.isolate([requested.id]);
         viewer.frame(this.focusNodes([requested.id]), state.view ?? undefined, false, 0.045);
@@ -110,6 +120,22 @@ export class RegionPage {
     return conceptIds.map((c) => this.byConcept.get(c)?.node).filter((n): n is string => !!n);
   }
 
+  /** Like focusNodes, with the other side's meshes when both sides are shown. */
+  private bothNodes(conceptIds: string[] = []) {
+    return [...this.focusNodes(conceptIds), ...conceptIds.map((c) => this.mirror.get(c)?.node).filter((n): n is string => !!n)];
+  }
+
+  /** both_sides regions: make `side` the one that selection, focus and the info panel refer to. */
+  private switchSide(side: "left" | "right") {
+    if (side === this.side || !this.mirror.size) return;
+    this.side = side;
+    for (const [c, other] of [...this.mirror]) {
+      const main = this.byConcept.get(c);
+      this.byConcept.set(c, other);
+      if (main) this.mirror.set(c, main); else this.mirror.delete(c);
+    }
+  }
+
   /** Systems shown when the region opens (data-driven); everything except skin if unspecified. */
   private defaultSystems(): string[] {
     const all = [...new Set(this.items.flatMap((i) => i.systems))];
@@ -119,14 +145,17 @@ export class RegionPage {
   private applyDefaultSystems() {
     const keep = this.defaultSystems();
     const all = [...new Set(this.items.flatMap((i) => i.systems))];
-    this.vis.commit(() => { this.vis.systemsOff = new Set(all.filter((s) => !keep.includes(s))); });
+    this.vis.commit(() => {
+      this.vis.systemsOff = new Set(all.filter((s) => !keep.includes(s)));
+      this.vis.hidden = new Set(this.region.viewer?.default_hidden ?? []);
+    });
   }
 
   private concept(id: string): Concept | undefined { return this.app.data.concepts.get(id); }
 
   private applyVisibility() {
     const v = this.app.viewer;
-    for (const i of this.byConcept.values()) v.setVisible(i.node, this.vis.isVisible({ id: i.concept, depth: i.depth, systems: this.concept(i.concept)?.systems ?? [] }));
+    for (const i of [...this.byConcept.values(), ...this.mirror.values()]) v.setVisible(i.node, this.vis.isVisible({ id: i.concept, depth: i.depth, systems: this.concept(i.concept)?.systems ?? [] }));
     if (this.selected && !this.vis.isVisible(this.items.find((x) => x.id === this.selected)!)) this.select(null);
     this.updateLabels();
     this.renderSidebarState();
@@ -147,8 +176,18 @@ export class RegionPage {
     v.setLabels(ids.map((id) => ({ node: this.byConcept.get(id)!.node, text: this.concept(id)?.name ?? id, onClick: () => this.select(id) })));
   }
 
+  /** Every structure faded, until one is selected (which makes it solid) or the selection is cleared. */
+  private setFaded(on: boolean) {
+    this.faded = on;
+    for (const i of [...this.byConcept.values(), ...this.mirror.values()]) this.app.viewer.setOpacity(i.node, on ? 0.12 : 1);
+  }
+
   select(conceptId: string | null, push = true) {
     const { viewer, info } = this.app;
+    if (this.faded) {
+      if (conceptId && this.byConcept.has(conceptId)) for (const n of this.bothNodes([conceptId])) viewer.setOpacity(n, 1);
+      else this.setFaded(false);
+    }
     if (!conceptId || !this.byConcept.has(conceptId)) {
       this.selected = null;
       viewer.setHighlighted([]);
@@ -159,7 +198,7 @@ export class RegionPage {
       const inst = this.byConcept.get(conceptId)!;
       if (!viewer.isVisible(inst.node)) this.vis.show([conceptId]);
       viewer.setHighlighted([inst.node]);
-      info.show(this.concept(conceptId)!, this.side);
+      info.show(this.concept(conceptId)!, this.side, inst.laterality !== "unsided");
       this.app.setCrumbs([{ label: "Body", href: "./" }, { label: this.region.name, onClick: () => this.select(null) }, { label: this.concept(conceptId)!.name }]);
     }
     this.updateLabels();
@@ -183,7 +222,7 @@ export class RegionPage {
     if (!p) return;
     const v = this.app.viewer;
     this.preset = p.id;
-    for (const i of this.byConcept.values()) v.setOpacity(i.node, 1);
+    this.setFaded(false);
     const allSystems = [...new Set(this.items.flatMap((i) => i.systems))];
     this.vis.commit(() => {
       this.vis.hidden = new Set(p.hidden ?? []);
@@ -192,10 +231,10 @@ export class RegionPage {
       const shown = p.visible_systems ?? (p.isolate ? allSystems : this.defaultSystems());
       this.vis.systemsOff = new Set(allSystems.filter((s) => !shown.includes(s)));
     });
-    for (const [cid, op] of Object.entries(p.opacity ?? {})) { const n = this.byConcept.get(cid)?.node; if (n) v.setOpacity(n, op); }
+    for (const [cid, op] of Object.entries(p.opacity ?? {})) for (const n of this.bothNodes([cid])) v.setOpacity(n, op);
     this.labels = p.labels ?? this.labels;
     this.setClip(p.clipping ? { plane: p.clipping.plane, position: p.clipping.position, flip: !!p.clipping.flip, tilt: p.clipping.tilt ?? 0 } : null);
-    v.frame(this.focusNodes(p.focus ?? p.isolate ?? []), p.view ?? "anterior", push, 0.05);
+    v.frame(this.bothNodes(p.focus ?? p.isolate ?? []), p.view ?? "anterior", push, 0.05);
     if (p.selected) this.select(p.selected, false); else this.select(null, false);
     this.applyVisibility();
     if (push) this.app.pushUrl();
@@ -225,7 +264,9 @@ export class RegionPage {
     const onUp = (e: PointerEvent) => {
       if (!down || Math.hypot(e.clientX - down.x, e.clientY - down.y) > 6) return;
       const node = viewer.pick(e.clientX, e.clientY);
-      this.select(node ? this.byNode.get(node)?.concept ?? null : null);
+      const inst = node ? this.byNode.get(node) : undefined;
+      if (inst && inst.laterality !== "unsided") this.switchSide(inst.laterality);
+      this.select(inst?.concept ?? null);
     };
     const onDbl = () => this.focusSelected();
     const onKey = (e: KeyboardEvent) => {
@@ -276,8 +317,11 @@ export class RegionPage {
       })));
 
     const presets = [...data.presets.values()].filter((p) => p.region === this.region.id);
-    const presetPanel = presets.length ? h("section", { class: "panel" }, h("h2", {}, "Presets"),
-      h("div", { class: "chip-row" }, presets.map((p) => h("button", { type: "button", class: "chip", "data-preset": p.id, title: p.description ?? p.name, onclick: () => this.applyPreset(p.id) }, p.name)))) : null;
+    const presetsTitle = this.region.viewer?.presets_title;
+    const presetPanel = presets.length ? h("section", { class: "panel" }, h("h2", {}, presetsTitle ?? "Presets"),
+      h("div", { class: "chip-row" },
+        presetsTitle ? h("button", { type: "button", class: "chip", "data-preset": "", onclick: () => this.resetAll() }, `Whole ${this.region.name.toLowerCase()}`) : "",
+        presets.map((p) => h("button", { type: "button", class: "chip", "data-preset": p.id, title: p.description ?? p.name, onclick: () => this.applyPreset(p.id) }, p.name)))) : null;
 
     this.els.dissection = h("section", { class: "panel", id: "dissection-panel" }, h("h2", {}, "Virtual dissection"),
       h("p", { class: "note" }, "Model visibility demonstration – not a surgical simulation."),
@@ -323,19 +367,19 @@ export class RegionPage {
     this.els.list = h("div", { class: "structure-list" });
     const listPanel = h("details", { class: "panel" }, h("summary", {}, h("h2", {}, "Structures")), this.els.list);
 
-    side.append(modeTabs, layers, presetPanel ?? "", this.els.dissection, clipPanel, display, listPanel);
+    side.append(modeTabs, ...(presetsTitle ? [presetPanel ?? "", layers] : [layers, presetPanel ?? ""]), this.els.dissection, clipPanel, display, listPanel);
     this.renderStructureList();
   }
 
   private resetAll() {
     const v = this.app.viewer;
     this.preset = undefined;
-    for (const i of this.byConcept.values()) v.setOpacity(i.node, 1);
+    this.setFaded(false);
     this.vis.reset();
     this.applyDefaultSystems();
     this.setClip(null);
     this.select(null, false);
-    v.frame(this.focusNodes(this.region.viewer!.focus), this.region.viewer!.view ?? "anterior", true, 0.05);
+    v.frame(this.bothNodes(this.region.viewer!.focus), this.region.viewer!.view ?? "anterior", true, 0.05);
     this.app.pushUrl();
   }
 
@@ -345,7 +389,7 @@ export class RegionPage {
     side.querySelectorAll<HTMLButtonElement>("[data-mode]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.mode === this.mode)));
     if (this.els.dissection) this.els.dissection.hidden = this.mode !== "dissection";
     side.querySelectorAll<HTMLInputElement>("[data-system]").forEach((cb) => { cb.checked = !this.vis.systemsOff.has(cb.dataset.system!); });
-    side.querySelectorAll<HTMLButtonElement>("[data-preset]").forEach((b) => b.classList.toggle("active", b.dataset.preset === this.preset));
+    side.querySelectorAll<HTMLButtonElement>("[data-preset]").forEach((b) => b.classList.toggle("active", (b.dataset.preset || undefined) === this.preset));
     const lt = side.querySelector<HTMLInputElement>("#labels-toggle");
     if (lt) lt.checked = this.labels;
     const ps = side.querySelector<HTMLSelectElement>("#clip-plane");

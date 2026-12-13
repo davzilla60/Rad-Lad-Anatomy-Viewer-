@@ -61,7 +61,8 @@ export class InfoPanel {
     this.root.append(h("p", { class: "muted" }, message));
   }
 
-  async show(concept: Concept, side: string) {
+  /** `sided` is false for unpaired structures (liver, sacrum): their side is not shown. */
+  async show(concept: Concept, side: string, sided = true) {
     this.current = { concept, side };
     const edu = await this.data.educationFor(concept.id);
     // Imaging cases are drafts and their images are only served by the dev server, so the link is dev-only.
@@ -85,7 +86,7 @@ export class InfoPanel {
       h("header", { class: "info-head" },
         h("h2", { id: "info-title" }, concept.name),
         concept.latin ? h("p", { class: "latin", lang: "la" }, concept.latin.value) : null,
-        h("p", { class: "meta" }, `${cap(side)} · ${cap(concept.kind.replace(/-/g, " "))} · ${systems}`),
+        h("p", { class: "meta" }, `${sided ? `${cap(side)} · ` : ""}${cap(concept.kind.replace(/-/g, " "))} · ${systems}`),
         h("div", { class: "btn-row" },
           h("button", { type: "button", onclick: () => this.cb.onFocus() }, "Focus"),
           h("button", { type: "button", onclick: () => this.cb.onIsolate() }, "Isolate"),
@@ -201,9 +202,12 @@ export class InfoPanel {
 
   private sourceSection(concept: Concept, edu: Education | null) {
     const src = concept.source_ids.map((s) => `${s.source}: “${s.id}”`).join("; ");
+    const geometry = concept.source_ids.some((s) => s.source === "z-anatomy")
+      ? "Z-Anatomy (CC BY-SA 4.0) and BodyParts3D (DBCLS, CC BY-SA 2.1 JP)"
+      : "BodyParts3D 4.0 (© The Database Center for Life Science, CC BY 4.0)";
     return h("details", { class: "info-sec sources" },
       h("summary", {}, "References and attribution"),
-      h("p", {}, `Model source: ${src}. 3D geometry derived from Z-Anatomy (CC BY-SA 4.0) and BodyParts3D (DBCLS, CC BY-SA 2.1 JP), modified by Rad-Lad.`),
+      h("p", {}, `Model source: ${src}. 3D geometry derived from ${geometry}, modified by Rad-Lad.`),
       concept.latin ? h("p", {}, `Latin term and TA2 ID ${concept.ontology?.ta2?.id ?? ""} from Terminologia Anatomica 2 (via Z-Anatomy TA2.csv; reuse terms under review).`) : null,
       edu?.provenance ? h("p", {}, `Text: ${edu.provenance}`) : null,
     );
