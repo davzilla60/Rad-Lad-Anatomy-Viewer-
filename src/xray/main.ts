@@ -116,7 +116,8 @@ function draw() {
     g.append(svg("rect", { x: t.x - t.w / 2, y: t.y - t.h / 2, width: t.w, height: t.h, rx: 4, ry: 4 }), svg("text", { x: t.x, y: t.y + 4.5, "text-anchor": "middle" }, l.tag!), svg("title", {}, l.name));
     overlay.append(g);
   });
-  // Names: tags in two columns at the image's left and right edges (kept inside the stage), spread so they never overlap.
+  // Names: tags in two columns at the image's left and right edges, moved out into the empty space beside
+  // the image where there is room (so they do not cover it) and kept inside the stage, spread so they never overlap.
   const imgL = Math.max(8, S.view.x + 8), imgR = Math.min(W - 8, S.view.x + S.c.image.width * S.view.s - 8);
   const mid = S.view.x + (S.c.image.width * S.view.s) / 2;
   const cols: { left: Label[]; right: Label[] } = { left: [], right: [] };
@@ -128,20 +129,27 @@ function draw() {
     for (let i = 1; i < ys.length; i++) ys[i] = Math.max(ys[i], ys[i - 1] + GAP);
     const bottom = H - 14;
     if (ys.length && ys[ys.length - 1] > bottom) { ys[ys.length - 1] = bottom; for (let i = ys.length - 2; i >= 0; i--) ys[i] = Math.min(ys[i], ys[i + 1] - GAP); }
+    const pins: { text: SVGTextElement; pill: SVGRectElement; line: SVGLineElement }[] = [];
     list.forEach((l, i) => {
       const [px, py] = toScreen(l.point);
       const ty = Math.max(14, ys[i]);
       const g = svg("g", { class: `xr-pin${l.id === S.picked ? " picked" : ""}${l.id === S.hot ? " hot" : ""}${l.confidence === "probable" ? " probable" : ""}`, "data-id": l.id });
-      const text = svg("text", { x: side === "left" ? imgL + 8 : imgR - 8, y: ty + 4.5, "text-anchor": side === "left" ? "start" : "end" }, l.name);
+      const text = svg("text", { x: 0, y: ty + 4.5, "text-anchor": side === "left" ? "start" : "end" }, l.name);
       const pill = svg("rect", { rx: 5, ry: 5 });
       const line = svg("line", { x1: px, y1: py, x2: 0, y2: ty });
       g.append(line, svg("circle", { cx: px, cy: py, r: 4.5 }), pill, text);
       overlay.append(g);
+      pins.push({ text, pill, line });
+    });
+    const widest = Math.max(0, ...pins.map((q) => q.text.getBBox().width));
+    const textX = side === "left" ? Math.max(16, Math.min(imgL + 8, S.view.x - widest - 16)) : Math.min(W - 16, Math.max(imgR - 8, S.view.x + S.c.image.width * S.view.s + widest + 16));
+    for (const { text, pill, line } of pins) {
+      text.setAttribute("x", String(textX));
       const b = text.getBBox();
       pill.setAttribute("x", String(b.x - 6)); pill.setAttribute("y", String(b.y - 3));
       pill.setAttribute("width", String(b.width + 12)); pill.setAttribute("height", String(b.height + 6));
       line.setAttribute("x2", String(side === "left" ? b.x + b.width + 6 : b.x - 6));
-    });
+    }
   }
 }
 
@@ -178,7 +186,7 @@ function renderControls() {
         onclick: () => { S.mode = m; S.revealed.clear(); renderControls(); renderInfo(); draw(); writeUrl(); } },
         m === "names" ? "Names" : m === "numbers" ? "Test me" : "Off"))),
     h("p", { class: "hint" }, S.mode === "numbers" ? "Numbered pins: name each one, then reveal it in the list." : S.mode === "off" ? "Pick a name in the list to see where it is." : "Click a label or a name for details."),
-    S.c.labels.some((l) => BABY_TOOTH.test(l.tag ?? "")) ? h("p", { class: "hint tooth-key" }, h("span", { class: "baby" }, "51–85"), " baby teeth ", h("span", {}, "11–48"), " adult teeth") : null,
+    ...(S.c.labels.some((l) => BABY_TOOTH.test(l.tag ?? "")) ? [h("p", { class: "hint tooth-key" }, h("span", { class: "baby" }, "51–85"), " baby teeth ", h("span", {}, "11–48"), " adult teeth")] : []),
     h("h3", {}, "Zoom"),
     h("div", { class: "btn-row" },
       h("button", { type: "button", "aria-label": "Zoom in", onclick: () => zoomAt(1.25, stage.clientWidth / 2, stage.clientHeight / 2) }, "+"),

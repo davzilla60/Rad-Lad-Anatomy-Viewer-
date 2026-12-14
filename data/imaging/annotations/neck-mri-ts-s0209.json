@@ -1,0 +1,773 @@
+{
+  "case": "neck-mri-ts-s0209",
+  "grid": {
+    "shape": [
+      202,
+      184,
+      181
+    ],
+    "spacing_mm": [
+      0.875,
+      0.875,
+      0.8998
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-b3cpw8mcfu",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "thyroid-gland",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 146,
+      "view": {
+        "normal": [
+          -0.002,
+          -0.0399,
+          -0.9992
+        ],
+        "up": [
+          -0.05,
+          -0.998,
+          0.0399
+        ]
+      },
+      "points": [
+        [
+          5.16,
+          -30.84,
+          -128.63
+        ]
+      ],
+      "voxels": [
+        [
+          120.0,
+          146.0,
+          94.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-rp0t7c2o0n",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "thyroid-gland",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 143,
+      "view": {
+        "normal": [
+          -0.002,
+          -0.0399,
+          -0.9992
+        ],
+        "up": [
+          -0.05,
+          -0.998,
+          0.0399
+        ]
+      },
+      "points": [
+        [
+          -35.82,
+          -26.86,
+          -126.08
+        ]
+      ],
+      "voxels": [
+        [
+          73.0,
+          143.0,
+          96.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-0gmn1vdpyt",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "trachea",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 146,
+      "view": {
+        "normal": [
+          -0.002,
+          -0.0399,
+          -0.9992
+        ],
+        "up": [
+          -0.05,
+          -0.998,
+          0.0399
+        ]
+      },
+      "points": [
+        [
+          -13.24,
+          -30.81,
+          -128.59
+        ]
+      ],
+      "voxels": [
+        [
+          99.0,
+          146.0,
+          93.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-gmzanylw71",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "oesophagus",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 146,
+      "view": {
+        "normal": [
+          -0.002,
+          -0.0399,
+          -0.9992
+        ],
+        "up": [
+          -0.05,
+          -0.998,
+          0.0399
+        ]
+      },
+      "points": [
+        [
+          -11.51,
+          -13.79,
+          -129.27
+        ]
+      ],
+      "voxels": [
+        [
+          100.0,
+          146.0,
+          112.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-ide4nt3snu",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "left-common-carotid-artery",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 146,
+      "view": {
+        "normal": [
+          -0.002,
+          -0.0399,
+          -0.9992
+        ],
+        "up": [
+          -0.05,
+          -0.998,
+          0.0399
+        ]
+      },
+      "points": [
+        [
+          17.11,
+          -19.74,
+          -129.1
+        ]
+      ],
+      "voxels": [
+        [
+          133.0,
+          146.0,
+          107.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-uqy3o35htw",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "right-common-carotid-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 146,
+      "view": {
+        "normal": [
+          -0.002,
+          -0.0399,
+          -0.9992
+        ],
+        "up": [
+          -0.05,
+          -0.998,
+          0.0399
+        ]
+      },
+      "points": [
+        [
+          -36.16,
+          -16.15,
+          -129.13
+        ]
+      ],
+      "voxels": [
+        [
+          72.0,
+          146.0,
+          108.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-zjkjft7hi6",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "external-jugular-vein",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 131,
+      "view": {
+        "normal": [
+          -0.002,
+          -0.0399,
+          -0.9992
+        ],
+        "up": [
+          -0.05,
+          -0.998,
+          0.0399
+        ]
+      },
+      "points": [
+        [
+          52.2,
+          -1.18,
+          -116.77
+        ]
+      ],
+      "voxels": [
+        [
+          172.0,
+          131.0,
+          129.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-4p037b1ch0",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "cricoid-cartilage",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 131,
+      "view": {
+        "normal": [
+          -0.002,
+          -0.0399,
+          -0.9992
+        ],
+        "up": [
+          -0.05,
+          -0.998,
+          0.0399
+        ]
+      },
+      "points": [
+        [
+          -3.46,
+          -28.08,
+          -115.59
+        ]
+      ],
+      "voxels": [
+        [
+          110.0,
+          131.0,
+          96.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: back plate (lamina) of the cricoid, left half.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-jn8lgddyz6",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "internal-jugular-vein",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 117,
+      "view": {
+        "normal": [
+          -0.002,
+          -0.0399,
+          -0.9992
+        ],
+        "up": [
+          -0.05,
+          -0.998,
+          0.0399
+        ]
+      },
+      "points": [
+        [
+          -50.92,
+          -13.48,
+          -103.81
+        ]
+      ],
+      "voxels": [
+        [
+          55.0,
+          117.0,
+          109.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-936u7yt0m0",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "vertebral-artery",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 117,
+      "view": {
+        "normal": [
+          -0.002,
+          -0.0399,
+          -0.9992
+        ],
+        "up": [
+          -0.05,
+          -0.998,
+          0.0399
+        ]
+      },
+      "points": [
+        [
+          3.53,
+          -10.83,
+          -104.03
+        ]
+      ],
+      "voxels": [
+        [
+          117.0,
+          117.0,
+          115.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-tpas04r9ze",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "internal-jugular-vein",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 99,
+      "view": {
+        "normal": [
+          -0.002,
+          -0.0399,
+          -0.9992
+        ],
+        "up": [
+          -0.05,
+          -0.998,
+          0.0399
+        ]
+      },
+      "points": [
+        [
+          -50.79,
+          -11.06,
+          -88.15
+        ]
+      ],
+      "voxels": [
+        [
+          55.0,
+          99.0,
+          111.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-3ulf4txfhn",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "internal-jugular-vein",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 99,
+      "view": {
+        "normal": [
+          -0.002,
+          -0.0399,
+          -0.9992
+        ],
+        "up": [
+          -0.05,
+          -0.998,
+          0.0399
+        ]
+      },
+      "points": [
+        [
+          29.69,
+          -13.33,
+          -88.22
+        ]
+      ],
+      "voxels": [
+        [
+          147.0,
+          99.0,
+          113.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-xatlx6r9co",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "sternocleidomastoid-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 99,
+      "view": {
+        "normal": [
+          -0.002,
+          -0.0399,
+          -0.9992
+        ],
+        "up": [
+          -0.05,
+          -0.998,
+          0.0399
+        ]
+      },
+      "points": [
+        [
+          -59.04,
+          -0.74,
+          -88.54
+        ]
+      ],
+      "voxels": [
+        [
+          45.0,
+          99.0,
+          122.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-t1r8nqx7xg",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "submandibular-gland",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 83,
+      "view": {
+        "normal": [
+          -0.002,
+          -0.0399,
+          -0.9992
+        ],
+        "up": [
+          -0.05,
+          -0.998,
+          0.0399
+        ]
+      },
+      "points": [
+        [
+          -41.22,
+          -29.89,
+          -73.4
+        ]
+      ],
+      "voxels": [
+        [
+          67.0,
+          83.0,
+          90.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-2tc7usbmu9",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "submandibular-gland",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 83,
+      "view": {
+        "normal": [
+          -0.002,
+          -0.0399,
+          -0.9992
+        ],
+        "up": [
+          -0.05,
+          -0.998,
+          0.0399
+        ]
+      },
+      "points": [
+        [
+          17.28,
+          -33.75,
+          -73.37
+        ]
+      ],
+      "voxels": [
+        [
+          134.0,
+          83.0,
+          89.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-78s6jl5fes",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "epiglottis",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 101,
+      "view": {
+        "normal": [
+          0.9987,
+          -0.0505,
+          0.0
+        ],
+        "up": [
+          0.002,
+          0.0399,
+          0.9992
+        ]
+      },
+      "points": [
+        [
+          -11.7,
+          -35.12,
+          -76.76
+        ]
+      ],
+      "voxels": [
+        [
+          101.0,
+          87.0,
+          86.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-ca3ng3vme1",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "tongue",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 101,
+      "view": {
+        "normal": [
+          0.9987,
+          -0.0505,
+          0.0
+        ],
+        "up": [
+          0.002,
+          0.0399,
+          0.9992
+        ]
+      },
+      "points": [
+        [
+          -12.79,
+          -56.86,
+          -35.61
+        ]
+      ],
+      "voxels": [
+        [
+          101.0,
+          41.0,
+          60.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-qd0383hax1",
+      "case": "neck-mri-ts-s0209",
+      "series": "mri",
+      "concept": "mandible",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 101,
+      "view": {
+        "normal": [
+          0.9987,
+          -0.0505,
+          0.0
+        ],
+        "up": [
+          0.002,
+          0.0399,
+          0.9992
+        ]
+      },
+      "points": [
+        [
+          -14.32,
+          -87.33,
+          -55.4
+        ]
+      ],
+      "voxels": [
+        [
+          101.0,
+          65.0,
+          27.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    }
+  ]
+}

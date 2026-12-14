@@ -618,6 +618,17 @@ limited to what a named reviewer approved.
 - **CT page:** dental windows (Teeth, Bone, Fillings and crowns, Soft tissue); a label can carry its full `name`.
 - Details: `provenance/imaging/README.md`, "Dental imaging".
 
+## Step 30: soft tissue neck (15 December 2026)
+
+- **3D:** `neck.glb` (265 objects, Z-Anatomy) with 11 views: larynx, muscles of the larynx, throat and airway, swallowing muscles, thyroid and parathyroids, arteries and veins, lymph nodes, front and side muscles, deep muscles, nerves, and a side view that matches a neck X-ray. The atlas has no superior thyroid or lingual artery, semispinalis capitis, vocal cords, phrenic nerve or recurrent laryngeal nerve.
+- **Trapezius names corrected:** the atlas calls the upper part "ascending" and the lower part "descending". The names, Latin names and TA2 codes of the two records were swapped back. This also corrects the shoulder model.
+- **CT:** `neck-ct-ts-s1220` (contrast, 23 M), TotalSegmentator masks plus 23 draft labels.
+- **MRI:** `neck-mri-ts-s0397` (T1), `neck-mri-ts-s0451` (T2, fat-suppressed) and `neck-mri-ts-s0209` (3D, whole neck), 55 draft labels.
+- **Viewer:** an MRI case without an `acquisition_plane` is a 3D scan. It opens in three planes (`start_layout`), and the plane buttons of the region's 2D scans can lead to it.
+- **X-ray:** two side views (Cervical Spine X-ray Atlas by way of Zenodo, CC BY 4.0) and one front view (Wikimedia Commons, CC0), 59 draft labels.
+- **X-ray page (all regions):** name labels now sit in the empty space beside the film where there is room, and a stray "null" in the Labels panel is gone.
+- All labels on the scans and X-rays are AI drafts and have not been checked by a radiologist.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

@@ -1,0 +1,20 @@
+{
+  "id": "neck",
+  "description": "Soft tissues of the neck: throat, larynx, thyroid, glands, muscles, carotid and jugular vessels, nerves and lymph nodes, with the neck bones.",
+  "side": "both",
+  "bbox_min": [
+    -0.2,
+    -0.25,
+    1.2
+  ],
+  "bbox_max": [
+    0.2,
+    0.2,
+    1.75
+  ],
+  "include_collections": [],
+  "include_name_regex": "^(Hyoid bone|Mandible|Atlas \\(C1\\)|Axis \\(C2\\)|Vertebra C3|Vertebra C4|Vertebra C5|Vertebra C6|Vertebra C7|Vertebra T1|Clavicle|Manubrium of sternum|First rib|Occipital bone|Temporal bone|Intervertebral disc C2-C3|Intervertebral disc C3-C4|Intervertebral disc C4-C5|Intervertebral disc C5-C6|Intervertebral disc C6-C7|Intervertebral disc C7-T1|Thyroid cartilage|Cricoid cartilage|Arytenoid cartilage|Corniculate cartilage|Epiglottis|Median thyrohyoid ligament|Lateral thyrohyoid ligament|Median cricothyroid ligament|Quadrangular membrane|Cricopharyngeal ligament|Straight part of cricothyroid muscle|Oblique part of cricothyroid muscle|Posterior crico-arytenoid muscle|Lateral crico-arytenoid muscle|Transverse arytenoid muscle|Ary-epiglottic part of oblique arytenoid muscle|External part of thyro-arytenoid muscle|Thyro-epiglottic part of thyro-arytenoid muscle|Nasopharynx|Oropharynx|Laryngopharynx|Trachea|Oesophagus|Soft palate|Uvula of palate|Palatine tonsil|Tongue|Superior pharyngeal constrictor|Middle pharyngeal constrictor|Inferior pharyngeal constrictor|Stylopharyngeus muscle|Palatopharyngeus muscle|Thyroid gland|Superior parathyroid gland|Inferior parathyroid gland|Parotid gland|Submandibular gland|Submandibular duct|Sublingual gland|Sternohyoid muscle|Sternothyroid muscle|Thyrohyoid muscle|Omohyoid muscle|Anterior belly of digastric muscle|Intermediate tendon of digastric muscle|Posterior belly of digastric muscle|Stylohyoid muscle|Mylohyoid muscle|Geniohyoid muscle|Hyoglossus muscle|Sternocleidomastoid muscle|Platysma|Ascending part of trapezius muscle|Scalenus anterior muscle|Scalenus medius muscle|Scalenus posterior muscle|Levator scapulae|Longus colli muscle|Longus capitis muscle|Rectus anterior capitis muscle|Rectus lateralis capitis muscle|Splenius capitis muscle|Splenius colli muscle|Semispinalis colli muscle|Longissimus capitis muscle|Longissimus colli muscle|Multifidus colli muscle|Obliquus inferior capitis muscle|Obliquus superior capitis muscle|Rectus posterior major capitis muscle|Rectus posterior minor capitis muscle|Aortic arch|Brachiocephalic trunk|Left common carotid artery|Right common carotid artery|Internal carotid artery|External carotid artery|Left subclavian artery|Right subclavian artery|Vertebral artery|Thyrocervical trunk|Costocervical trunk|Inferior thyroid artery|Facial artery|Occipital artery|Ascending pharyngeal artery|Transverse cervical artery|Suprascapular artery|Deep cervical artery|Internal jugular vein|External jugular vein|Anterior jugular vein|Common facial vein|Facial vein|Superior thyroid vein|Left brachiocephalic vein|Right brachiocephalic vein|Left subclavian vein|Right subclavian vein|Retromandibular vein|Anterior division of retromandibular vein|Posterior division of retromandibular vein|Vertebral vein|Vagus nerve \\(X\\)|Accessory nerve \\(XI\\)|Hypoglossal nerve \\(XII\\)|Glossopharyngeal nerve \\(IX\\)|Sympathetic trunk|Ganglia of sympathetic trunk|Roots of brachial plexus|Superior trunk of brachial plexus|Middle trunk of brachial plexus|Inferior trunk of brachial plexus|Dorsal scapular nerve|Long thoracic nerve|Suprascapular nerve|Submental nodes|Submandibular nodes|Mandibular node|Jugulodigastric node|Lateral superior jugular node|Anterior inferior jugular nodes|Inferior deep lateral cervical nodes|Supraclavicular nodes|Superficial lateral cervical nodes|Superficial anterior cervical nodes|Paratracheal cervical nodes|Pretracheal nodes|Thyroid nodes|Retropharyngeal nodes|Superficial parotid nodes|Intraglandular parotid nodes|Infra-auricular nodes|Mastoid nodes)(\\.[lr])?$",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "max_subsurf_level": 1,
+  "output": "assets/models/regions/neck.glb"
+}

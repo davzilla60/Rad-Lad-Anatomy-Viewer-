@@ -5447,6 +5447,269 @@
         "Left and right",
         "Rights/privacy sign-off for p2-sts-3d-tooth (manifest)"
       ]
+    },
+    {
+      "id": "neck-ct-ts-s1220",
+      "title": "Contrast scan of the neck",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s1220",
+      "region": "neck",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the neck CTs on disk, five contrast studies were compared on axial slices (15 December 2026). s1220 chosen: a young adult with bright arteries and veins, clear fat planes and no dental artefact across the throat. Alternatives: s0559 (64 M, streaks from dental metal), s0170, s0527 (29 M) and s0079.",
+      "meta": {
+        "study_type": "ct neck",
+        "age": 23,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom definition edge",
+        "kvp": 120,
+        "pathology": "no_pathology (dataset label, not a radiologist review)",
+        "split": "train"
+      },
+      "exclude_labels": {
+        "colon": "A few stray voxels in the neck: plainly wrong.",
+        "prostate": "A few stray voxels near the skull: plainly wrong."
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "8d998f46338c62416e2d1099c41098c1f5c7d7e7bb212a443d3ca2e69de1ff84",
+          "bytes": 6946782,
+          "shape": [198, 198, 163],
+          "spacing_mm": [1.5, 1.5, 1.5],
+          "affine": [[1.5, 0.0, 0.0, -177.21], [0.0, 1.5, 0.0, 6.79], [0.0, 0.0, 1.5, 64.8], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, no scaling); intravenous contrast",
+          "start_window": {
+            "width": 400,
+            "centre": 80
+          },
+          "crop": {
+            "voxels": [[38, 168], [45, 172], [0, 125]],
+            "shape": [130, 127, 125],
+            "start_voxel": [63, 67, 64],
+            "start_note": "Opens at the hyoid bone, with the carotid arteries and jugular veins in view on both sides.",
+            "note": "Cut to the neck: 195 mm across, from the top of the chest to just above the skull base. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "402c38b822e1ab9c3745b681f924664d377d4c216ca3302699b20bcc11346573",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (brachiocephalic trunk and right clavicle masks are on the right)",
+        "contrast": "Contrast scan: arteries, jugular veins and thyroid are all bright.",
+        "field_of_view": "Skull base to the top of the chest. The patient lies turned, with the right shoulder higher than the left, so the two sides are not at the same level on one slice. Resampled to 1.5 mm by the dataset.",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology. A small very bright spot lies in or next to the left vocal cord; it has not been labelled or explained.",
+        "The carotid masks run on above the point where the artery divides",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "neck-mri-ts-s0397",
+      "title": "T1 (fat is bright)",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0397",
+      "region": "neck",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the adult 'mri neck' and 'mri head-neck' studies from University Hospital Basel ('usb'), nine were compared on axial slices (15 December 2026). One chosen per type: s0397 T1 axial (54 M), s0451 T2 fat-suppressed axial (59 F) and s0209 3D after contrast (50 M, whole neck). Not used: s0393 (68 M, enlarged nodes on the right side of the neck), s0460 (59 M, softer image), s0135 (66 M), s0371 and s0378 (poor quality).",
+      "meta": {
+        "study_type": "mri neck",
+        "age": 54,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Espree",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 674,
+        "echo_time_ms": 13,
+        "sequence": "T1-weighted (from TR/TE).",
+        "slice_thickness_mm": 4.0,
+        "field_strength_t": 1.5,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "test"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "RAS, about 3 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "3fc4d9cc8cbdbad15038d2d72ca2b30952a731269cadfca5564fa83cd7fbd0f3",
+          "bytes": 4622018,
+          "shape": [384, 384, 28],
+          "spacing_mm": [0.5729, 0.5729, 4.8],
+          "affine": [[0.5724, -0.009, -0.1836, -106.0246], [0.0081, 0.5723, -0.2051, -127.7141], [0.0223, 0.0241, 4.7921, -25.8179], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[60, 320], [50, 350], [0, 20]],
+            "shape": [260, 300, 20],
+            "start_voxel": [121, 165, 5],
+            "start_note": "Opens at the hyoid bone and the submandibular glands.",
+            "note": "Cut to the neck: the slices above the mouth (nose and brain) are left out. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "bb66962f9bb180e6e63c4e860e461c517d5692ffd5b7e3bdaea3386436095863",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "field_of_view": "Hyoid bone to the base of the skull. It stops above the vocal cords and the thyroid gland.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the few masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "neck-mri-ts-s0451",
+      "title": "T2 without fat (fluid is bright)",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0451",
+      "region": "neck",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "See neck-mri-ts-s0397: one MRI chosen per type. s0451 is the T2 fat-suppressed study, where fluid and glands are bright and fat is dark.",
+      "meta": {
+        "study_type": "mri head-neck",
+        "age": 59,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "Avanto_fit",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 4030,
+        "echo_time_ms": 78,
+        "sequence": "T2-weighted, fat-suppressed (from TR/TE; fat suppression judged from the image).",
+        "slice_thickness_mm": 3.0,
+        "field_strength_t": 1.5,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "RAS, about 6 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "eeaf15ebdac6b3cbc13f33ac82693d9d880741323a61230009f8efdf97a7da56",
+          "bytes": 2758840,
+          "shape": [384, 384, 27],
+          "spacing_mm": [0.7292, 0.7292, 3.9],
+          "affine": [[0.7291, -0.0, 0.0272, -146.6683], [0.0005, 0.7258, -0.3738, -100.8292], [-0.0051, 0.0699, 3.8819, -41.8557], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[95, 295], [85, 300], [0, 19]],
+            "shape": [200, 215, 19],
+            "start_voxel": [93, 121, 3],
+            "start_note": "Opens through the submandibular glands.",
+            "note": "Cut to the neck: the slices above the mouth (nose and brain) are left out. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "7d7f934a74794d8fdcd71343f11adee96231e7b5d05e42c9f86cec609723f09c",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "field_of_view": "Just above the hyoid bone to the base of the skull. It stops above the vocal cords and the thyroid gland.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the few masks (TotalSegmentator output, model-assisted) and any pathology. The right parotid gland has rounded bright areas at its lower end that have not been labelled or explained.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "neck-mri-ts-s0209",
+      "title": "3D after contrast, whole neck (vessels are bright)",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0209",
+      "region": "neck",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "See neck-mri-ts-s0397: one MRI chosen per type. s0209 is the 3D study of the whole neck, so it is equally sharp in all three planes.",
+      "meta": {
+        "study_type": "mri head-neck",
+        "age": 50,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "MAGNETOM Vida",
+        "scanning_sequence": "GR",
+        "repetition_time_ms": 5.59,
+        "echo_time_ms": 2.46,
+        "sequence": "T1-weighted 3D gradient echo; bright vessels and glands suggest it was made after contrast (judged from the image).",
+        "slice_thickness_mm": 0.9,
+        "field_strength_t": 3.0,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "start_layout": "three",
+          "orientation": "LIP, about 4 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "ef83a426dfd407b124201deb24b88687b98ef649700e45c58a83164cf5e11469",
+          "bytes": 17874942,
+          "shape": [320, 280, 208],
+          "spacing_mm": [0.875, 0.875, 0.8998],
+          "affine": [[-0.8739, 0.0018, -0.045, 154.298], [0.0442, 0.0349, -0.898, 101.004], [-0.0, -0.8743, -0.0359, 79.4043], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[58, 260], [88, 272], [2, 183]],
+            "shape": [202, 184, 181],
+            "start_voxel": [100, 117, 93],
+            "start_note": "Opens at the level of the larynx.",
+            "note": "Cut to the neck: the brain, shoulders and empty space are left out. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "ae89077769c5f174102dffb5668b904d51f6442e2b846d0ea480787ad0c5c75d",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "field_of_view": "Skull base to the upper chest. The front of the face was blurred by the dataset for privacy.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
     }
   ],
   "annotations": []

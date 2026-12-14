@@ -636,3 +636,26 @@ the two sets are not independent.
 - The CT is 8 cm wide: teeth 47 and 48 touch the edge, and the lowest root tips and the jaw's lower border are cut off.
 - Cone-beam CT values are not true Hounsfield units.
 - The CT came from a Hugging Face mirror and was not compared with the Zenodo copy.
+
+## Neck imaging
+
+| Case | Source | Study |
+| --- | --- | --- |
+| `neck-ct-ts-s1220` | TotalSegmentator CT v2.0.1 (CC BY 4.0) | Contrast CT, 23 M |
+| `neck-mri-ts-s0397` | TotalSegmentator MRI v3.0.0 | T1 axial, 54 M |
+| `neck-mri-ts-s0451` | TotalSegmentator MRI v3.0.0 | T2 fat-suppressed axial, 59 F |
+| `neck-mri-ts-s0209` | TotalSegmentator MRI v3.0.0 | 3D gradient echo, 50 M |
+
+The image files stay in the git-ignored `local/` folder. How each case was chosen, its crop and its open points are in `data/imaging/datasets.json`; the draft labels are in `data/imaging/annotations/`.
+
+X-rays (records in `data/imaging/radiographs.json`):
+
+| Case | Source | Licence |
+| --- | --- | --- |
+| `neck-xr-lat-1` | CSXA film 0394135, from Zenodo record 23538718 | CC BY 4.0 |
+| `neck-xr-lat-2` | CSXA film 1574043, from Zenodo record 23538718 | CC BY 4.0 |
+| `neck-xr-ap-1` | Wikimedia Commons, "Cervical Xray Lower AP View.jpg" | CC0 |
+
+Downloaded but not used: ten more CSXA side views (nothing wrong with them; the two above show the airway best) and three more Commons films (side, lower side and open-mouth views, better suited to a cervical spine section).
+
+Left unlabelled for the reviewer: a small very bright spot in or next to the left vocal cord on s1220, and rounded bright areas in the lower right parotid gland on s0451.

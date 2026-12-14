@@ -58,6 +58,7 @@ export function classify(node) {
     if (/pharynx$/.test(name)) return { kind: "organ", system: "respiratory" };
     if (/^soft palate$/.test(name)) return { kind: "organ", system: "digestive" };
     if (/tonsil/.test(name)) return { kind: "organ", system: "lymphatic" };
+    if (/parathyroid gland/.test(name)) return { kind: "organ", system: "endocrine" };
     if (/segment of (left|right) lung/.test(name)) return { kind: "organ-segment", system: "respiratory" };
     if (/bronchus|^trachea$/.test(name)) return { kind: "airway", system: "respiratory" };
     if (/pleura/.test(name)) return { kind: "membrane", system: "respiratory" };

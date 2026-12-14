@@ -124,7 +124,7 @@ async function main() {
   const colours = Object.fromEntries(exp.table.map((r) => [r.value, r.colour]));
   const segmentNames = Object.fromEntries(exp.table.map((r) => [r.value, labelName(r)]));
   const layoutParam = new URLSearchParams(location.search).get("layout");
-  const layout: Layout = acquiredOnly || layoutParam === "single" || (!layoutParam && (isMr(exp) || opening.start_layout === "single")) ? "single" : "three";
+  const layout: Layout = acquiredOnly || layoutParam === "single" || (!layoutParam && (opening.start_layout ? opening.start_layout === "single" : isMr(exp))) ? "single" : "three";
   const elements = Object.fromEntries(PLANES.map((p) => [p, $(`vp-${p}`) as HTMLDivElement])) as Record<Plane, HTMLDivElement>;
   showLayout(layout, startPlane);
   let viewer: CtViewer;
@@ -242,15 +242,19 @@ function planeLinks(rec: (typeof registry.cases)[number], acquired: Plane): Reco
   const modality = registry.datasets.find((d) => d.id === rec.dataset)?.modality;
   const here = new URLSearchParams(location.search);
   const out = {} as Record<Plane, string | null>;
+  // A 3D scan has no acquisition plane of its own and can stand in for any plane.
+  const planeOf = (c: (typeof registry.cases)[number], any3d?: Plane) =>
+    (c.series.find((s) => s.modality !== "SEG") as { acquisition_plane?: string }).acquisition_plane ?? any3d;
   for (const p of PLANES) {
     if (p === acquired) { out[p] = null; continue; }
     const match = registry.cases
       .filter((c) => c.region === rec.region && c.id !== rec.id
         && registry.datasets.find((d) => d.id === c.dataset)?.modality === modality
-        && (c.series.find((s) => s.modality !== "SEG") as { acquisition_plane?: string }).acquisition_plane === p)
-      .sort((a, b) => Number(b.side === rec.side) - Number(a.side === rec.side))[0];
+        && planeOf(c, p) === p)
+      .sort((a, b) => Number(b.side === rec.side) - Number(a.side === rec.side) || Number(!!planeOf(b)) - Number(!!planeOf(a)))[0];
     if (!match) { out[p] = null; continue; }
     const q = new URLSearchParams({ dataset: match.id });
+    if (!planeOf(match)) { q.set("layout", "single"); q.set("plane", p); } // a 3D scan: open it in the plane asked for
     for (const k of ["structure", "side", "learner"]) { const v = here.get(k); if (v) q.set(k, v); }
     out[p] = `?${q}`;
   }
@@ -547,8 +551,10 @@ function renderInfo(rec: (typeof registry.cases)[number], ds: (typeof registry.d
       checks.side ? h("li", {}, checks.side) : null,
       checks.pathology ? h("li", {}, checks.pathology) : null,
       checks.contrast ? h("li", {}, checks.contrast) : null,
-      isMr(exp) ? h("li", {}, `One MRI series, acquired as thick slices tilted to the anatomy. It is shown only in the plane it was acquired in: the other planes cannot be rebuilt from thick 2D slices. ${exp.table.length
-        ? "Only the bones have masks: muscles, tendons and ligaments need hand annotations."
+      isMr(exp) ? h("li", {}, `${(rec.series.find((s) => s.modality !== "SEG") as { acquisition_plane?: Plane }).acquisition_plane
+        ? "One MRI series, acquired as thick slices tilted to the anatomy. It is shown only in the plane it was acquired in: the other planes cannot be rebuilt from thick 2D slices."
+        : "One 3D MRI series with thin slices, so all three planes can be shown."} ${exp.table.length
+        ? rec.region === "neck" ? "Only a few structures have masks: the rest are draft hand labels." : "Only the bones have masks: muscles, tendons and ligaments need hand annotations."
         : "The MRI model has no masks for this region, so every structure needs a hand annotation."}`) : null,
       h("li", {}, "The 3D atlas model is a different (generic) body. Matching names link the two; the shapes and positions are not registered to this patient (spec 5.3)."),
     ),

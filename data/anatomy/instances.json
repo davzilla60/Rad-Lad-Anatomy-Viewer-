@@ -92,6 +92,26 @@
       "triangles": 912
     },
     {
+      "id": "accessory-nerve-xi.left@za-adult",
+      "concept": "accessory-nerve-xi",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Accessory nerve (XI).l",
+      "depth": 4,
+      "triangles": 2592
+    },
+    {
+      "id": "accessory-nerve-xi.right@za-adult",
+      "concept": "accessory-nerve-xi",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Accessory nerve (XI).r",
+      "depth": 4,
+      "triangles": 2592
+    },
+    {
       "id": "accessory-pancreatic-duct.unsided@za-adult",
       "concept": "accessory-pancreatic-duct",
       "laterality": "unsided",
@@ -302,11 +322,31 @@
       "triangles": 392
     },
     {
+      "id": "anterior-belly-of-digastric-muscle.left@za-adult-neck",
+      "concept": "anterior-belly-of-digastric-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Anterior belly of digastric muscle.l",
+      "depth": 3,
+      "triangles": 392
+    },
+    {
       "id": "anterior-belly-of-digastric-muscle.right@za-adult",
       "concept": "anterior-belly-of-digastric-muscle",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "Anterior belly of digastric muscle.r",
+      "depth": 3,
+      "triangles": 392
+    },
+    {
+      "id": "anterior-belly-of-digastric-muscle.right@za-adult-neck",
+      "concept": "anterior-belly-of-digastric-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Anterior belly of digastric muscle.r",
       "depth": 3,
       "triangles": 392
@@ -422,6 +462,26 @@
       "triangles": 48
     },
     {
+      "id": "anterior-division-of-retromandibular-vein.left@za-adult",
+      "concept": "anterior-division-of-retromandibular-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Anterior division of retromandibular vein.l",
+      "depth": 2,
+      "triangles": 96
+    },
+    {
+      "id": "anterior-division-of-retromandibular-vein.right@za-adult",
+      "concept": "anterior-division-of-retromandibular-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Anterior division of retromandibular vein.r",
+      "depth": 2,
+      "triangles": 96
+    },
+    {
       "id": "anterior-division-of-superior-trunk-of-brachial-plexus.right@za-adult",
       "concept": "anterior-division-of-superior-trunk-of-brachial-plexus",
       "laterality": "right",
@@ -430,6 +490,26 @@
       "node": "Anterior division of superior trunk of brachial plexus.r",
       "depth": 4,
       "triangles": 48
+    },
+    {
+      "id": "anterior-inferior-jugular-nodes.left@za-adult",
+      "concept": "anterior-inferior-jugular-nodes",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Anterior inferior jugular nodes.l",
+      "depth": 5,
+      "triangles": 1008
+    },
+    {
+      "id": "anterior-inferior-jugular-nodes.right@za-adult",
+      "concept": "anterior-inferior-jugular-nodes",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Anterior inferior jugular nodes.r",
+      "depth": 5,
+      "triangles": 1008
     },
     {
       "id": "anterior-interosseous-nerve-of-forearm.right@za-adult",
@@ -460,6 +540,26 @@
       "node": "Anterior interventricular artery",
       "depth": 4,
       "triangles": 1920
+    },
+    {
+      "id": "anterior-jugular-vein.left@za-adult",
+      "concept": "anterior-jugular-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Anterior jugular vein.l",
+      "depth": 2,
+      "triangles": 288
+    },
+    {
+      "id": "anterior-jugular-vein.right@za-adult",
+      "concept": "anterior-jugular-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Anterior jugular vein.r",
+      "depth": 2,
+      "triangles": 288
     },
     {
       "id": "anterior-lateral-segment-of-liver-vi.unsided@za-adult",
@@ -822,6 +922,16 @@
       "triangles": 96
     },
     {
+      "id": "aortic-arch.unsided@za-adult-neck",
+      "concept": "aortic-arch",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Aortic arch",
+      "depth": 4,
+      "triangles": 96
+    },
+    {
       "id": "apical-segment-of-right-lung-si.unsided@za-adult",
       "concept": "apical-segment-of-right-lung-si",
       "laterality": "unsided",
@@ -1162,6 +1272,46 @@
       "triangles": 288
     },
     {
+      "id": "ary-epiglottic-part-of-oblique-arytenoid-muscle.left@za-adult",
+      "concept": "ary-epiglottic-part-of-oblique-arytenoid-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Ary-epiglottic part of oblique arytenoid muscle.l",
+      "depth": 3,
+      "triangles": 1022
+    },
+    {
+      "id": "ary-epiglottic-part-of-oblique-arytenoid-muscle.right@za-adult",
+      "concept": "ary-epiglottic-part-of-oblique-arytenoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Ary-epiglottic part of oblique arytenoid muscle.r",
+      "depth": 3,
+      "triangles": 1022
+    },
+    {
+      "id": "arytenoid-cartilage.left@za-adult",
+      "concept": "arytenoid-cartilage",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Arytenoid cartilage.l",
+      "depth": 6,
+      "triangles": 3780
+    },
+    {
+      "id": "arytenoid-cartilage.right@za-adult",
+      "concept": "arytenoid-cartilage",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Arytenoid cartilage.r",
+      "depth": 6,
+      "triangles": 3780
+    },
+    {
       "id": "ascending-aorta.unsided@za-adult",
       "concept": "ascending-aorta",
       "laterality": "unsided",
@@ -1192,6 +1342,16 @@
       "triangles": 4400
     },
     {
+      "id": "ascending-part-of-trapezius-muscle.left@za-adult",
+      "concept": "ascending-part-of-trapezius-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Ascending part of trapezius muscle.l",
+      "depth": 3,
+      "triangles": 4596
+    },
+    {
       "id": "ascending-part-of-trapezius-muscle.right@za-adult",
       "concept": "ascending-part-of-trapezius-muscle",
       "laterality": "right",
@@ -1202,11 +1362,51 @@
       "triangles": 4596
     },
     {
+      "id": "ascending-part-of-trapezius-muscle.right@za-adult-neck",
+      "concept": "ascending-part-of-trapezius-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Ascending part of trapezius muscle.r",
+      "depth": 3,
+      "triangles": 4596
+    },
+    {
+      "id": "ascending-pharyngeal-artery.left@za-adult",
+      "concept": "ascending-pharyngeal-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Ascending pharyngeal artery.l",
+      "depth": 4,
+      "triangles": 1008
+    },
+    {
+      "id": "ascending-pharyngeal-artery.right@za-adult",
+      "concept": "ascending-pharyngeal-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Ascending pharyngeal artery.r",
+      "depth": 4,
+      "triangles": 1008
+    },
+    {
       "id": "atlas-c1.unsided@za-adult",
       "concept": "atlas-c1",
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "Atlas (C1)",
+      "depth": 6,
+      "triangles": 2194
+    },
+    {
+      "id": "atlas-c1.unsided@za-adult-neck",
+      "concept": "atlas-c1",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Atlas (C1)",
       "depth": 6,
       "triangles": 2194
@@ -1247,6 +1447,16 @@
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "Axis (C2)",
+      "depth": 6,
+      "triangles": 2334
+    },
+    {
+      "id": "axis-c2.unsided@za-adult-neck",
+      "concept": "axis-c2",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Axis (C2)",
       "depth": 6,
       "triangles": 2334
@@ -1417,6 +1627,16 @@
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Brachiocephalic trunk",
+      "depth": 4,
+      "triangles": 96
+    },
+    {
+      "id": "brachiocephalic-trunk.unsided@za-adult-neck",
+      "concept": "brachiocephalic-trunk",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Brachiocephalic trunk",
       "depth": 4,
       "triangles": 96
@@ -1722,11 +1942,31 @@
       "triangles": 1550
     },
     {
+      "id": "clavicle.left@za-adult-neck",
+      "concept": "clavicle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Clavicle.l",
+      "depth": 6,
+      "triangles": 1550
+    },
+    {
       "id": "clavicle.right@za-adult",
       "concept": "clavicle",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Clavicle.r",
+      "depth": 6,
+      "triangles": 1550
+    },
+    {
+      "id": "clavicle.right@za-adult-neck",
+      "concept": "clavicle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Clavicle.r",
       "depth": 6,
       "triangles": 1550
@@ -1850,6 +2090,26 @@
       "node": "Collateral metatarsophalangeal ligaments.l",
       "depth": 5,
       "triangles": 1616
+    },
+    {
+      "id": "common-facial-vein.left@za-adult",
+      "concept": "common-facial-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Common facial vein.l",
+      "depth": 2,
+      "triangles": 96
+    },
+    {
+      "id": "common-facial-vein.right@za-adult",
+      "concept": "common-facial-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Common facial vein.r",
+      "depth": 2,
+      "triangles": 96
     },
     {
       "id": "common-fibular-nerve.right@za-adult",
@@ -2110,6 +2370,26 @@
       "node": "Coracohumeral ligament.r",
       "depth": 5,
       "triangles": 200
+    },
+    {
+      "id": "corniculate-cartilage.left@za-adult",
+      "concept": "corniculate-cartilage",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Corniculate cartilage.l",
+      "depth": 6,
+      "triangles": 136
+    },
+    {
+      "id": "corniculate-cartilage.right@za-adult",
+      "concept": "corniculate-cartilage",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Corniculate cartilage.r",
+      "depth": 6,
+      "triangles": 136
     },
     {
       "id": "coronary-sinus.unsided@za-adult",
@@ -2382,11 +2662,31 @@
       "triangles": 3600
     },
     {
+      "id": "costocervical-trunk.left@za-adult",
+      "concept": "costocervical-trunk",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Costocervical trunk.l",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
       "id": "costocervical-trunk.right@za-adult",
       "concept": "costocervical-trunk",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Costocervical trunk.r",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
+      "id": "costocervical-trunk.right@za-adult-neck",
+      "concept": "costocervical-trunk",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Costocervical trunk.r",
       "depth": 4,
       "triangles": 48
@@ -2410,6 +2710,36 @@
       "node": "Costotransverse ligament.r",
       "depth": 5,
       "triangles": 396
+    },
+    {
+      "id": "cricoid-cartilage.unsided@za-adult",
+      "concept": "cricoid-cartilage",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Cricoid cartilage",
+      "depth": 6,
+      "triangles": 1882
+    },
+    {
+      "id": "cricopharyngeal-ligament.left@za-adult",
+      "concept": "cricopharyngeal-ligament",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Cricopharyngeal ligament.l",
+      "depth": 5,
+      "triangles": 3119
+    },
+    {
+      "id": "cricopharyngeal-ligament.right@za-adult",
+      "concept": "cricopharyngeal-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Cricopharyngeal ligament.r",
+      "depth": 5,
+      "triangles": 3119
     },
     {
       "id": "cruciform-part-of-fibrous-sheath-of-digit-of-hand.right@za-adult",
@@ -2502,11 +2832,31 @@
       "triangles": 240
     },
     {
+      "id": "deep-cervical-artery.left@za-adult",
+      "concept": "deep-cervical-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Deep cervical artery.l",
+      "depth": 4,
+      "triangles": 528
+    },
+    {
       "id": "deep-cervical-artery.right@za-adult",
       "concept": "deep-cervical-artery",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Deep cervical artery.r",
+      "depth": 4,
+      "triangles": 528
+    },
+    {
+      "id": "deep-cervical-artery.right@za-adult-neck",
+      "concept": "deep-cervical-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Deep cervical artery.r",
       "depth": 4,
       "triangles": 528
@@ -3202,11 +3552,31 @@
       "triangles": 104
     },
     {
+      "id": "dorsal-scapular-nerve.left@za-adult",
+      "concept": "dorsal-scapular-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Dorsal scapular nerve.l",
+      "depth": 4,
+      "triangles": 432
+    },
+    {
       "id": "dorsal-scapular-nerve.right@za-adult",
       "concept": "dorsal-scapular-nerve",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Dorsal scapular nerve.r",
+      "depth": 4,
+      "triangles": 432
+    },
+    {
+      "id": "dorsal-scapular-nerve.right@za-adult-neck",
+      "concept": "dorsal-scapular-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Dorsal scapular nerve.r",
       "depth": 4,
       "triangles": 432
@@ -3390,6 +3760,16 @@
       "node": "Eleventh rib.r",
       "depth": 6,
       "triangles": 5034
+    },
+    {
+      "id": "epiglottis.unsided@za-adult",
+      "concept": "epiglottis",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Epiglottis",
+      "depth": 4,
+      "triangles": 3376
     },
     {
       "id": "ethmoid-bone.unsided@za-adult",
@@ -3632,11 +4012,31 @@
       "triangles": 288
     },
     {
+      "id": "external-carotid-artery.left@za-adult-neck",
+      "concept": "external-carotid-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "External carotid artery.l",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
       "id": "external-carotid-artery.right@za-adult",
       "concept": "external-carotid-artery",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "External carotid artery.r",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
+      "id": "external-carotid-artery.right@za-adult-neck",
+      "concept": "external-carotid-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "External carotid artery.r",
       "depth": 4,
       "triangles": 288
@@ -3702,6 +4102,46 @@
       "triangles": 41410
     },
     {
+      "id": "external-jugular-vein.left@za-adult",
+      "concept": "external-jugular-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "External jugular vein.l",
+      "depth": 2,
+      "triangles": 336
+    },
+    {
+      "id": "external-jugular-vein.right@za-adult",
+      "concept": "external-jugular-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "External jugular vein.r",
+      "depth": 2,
+      "triangles": 336
+    },
+    {
+      "id": "external-part-of-thyro-arytenoid-muscle.left@za-adult",
+      "concept": "external-part-of-thyro-arytenoid-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "External part of thyro-arytenoid muscle.l",
+      "depth": 3,
+      "triangles": 2236
+    },
+    {
+      "id": "external-part-of-thyro-arytenoid-muscle.right@za-adult",
+      "concept": "external-part-of-thyro-arytenoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "External part of thyro-arytenoid muscle.r",
+      "depth": 3,
+      "triangles": 2236
+    },
+    {
       "id": "facial-artery.left@za-adult",
       "concept": "facial-artery",
       "laterality": "left",
@@ -3712,11 +4152,31 @@
       "triangles": 432
     },
     {
+      "id": "facial-artery.left@za-adult-neck",
+      "concept": "facial-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Facial artery.l",
+      "depth": 4,
+      "triangles": 432
+    },
+    {
       "id": "facial-artery.right@za-adult",
       "concept": "facial-artery",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "Facial artery.r",
+      "depth": 4,
+      "triangles": 432
+    },
+    {
+      "id": "facial-artery.right@za-adult-neck",
+      "concept": "facial-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Facial artery.r",
       "depth": 4,
       "triangles": 432
@@ -3752,11 +4212,31 @@
       "triangles": 576
     },
     {
+      "id": "facial-vein.left@za-adult-neck",
+      "concept": "facial-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Facial vein.l",
+      "depth": 2,
+      "triangles": 576
+    },
+    {
       "id": "facial-vein.right@za-adult",
       "concept": "facial-vein",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "Facial vein.r",
+      "depth": 2,
+      "triangles": 576
+    },
+    {
+      "id": "facial-vein.right@za-adult-neck",
+      "concept": "facial-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Facial vein.r",
       "depth": 2,
       "triangles": 576
@@ -4052,11 +4532,31 @@
       "triangles": 3210
     },
     {
+      "id": "first-rib.left@za-adult-neck",
+      "concept": "first-rib",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "First rib.l",
+      "depth": 6,
+      "triangles": 3210
+    },
+    {
       "id": "first-rib.right@za-adult",
       "concept": "first-rib",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "First rib.r",
+      "depth": 6,
+      "triangles": 3210
+    },
+    {
+      "id": "first-rib.right@za-adult-neck",
+      "concept": "first-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "First rib.r",
       "depth": 6,
       "triangles": 3210
@@ -4302,11 +4802,31 @@
       "triangles": 722
     },
     {
+      "id": "ganglia-of-sympathetic-trunk.left@za-adult",
+      "concept": "ganglia-of-sympathetic-trunk",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Ganglia of sympathetic trunk.l",
+      "depth": 4,
+      "triangles": 6336
+    },
+    {
       "id": "ganglia-of-sympathetic-trunk.right@za-adult",
       "concept": "ganglia-of-sympathetic-trunk",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Ganglia of sympathetic trunk.r",
+      "depth": 4,
+      "triangles": 6336
+    },
+    {
+      "id": "ganglia-of-sympathetic-trunk.right@za-adult-neck",
+      "concept": "ganglia-of-sympathetic-trunk",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Ganglia of sympathetic trunk.r",
       "depth": 4,
       "triangles": 6336
@@ -4362,11 +4882,31 @@
       "triangles": 530
     },
     {
+      "id": "geniohyoid-muscle.left@za-adult-neck",
+      "concept": "geniohyoid-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Geniohyoid muscle.l",
+      "depth": 3,
+      "triangles": 530
+    },
+    {
       "id": "geniohyoid-muscle.right@za-adult",
       "concept": "geniohyoid-muscle",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "Geniohyoid muscle.r",
+      "depth": 3,
+      "triangles": 530
+    },
+    {
+      "id": "geniohyoid-muscle.right@za-adult-neck",
+      "concept": "geniohyoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Geniohyoid muscle.r",
       "depth": 3,
       "triangles": 530
@@ -4390,6 +4930,26 @@
       "node": "Glenoid labrum.r",
       "depth": 5,
       "triangles": 848
+    },
+    {
+      "id": "glossopharyngeal-nerve-ix.left@za-adult",
+      "concept": "glossopharyngeal-nerve-ix",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Glossopharyngeal nerve (IX).l",
+      "depth": 4,
+      "triangles": 2264
+    },
+    {
+      "id": "glossopharyngeal-nerve-ix.right@za-adult",
+      "concept": "glossopharyngeal-nerve-ix",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Glossopharyngeal nerve (IX).r",
+      "depth": 4,
+      "triangles": 2264
     },
     {
       "id": "gluteus-maximus-muscle.left@za-adult",
@@ -4762,11 +5322,31 @@
       "triangles": 1424
     },
     {
+      "id": "hyoglossus-muscle.left@za-adult-neck",
+      "concept": "hyoglossus-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Hyoglossus muscle.l",
+      "depth": 3,
+      "triangles": 1424
+    },
+    {
       "id": "hyoglossus-muscle.right@za-adult",
       "concept": "hyoglossus-muscle",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "Hyoglossus muscle.r",
+      "depth": 3,
+      "triangles": 1424
+    },
+    {
+      "id": "hyoglossus-muscle.right@za-adult-neck",
+      "concept": "hyoglossus-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Hyoglossus muscle.r",
       "depth": 3,
       "triangles": 1424
@@ -4782,6 +5362,16 @@
       "triangles": 1324
     },
     {
+      "id": "hyoid-bone.unsided@za-adult-neck",
+      "concept": "hyoid-bone",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Hyoid bone",
+      "depth": 6,
+      "triangles": 1324
+    },
+    {
       "id": "hypoglossal-nerve-xii.left@za-adult",
       "concept": "hypoglossal-nerve-xii",
       "laterality": "left",
@@ -4792,11 +5382,31 @@
       "triangles": 2752
     },
     {
+      "id": "hypoglossal-nerve-xii.left@za-adult-neck",
+      "concept": "hypoglossal-nerve-xii",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Hypoglossal nerve (XII).l",
+      "depth": 4,
+      "triangles": 2752
+    },
+    {
       "id": "hypoglossal-nerve-xii.right@za-adult",
       "concept": "hypoglossal-nerve-xii",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "Hypoglossal nerve (XII).r",
+      "depth": 4,
+      "triangles": 2752
+    },
+    {
+      "id": "hypoglossal-nerve-xii.right@za-adult-neck",
+      "concept": "hypoglossal-nerve-xii",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Hypoglossal nerve (XII).r",
       "depth": 4,
       "triangles": 2752
@@ -5030,6 +5640,26 @@
       "node": "Inferior basal vein of right lung",
       "depth": 2,
       "triangles": 1488
+    },
+    {
+      "id": "inferior-deep-lateral-cervical-nodes.left@za-adult",
+      "concept": "inferior-deep-lateral-cervical-nodes",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Inferior deep lateral cervical nodes.l",
+      "depth": 5,
+      "triangles": 672
+    },
+    {
+      "id": "inferior-deep-lateral-cervical-nodes.right@za-adult",
+      "concept": "inferior-deep-lateral-cervical-nodes",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Inferior deep lateral cervical nodes.r",
+      "depth": 5,
+      "triangles": 672
     },
     {
       "id": "inferior-extensor-retinaculum-of-ankle.left@za-adult",
@@ -5332,6 +5962,46 @@
       "triangles": 1090
     },
     {
+      "id": "inferior-parathyroid-gland.left@za-adult",
+      "concept": "inferior-parathyroid-gland",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Inferior parathyroid gland.l",
+      "depth": 6,
+      "triangles": 128
+    },
+    {
+      "id": "inferior-parathyroid-gland.right@za-adult",
+      "concept": "inferior-parathyroid-gland",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Inferior parathyroid gland.r",
+      "depth": 6,
+      "triangles": 128
+    },
+    {
+      "id": "inferior-pharyngeal-constrictor.left@za-adult",
+      "concept": "inferior-pharyngeal-constrictor",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Inferior pharyngeal constrictor.l",
+      "depth": 3,
+      "triangles": 3696
+    },
+    {
+      "id": "inferior-pharyngeal-constrictor.right@za-adult",
+      "concept": "inferior-pharyngeal-constrictor",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Inferior pharyngeal constrictor.r",
+      "depth": 3,
+      "triangles": 3696
+    },
+    {
       "id": "inferior-subscapular-nerve.right@za-adult",
       "concept": "inferior-subscapular-nerve",
       "laterality": "right",
@@ -5352,11 +6022,31 @@
       "triangles": 992
     },
     {
+      "id": "inferior-thyroid-artery.left@za-adult",
+      "concept": "inferior-thyroid-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Inferior thyroid artery.l",
+      "depth": 4,
+      "triangles": 240
+    },
+    {
       "id": "inferior-thyroid-artery.right@za-adult",
       "concept": "inferior-thyroid-artery",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Inferior thyroid artery.r",
+      "depth": 4,
+      "triangles": 240
+    },
+    {
+      "id": "inferior-thyroid-artery.right@za-adult-neck",
+      "concept": "inferior-thyroid-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Inferior thyroid artery.r",
       "depth": 4,
       "triangles": 240
@@ -5382,11 +6072,31 @@
       "triangles": 12
     },
     {
+      "id": "inferior-trunk-of-brachial-plexus.left@za-adult",
+      "concept": "inferior-trunk-of-brachial-plexus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Inferior trunk of brachial plexus.l",
+      "depth": 4,
+      "triangles": 96
+    },
+    {
       "id": "inferior-trunk-of-brachial-plexus.right@za-adult",
       "concept": "inferior-trunk-of-brachial-plexus",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Inferior trunk of brachial plexus.r",
+      "depth": 4,
+      "triangles": 96
+    },
+    {
+      "id": "inferior-trunk-of-brachial-plexus.right@za-adult-neck",
+      "concept": "inferior-trunk-of-brachial-plexus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Inferior trunk of brachial plexus.r",
       "depth": 4,
       "triangles": 96
@@ -5480,6 +6190,26 @@
       "node": "Inferior vena cava (thoracic part)",
       "depth": 2,
       "triangles": 144
+    },
+    {
+      "id": "infra-auricular-nodes.left@za-adult",
+      "concept": "infra-auricular-nodes",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Infra-auricular nodes.l",
+      "depth": 5,
+      "triangles": 336
+    },
+    {
+      "id": "infra-auricular-nodes.right@za-adult",
+      "concept": "infra-auricular-nodes",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Infra-auricular nodes.r",
+      "depth": 5,
+      "triangles": 336
     },
     {
       "id": "infra-orbital-artery.left@za-adult",
@@ -5652,11 +6382,31 @@
       "triangles": 228
     },
     {
+      "id": "intermediate-tendon-of-digastric-muscle.left@za-adult-neck",
+      "concept": "intermediate-tendon-of-digastric-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Intermediate tendon of digastric muscle.l",
+      "depth": 3,
+      "triangles": 228
+    },
+    {
       "id": "intermediate-tendon-of-digastric-muscle.right@za-adult",
       "concept": "intermediate-tendon-of-digastric-muscle",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "Intermediate tendon of digastric muscle.r",
+      "depth": 3,
+      "triangles": 228
+    },
+    {
+      "id": "intermediate-tendon-of-digastric-muscle.right@za-adult-neck",
+      "concept": "intermediate-tendon-of-digastric-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Intermediate tendon of digastric muscle.r",
       "depth": 3,
       "triangles": 228
@@ -5700,6 +6450,26 @@
       "node": "Internal abdominal oblique muscle.r",
       "depth": 3,
       "triangles": 28869
+    },
+    {
+      "id": "internal-carotid-artery.left@za-adult",
+      "concept": "internal-carotid-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Internal carotid artery.l",
+      "depth": 4,
+      "triangles": 480
+    },
+    {
+      "id": "internal-carotid-artery.right@za-adult",
+      "concept": "internal-carotid-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Internal carotid artery.r",
+      "depth": 4,
+      "triangles": 480
     },
     {
       "id": "internal-iliac-artery.left@za-adult",
@@ -5772,11 +6542,31 @@
       "triangles": 40184
     },
     {
+      "id": "internal-jugular-vein.left@za-adult",
+      "concept": "internal-jugular-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Internal jugular vein.l",
+      "depth": 2,
+      "triangles": 576
+    },
+    {
       "id": "internal-jugular-vein.right@za-adult",
       "concept": "internal-jugular-vein",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Internal jugular vein.r",
+      "depth": 2,
+      "triangles": 576
+    },
+    {
+      "id": "internal-jugular-vein.right@za-adult-neck",
+      "concept": "internal-jugular-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Internal jugular vein.r",
       "depth": 2,
       "triangles": 576
@@ -5952,6 +6742,66 @@
       "triangles": 208
     },
     {
+      "id": "intervertebral-disc-c2-c3.unsided@za-adult",
+      "concept": "intervertebral-disc-c2-c3",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Intervertebral disc C2-C3",
+      "depth": 5,
+      "triangles": 848
+    },
+    {
+      "id": "intervertebral-disc-c3-c4.unsided@za-adult",
+      "concept": "intervertebral-disc-c3-c4",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Intervertebral disc C3-C4",
+      "depth": 5,
+      "triangles": 688
+    },
+    {
+      "id": "intervertebral-disc-c4-c5.unsided@za-adult",
+      "concept": "intervertebral-disc-c4-c5",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Intervertebral disc C4-C5",
+      "depth": 5,
+      "triangles": 856
+    },
+    {
+      "id": "intervertebral-disc-c5-c6.unsided@za-adult",
+      "concept": "intervertebral-disc-c5-c6",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Intervertebral disc C5-C6",
+      "depth": 5,
+      "triangles": 968
+    },
+    {
+      "id": "intervertebral-disc-c6-c7.unsided@za-adult",
+      "concept": "intervertebral-disc-c6-c7",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Intervertebral disc C6-C7",
+      "depth": 5,
+      "triangles": 834
+    },
+    {
+      "id": "intervertebral-disc-c7-t1.unsided@za-adult",
+      "concept": "intervertebral-disc-c7-t1",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Intervertebral disc C7-T1",
+      "depth": 5,
+      "triangles": 1168
+    },
+    {
       "id": "intervertebral-disc-l1-l2.unsided@za-adult",
       "concept": "intervertebral-disc-l1-l2",
       "laterality": "unsided",
@@ -6022,6 +6872,26 @@
       "triangles": 108
     },
     {
+      "id": "intraglandular-parotid-nodes.left@za-adult",
+      "concept": "intraglandular-parotid-nodes",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Intraglandular parotid nodes.l",
+      "depth": 5,
+      "triangles": 504
+    },
+    {
+      "id": "intraglandular-parotid-nodes.right@za-adult",
+      "concept": "intraglandular-parotid-nodes",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Intraglandular parotid nodes.r",
+      "depth": 5,
+      "triangles": 504
+    },
+    {
       "id": "intrapulmonary-nodes.unsided@za-adult",
       "concept": "intrapulmonary-nodes",
       "laterality": "unsided",
@@ -6060,6 +6930,26 @@
       "node": "Jejunum",
       "depth": 4,
       "triangles": 6026
+    },
+    {
+      "id": "jugulodigastric-node.left@za-adult",
+      "concept": "jugulodigastric-node",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Jugulodigastric node.l",
+      "depth": 5,
+      "triangles": 168
+    },
+    {
+      "id": "jugulodigastric-node.right@za-adult",
+      "concept": "jugulodigastric-node",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Jugulodigastric node.r",
+      "depth": 5,
+      "triangles": 168
     },
     {
       "id": "juxta-oesophageal-nodes.unsided@za-adult",
@@ -6110,6 +7000,16 @@
       "node": "Lacrimal bone.r",
       "depth": 6,
       "triangles": 588
+    },
+    {
+      "id": "laryngopharynx.unsided@za-adult",
+      "concept": "laryngopharynx",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Laryngopharynx",
+      "depth": 5,
+      "triangles": 2476
     },
     {
       "id": "lateral-basal-segment-of-left-lung-six.unsided@za-adult",
@@ -6230,6 +7130,26 @@
       "node": "Lateral circumflex femoral veins.r",
       "depth": 2,
       "triangles": 528
+    },
+    {
+      "id": "lateral-crico-arytenoid-muscle.left@za-adult",
+      "concept": "lateral-crico-arytenoid-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Lateral crico-arytenoid muscle.l",
+      "depth": 3,
+      "triangles": 1624
+    },
+    {
+      "id": "lateral-crico-arytenoid-muscle.right@za-adult",
+      "concept": "lateral-crico-arytenoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Lateral crico-arytenoid muscle.r",
+      "depth": 3,
+      "triangles": 1624
     },
     {
       "id": "lateral-cuneiform-bone.left@za-adult",
@@ -6482,6 +7402,26 @@
       "triangles": 992
     },
     {
+      "id": "lateral-superior-jugular-node.left@za-adult",
+      "concept": "lateral-superior-jugular-node",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Lateral superior jugular node.l",
+      "depth": 5,
+      "triangles": 840
+    },
+    {
+      "id": "lateral-superior-jugular-node.right@za-adult",
+      "concept": "lateral-superior-jugular-node",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Lateral superior jugular node.r",
+      "depth": 5,
+      "triangles": 840
+    },
+    {
       "id": "lateral-talocalcaneal-ligament.left@za-adult",
       "concept": "lateral-talocalcaneal-ligament",
       "laterality": "left",
@@ -6530,6 +7470,26 @@
       "node": "Lateral thoracic artery.r",
       "depth": 4,
       "triangles": 480
+    },
+    {
+      "id": "lateral-thyrohyoid-ligament.left@za-adult",
+      "concept": "lateral-thyrohyoid-ligament",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Lateral thyrohyoid ligament.l",
+      "depth": 5,
+      "triangles": 912
+    },
+    {
+      "id": "lateral-thyrohyoid-ligament.right@za-adult",
+      "concept": "lateral-thyrohyoid-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Lateral thyrohyoid ligament.r",
+      "depth": 5,
+      "triangles": 912
     },
     {
       "id": "lateral-vein-of-right-lung.unsided@za-adult",
@@ -6592,6 +7552,16 @@
       "triangles": 144
     },
     {
+      "id": "left-brachiocephalic-vein.unsided@za-adult-neck",
+      "concept": "left-brachiocephalic-vein",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Left brachiocephalic vein",
+      "depth": 2,
+      "triangles": 144
+    },
+    {
       "id": "left-colic-artery.unsided@za-adult",
       "concept": "left-colic-artery",
       "laterality": "unsided",
@@ -6607,6 +7577,16 @@
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-thorax",
+      "node": "Left common carotid artery",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
+      "id": "left-common-carotid-artery.unsided@za-adult-neck",
+      "concept": "left-common-carotid-artery",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Left common carotid artery",
       "depth": 4,
       "triangles": 192
@@ -6782,11 +7762,31 @@
       "triangles": 192
     },
     {
+      "id": "left-subclavian-artery.unsided@za-adult-neck",
+      "concept": "left-subclavian-artery",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Left subclavian artery",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
       "id": "left-subclavian-vein.unsided@za-adult",
       "concept": "left-subclavian-vein",
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-thorax",
+      "node": "Left subclavian vein",
+      "depth": 2,
+      "triangles": 192
+    },
+    {
+      "id": "left-subclavian-vein.unsided@za-adult-neck",
+      "concept": "left-subclavian-vein",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Left subclavian vein",
       "depth": 2,
       "triangles": 192
@@ -6902,11 +7902,31 @@
       "triangles": 540
     },
     {
+      "id": "levator-scapulae.left@za-adult",
+      "concept": "levator-scapulae",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Levator scapulae.l",
+      "depth": 3,
+      "triangles": 3082
+    },
+    {
       "id": "levator-scapulae.right@za-adult",
       "concept": "levator-scapulae",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Levator scapulae.r",
+      "depth": 3,
+      "triangles": 3082
+    },
+    {
+      "id": "levator-scapulae.right@za-adult-neck",
+      "concept": "levator-scapulae",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Levator scapulae.r",
       "depth": 3,
       "triangles": 3082
@@ -7102,6 +8122,16 @@
       "triangles": 3486
     },
     {
+      "id": "long-thoracic-nerve.left@za-adult",
+      "concept": "long-thoracic-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Long thoracic nerve.l",
+      "depth": 4,
+      "triangles": 672
+    },
+    {
       "id": "long-thoracic-nerve.right@za-adult",
       "concept": "long-thoracic-nerve",
       "laterality": "right",
@@ -7110,6 +8140,26 @@
       "node": "Long thoracic nerve.r",
       "depth": 4,
       "triangles": 672
+    },
+    {
+      "id": "long-thoracic-nerve.right@za-adult-neck",
+      "concept": "long-thoracic-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Long thoracic nerve.r",
+      "depth": 4,
+      "triangles": 672
+    },
+    {
+      "id": "longissimus-capitis-muscle.left@za-adult",
+      "concept": "longissimus-capitis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Longissimus capitis muscle.l",
+      "depth": 3,
+      "triangles": 1574
     },
     {
       "id": "longissimus-capitis-muscle.right@za-adult",
@@ -7122,6 +8172,26 @@
       "triangles": 1574
     },
     {
+      "id": "longissimus-capitis-muscle.right@za-adult-neck",
+      "concept": "longissimus-capitis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Longissimus capitis muscle.r",
+      "depth": 3,
+      "triangles": 1574
+    },
+    {
+      "id": "longissimus-colli-muscle.left@za-adult",
+      "concept": "longissimus-colli-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Longissimus colli muscle.l",
+      "depth": 3,
+      "triangles": 1826
+    },
+    {
       "id": "longissimus-colli-muscle.right@za-adult",
       "concept": "longissimus-colli-muscle",
       "laterality": "right",
@@ -7132,11 +8202,61 @@
       "triangles": 1826
     },
     {
+      "id": "longissimus-colli-muscle.right@za-adult-neck",
+      "concept": "longissimus-colli-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Longissimus colli muscle.r",
+      "depth": 3,
+      "triangles": 1826
+    },
+    {
+      "id": "longus-capitis-muscle.left@za-adult",
+      "concept": "longus-capitis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Longus capitis muscle.l",
+      "depth": 3,
+      "triangles": 1980
+    },
+    {
+      "id": "longus-capitis-muscle.right@za-adult",
+      "concept": "longus-capitis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Longus capitis muscle.r",
+      "depth": 3,
+      "triangles": 1980
+    },
+    {
+      "id": "longus-colli-muscle.left@za-adult",
+      "concept": "longus-colli-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Longus colli muscle.l",
+      "depth": 3,
+      "triangles": 6294
+    },
+    {
       "id": "longus-colli-muscle.right@za-adult",
       "concept": "longus-colli-muscle",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Longus colli muscle.r",
+      "depth": 3,
+      "triangles": 6294
+    },
+    {
+      "id": "longus-colli-muscle.right@za-adult-neck",
+      "concept": "longus-colli-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Longus colli muscle.r",
       "depth": 3,
       "triangles": 6294
@@ -7402,11 +8522,51 @@
       "triangles": 18838
     },
     {
+      "id": "mandible.unsided@za-adult-neck",
+      "concept": "mandible",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Mandible",
+      "depth": 6,
+      "triangles": 18838
+    },
+    {
+      "id": "mandibular-node.left@za-adult",
+      "concept": "mandibular-node",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Mandibular node.l",
+      "depth": 5,
+      "triangles": 504
+    },
+    {
+      "id": "mandibular-node.right@za-adult",
+      "concept": "mandibular-node",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Mandibular node.r",
+      "depth": 5,
+      "triangles": 504
+    },
+    {
       "id": "manubrium-of-sternum.unsided@za-adult",
       "concept": "manubrium-of-sternum",
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Manubrium of sternum",
+      "depth": 6,
+      "triangles": 2662
+    },
+    {
+      "id": "manubrium-of-sternum.unsided@za-adult-neck",
+      "concept": "manubrium-of-sternum",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Manubrium of sternum",
       "depth": 6,
       "triangles": 2662
@@ -7430,6 +8590,26 @@
       "node": "Marginal artery",
       "depth": 4,
       "triangles": 1584
+    },
+    {
+      "id": "mastoid-nodes.left@za-adult",
+      "concept": "mastoid-nodes",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Mastoid nodes.l",
+      "depth": 5,
+      "triangles": 840
+    },
+    {
+      "id": "mastoid-nodes.right@za-adult",
+      "concept": "mastoid-nodes",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Mastoid nodes.r",
+      "depth": 5,
+      "triangles": 840
     },
     {
       "id": "maxilla.left@za-adult",
@@ -7892,6 +9072,16 @@
       "triangles": 864
     },
     {
+      "id": "median-cricothyroid-ligament.unsided@za-adult",
+      "concept": "median-cricothyroid-ligament",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Median cricothyroid ligament",
+      "depth": 5,
+      "triangles": 1958
+    },
+    {
       "id": "median-cubital-vein.left@za-adult",
       "concept": "median-cubital-vein",
       "laterality": "left",
@@ -7940,6 +9130,16 @@
       "node": "Median nerve.r",
       "depth": 4,
       "triangles": 864
+    },
+    {
+      "id": "median-thyrohyoid-ligament.unsided@za-adult",
+      "concept": "median-thyrohyoid-ligament",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Median thyrohyoid ligament",
+      "depth": 5,
+      "triangles": 2771
     },
     {
       "id": "meniscopatellar-ligament.right@za-adult",
@@ -8232,6 +9432,36 @@
       "triangles": 360
     },
     {
+      "id": "middle-pharyngeal-constrictor.left@za-adult",
+      "concept": "middle-pharyngeal-constrictor",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Middle pharyngeal constrictor.l",
+      "depth": 3,
+      "triangles": 2948
+    },
+    {
+      "id": "middle-pharyngeal-constrictor.right@za-adult",
+      "concept": "middle-pharyngeal-constrictor",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Middle pharyngeal constrictor.r",
+      "depth": 3,
+      "triangles": 2948
+    },
+    {
+      "id": "middle-trunk-of-brachial-plexus.left@za-adult",
+      "concept": "middle-trunk-of-brachial-plexus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Middle trunk of brachial plexus.l",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
       "id": "middle-trunk-of-brachial-plexus.right@za-adult",
       "concept": "middle-trunk-of-brachial-plexus",
       "laterality": "right",
@@ -8242,11 +9472,41 @@
       "triangles": 48
     },
     {
+      "id": "middle-trunk-of-brachial-plexus.right@za-adult-neck",
+      "concept": "middle-trunk-of-brachial-plexus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Middle trunk of brachial plexus.r",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
+      "id": "multifidus-colli-muscle.left@za-adult",
+      "concept": "multifidus-colli-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Multifidus colli muscle.l",
+      "depth": 3,
+      "triangles": 1390
+    },
+    {
       "id": "multifidus-colli-muscle.right@za-adult",
       "concept": "multifidus-colli-muscle",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Multifidus colli muscle.r",
+      "depth": 3,
+      "triangles": 1390
+    },
+    {
+      "id": "multifidus-colli-muscle.right@za-adult-neck",
+      "concept": "multifidus-colli-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Multifidus colli muscle.r",
       "depth": 3,
       "triangles": 1390
@@ -8402,11 +9662,31 @@
       "triangles": 1122
     },
     {
+      "id": "mylohyoid-muscle.left@za-adult-neck",
+      "concept": "mylohyoid-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Mylohyoid muscle.l",
+      "depth": 3,
+      "triangles": 1122
+    },
+    {
       "id": "mylohyoid-muscle.right@za-adult",
       "concept": "mylohyoid-muscle",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "Mylohyoid muscle.r",
+      "depth": 3,
+      "triangles": 1122
+    },
+    {
+      "id": "mylohyoid-muscle.right@za-adult-neck",
+      "concept": "mylohyoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Mylohyoid muscle.r",
       "depth": 3,
       "triangles": 1122
@@ -8439,6 +9719,16 @@
       "asset": "rl-model-dental",
       "node": "Nasopharynx",
       "depth": 6,
+      "triangles": 1952
+    },
+    {
+      "id": "nasopharynx.unsided@za-adult-neck",
+      "concept": "nasopharynx",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Nasopharynx",
+      "depth": 5,
       "triangles": 1952
     },
     {
@@ -8622,6 +9912,26 @@
       "triangles": 450
     },
     {
+      "id": "oblique-part-of-cricothyroid-muscle.left@za-adult",
+      "concept": "oblique-part-of-cricothyroid-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Oblique part of cricothyroid muscle.l",
+      "depth": 3,
+      "triangles": 2060
+    },
+    {
+      "id": "oblique-part-of-cricothyroid-muscle.right@za-adult",
+      "concept": "oblique-part-of-cricothyroid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Oblique part of cricothyroid muscle.r",
+      "depth": 3,
+      "triangles": 2060
+    },
+    {
       "id": "oblique-popliteal-ligament.right@za-adult",
       "concept": "oblique-popliteal-ligament",
       "laterality": "right",
@@ -8630,6 +9940,46 @@
       "node": "Oblique popliteal ligament.r",
       "depth": 5,
       "triangles": 368
+    },
+    {
+      "id": "obliquus-inferior-capitis-muscle.left@za-adult",
+      "concept": "obliquus-inferior-capitis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Obliquus inferior capitis muscle.l",
+      "depth": 3,
+      "triangles": 540
+    },
+    {
+      "id": "obliquus-inferior-capitis-muscle.right@za-adult",
+      "concept": "obliquus-inferior-capitis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Obliquus inferior capitis muscle.r",
+      "depth": 3,
+      "triangles": 540
+    },
+    {
+      "id": "obliquus-superior-capitis-muscle.left@za-adult",
+      "concept": "obliquus-superior-capitis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Obliquus superior capitis muscle.l",
+      "depth": 3,
+      "triangles": 654
+    },
+    {
+      "id": "obliquus-superior-capitis-muscle.right@za-adult",
+      "concept": "obliquus-superior-capitis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Obliquus superior capitis muscle.r",
+      "depth": 3,
+      "triangles": 654
     },
     {
       "id": "obturator-artery.left@za-adult",
@@ -8752,11 +10102,41 @@
       "triangles": 576
     },
     {
+      "id": "occipital-artery.left@za-adult",
+      "concept": "occipital-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Occipital artery.l",
+      "depth": 4,
+      "triangles": 2256
+    },
+    {
+      "id": "occipital-artery.right@za-adult",
+      "concept": "occipital-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Occipital artery.r",
+      "depth": 4,
+      "triangles": 2256
+    },
+    {
       "id": "occipital-bone.unsided@za-adult",
       "concept": "occipital-bone",
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "Occipital bone",
+      "depth": 6,
+      "triangles": 7531
+    },
+    {
+      "id": "occipital-bone.unsided@za-adult-neck",
+      "concept": "occipital-bone",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Occipital bone",
       "depth": 6,
       "triangles": 7531
@@ -8772,6 +10152,16 @@
       "triangles": 5568
     },
     {
+      "id": "oesophagus.unsided@za-adult-neck",
+      "concept": "oesophagus",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Oesophagus",
+      "depth": 4,
+      "triangles": 5568
+    },
+    {
       "id": "oesophagus.unsided@za-adult-thorax",
       "concept": "oesophagus",
       "laterality": "unsided",
@@ -8782,11 +10172,31 @@
       "triangles": 5568
     },
     {
+      "id": "omohyoid-muscle.left@za-adult",
+      "concept": "omohyoid-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Omohyoid muscle.l",
+      "depth": 3,
+      "triangles": 2706
+    },
+    {
       "id": "omohyoid-muscle.right@za-adult",
       "concept": "omohyoid-muscle",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Omohyoid muscle.r",
+      "depth": 3,
+      "triangles": 2706
+    },
+    {
+      "id": "omohyoid-muscle.right@za-adult-neck",
+      "concept": "omohyoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Omohyoid muscle.r",
       "depth": 3,
       "triangles": 2706
@@ -8852,6 +10262,16 @@
       "triangles": 2544
     },
     {
+      "id": "oropharynx.unsided@za-adult-neck",
+      "concept": "oropharynx",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Oropharynx",
+      "depth": 5,
+      "triangles": 2544
+    },
+    {
       "id": "palatine-bone.left@za-adult",
       "concept": "palatine-bone",
       "laterality": "left",
@@ -8882,6 +10302,16 @@
       "triangles": 168
     },
     {
+      "id": "palatine-tonsil.left@za-adult-neck",
+      "concept": "palatine-tonsil",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Palatine tonsil.l",
+      "depth": 5,
+      "triangles": 168
+    },
+    {
       "id": "palatine-tonsil.right@za-adult",
       "concept": "palatine-tonsil",
       "laterality": "right",
@@ -8890,6 +10320,36 @@
       "node": "Palatine tonsil.r",
       "depth": 6,
       "triangles": 168
+    },
+    {
+      "id": "palatine-tonsil.right@za-adult-neck",
+      "concept": "palatine-tonsil",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Palatine tonsil.r",
+      "depth": 5,
+      "triangles": 168
+    },
+    {
+      "id": "palatopharyngeus-muscle.left@za-adult",
+      "concept": "palatopharyngeus-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Palatopharyngeus muscle.l",
+      "depth": 3,
+      "triangles": 15282
+    },
+    {
+      "id": "palatopharyngeus-muscle.right@za-adult",
+      "concept": "palatopharyngeus-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Palatopharyngeus muscle.r",
+      "depth": 3,
+      "triangles": 15282
     },
     {
       "id": "palm.right@za-adult",
@@ -9132,6 +10592,16 @@
       "triangles": 1344
     },
     {
+      "id": "paratracheal-cervical-nodes.unsided@za-adult",
+      "concept": "paratracheal-cervical-nodes",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Paratracheal cervical nodes",
+      "depth": 5,
+      "triangles": 1008
+    },
+    {
       "id": "paratracheal-thoracic-nodes.unsided@za-adult",
       "concept": "paratracheal-thoracic-nodes",
       "laterality": "unsided",
@@ -9192,11 +10662,31 @@
       "triangles": 1704
     },
     {
+      "id": "parotid-gland.left@za-adult-neck",
+      "concept": "parotid-gland",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Parotid gland.l",
+      "depth": 4,
+      "triangles": 1704
+    },
+    {
       "id": "parotid-gland.right@za-adult",
       "concept": "parotid-gland",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "Parotid gland.r",
+      "depth": 4,
+      "triangles": 1704
+    },
+    {
+      "id": "parotid-gland.right@za-adult-neck",
+      "concept": "parotid-gland",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Parotid gland.r",
       "depth": 4,
       "triangles": 1704
@@ -9562,11 +11052,31 @@
       "triangles": 288
     },
     {
+      "id": "platysma.left@za-adult",
+      "concept": "platysma",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Platysma.l",
+      "depth": 3,
+      "triangles": 6548
+    },
+    {
       "id": "platysma.right@za-adult",
       "concept": "platysma",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Platysma.r",
+      "depth": 3,
+      "triangles": 6548
+    },
+    {
+      "id": "platysma.right@za-adult-neck",
+      "concept": "platysma",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Platysma.r",
       "depth": 3,
       "triangles": 6548
@@ -9712,11 +11222,31 @@
       "triangles": 1276
     },
     {
+      "id": "posterior-belly-of-digastric-muscle.left@za-adult-neck",
+      "concept": "posterior-belly-of-digastric-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Posterior belly of digastric muscle.l",
+      "depth": 3,
+      "triangles": 1276
+    },
+    {
       "id": "posterior-belly-of-digastric-muscle.right@za-adult",
       "concept": "posterior-belly-of-digastric-muscle",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "Posterior belly of digastric muscle.r",
+      "depth": 3,
+      "triangles": 1276
+    },
+    {
+      "id": "posterior-belly-of-digastric-muscle.right@za-adult-neck",
+      "concept": "posterior-belly-of-digastric-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Posterior belly of digastric muscle.r",
       "depth": 3,
       "triangles": 1276
@@ -9792,6 +11322,26 @@
       "triangles": 96
     },
     {
+      "id": "posterior-crico-arytenoid-muscle.left@za-adult",
+      "concept": "posterior-crico-arytenoid-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Posterior crico-arytenoid muscle.l",
+      "depth": 3,
+      "triangles": 1812
+    },
+    {
+      "id": "posterior-crico-arytenoid-muscle.right@za-adult",
+      "concept": "posterior-crico-arytenoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Posterior crico-arytenoid muscle.r",
+      "depth": 3,
+      "triangles": 1812
+    },
+    {
       "id": "posterior-cruciate-ligament.right@za-adult",
       "concept": "posterior-cruciate-ligament",
       "laterality": "right",
@@ -9860,6 +11410,26 @@
       "node": "Posterior division of middle trunk of brachial plexus.r",
       "depth": 4,
       "triangles": 48
+    },
+    {
+      "id": "posterior-division-of-retromandibular-vein.left@za-adult",
+      "concept": "posterior-division-of-retromandibular-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Posterior division of retromandibular vein.l",
+      "depth": 2,
+      "triangles": 96
+    },
+    {
+      "id": "posterior-division-of-retromandibular-vein.right@za-adult",
+      "concept": "posterior-division-of-retromandibular-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Posterior division of retromandibular vein.r",
+      "depth": 2,
+      "triangles": 96
     },
     {
       "id": "posterior-division-of-superior-trunk-of-brachial-plexus.right@za-adult",
@@ -10232,6 +11802,26 @@
       "triangles": 284
     },
     {
+      "id": "pretracheal-nodes.left@za-adult",
+      "concept": "pretracheal-nodes",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Pretracheal nodes.l",
+      "depth": 5,
+      "triangles": 504
+    },
+    {
+      "id": "pretracheal-nodes.right@za-adult",
+      "concept": "pretracheal-nodes",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Pretracheal nodes.r",
+      "depth": 5,
+      "triangles": 504
+    },
+    {
       "id": "pronator-quadratus.right@za-adult",
       "concept": "pronator-quadratus",
       "laterality": "right",
@@ -10530,6 +12120,26 @@
       "node": "Pulmonary trunk",
       "depth": 4,
       "triangles": 230
+    },
+    {
+      "id": "quadrangular-membrane.left@za-adult",
+      "concept": "quadrangular-membrane",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Quadrangular membrane.l",
+      "depth": 5,
+      "triangles": 4592
+    },
+    {
+      "id": "quadrangular-membrane.right@za-adult",
+      "concept": "quadrangular-membrane",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Quadrangular membrane.r",
+      "depth": 5,
+      "triangles": 4592
     },
     {
       "id": "quadrate-ligament.left@za-adult",
@@ -10852,6 +12462,26 @@
       "triangles": 20604
     },
     {
+      "id": "rectus-anterior-capitis-muscle.left@za-adult",
+      "concept": "rectus-anterior-capitis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Rectus anterior capitis muscle.l",
+      "depth": 3,
+      "triangles": 396
+    },
+    {
+      "id": "rectus-anterior-capitis-muscle.right@za-adult",
+      "concept": "rectus-anterior-capitis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Rectus anterior capitis muscle.r",
+      "depth": 3,
+      "triangles": 396
+    },
+    {
       "id": "rectus-femoris-muscle.right@za-adult",
       "concept": "rectus-femoris-muscle",
       "laterality": "right",
@@ -10860,6 +12490,66 @@
       "node": "Rectus femoris muscle.r",
       "depth": 3,
       "triangles": 8276
+    },
+    {
+      "id": "rectus-lateralis-capitis-muscle.left@za-adult",
+      "concept": "rectus-lateralis-capitis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Rectus lateralis capitis muscle.l",
+      "depth": 3,
+      "triangles": 360
+    },
+    {
+      "id": "rectus-lateralis-capitis-muscle.right@za-adult",
+      "concept": "rectus-lateralis-capitis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Rectus lateralis capitis muscle.r",
+      "depth": 3,
+      "triangles": 360
+    },
+    {
+      "id": "rectus-posterior-major-capitis-muscle.left@za-adult",
+      "concept": "rectus-posterior-major-capitis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Rectus posterior major capitis muscle.l",
+      "depth": 3,
+      "triangles": 788
+    },
+    {
+      "id": "rectus-posterior-major-capitis-muscle.right@za-adult",
+      "concept": "rectus-posterior-major-capitis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Rectus posterior major capitis muscle.r",
+      "depth": 3,
+      "triangles": 788
+    },
+    {
+      "id": "rectus-posterior-minor-capitis-muscle.left@za-adult",
+      "concept": "rectus-posterior-minor-capitis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Rectus posterior minor capitis muscle.l",
+      "depth": 3,
+      "triangles": 432
+    },
+    {
+      "id": "rectus-posterior-minor-capitis-muscle.right@za-adult",
+      "concept": "rectus-posterior-minor-capitis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Rectus posterior minor capitis muscle.r",
+      "depth": 3,
+      "triangles": 432
     },
     {
       "id": "recurrent-interosseous-artery.left@za-adult",
@@ -10912,6 +12602,16 @@
       "triangles": 96
     },
     {
+      "id": "retromandibular-vein.left@za-adult-neck",
+      "concept": "retromandibular-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Retromandibular vein.l",
+      "depth": 2,
+      "triangles": 96
+    },
+    {
       "id": "retromandibular-vein.right@za-adult",
       "concept": "retromandibular-vein",
       "laterality": "right",
@@ -10920,6 +12620,36 @@
       "node": "Retromandibular vein.r",
       "depth": 2,
       "triangles": 96
+    },
+    {
+      "id": "retromandibular-vein.right@za-adult-neck",
+      "concept": "retromandibular-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Retromandibular vein.r",
+      "depth": 2,
+      "triangles": 96
+    },
+    {
+      "id": "retropharyngeal-nodes.left@za-adult",
+      "concept": "retropharyngeal-nodes",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Retropharyngeal nodes.l",
+      "depth": 5,
+      "triangles": 336
+    },
+    {
+      "id": "retropharyngeal-nodes.right@za-adult",
+      "concept": "retropharyngeal-nodes",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Retropharyngeal nodes.r",
+      "depth": 5,
+      "triangles": 336
     },
     {
       "id": "rhomboid-major-muscle.right@za-adult",
@@ -10972,6 +12702,16 @@
       "triangles": 96
     },
     {
+      "id": "right-brachiocephalic-vein.unsided@za-adult-neck",
+      "concept": "right-brachiocephalic-vein",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Right brachiocephalic vein",
+      "depth": 2,
+      "triangles": 96
+    },
+    {
       "id": "right-brachiocephalic-vein.unsided@za-adult-thorax",
       "concept": "right-brachiocephalic-vein",
       "laterality": "unsided",
@@ -10997,6 +12737,16 @@
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-thorax",
+      "node": "Right common carotid artery",
+      "depth": 4,
+      "triangles": 144
+    },
+    {
+      "id": "right-common-carotid-artery.unsided@za-adult-neck",
+      "concept": "right-common-carotid-artery",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Right common carotid artery",
       "depth": 4,
       "triangles": 144
@@ -11162,6 +12912,16 @@
       "triangles": 144
     },
     {
+      "id": "right-subclavian-artery.unsided@za-adult-neck",
+      "concept": "right-subclavian-artery",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Right subclavian artery",
+      "depth": 4,
+      "triangles": 144
+    },
+    {
       "id": "right-subclavian-artery.unsided@za-adult-thorax",
       "concept": "right-subclavian-artery",
       "laterality": "unsided",
@@ -11177,6 +12937,16 @@
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Right subclavian vein",
+      "depth": 2,
+      "triangles": 144
+    },
+    {
+      "id": "right-subclavian-vein.unsided@za-adult-neck",
+      "concept": "right-subclavian-vein",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Right subclavian vein",
       "depth": 2,
       "triangles": 144
@@ -11242,11 +13012,31 @@
       "triangles": 22322
     },
     {
+      "id": "roots-of-brachial-plexus.left@za-adult",
+      "concept": "roots-of-brachial-plexus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Roots of brachial plexus.l",
+      "depth": 4,
+      "triangles": 768
+    },
+    {
       "id": "roots-of-brachial-plexus.right@za-adult",
       "concept": "roots-of-brachial-plexus",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Roots of brachial plexus.r",
+      "depth": 4,
+      "triangles": 768
+    },
+    {
+      "id": "roots-of-brachial-plexus.right@za-adult-neck",
+      "concept": "roots-of-brachial-plexus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Roots of brachial plexus.r",
       "depth": 4,
       "triangles": 768
@@ -11342,6 +13132,16 @@
       "triangles": 4966
     },
     {
+      "id": "scalenus-anterior-muscle.left@za-adult",
+      "concept": "scalenus-anterior-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Scalenus anterior muscle.l",
+      "depth": 3,
+      "triangles": 1386
+    },
+    {
       "id": "scalenus-anterior-muscle.right@za-adult",
       "concept": "scalenus-anterior-muscle",
       "laterality": "right",
@@ -11350,6 +13150,26 @@
       "node": "Scalenus anterior muscle.r",
       "depth": 3,
       "triangles": 1386
+    },
+    {
+      "id": "scalenus-anterior-muscle.right@za-adult-neck",
+      "concept": "scalenus-anterior-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Scalenus anterior muscle.r",
+      "depth": 3,
+      "triangles": 1386
+    },
+    {
+      "id": "scalenus-medius-muscle.left@za-adult",
+      "concept": "scalenus-medius-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Scalenus medius muscle.l",
+      "depth": 3,
+      "triangles": 2078
     },
     {
       "id": "scalenus-medius-muscle.right@za-adult",
@@ -11362,11 +13182,41 @@
       "triangles": 2078
     },
     {
+      "id": "scalenus-medius-muscle.right@za-adult-neck",
+      "concept": "scalenus-medius-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Scalenus medius muscle.r",
+      "depth": 3,
+      "triangles": 2078
+    },
+    {
+      "id": "scalenus-posterior-muscle.left@za-adult",
+      "concept": "scalenus-posterior-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Scalenus posterior muscle.l",
+      "depth": 3,
+      "triangles": 1326
+    },
+    {
       "id": "scalenus-posterior-muscle.right@za-adult",
       "concept": "scalenus-posterior-muscle",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Scalenus posterior muscle.r",
+      "depth": 3,
+      "triangles": 1326
+    },
+    {
+      "id": "scalenus-posterior-muscle.right@za-adult-neck",
+      "concept": "scalenus-posterior-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Scalenus posterior muscle.r",
       "depth": 3,
       "triangles": 1326
@@ -11622,11 +13472,31 @@
       "triangles": 7442
     },
     {
+      "id": "semispinalis-colli-muscle.left@za-adult",
+      "concept": "semispinalis-colli-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Semispinalis colli muscle.l",
+      "depth": 3,
+      "triangles": 2584
+    },
+    {
       "id": "semispinalis-colli-muscle.right@za-adult",
       "concept": "semispinalis-colli-muscle",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Semispinalis colli muscle.r",
+      "depth": 3,
+      "triangles": 2584
+    },
+    {
+      "id": "semispinalis-colli-muscle.right@za-adult-neck",
+      "concept": "semispinalis-colli-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Semispinalis colli muscle.r",
       "depth": 3,
       "triangles": 2584
@@ -11902,6 +13772,16 @@
       "triangles": 3764
     },
     {
+      "id": "soft-palate.unsided@za-adult-neck",
+      "concept": "soft-palate",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Soft palate",
+      "depth": 4,
+      "triangles": 3764
+    },
+    {
       "id": "sole.left@za-adult",
       "concept": "sole",
       "laterality": "left",
@@ -12012,6 +13892,16 @@
       "triangles": 1584
     },
     {
+      "id": "splenius-capitis-muscle.left@za-adult",
+      "concept": "splenius-capitis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Splenius capitis muscle.l",
+      "depth": 3,
+      "triangles": 5262
+    },
+    {
       "id": "splenius-capitis-muscle.right@za-adult",
       "concept": "splenius-capitis-muscle",
       "laterality": "right",
@@ -12020,6 +13910,26 @@
       "node": "Splenius capitis muscle.r",
       "depth": 3,
       "triangles": 5262
+    },
+    {
+      "id": "splenius-capitis-muscle.right@za-adult-neck",
+      "concept": "splenius-capitis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Splenius capitis muscle.r",
+      "depth": 3,
+      "triangles": 5262
+    },
+    {
+      "id": "splenius-colli-muscle.left@za-adult",
+      "concept": "splenius-colli-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Splenius colli muscle.l",
+      "depth": 3,
+      "triangles": 4314
     },
     {
       "id": "splenius-colli-muscle.right@za-adult",
@@ -12032,11 +13942,41 @@
       "triangles": 4314
     },
     {
+      "id": "splenius-colli-muscle.right@za-adult-neck",
+      "concept": "splenius-colli-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Splenius colli muscle.r",
+      "depth": 3,
+      "triangles": 4314
+    },
+    {
+      "id": "sternocleidomastoid-muscle.left@za-adult",
+      "concept": "sternocleidomastoid-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Sternocleidomastoid muscle.l",
+      "depth": 3,
+      "triangles": 4952
+    },
+    {
       "id": "sternocleidomastoid-muscle.right@za-adult",
       "concept": "sternocleidomastoid-muscle",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Sternocleidomastoid muscle.r",
+      "depth": 3,
+      "triangles": 4952
+    },
+    {
+      "id": "sternocleidomastoid-muscle.right@za-adult-neck",
+      "concept": "sternocleidomastoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Sternocleidomastoid muscle.r",
       "depth": 3,
       "triangles": 4952
@@ -12082,6 +14022,16 @@
       "triangles": 3222
     },
     {
+      "id": "sternohyoid-muscle.left@za-adult",
+      "concept": "sternohyoid-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Sternohyoid muscle.l",
+      "depth": 3,
+      "triangles": 1394
+    },
+    {
       "id": "sternohyoid-muscle.right@za-adult",
       "concept": "sternohyoid-muscle",
       "laterality": "right",
@@ -12092,11 +14042,41 @@
       "triangles": 1394
     },
     {
+      "id": "sternohyoid-muscle.right@za-adult-neck",
+      "concept": "sternohyoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Sternohyoid muscle.r",
+      "depth": 3,
+      "triangles": 1394
+    },
+    {
+      "id": "sternothyroid-muscle.left@za-adult",
+      "concept": "sternothyroid-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Sternothyroid muscle.l",
+      "depth": 3,
+      "triangles": 1088
+    },
+    {
       "id": "sternothyroid-muscle.right@za-adult",
       "concept": "sternothyroid-muscle",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Sternothyroid muscle.r",
+      "depth": 3,
+      "triangles": 1088
+    },
+    {
+      "id": "sternothyroid-muscle.right@za-adult-neck",
+      "concept": "sternothyroid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Sternothyroid muscle.r",
       "depth": 3,
       "triangles": 1088
@@ -12112,6 +14092,26 @@
       "triangles": 1810
     },
     {
+      "id": "straight-part-of-cricothyroid-muscle.left@za-adult",
+      "concept": "straight-part-of-cricothyroid-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Straight part of cricothyroid muscle.l",
+      "depth": 3,
+      "triangles": 1180
+    },
+    {
+      "id": "straight-part-of-cricothyroid-muscle.right@za-adult",
+      "concept": "straight-part-of-cricothyroid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Straight part of cricothyroid muscle.r",
+      "depth": 3,
+      "triangles": 1180
+    },
+    {
       "id": "stylohyoid-muscle.left@za-adult",
       "concept": "stylohyoid-muscle",
       "laterality": "left",
@@ -12122,11 +14122,31 @@
       "triangles": 694
     },
     {
+      "id": "stylohyoid-muscle.left@za-adult-neck",
+      "concept": "stylohyoid-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Stylohyoid muscle.l",
+      "depth": 3,
+      "triangles": 694
+    },
+    {
       "id": "stylohyoid-muscle.right@za-adult",
       "concept": "stylohyoid-muscle",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "Stylohyoid muscle.r",
+      "depth": 3,
+      "triangles": 694
+    },
+    {
+      "id": "stylohyoid-muscle.right@za-adult-neck",
+      "concept": "stylohyoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Stylohyoid muscle.r",
       "depth": 3,
       "triangles": 694
@@ -12150,6 +14170,26 @@
       "node": "Stylomandibular ligament.r",
       "depth": 5,
       "triangles": 44
+    },
+    {
+      "id": "stylopharyngeus-muscle.left@za-adult",
+      "concept": "stylopharyngeus-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Stylopharyngeus muscle.l",
+      "depth": 3,
+      "triangles": 9478
+    },
+    {
+      "id": "stylopharyngeus-muscle.right@za-adult",
+      "concept": "stylopharyngeus-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Stylopharyngeus muscle.r",
+      "depth": 3,
+      "triangles": 9478
     },
     {
       "id": "subacromial-bursa.right@za-adult",
@@ -12302,11 +14342,31 @@
       "triangles": 324
     },
     {
+      "id": "sublingual-gland.left@za-adult-neck",
+      "concept": "sublingual-gland",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Sublingual gland.l",
+      "depth": 4,
+      "triangles": 324
+    },
+    {
       "id": "sublingual-gland.right@za-adult",
       "concept": "sublingual-gland",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "Sublingual gland.r",
+      "depth": 4,
+      "triangles": 324
+    },
+    {
+      "id": "sublingual-gland.right@za-adult-neck",
+      "concept": "sublingual-gland",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Sublingual gland.r",
       "depth": 4,
       "triangles": 324
@@ -12322,11 +14382,31 @@
       "triangles": 192
     },
     {
+      "id": "submandibular-duct.left@za-adult-neck",
+      "concept": "submandibular-duct",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Submandibular duct.l",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
       "id": "submandibular-duct.right@za-adult",
       "concept": "submandibular-duct",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "Submandibular duct.r",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
+      "id": "submandibular-duct.right@za-adult-neck",
+      "concept": "submandibular-duct",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Submandibular duct.r",
       "depth": 4,
       "triangles": 192
@@ -12342,6 +14422,16 @@
       "triangles": 392
     },
     {
+      "id": "submandibular-gland.left@za-adult-neck",
+      "concept": "submandibular-gland",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Submandibular gland.l",
+      "depth": 4,
+      "triangles": 392
+    },
+    {
       "id": "submandibular-gland.right@za-adult",
       "concept": "submandibular-gland",
       "laterality": "right",
@@ -12350,6 +14440,36 @@
       "node": "Submandibular gland.r",
       "depth": 4,
       "triangles": 392
+    },
+    {
+      "id": "submandibular-gland.right@za-adult-neck",
+      "concept": "submandibular-gland",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Submandibular gland.r",
+      "depth": 4,
+      "triangles": 392
+    },
+    {
+      "id": "submandibular-nodes.left@za-adult",
+      "concept": "submandibular-nodes",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Submandibular nodes.l",
+      "depth": 5,
+      "triangles": 504
+    },
+    {
+      "id": "submandibular-nodes.right@za-adult",
+      "concept": "submandibular-nodes",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Submandibular nodes.r",
+      "depth": 5,
+      "triangles": 504
     },
     {
       "id": "submental-artery.left@za-adult",
@@ -12370,6 +14490,26 @@
       "node": "Submental artery.r",
       "depth": 4,
       "triangles": 720
+    },
+    {
+      "id": "submental-nodes.left@za-adult",
+      "concept": "submental-nodes",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Submental nodes.l",
+      "depth": 5,
+      "triangles": 672
+    },
+    {
+      "id": "submental-nodes.right@za-adult",
+      "concept": "submental-nodes",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Submental nodes.r",
+      "depth": 5,
+      "triangles": 672
     },
     {
       "id": "submental-vein.left@za-adult",
@@ -12552,6 +14692,16 @@
       "triangles": 992
     },
     {
+      "id": "superficial-anterior-cervical-nodes.unsided@za-adult",
+      "concept": "superficial-anterior-cervical-nodes",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Superficial anterior cervical nodes",
+      "depth": 5,
+      "triangles": 1008
+    },
+    {
       "id": "superficial-branch-of-medial-plantar-artery.left@za-adult",
       "concept": "superficial-branch-of-medial-plantar-artery",
       "laterality": "left",
@@ -12652,6 +14802,26 @@
       "triangles": 3336
     },
     {
+      "id": "superficial-lateral-cervical-nodes.left@za-adult",
+      "concept": "superficial-lateral-cervical-nodes",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Superficial lateral cervical nodes.l",
+      "depth": 5,
+      "triangles": 1008
+    },
+    {
+      "id": "superficial-lateral-cervical-nodes.right@za-adult",
+      "concept": "superficial-lateral-cervical-nodes",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Superficial lateral cervical nodes.r",
+      "depth": 5,
+      "triangles": 1008
+    },
+    {
       "id": "superficial-palmar-arch.right@za-adult",
       "concept": "superficial-palmar-arch",
       "laterality": "right",
@@ -12660,6 +14830,26 @@
       "node": "Superficial palmar arch.r",
       "depth": 4,
       "triangles": 480
+    },
+    {
+      "id": "superficial-parotid-nodes.left@za-adult",
+      "concept": "superficial-parotid-nodes",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Superficial parotid nodes.l",
+      "depth": 5,
+      "triangles": 504
+    },
+    {
+      "id": "superficial-parotid-nodes.right@za-adult",
+      "concept": "superficial-parotid-nodes",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Superficial parotid nodes.r",
+      "depth": 5,
+      "triangles": 504
     },
     {
       "id": "superficial-part-of-masseter.left@za-adult",
@@ -13012,6 +15202,46 @@
       "triangles": 960
     },
     {
+      "id": "superior-parathyroid-gland.left@za-adult",
+      "concept": "superior-parathyroid-gland",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Superior parathyroid gland.l",
+      "depth": 6,
+      "triangles": 128
+    },
+    {
+      "id": "superior-parathyroid-gland.right@za-adult",
+      "concept": "superior-parathyroid-gland",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Superior parathyroid gland.r",
+      "depth": 6,
+      "triangles": 128
+    },
+    {
+      "id": "superior-pharyngeal-constrictor.left@za-adult",
+      "concept": "superior-pharyngeal-constrictor",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Superior pharyngeal constrictor.l",
+      "depth": 3,
+      "triangles": 5334
+    },
+    {
+      "id": "superior-pharyngeal-constrictor.right@za-adult",
+      "concept": "superior-pharyngeal-constrictor",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Superior pharyngeal constrictor.r",
+      "depth": 3,
+      "triangles": 5334
+    },
+    {
       "id": "superior-segment-of-left-lung-svi.unsided@za-adult",
       "concept": "superior-segment-of-left-lung-svi",
       "laterality": "unsided",
@@ -13082,11 +15312,31 @@
       "triangles": 192
     },
     {
+      "id": "superior-thyroid-vein.left@za-adult",
+      "concept": "superior-thyroid-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Superior thyroid vein.l",
+      "depth": 2,
+      "triangles": 192
+    },
+    {
       "id": "superior-thyroid-vein.right@za-adult",
       "concept": "superior-thyroid-vein",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Superior thyroid vein.r",
+      "depth": 2,
+      "triangles": 192
+    },
+    {
+      "id": "superior-thyroid-vein.right@za-adult-neck",
+      "concept": "superior-thyroid-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Superior thyroid vein.r",
       "depth": 2,
       "triangles": 192
@@ -13112,11 +15362,31 @@
       "triangles": 12
     },
     {
+      "id": "superior-trunk-of-brachial-plexus.left@za-adult",
+      "concept": "superior-trunk-of-brachial-plexus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Superior trunk of brachial plexus.l",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
       "id": "superior-trunk-of-brachial-plexus.right@za-adult",
       "concept": "superior-trunk-of-brachial-plexus",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Superior trunk of brachial plexus.r",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
+      "id": "superior-trunk-of-brachial-plexus.right@za-adult-neck",
+      "concept": "superior-trunk-of-brachial-plexus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Superior trunk of brachial plexus.r",
       "depth": 4,
       "triangles": 48
@@ -13202,6 +15472,26 @@
       "triangles": 2754
     },
     {
+      "id": "supraclavicular-nodes.left@za-adult",
+      "concept": "supraclavicular-nodes",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Supraclavicular nodes.l",
+      "depth": 5,
+      "triangles": 672
+    },
+    {
+      "id": "supraclavicular-nodes.right@za-adult",
+      "concept": "supraclavicular-nodes",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Supraclavicular nodes.r",
+      "depth": 5,
+      "triangles": 672
+    },
+    {
       "id": "suprapatellar-bursa.right@za-adult",
       "concept": "suprapatellar-bursa",
       "laterality": "right",
@@ -13232,6 +15522,16 @@
       "triangles": 2288
     },
     {
+      "id": "suprascapular-artery.left@za-adult",
+      "concept": "suprascapular-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Suprascapular artery.l",
+      "depth": 4,
+      "triangles": 528
+    },
+    {
       "id": "suprascapular-artery.right@za-adult",
       "concept": "suprascapular-artery",
       "laterality": "right",
@@ -13242,11 +15542,41 @@
       "triangles": 528
     },
     {
+      "id": "suprascapular-artery.right@za-adult-neck",
+      "concept": "suprascapular-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Suprascapular artery.r",
+      "depth": 4,
+      "triangles": 528
+    },
+    {
+      "id": "suprascapular-nerve.left@za-adult",
+      "concept": "suprascapular-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Suprascapular nerve.l",
+      "depth": 4,
+      "triangles": 816
+    },
+    {
       "id": "suprascapular-nerve.right@za-adult",
       "concept": "suprascapular-nerve",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Suprascapular nerve.r",
+      "depth": 4,
+      "triangles": 816
+    },
+    {
+      "id": "suprascapular-nerve.right@za-adult-neck",
+      "concept": "suprascapular-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Suprascapular nerve.r",
       "depth": 4,
       "triangles": 816
@@ -13322,11 +15652,31 @@
       "triangles": 4080
     },
     {
+      "id": "sympathetic-trunk.left@za-adult",
+      "concept": "sympathetic-trunk",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Sympathetic trunk.l",
+      "depth": 4,
+      "triangles": 4224
+    },
+    {
       "id": "sympathetic-trunk.right@za-adult",
       "concept": "sympathetic-trunk",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Sympathetic trunk.r",
+      "depth": 4,
+      "triangles": 4224
+    },
+    {
+      "id": "sympathetic-trunk.right@za-adult-neck",
+      "concept": "sympathetic-trunk",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Sympathetic trunk.r",
       "depth": 4,
       "triangles": 4224
@@ -13382,11 +15732,31 @@
       "triangles": 14094
     },
     {
+      "id": "temporal-bone.left@za-adult-neck",
+      "concept": "temporal-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Temporal bone.l",
+      "depth": 6,
+      "triangles": 14094
+    },
+    {
       "id": "temporal-bone.right@za-adult",
       "concept": "temporal-bone",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-dental",
+      "node": "Temporal bone.r",
+      "depth": 6,
+      "triangles": 14094
+    },
+    {
+      "id": "temporal-bone.right@za-adult-neck",
+      "concept": "temporal-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Temporal bone.r",
       "depth": 6,
       "triangles": 14094
@@ -13742,6 +16112,36 @@
       "triangles": 336
     },
     {
+      "id": "thyro-epiglottic-part-of-thyro-arytenoid-muscle.left@za-adult",
+      "concept": "thyro-epiglottic-part-of-thyro-arytenoid-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Thyro-epiglottic part of thyro-arytenoid muscle.l",
+      "depth": 3,
+      "triangles": 3110
+    },
+    {
+      "id": "thyro-epiglottic-part-of-thyro-arytenoid-muscle.right@za-adult",
+      "concept": "thyro-epiglottic-part-of-thyro-arytenoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Thyro-epiglottic part of thyro-arytenoid muscle.r",
+      "depth": 3,
+      "triangles": 3110
+    },
+    {
+      "id": "thyrocervical-trunk.left@za-adult",
+      "concept": "thyrocervical-trunk",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Thyrocervical trunk.l",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
       "id": "thyrocervical-trunk.right@za-adult",
       "concept": "thyrocervical-trunk",
       "laterality": "right",
@@ -13752,6 +16152,26 @@
       "triangles": 48
     },
     {
+      "id": "thyrocervical-trunk.right@za-adult-neck",
+      "concept": "thyrocervical-trunk",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Thyrocervical trunk.r",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
+      "id": "thyrohyoid-muscle.left@za-adult",
+      "concept": "thyrohyoid-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Thyrohyoid muscle.l",
+      "depth": 3,
+      "triangles": 700
+    },
+    {
       "id": "thyrohyoid-muscle.right@za-adult",
       "concept": "thyrohyoid-muscle",
       "laterality": "right",
@@ -13760,6 +16180,56 @@
       "node": "Thyrohyoid muscle.r",
       "depth": 3,
       "triangles": 700
+    },
+    {
+      "id": "thyrohyoid-muscle.right@za-adult-neck",
+      "concept": "thyrohyoid-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Thyrohyoid muscle.r",
+      "depth": 3,
+      "triangles": 700
+    },
+    {
+      "id": "thyroid-cartilage.unsided@za-adult",
+      "concept": "thyroid-cartilage",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Thyroid cartilage",
+      "depth": 6,
+      "triangles": 4488
+    },
+    {
+      "id": "thyroid-gland.unsided@za-adult",
+      "concept": "thyroid-gland",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Thyroid gland",
+      "depth": 5,
+      "triangles": 2600
+    },
+    {
+      "id": "thyroid-nodes.left@za-adult",
+      "concept": "thyroid-nodes",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Thyroid nodes.l",
+      "depth": 5,
+      "triangles": 336
+    },
+    {
+      "id": "thyroid-nodes.right@za-adult",
+      "concept": "thyroid-nodes",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Thyroid nodes.r",
+      "depth": 5,
+      "triangles": 336
     },
     {
       "id": "tibia.left@za-adult",
@@ -13842,11 +16312,31 @@
       "triangles": 682
     },
     {
+      "id": "tongue.unsided@za-adult-neck",
+      "concept": "tongue",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Tongue",
+      "depth": 4,
+      "triangles": 682
+    },
+    {
       "id": "trachea.unsided@za-adult",
       "concept": "trachea",
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-thorax",
+      "node": "Trachea",
+      "depth": 5,
+      "triangles": 4756
+    },
+    {
+      "id": "trachea.unsided@za-adult-neck",
+      "concept": "trachea",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Trachea",
       "depth": 5,
       "triangles": 4756
@@ -13872,11 +16362,41 @@
       "triangles": 568
     },
     {
+      "id": "transverse-arytenoid-muscle.unsided@za-adult",
+      "concept": "transverse-arytenoid-muscle",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Transverse arytenoid muscle",
+      "depth": 3,
+      "triangles": 1822
+    },
+    {
+      "id": "transverse-cervical-artery.left@za-adult",
+      "concept": "transverse-cervical-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Transverse cervical artery.l",
+      "depth": 4,
+      "triangles": 528
+    },
+    {
       "id": "transverse-cervical-artery.right@za-adult",
       "concept": "transverse-cervical-artery",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Transverse cervical artery.r",
+      "depth": 4,
+      "triangles": 528
+    },
+    {
+      "id": "transverse-cervical-artery.right@za-adult-neck",
+      "concept": "transverse-cervical-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Transverse cervical artery.r",
       "depth": 4,
       "triangles": 528
@@ -14652,6 +17172,36 @@
       "triangles": 1502
     },
     {
+      "id": "uvula-of-palate.unsided@za-adult-neck",
+      "concept": "uvula-of-palate",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Uvula of palate",
+      "depth": 4,
+      "triangles": 1502
+    },
+    {
+      "id": "vagus-nerve-x.left@za-adult",
+      "concept": "vagus-nerve-x",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Vagus nerve (X).l",
+      "depth": 4,
+      "triangles": 2456
+    },
+    {
+      "id": "vagus-nerve-x.right@za-adult",
+      "concept": "vagus-nerve-x",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Vagus nerve (X).r",
+      "depth": 4,
+      "triangles": 7752
+    },
+    {
       "id": "vastus-intermedius-muscle.right@za-adult",
       "concept": "vastus-intermedius-muscle",
       "laterality": "right",
@@ -14722,6 +17272,16 @@
       "triangles": 2440
     },
     {
+      "id": "vertebra-c3.unsided@za-adult-neck",
+      "concept": "vertebra-c3",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Vertebra C3",
+      "depth": 6,
+      "triangles": 2440
+    },
+    {
       "id": "vertebra-c4.unsided@za-adult",
       "concept": "vertebra-c4",
       "laterality": "unsided",
@@ -14730,6 +17290,46 @@
       "node": "Vertebra C4",
       "depth": 6,
       "triangles": 1940
+    },
+    {
+      "id": "vertebra-c4.unsided@za-adult-neck",
+      "concept": "vertebra-c4",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Vertebra C4",
+      "depth": 6,
+      "triangles": 1940
+    },
+    {
+      "id": "vertebra-c5.unsided@za-adult",
+      "concept": "vertebra-c5",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Vertebra C5",
+      "depth": 6,
+      "triangles": 2336
+    },
+    {
+      "id": "vertebra-c6.unsided@za-adult",
+      "concept": "vertebra-c6",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Vertebra C6",
+      "depth": 6,
+      "triangles": 2304
+    },
+    {
+      "id": "vertebra-c7.unsided@za-adult",
+      "concept": "vertebra-c7",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Vertebra C7",
+      "depth": 6,
+      "triangles": 2164
     },
     {
       "id": "vertebra-l1.unsided@za-adult",
@@ -14837,6 +17437,16 @@
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-thorax",
+      "node": "Vertebra T1",
+      "depth": 6,
+      "triangles": 1946
+    },
+    {
+      "id": "vertebra-t1.unsided@za-adult-neck",
+      "concept": "vertebra-t1",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Vertebra T1",
       "depth": 6,
       "triangles": 1946
@@ -14962,11 +17572,51 @@
       "triangles": 2978
     },
     {
+      "id": "vertebral-artery.left@za-adult",
+      "concept": "vertebral-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Vertebral artery.l",
+      "depth": 4,
+      "triangles": 816
+    },
+    {
+      "id": "vertebral-artery.right@za-adult",
+      "concept": "vertebral-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Vertebral artery.r",
+      "depth": 4,
+      "triangles": 816
+    },
+    {
+      "id": "vertebral-vein.left@za-adult",
+      "concept": "vertebral-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
+      "node": "Vertebral vein.l",
+      "depth": 2,
+      "triangles": 576
+    },
+    {
       "id": "vertebral-vein.right@za-adult",
       "concept": "vertebral-vein",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Vertebral vein.r",
+      "depth": 2,
+      "triangles": 576
+    },
+    {
+      "id": "vertebral-vein.right@za-adult-neck",
+      "concept": "vertebral-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-neck",
       "node": "Vertebral vein.r",
       "depth": 2,
       "triangles": 576

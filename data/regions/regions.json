@@ -2,7 +2,74 @@
   "$schema": "../schemas/regions.schema.json",
   "regions": [
     { "id": "head", "name": "Head", "group": "head-neck", "status": "planned", "hub_collections": ["Head", "Auricular region"] },
-    { "id": "neck", "name": "Neck", "group": "head-neck", "status": "planned", "hub_collections": ["Neck"] },
+    {
+      "id": "neck",
+      "name": "Neck (soft tissue)",
+      "group": "head-neck",
+      "status": "planned",
+      "preview_status": "available",
+      "hub_collections": [
+        "Neck"
+      ],
+      "viewer": {
+        "asset": "rl-model-neck",
+        "sides": [
+          "right",
+          "left"
+        ],
+        "both_sides": true,
+        "focus": [
+          "vertebra-c4",
+          "mandible",
+          "clavicle"
+        ],
+        "view": "anterior",
+        "default_systems": [
+          "skeletal",
+          "articular",
+          "muscular",
+          "respiratory",
+          "digestive",
+          "endocrine",
+          "lymphatic",
+          "nervous-peripheral",
+          "cardiovascular-arterial",
+          "cardiovascular-venous"
+        ],
+        "default_hidden": [
+          "platysma",
+          "submental-nodes",
+          "submandibular-nodes",
+          "mandibular-node",
+          "jugulodigastric-node",
+          "lateral-superior-jugular-node",
+          "anterior-inferior-jugular-nodes",
+          "inferior-deep-lateral-cervical-nodes",
+          "supraclavicular-nodes",
+          "superficial-lateral-cervical-nodes",
+          "superficial-anterior-cervical-nodes",
+          "paratracheal-cervical-nodes",
+          "pretracheal-nodes",
+          "thyroid-nodes",
+          "retropharyngeal-nodes",
+          "superficial-parotid-nodes",
+          "intraglandular-parotid-nodes",
+          "infra-auricular-nodes",
+          "mastoid-nodes",
+          "splenius-capitis-muscle",
+          "splenius-colli-muscle",
+          "semispinalis-colli-muscle",
+          "longissimus-capitis-muscle",
+          "longissimus-colli-muscle",
+          "multifidus-colli-muscle",
+          "obliquus-inferior-capitis-muscle",
+          "obliquus-superior-capitis-muscle",
+          "rectus-posterior-major-capitis-muscle",
+          "rectus-posterior-minor-capitis-muscle"
+        ],
+        "presets_title": "Views"
+      }
+    },
     {
       "id": "shoulder", "name": "Shoulder", "group": "upper-limb", "status": "planned", "preview_status": "available",
       "hub_collections": ["Regions of upper limb"], "hub_node_regex": "^Scapular region",

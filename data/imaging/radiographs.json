@@ -7442,6 +7442,742 @@
       "outstanding": [
         "Named reviewer: label positions"
       ]
+    },
+    {
+      "id": "neck-xr-lat-1",
+      "region": "neck",
+      "side": "both",
+      "view": "Lateral: airway and epiglottis",
+      "view_note": "Side view; the face points to the viewer's left. Air is dark, so the throat and windpipe stand out against the soft tissues.",
+      "side_basis": "An 'R' marker is on the film. Both sides overlap on a side view.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude at the project owner's request; the owner approved the download in the development chat on 15 December 2026.",
+        "origin": "Zenodo (CervSpineNet-CSXA-500; images from the Cervical Spine X-ray Atlas, CSXA)",
+        "licence": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+        "rights_status": "attribution required (licence read from the Zenodo record and its LICENSE file 15 December 2026)",
+        "basis": "Zenodo record 23538718. Its LICENSE file says the original CSXA radiographs are redistributed under their original CC BY 4.0 licence.",
+        "note": "File 0394135.png, taken 15 December 2026 out of the zip on Zenodo, which was not downloaded whole. Twelve files were compared; this one shows the epiglottis, vallecula and larynx most clearly. The local copy is the original file, unchanged. An 'R' marker and window settings are burnt into the image; no patient details are visible.",
+        "url": "https://zenodo.org/records/23538718",
+        "author": "Yu Ran, Wanli Qin, Changlin Qin et al. (CSXA); Anupama Asokan Nair, Jay Sunil Sawant, Cassie S. Mitchell (CervSpineNet-CSXA-500)",
+        "attribution": "Required. Credit: Ran Y, Qin W, Qin C et al., Cervical Spine X-ray Atlas, doi:10.57760/sciencedb.15391 and doi:10.1038/s41597-024-03383-0, by way of CervSpineNet-CSXA-500, doi:10.5281/zenodo.23538718, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
+      },
+      "image": {
+        "file": "xray.png",
+        "sha256": "949484441a40771ae4fe1b1dfaa18418401af57e292d970a568e3eb2a85c1693",
+        "bytes": 323968,
+        "width": 622,
+        "height": 703,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 15 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "epiglottis",
+          "name": "Epiglottis",
+          "concept": "epiglottis",
+          "point": [
+            194,
+            304
+          ],
+          "confidence": "clear",
+          "note": "The thin leaf that covers the airway during swallowing."
+        },
+        {
+          "id": "vallecula",
+          "name": "Vallecula",
+          "concept": "oropharynx",
+          "point": [
+            174,
+            314
+          ],
+          "confidence": "clear",
+          "note": "Pocket of air between the tongue base and the epiglottis."
+        },
+        {
+          "id": "tongue-base",
+          "name": "Base of the tongue",
+          "concept": "tongue",
+          "point": [
+            142,
+            303
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "hyoid",
+          "name": "Hyoid bone (body)",
+          "concept": "hyoid-bone",
+          "point": [
+            142,
+            341
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "hyoid-horn",
+          "name": "Hyoid bone (greater horn)",
+          "concept": "hyoid-bone",
+          "point": [
+            204,
+            324
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "oropharynx",
+          "name": "Oropharynx (air)",
+          "concept": "oropharynx",
+          "point": [
+            212,
+            288
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "hypopharynx",
+          "name": "Laryngopharynx (air)",
+          "concept": "laryngopharynx",
+          "point": [
+            222,
+            350
+          ],
+          "confidence": "clear",
+          "note": "Also called the hypopharynx."
+        },
+        {
+          "id": "vestibule",
+          "name": "Air in the upper larynx",
+          "concept": null,
+          "point": [
+            181,
+            375
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "ventricle",
+          "name": "Laryngeal ventricle",
+          "concept": null,
+          "point": [
+            175,
+            417
+          ],
+          "confidence": "clear",
+          "note": "A thin dark slit of air. The vocal cords lie just below it."
+        },
+        {
+          "id": "vocal-cords",
+          "name": "Vocal cords",
+          "concept": "external-part-of-thyro-arytenoid-muscle",
+          "point": [
+            175,
+            431
+          ],
+          "confidence": "probable",
+          "note": "Both cords overlap on a side view."
+        },
+        {
+          "id": "cricoid",
+          "name": "Cricoid cartilage (back plate)",
+          "concept": "cricoid-cartilage",
+          "point": [
+            225,
+            427
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "trachea",
+          "name": "Trachea (air)",
+          "concept": "trachea",
+          "point": [
+            200,
+            500
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "prevertebral-upper",
+          "name": "Soft tissue in front of the spine (upper)",
+          "concept": null,
+          "point": [
+            233,
+            300
+          ],
+          "confidence": "clear",
+          "note": "The strip between the air and the spine. Up here it is normally thin; swelling makes it wider."
+        },
+        {
+          "id": "prevertebral-lower",
+          "name": "Soft tissue in front of the spine (lower)",
+          "concept": "oesophagus",
+          "point": [
+            252,
+            480
+          ],
+          "confidence": "clear",
+          "note": "Lower down it is wider, because the gullet (oesophagus) lies here."
+        },
+        {
+          "id": "mandible",
+          "name": "Mandible",
+          "concept": "mandible",
+          "point": [
+            95,
+            268
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "occipital",
+          "name": "Occipital bone",
+          "concept": "occipital-bone",
+          "point": [
+            445,
+            133
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "c1",
+          "name": "Atlas (C1), back arch",
+          "concept": "atlas-c1",
+          "point": [
+            338,
+            172
+          ],
+          "confidence": "clear",
+          "tag": "C1"
+        },
+        {
+          "id": "c2",
+          "name": "Axis (C2)",
+          "concept": "axis-c2",
+          "point": [
+            255,
+            228
+          ],
+          "confidence": "clear",
+          "tag": "C2"
+        },
+        {
+          "id": "c3",
+          "name": "Third neck vertebra (C3)",
+          "concept": "vertebra-c3",
+          "point": [
+            260,
+            278
+          ],
+          "confidence": "clear",
+          "tag": "C3"
+        },
+        {
+          "id": "c4",
+          "name": "Fourth neck vertebra (C4)",
+          "concept": "vertebra-c4",
+          "point": [
+            267,
+            329
+          ],
+          "confidence": "clear",
+          "tag": "C4"
+        },
+        {
+          "id": "c5",
+          "name": "Fifth neck vertebra (C5)",
+          "concept": "vertebra-c5",
+          "point": [
+            277,
+            379
+          ],
+          "confidence": "clear",
+          "tag": "C5"
+        },
+        {
+          "id": "c6",
+          "name": "Sixth neck vertebra (C6)",
+          "concept": "vertebra-c6",
+          "point": [
+            286,
+            427
+          ],
+          "confidence": "clear",
+          "tag": "C6"
+        },
+        {
+          "id": "c7",
+          "name": "Seventh neck vertebra (C7)",
+          "concept": "vertebra-c7",
+          "point": [
+            294,
+            485
+          ],
+          "confidence": "clear",
+          "tag": "C7"
+        },
+        {
+          "id": "t1",
+          "name": "First chest vertebra (T1)",
+          "concept": "vertebra-t1",
+          "point": [
+            308,
+            546
+          ],
+          "confidence": "clear",
+          "tag": "T1"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
+    },
+    {
+      "id": "neck-xr-lat-2",
+      "region": "neck",
+      "side": "both",
+      "view": "Lateral: calcified cartilage",
+      "view_note": "Side view; the face points to the viewer's left. Air is dark, so the throat and windpipe stand out against the soft tissues. The cartilages of the larynx and windpipe have calcified, which is common with age.",
+      "side_basis": "An 'R' marker is on the film. Both sides overlap on a side view.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude at the project owner's request; the owner approved the download in the development chat on 15 December 2026.",
+        "origin": "Zenodo (CervSpineNet-CSXA-500; images from the Cervical Spine X-ray Atlas, CSXA)",
+        "licence": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+        "rights_status": "attribution required (licence read from the Zenodo record and its LICENSE file 15 December 2026)",
+        "basis": "Zenodo record 23538718. Its LICENSE file says the original CSXA radiographs are redistributed under their original CC BY 4.0 licence.",
+        "note": "File 1574043.png, taken 15 December 2026 out of the zip on Zenodo, which was not downloaded whole. Twelve files were compared; this one shows calcified cartilage and a clear epiglottis. The local copy is the original file, unchanged. An 'R' marker and window settings are burnt into the image; no patient details are visible.",
+        "url": "https://zenodo.org/records/23538718",
+        "author": "Yu Ran, Wanli Qin, Changlin Qin et al. (CSXA); Anupama Asokan Nair, Jay Sunil Sawant, Cassie S. Mitchell (CervSpineNet-CSXA-500)",
+        "attribution": "Required. Credit: Ran Y, Qin W, Qin C et al., Cervical Spine X-ray Atlas, doi:10.57760/sciencedb.15391 and doi:10.1038/s41597-024-03383-0, by way of CervSpineNet-CSXA-500, doi:10.5281/zenodo.23538718, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
+      },
+      "image": {
+        "file": "xray.png",
+        "sha256": "d59bbfc750d06281dd58892b008dfb100b342316c1008d51a55080b80eabdd36",
+        "bytes": 327556,
+        "width": 604,
+        "height": 736,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 15 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "epiglottis",
+          "name": "Epiglottis",
+          "concept": "epiglottis",
+          "point": [
+            124,
+            373
+          ],
+          "confidence": "clear",
+          "note": "The thin leaf that covers the airway during swallowing."
+        },
+        {
+          "id": "vallecula",
+          "name": "Vallecula",
+          "concept": "oropharynx",
+          "point": [
+            93,
+            376
+          ],
+          "confidence": "clear",
+          "note": "Pocket of air between the tongue base and the epiglottis."
+        },
+        {
+          "id": "hyoid",
+          "name": "Hyoid bone (body)",
+          "concept": "hyoid-bone",
+          "point": [
+            28,
+            417
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "hyoid-horn",
+          "name": "Hyoid bone (greater horn)",
+          "concept": "hyoid-bone",
+          "point": [
+            80,
+            408
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "oropharynx",
+          "name": "Oropharynx (air)",
+          "concept": "oropharynx",
+          "point": [
+            113,
+            342
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "hypopharynx",
+          "name": "Laryngopharynx (air)",
+          "concept": "laryngopharynx",
+          "point": [
+            127,
+            454
+          ],
+          "confidence": "clear",
+          "note": "Also called the hypopharynx."
+        },
+        {
+          "id": "ventricle",
+          "name": "Laryngeal ventricle",
+          "concept": null,
+          "point": [
+            74,
+            519
+          ],
+          "confidence": "clear",
+          "note": "A thin dark slit of air. The vocal cords lie just below it."
+        },
+        {
+          "id": "vocal-cords",
+          "name": "Vocal cords",
+          "concept": "external-part-of-thyro-arytenoid-muscle",
+          "point": [
+            80,
+            541
+          ],
+          "confidence": "probable",
+          "note": "Both cords overlap on a side view."
+        },
+        {
+          "id": "thyroid-cartilage",
+          "name": "Thyroid cartilage (front edge)",
+          "concept": "thyroid-cartilage",
+          "point": [
+            45,
+            532
+          ],
+          "confidence": "clear",
+          "note": "It shows because it has calcified, which is common with age. It can look like a swallowed bone."
+        },
+        {
+          "id": "cricoid",
+          "name": "Cricoid cartilage (back plate)",
+          "concept": "cricoid-cartilage",
+          "point": [
+            140,
+            558
+          ],
+          "confidence": "probable",
+          "note": "Partly calcified."
+        },
+        {
+          "id": "trachea",
+          "name": "Trachea (air)",
+          "concept": "trachea",
+          "point": [
+            110,
+            635
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "tracheal-rings",
+          "name": "Tracheal rings",
+          "concept": "trachea",
+          "point": [
+            88,
+            692
+          ],
+          "confidence": "clear",
+          "note": "The white dashes are calcified cartilage rings in the front wall."
+        },
+        {
+          "id": "prevertebral-upper",
+          "name": "Soft tissue in front of the spine (upper)",
+          "concept": null,
+          "point": [
+            164,
+            377
+          ],
+          "confidence": "clear",
+          "note": "The strip between the air and the spine. Up here it is normally thin; swelling makes it wider."
+        },
+        {
+          "id": "prevertebral-lower",
+          "name": "Soft tissue in front of the spine (lower)",
+          "concept": "oesophagus",
+          "point": [
+            158,
+            625
+          ],
+          "confidence": "clear",
+          "note": "Lower down it is wider, because the gullet (oesophagus) lies here."
+        },
+        {
+          "id": "mandible",
+          "name": "Mandible",
+          "concept": "mandible",
+          "point": [
+            95,
+            250
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "occipital",
+          "name": "Occipital bone",
+          "concept": "occipital-bone",
+          "point": [
+            400,
+            238
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "c1",
+          "name": "Atlas (C1), back arch",
+          "concept": "atlas-c1",
+          "point": [
+            331,
+            279
+          ],
+          "confidence": "clear",
+          "tag": "C1"
+        },
+        {
+          "id": "c2",
+          "name": "Axis (C2)",
+          "concept": "axis-c2",
+          "point": [
+            208,
+            322
+          ],
+          "confidence": "clear",
+          "tag": "C2"
+        },
+        {
+          "id": "c3",
+          "name": "Third neck vertebra (C3)",
+          "concept": "vertebra-c3",
+          "point": [
+            204,
+            379
+          ],
+          "confidence": "clear",
+          "tag": "C3"
+        },
+        {
+          "id": "c4",
+          "name": "Fourth neck vertebra (C4)",
+          "concept": "vertebra-c4",
+          "point": [
+            206,
+            438
+          ],
+          "confidence": "clear",
+          "tag": "C4"
+        },
+        {
+          "id": "c5",
+          "name": "Fifth neck vertebra (C5)",
+          "concept": "vertebra-c5",
+          "point": [
+            210,
+            504
+          ],
+          "confidence": "clear",
+          "tag": "C5"
+        },
+        {
+          "id": "c6",
+          "name": "Sixth neck vertebra (C6)",
+          "concept": "vertebra-c6",
+          "point": [
+            212,
+            569
+          ],
+          "confidence": "clear",
+          "tag": "C6"
+        },
+        {
+          "id": "c7",
+          "name": "Seventh neck vertebra (C7)",
+          "concept": "vertebra-c7",
+          "point": [
+            215,
+            623
+          ],
+          "confidence": "clear",
+          "tag": "C7"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions",
+        "Named reviewer: the neck bones show wear; not labelled"
+      ]
+    },
+    {
+      "id": "neck-xr-ap-1",
+      "region": "neck",
+      "side": "both",
+      "view": "AP (front view)",
+      "view_note": "Front view, so the patient's right is on the viewer's left. The film was taken for the spine; the airway lies over the bones.",
+      "side_basis": "No side marker is visible; the usual display is assumed (patient right on the viewer’s left).",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude at the project owner's request; the owner approved the download in the development chat on 15 December 2026.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 (public domain dedication)",
+        "rights_status": "no attribution required; credited anyway (licence checked through the Commons API 15 December 2026)",
+        "basis": "Commons file page: CC0, uploaded by its author, Stillwaterising.",
+        "note": "Downloaded 15 December 2026 from upload.wikimedia.org (SHA-1 695ae3b998e47a185efdae625afddbbfec6bdc95). The local copy is the original file, unchanged. Commons description: a 37-year-old man, taken before spine surgery. A patch on the left edge was blacked out by the source. No patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:Cervical_Xray_Lower_AP_View.jpg",
+        "author": "Stillwaterising",
+        "attribution": "Not required. Credit: Stillwaterising, \"Cervical Xray Lower AP View.jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "106859c8fd7ae886a929aeb68a1cfdcda4e1d59a6ab5cc009772440114a85342",
+        "bytes": 106753,
+        "width": 1349,
+        "height": 1534,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 15 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "trachea",
+          "name": "Trachea (air)",
+          "concept": "trachea",
+          "point": [
+            655,
+            925
+          ],
+          "confidence": "probable",
+          "note": "The dark column over the spine."
+        },
+        {
+          "id": "subglottic",
+          "name": "Airway just below the vocal cords",
+          "concept": null,
+          "point": [
+            658,
+            540
+          ],
+          "confidence": "probable",
+          "note": "The airway narrows here, towards the vocal cords."
+        },
+        {
+          "id": "mandible-right",
+          "name": "Angle of the mandible (right)",
+          "concept": "mandible",
+          "point": [
+            325,
+            130
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "mandible-left",
+          "name": "Angle of the mandible (left)",
+          "concept": "mandible",
+          "point": [
+            1012,
+            108
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "clavicle-right",
+          "name": "Clavicle (right)",
+          "concept": "clavicle",
+          "point": [
+            110,
+            1215
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "clavicle-left",
+          "name": "Clavicle (left)",
+          "concept": "clavicle",
+          "point": [
+            1215,
+            1170
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "rib1-right",
+          "name": "First rib (right)",
+          "concept": "first-rib",
+          "point": [
+            178,
+            1125
+          ],
+          "confidence": "probable",
+          "side": "right"
+        },
+        {
+          "id": "rib1-left",
+          "name": "First rib (left)",
+          "concept": "first-rib",
+          "point": [
+            1110,
+            1125
+          ],
+          "confidence": "probable",
+          "side": "left"
+        },
+        {
+          "id": "lung-right",
+          "name": "Top of the lung (right)",
+          "concept": null,
+          "point": [
+            342,
+            1142
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "lung-left",
+          "name": "Top of the lung (left)",
+          "concept": null,
+          "point": [
+            940,
+            1125
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "c7",
+          "name": "Seventh neck vertebra (C7)",
+          "concept": "vertebra-c7",
+          "point": [
+            612,
+            845
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "t1",
+          "name": "First chest vertebra (T1)",
+          "concept": "vertebra-t1",
+          "point": [
+            612,
+            1010
+          ],
+          "confidence": "probable"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions",
+        "Named reviewer: confirm left and right; no marker on the film"
+      ]
     }
   ]
 }
