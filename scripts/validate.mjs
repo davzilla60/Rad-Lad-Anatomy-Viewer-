@@ -91,6 +91,8 @@ for (const c of all.radiographs) {
   dup(c.labels.map((l) => `${c.id}/${l.id}`), "radiograph label id");
   for (const l of c.labels) {
     if (l.concept) needConcept(l.concept, `radiograph ${c.id} ${l.id}`);
+    const region = l.region ?? (l.concept ? c.region : null);
+    if (l.region && !all.concepts.find((k) => k.id === l.concept)?.regions.includes(region)) errors.push(`radiograph ${c.id} ${l.id}: ${l.concept} is not in region ${region}`);
     const [x, y] = l.point;
     if (x > c.image.width || y > c.image.height) errors.push(`radiograph ${c.id} ${l.id}: point outside the ${c.image.width} x ${c.image.height} image`);
   }

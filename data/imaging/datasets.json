@@ -17,7 +17,7 @@
           {
             "label": "humerus_left",
             "side": "left",
-            "targets": [{ "za_object": "Humerus.l", "concept": "humerus", "ta2": "1180", "concept_in_model": true, "object_in_model": false }],
+            "targets": [{ "za_object": "Humerus.l", "concept": "humerus", "ta2": "1180", "concept_in_model": true, "object_in_model": true }],
             "concept_status": "extracted"
           },
           {
@@ -29,7 +29,7 @@
           {
             "label": "scapula_left",
             "side": "left",
-            "targets": [{ "za_object": "Scapula.l", "concept": "scapula", "ta2": "1143", "concept_in_model": true, "object_in_model": false }],
+            "targets": [{ "za_object": "Scapula.l", "concept": "scapula", "ta2": "1143", "concept_in_model": true, "object_in_model": true }],
             "concept_status": "extracted"
           },
           {
@@ -41,7 +41,7 @@
           {
             "label": "clavicula_left",
             "side": "left",
-            "targets": [{ "za_object": "Clavicle.l", "concept": "clavicle", "ta2": "1168", "concept_in_model": true, "object_in_model": false }],
+            "targets": [{ "za_object": "Clavicle.l", "concept": "clavicle", "ta2": "1168", "concept_in_model": true, "object_in_model": true }],
             "concept_status": "extracted"
           },
           {
@@ -56,14 +56,14 @@
             "targets": [
               { "za_object": "Manubrium of sternum", "concept": "manubrium-of-sternum", "ta2": "1130", "concept_in_model": true, "object_in_model": true },
               { "za_object": "Body of sternum", "concept": "body-of-sternum", "ta2": "1134", "concept_in_model": true, "object_in_model": true },
-              { "za_object": "Xiphoid process", "concept": "xiphoid-process", "ta2": "1135", "concept_in_model": false, "object_in_model": false }
+              { "za_object": "Xiphoid process", "concept": "xiphoid-process", "ta2": "1135", "concept_in_model": true, "object_in_model": true }
             ],
-            "concept_status": "partly-extracted"
+            "concept_status": "extracted"
           },
           {
             "label": "rib_left_1",
             "side": "left",
-            "targets": [{ "za_object": "First rib.l", "concept": "first-rib", "ta2": "1107", "concept_in_model": true, "object_in_model": false }],
+            "targets": [{ "za_object": "First rib.l", "concept": "first-rib", "ta2": "1107", "concept_in_model": true, "object_in_model": true }],
             "concept_status": "extracted"
           },
           {
@@ -75,7 +75,7 @@
           {
             "label": "rib_left_2",
             "side": "left",
-            "targets": [{ "za_object": "Second rib.l", "concept": "second-rib", "ta2": "1111", "concept_in_model": true, "object_in_model": false }],
+            "targets": [{ "za_object": "Second rib.l", "concept": "second-rib", "ta2": "1111", "concept_in_model": true, "object_in_model": true }],
             "concept_status": "extracted"
           },
           {
@@ -87,7 +87,7 @@
           {
             "label": "rib_left_3",
             "side": "left",
-            "targets": [{ "za_object": "Third rib.l", "concept": "third-rib", "ta2": "1106*3", "concept_in_model": true, "object_in_model": false }],
+            "targets": [{ "za_object": "Third rib.l", "concept": "third-rib", "ta2": "1106*3", "concept_in_model": true, "object_in_model": true }],
             "concept_status": "extracted"
           },
           {
@@ -100,34 +100,34 @@
             "label": "costal_cartilages",
             "side": null,
             "targets": [
-              { "za_object": "Costal cartilage of first rib.l", "concept": "costal-cartilage-of-first-rib", "ta2": "1140*1", "concept_in_model": true, "object_in_model": false },
-              { "za_object": "Costal cartilage of second rib.l", "concept": "costal-cartilage-of-second-rib", "ta2": "1140*2", "concept_in_model": true, "object_in_model": false },
-              { "za_object": "Costal cartilage of third rib.l", "concept": "costal-cartilage-of-third-rib", "ta2": "1140*3", "concept_in_model": true, "object_in_model": false },
-              { "za_object": "Costal cartilage of fourth rib.l", "concept": "costal-cartilage-of-fourth-rib", "ta2": "1140*4", "concept_in_model": true, "object_in_model": false },
-              { "za_object": "Costal cartilage of fifth rib.l", "concept": "costal-cartilage-of-fifth-rib", "ta2": "1140*5", "concept_in_model": true, "object_in_model": false },
-              { "za_object": "Costal cartilage of sixth rib.l", "concept": "costal-cartilage-of-sixth-rib", "ta2": "1140*6", "concept_in_model": false, "object_in_model": false },
-              { "za_object": "Costal cartilage of seventh rib.l", "concept": "costal-cartilage-of-seventh-rib", "ta2": "1140*7", "concept_in_model": false, "object_in_model": false },
-              { "za_object": "Costal cartilage of eighth rib.l", "concept": "costal-cartilage-of-eighth-rib", "ta2": "1140*8", "concept_in_model": false, "object_in_model": false },
-              { "za_object": "Costal cartilage of ninth rib.l", "concept": "costal-cartilage-of-ninth-rib", "ta2": "1140*9", "concept_in_model": false, "object_in_model": false },
-              { "za_object": "Costal cartilage of tenth rib.l", "concept": "costal-cartilage-of-tenth-rib", "ta2": "1140*10", "concept_in_model": false, "object_in_model": false },
+              { "za_object": "Costal cartilage of first rib.l", "concept": "costal-cartilage-of-first-rib", "ta2": "1140*1", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of second rib.l", "concept": "costal-cartilage-of-second-rib", "ta2": "1140*2", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of third rib.l", "concept": "costal-cartilage-of-third-rib", "ta2": "1140*3", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of fourth rib.l", "concept": "costal-cartilage-of-fourth-rib", "ta2": "1140*4", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of fifth rib.l", "concept": "costal-cartilage-of-fifth-rib", "ta2": "1140*5", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of sixth rib.l", "concept": "costal-cartilage-of-sixth-rib", "ta2": "1140*6", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of seventh rib.l", "concept": "costal-cartilage-of-seventh-rib", "ta2": "1140*7", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of eighth rib.l", "concept": "costal-cartilage-of-eighth-rib", "ta2": "1140*8", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of ninth rib.l", "concept": "costal-cartilage-of-ninth-rib", "ta2": "1140*9", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of tenth rib.l", "concept": "costal-cartilage-of-tenth-rib", "ta2": "1140*10", "concept_in_model": true, "object_in_model": true },
               { "za_object": "Costal cartilage of first rib.r", "concept": "costal-cartilage-of-first-rib", "ta2": "1140*1", "concept_in_model": true, "object_in_model": true },
               { "za_object": "Costal cartilage of second rib.r", "concept": "costal-cartilage-of-second-rib", "ta2": "1140*2", "concept_in_model": true, "object_in_model": true },
               { "za_object": "Costal cartilage of third rib.r", "concept": "costal-cartilage-of-third-rib", "ta2": "1140*3", "concept_in_model": true, "object_in_model": true },
               { "za_object": "Costal cartilage of fourth rib.r", "concept": "costal-cartilage-of-fourth-rib", "ta2": "1140*4", "concept_in_model": true, "object_in_model": true },
               { "za_object": "Costal cartilage of fifth rib.r", "concept": "costal-cartilage-of-fifth-rib", "ta2": "1140*5", "concept_in_model": true, "object_in_model": true },
-              { "za_object": "Costal cartilage of sixth rib.r", "concept": "costal-cartilage-of-sixth-rib", "ta2": "1140*6", "concept_in_model": false, "object_in_model": false },
-              { "za_object": "Costal cartilage of seventh rib.r", "concept": "costal-cartilage-of-seventh-rib", "ta2": "1140*7", "concept_in_model": false, "object_in_model": false },
-              { "za_object": "Costal cartilage of eighth rib.r", "concept": "costal-cartilage-of-eighth-rib", "ta2": "1140*8", "concept_in_model": false, "object_in_model": false },
-              { "za_object": "Costal cartilage of ninth rib.r", "concept": "costal-cartilage-of-ninth-rib", "ta2": "1140*9", "concept_in_model": false, "object_in_model": false },
-              { "za_object": "Costal cartilage of tenth rib.r", "concept": "costal-cartilage-of-tenth-rib", "ta2": "1140*10", "concept_in_model": false, "object_in_model": false }
+              { "za_object": "Costal cartilage of sixth rib.r", "concept": "costal-cartilage-of-sixth-rib", "ta2": "1140*6", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of seventh rib.r", "concept": "costal-cartilage-of-seventh-rib", "ta2": "1140*7", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of eighth rib.r", "concept": "costal-cartilage-of-eighth-rib", "ta2": "1140*8", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of ninth rib.r", "concept": "costal-cartilage-of-ninth-rib", "ta2": "1140*9", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Costal cartilage of tenth rib.r", "concept": "costal-cartilage-of-tenth-rib", "ta2": "1140*10", "concept_in_model": true, "object_in_model": true }
             ],
-            "concept_status": "partly-extracted"
+            "concept_status": "extracted"
           },
           {
             "label": "subclavian_artery_left",
             "side": "left",
-            "targets": [{ "za_object": "Left subclavian artery", "concept": "left-subclavian-artery", "ta2": "4184", "concept_in_model": false, "object_in_model": false }],
-            "concept_status": "proposed"
+            "targets": [{ "za_object": "Left subclavian artery", "concept": "left-subclavian-artery", "ta2": "4184", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
           },
           {
             "label": "subclavian_artery_right",
@@ -144,8 +144,8 @@
           {
             "label": "brachiocephalic_vein_left",
             "side": "left",
-            "targets": [{ "za_object": "Left brachiocephalic vein", "concept": "left-brachiocephalic-vein", "ta2": "4794", "concept_in_model": false, "object_in_model": false }],
-            "concept_status": "proposed"
+            "targets": [{ "za_object": "Left brachiocephalic vein", "concept": "left-brachiocephalic-vein", "ta2": "4794", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
           },
           {
             "label": "brachiocephalic_vein_right",
@@ -156,8 +156,8 @@
           {
             "label": "lung_upper_lobe_left",
             "side": null,
-            "targets": [{ "za_object": "Superior lobe of left lung", "concept": "superior-lobe-of-left-lung", "ta2": "3300", "concept_in_model": false, "object_in_model": false }],
-            "concept_status": "proposed"
+            "targets": [{ "za_object": "Superior lobe of left lung", "concept": "superior-lobe-of-left-lung", "ta2": "3300", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
           },
           {
             "label": "lung_upper_lobe_right",
@@ -238,14 +238,14 @@
           {
             "label": "aorta",
             "side": null,
-            "targets": [{ "za_object": "Abdominal aorta", "concept": "abdominal-aorta", "ta2": "4205", "concept_in_model": true, "object_in_model": true }],
-            "note": "Whole aorta in TotalSegmentator; only its abdominal part is in the lumbar model.",
+            "targets": [{ "za_object": "Abdominal aorta", "concept": "abdominal-aorta", "ta2": "4205", "concept_in_model": true, "object_in_model": true }, { "za_object": "Ascending aorta", "concept": "ascending-aorta", "ta2": "4176", "concept_in_model": true, "object_in_model": true }, { "za_object": "Aortic arch", "concept": "aortic-arch", "ta2": "4177", "concept_in_model": true, "object_in_model": true }, { "za_object": "Thoracic aorta", "concept": "thoracic-aorta", "ta2": "4186", "concept_in_model": true, "object_in_model": true }],
+            "note": "Whole aorta in TotalSegmentator: the abdominal part is in the lumbar and abdomen models, the rest in the thorax model.",
             "concept_status": "extracted"
           },
           {
             "label": "inferior_vena_cava",
             "side": null,
-            "targets": [{ "za_object": "Inferior vena cava (abdominal part)", "concept": "inferior-vena-cava-abdominal-part", "ta2": null, "concept_in_model": true, "object_in_model": true }],
+            "targets": [{ "za_object": "Inferior vena cava (abdominal part)", "concept": "inferior-vena-cava-abdominal-part", "ta2": null, "concept_in_model": true, "object_in_model": true }, { "za_object": "Inferior vena cava (thoracic part)", "concept": "inferior-vena-cava-thoracic-part", "ta2": null, "concept_in_model": true, "object_in_model": true }],
             "concept_status": "extracted"
           },
           {
@@ -427,6 +427,249 @@
             "side": null,
             "targets": [{ "za_object": "Hepatic portal vein", "concept": "hepatic-portal-vein", "ta2": "5092", "concept_in_model": true, "object_in_model": true }, { "za_object": "Splenic vein", "concept": "splenic-vein", "ta2": "5123", "concept_in_model": true, "object_in_model": true }],
             "concept_status": "extracted"
+          },
+          {
+            "label": "rib_left_4",
+            "side": "left",
+            "targets": [{ "za_object": "Fourth rib.l", "concept": "fourth-rib", "ta2": "1106*4", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_right_4",
+            "side": "right",
+            "targets": [{ "za_object": "Fourth rib.r", "concept": "fourth-rib", "ta2": "1106*4", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_left_5",
+            "side": "left",
+            "targets": [{ "za_object": "Fifth rib.l", "concept": "fifth-rib", "ta2": "1106*5", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_right_5",
+            "side": "right",
+            "targets": [{ "za_object": "Fifth rib.r", "concept": "fifth-rib", "ta2": "1106*5", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_left_6",
+            "side": "left",
+            "targets": [{ "za_object": "Sixth rib.l", "concept": "sixth-rib", "ta2": "1106*6", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_right_6",
+            "side": "right",
+            "targets": [{ "za_object": "Sixth rib.r", "concept": "sixth-rib", "ta2": "1106*6", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_left_7",
+            "side": "left",
+            "targets": [{ "za_object": "Seventh rib.l", "concept": "seventh-rib", "ta2": "1106*7", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_right_7",
+            "side": "right",
+            "targets": [{ "za_object": "Seventh rib.r", "concept": "seventh-rib", "ta2": "1106*7", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_left_8",
+            "side": "left",
+            "targets": [{ "za_object": "Eighth rib.l", "concept": "eighth-rib", "ta2": "1113*8", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_right_8",
+            "side": "right",
+            "targets": [{ "za_object": "Eighth rib.r", "concept": "eighth-rib", "ta2": "1113*8", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_left_9",
+            "side": "left",
+            "targets": [{ "za_object": "Ninth rib.l", "concept": "ninth-rib", "ta2": "1113*9", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_right_9",
+            "side": "right",
+            "targets": [{ "za_object": "Ninth rib.r", "concept": "ninth-rib", "ta2": "1113*9", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_left_10",
+            "side": "left",
+            "targets": [{ "za_object": "Tenth rib.l", "concept": "tenth-rib", "ta2": "1113*10", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_right_10",
+            "side": "right",
+            "targets": [{ "za_object": "Tenth rib.r", "concept": "tenth-rib", "ta2": "1113*10", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_left_11",
+            "side": "left",
+            "targets": [{ "za_object": "Eleventh rib.l", "concept": "eleventh-rib", "ta2": "1114*11", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_right_11",
+            "side": "right",
+            "targets": [{ "za_object": "Eleventh rib.r", "concept": "eleventh-rib", "ta2": "1114*11", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_left_12",
+            "side": "left",
+            "targets": [{ "za_object": "Twelfth rib.l", "concept": "twelfth-rib", "ta2": "1114*12", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "rib_right_12",
+            "side": "right",
+            "targets": [{ "za_object": "Twelfth rib.r", "concept": "twelfth-rib", "ta2": "1114*12", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "lung_middle_lobe_right",
+            "side": null,
+            "targets": [{ "za_object": "Middle lobe of right lung", "concept": "middle-lobe-of-right-lung", "ta2": "3289", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "lung_lower_lobe_left",
+            "side": null,
+            "targets": [{ "za_object": "Inferior lobe of left lung", "concept": "inferior-lobe-of-left-lung", "ta2": "3308", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "lung_lower_lobe_right",
+            "side": null,
+            "targets": [{ "za_object": "Inferior lobe of right lung", "concept": "inferior-lobe-of-right-lung", "ta2": "3293", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "trachea",
+            "side": null,
+            "targets": [{ "za_object": "Trachea", "concept": "trachea", "ta2": "3213", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "heart",
+            "side": null,
+            "targets": [{ "za_object": "Right atrium", "concept": "right-atrium", "ta2": "4022", "concept_in_model": true, "object_in_model": true }, { "za_object": "Right ventricle", "concept": "right-ventricle", "ta2": "4038", "concept_in_model": true, "object_in_model": true }, { "za_object": "Left atrium", "concept": "left-atrium", "ta2": "4054", "concept_in_model": true, "object_in_model": true }, { "za_object": "Left ventricle", "concept": "left-ventricle", "ta2": "4062", "concept_in_model": true, "object_in_model": true }],
+            "note": "One mask for the whole heart: its chambers are not separated.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "atrial_appendage_left",
+            "side": null,
+            "targets": [{ "za_object": "Left atrium", "concept": "left-atrium", "ta2": "4054", "concept_in_model": true, "object_in_model": true }],
+            "note": "The left auricle; part of the left atrium in the 3D model.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "pulmonary_vein",
+            "side": null,
+            "targets": [{ "za_object": "Right superior pulmonary vein", "concept": "right-superior-pulmonary-vein", "ta2": "4108", "concept_in_model": true, "object_in_model": true }, { "za_object": "Right inferior pulmonary vein", "concept": "right-inferior-pulmonary-vein", "ta2": "4115", "concept_in_model": true, "object_in_model": true }, { "za_object": "Left superior pulmonary vein", "concept": "left-superior-pulmonary-vein", "ta2": "4119", "concept_in_model": true, "object_in_model": true }, { "za_object": "Left inferior pulmonary vein", "concept": "left-inferior-pulmonary-vein", "ta2": "4125", "concept_in_model": true, "object_in_model": true }],
+            "note": "One mask for all the pulmonary veins near the heart.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "superior_vena_cava",
+            "side": null,
+            "targets": [{ "za_object": "Superior vena cava", "concept": "superior-vena-cava", "ta2": "4745", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "common_carotid_artery_left",
+            "side": null,
+            "targets": [{ "za_object": "Left common carotid artery", "concept": "left-common-carotid-artery", "ta2": "4183", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "common_carotid_artery_right",
+            "side": null,
+            "targets": [{ "za_object": "Right common carotid artery", "concept": "right-common-carotid-artery", "ta2": "4181", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae_T1",
+            "side": null,
+            "targets": [{ "za_object": "Vertebra T1", "concept": "vertebra-t1", "ta2": "1063*1", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae_T2",
+            "side": null,
+            "targets": [{ "za_object": "Vertebra T2", "concept": "vertebra-t2", "ta2": "1059*2", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae_T3",
+            "side": null,
+            "targets": [{ "za_object": "Vertebra T3", "concept": "vertebra-t3", "ta2": "1059*3", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae_T4",
+            "side": null,
+            "targets": [{ "za_object": "Vertebra T4", "concept": "vertebra-t4", "ta2": "1059*4", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae_T5",
+            "side": null,
+            "targets": [{ "za_object": "Vertebra T5", "concept": "vertebra-t5", "ta2": "1059*5", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae_T6",
+            "side": null,
+            "targets": [{ "za_object": "Vertebra T6", "concept": "vertebra-t6", "ta2": "1059*6", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae_T7",
+            "side": null,
+            "targets": [{ "za_object": "Vertebra T7", "concept": "vertebra-t7", "ta2": "1065*7", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae_T8",
+            "side": null,
+            "targets": [{ "za_object": "Vertebra T8", "concept": "vertebra-t8", "ta2": "1065*8", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae_T9",
+            "side": null,
+            "targets": [{ "za_object": "Vertebra T9", "concept": "vertebra-t9", "ta2": "1065*9", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae_T10",
+            "side": null,
+            "targets": [{ "za_object": "Vertebra T10", "concept": "vertebra-t10", "ta2": "1065*10", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae_T11",
+            "side": null,
+            "targets": [{ "za_object": "Vertebra T11", "concept": "vertebra-t11", "ta2": "1065*11", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "vertebrae_T12",
+            "side": null,
+            "targets": [{ "za_object": "Vertebra T12", "concept": "vertebra-t12", "ta2": "1065*12", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
           }
         ],
         "not_available": "TotalSegmentator v2 has no rotator cuff, deltoid or other shoulder muscle labels, and no labels for joint capsule, labrum or ligaments.",
@@ -438,7 +681,8 @@
           "Lumbar spine labels (added 9 December 2026) target the lumbar spine model (assets/models/regions/lumbar-spine.glb), which has both sides; concept_in_model and object_in_model refer to that model.",
           "TotalSegmentator's spinal_cord mask is not linked: below L1-L2 the canal holds the cauda equina, which it does not separate.",
           "Hip labels (added 12 December 2026) target the hip model (assets/models/regions/hip.glb), which has both sides. The iliac artery and vein masks each map to the common and external iliac vessels, and the iliopsoas masks now also map to iliacus.",
-          "Abdominal organ labels (added 13 December 2026) target the abdomen model (assets/models/regions/abdomen.glb). The kidneys, suprarenal glands, jejunum and ileum in that model come from BodyParts3D 4.0, not Z-Anatomy; za_object gives their node names."
+          "Abdominal organ labels (added 13 December 2026) target the abdomen model (assets/models/regions/abdomen.glb). The kidneys, suprarenal glands, jejunum and ileum in that model come from BodyParts3D 4.0, not Z-Anatomy; za_object gives their node names.",
+          "Chest labels (added 13 December 2026) target the thorax model (assets/models/regions/thorax.glb), which has both sides. The aorta and inferior vena cava masks now also map to their thoracic parts. TotalSegmentator's thyroid, spinal cord and humerus masks on a chest scan have no structure in the thorax model."
         ]
       }
     },
@@ -464,7 +708,7 @@
                 "concept": "humerus",
                 "ta2": "1180",
                 "concept_in_model": true,
-                "object_in_model": false
+                "object_in_model": true
               }
             ],
             "concept_status": "extracted"
@@ -492,7 +736,7 @@
                 "concept": "scapula",
                 "ta2": "1143",
                 "concept_in_model": true,
-                "object_in_model": false
+                "object_in_model": true
               }
             ],
             "concept_status": "extracted"
@@ -520,7 +764,7 @@
                 "concept": "clavicle",
                 "ta2": "1168",
                 "concept_in_model": true,
-                "object_in_model": false
+                "object_in_model": true
               }
             ],
             "concept_status": "extracted"
@@ -547,9 +791,21 @@
               { "za_object": "Vertebra L2", "concept": "vertebra-l2", "ta2": "1068*2", "concept_in_model": true, "object_in_model": true },
               { "za_object": "Vertebra L3", "concept": "vertebra-l3", "ta2": "1068*3", "concept_in_model": true, "object_in_model": true },
               { "za_object": "Vertebra L4", "concept": "vertebra-l4", "ta2": "1068*4", "concept_in_model": true, "object_in_model": true },
-              { "za_object": "Vertebra L5", "concept": "vertebra-l5", "ta2": "1068*5", "concept_in_model": true, "object_in_model": true }
+              { "za_object": "Vertebra L5", "concept": "vertebra-l5", "ta2": "1068*5", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Vertebra T1", "concept": "vertebra-t1", "ta2": "1063*1", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Vertebra T2", "concept": "vertebra-t2", "ta2": "1059*2", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Vertebra T3", "concept": "vertebra-t3", "ta2": "1059*3", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Vertebra T4", "concept": "vertebra-t4", "ta2": "1059*4", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Vertebra T5", "concept": "vertebra-t5", "ta2": "1059*5", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Vertebra T6", "concept": "vertebra-t6", "ta2": "1059*6", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Vertebra T7", "concept": "vertebra-t7", "ta2": "1065*7", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Vertebra T8", "concept": "vertebra-t8", "ta2": "1065*8", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Vertebra T9", "concept": "vertebra-t9", "ta2": "1065*9", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Vertebra T10", "concept": "vertebra-t10", "ta2": "1065*10", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Vertebra T11", "concept": "vertebra-t11", "ta2": "1065*11", "concept_in_model": true, "object_in_model": true },
+              { "za_object": "Vertebra T12", "concept": "vertebra-t12", "ta2": "1065*12", "concept_in_model": true, "object_in_model": true }
             ],
-            "note": "One mask for every vertebra in the MRI model; linked to L1-L5, the vertebrae in the lumbar model.",
+            "note": "One mask for every vertebra in the MRI model; linked to L1-L5 (lumbar model) and T1-T12 (thorax model).",
             "concept_status": "extracted"
           },
           {
@@ -789,14 +1045,35 @@
           {
             "label": "aorta",
             "side": null,
-            "targets": [{ "za_object": "Abdominal aorta", "concept": "abdominal-aorta", "ta2": "4205", "concept_in_model": true, "object_in_model": true }],
-            "note": "Whole aorta in TotalSegmentator; only its abdominal part is in the lumbar model.",
+            "targets": [{ "za_object": "Abdominal aorta", "concept": "abdominal-aorta", "ta2": "4205", "concept_in_model": true, "object_in_model": true }, { "za_object": "Ascending aorta", "concept": "ascending-aorta", "ta2": "4176", "concept_in_model": true, "object_in_model": true }, { "za_object": "Aortic arch", "concept": "aortic-arch", "ta2": "4177", "concept_in_model": true, "object_in_model": true }, { "za_object": "Thoracic aorta", "concept": "thoracic-aorta", "ta2": "4186", "concept_in_model": true, "object_in_model": true }],
+            "note": "Whole aorta in TotalSegmentator: the abdominal part is in the lumbar and abdomen models, the rest in the thorax model.",
             "concept_status": "extracted"
           },
           {
             "label": "inferior_vena_cava",
             "side": null,
-            "targets": [{ "za_object": "Inferior vena cava (abdominal part)", "concept": "inferior-vena-cava-abdominal-part", "ta2": null, "concept_in_model": true, "object_in_model": true }],
+            "targets": [{ "za_object": "Inferior vena cava (abdominal part)", "concept": "inferior-vena-cava-abdominal-part", "ta2": null, "concept_in_model": true, "object_in_model": true }, { "za_object": "Inferior vena cava (thoracic part)", "concept": "inferior-vena-cava-thoracic-part", "ta2": null, "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "lung_left",
+            "side": null,
+            "targets": [{ "za_object": "Superior lobe of left lung", "concept": "superior-lobe-of-left-lung", "ta2": "3300", "concept_in_model": true, "object_in_model": true }, { "za_object": "Inferior lobe of left lung", "concept": "inferior-lobe-of-left-lung", "ta2": "3308", "concept_in_model": true, "object_in_model": true }],
+            "note": "One mask per lung: the lobes are not separated on MRI.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "lung_right",
+            "side": null,
+            "targets": [{ "za_object": "Superior lobe of right lung", "concept": "superior-lobe-of-right-lung", "ta2": "3284", "concept_in_model": true, "object_in_model": true }, { "za_object": "Middle lobe of right lung", "concept": "middle-lobe-of-right-lung", "ta2": "3289", "concept_in_model": true, "object_in_model": true }, { "za_object": "Inferior lobe of right lung", "concept": "inferior-lobe-of-right-lung", "ta2": "3293", "concept_in_model": true, "object_in_model": true }],
+            "note": "One mask per lung: the lobes are not separated on MRI.",
+            "concept_status": "extracted"
+          },
+          {
+            "label": "heart",
+            "side": null,
+            "targets": [{ "za_object": "Right atrium", "concept": "right-atrium", "ta2": "4022", "concept_in_model": true, "object_in_model": true }, { "za_object": "Right ventricle", "concept": "right-ventricle", "ta2": "4038", "concept_in_model": true, "object_in_model": true }, { "za_object": "Left atrium", "concept": "left-atrium", "ta2": "4054", "concept_in_model": true, "object_in_model": true }, { "za_object": "Left ventricle", "concept": "left-ventricle", "ta2": "4062", "concept_in_model": true, "object_in_model": true }],
+            "note": "One mask for the whole heart: its chambers are not separated.",
             "concept_status": "extracted"
           }
         ],
@@ -805,7 +1082,8 @@
           "Same mapping as the CT label map for these six labels.",
           "Lumbar spine labels (added 9 December 2026) target the lumbar spine model, like the CT ones. The MRI model has one 'vertebrae' and one 'intervertebral_discs' mask, so each links to all the lumbar vertebrae or discs, not to one level.",
           "Hip labels (added 12 December 2026) use the same mapping as the CT label map: they target the hip model, the iliac artery and vein masks map to the common and external iliac vessels, and the iliopsoas masks now also map to iliacus.",
-          "Abdominal organ labels (added 13 December 2026) target the abdomen model (assets/models/regions/abdomen.glb). The kidneys, suprarenal glands, jejunum and ileum in that model come from BodyParts3D 4.0, not Z-Anatomy; za_object gives their node names."
+          "Abdominal organ labels (added 13 December 2026) target the abdomen model (assets/models/regions/abdomen.glb). The kidneys, suprarenal glands, jejunum and ileum in that model come from BodyParts3D 4.0, not Z-Anatomy; za_object gives their node names.",
+          "Chest labels (added 13 December 2026) target the thorax model. The MRI model has one mask per lung and one for the heart; its 'vertebrae' mask now also links to T1-T12."
         ]
       }
     },
@@ -3798,6 +4076,476 @@
         "Rights/privacy sign-off for p2-verse19-validation (manifest)",
         "9 draft hand labels (lumbar discs, S1, cauda equina, psoas); aorta and IVC not labelled (non-contrast, noisy soft tissue)",
         "Check the licence on the OSF record (only the GitHub README was read)"
+      ]
+    },
+    {
+      "id": "chest-ct-ts-s0392",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s0392",
+      "region": "thorax",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "Of the 'no_pathology' chest CTs in adults aged 20 to 62 (meta.csv), 41 hold both lungs uncut. Five were compared on three planes (13 December 2026). s0392 chosen: bright contrast in all the heart chambers and the aorta, sharp vessels, both lungs complete. Alternatives: s0372 (46 F, smoother images), s0636 (59 F), s0365 (44 F), s0115 (49 M, noisy). All TotalSegmentator v2 CTs are resampled to 1.5 mm, so fine lung detail is limited.",
+      "meta": {
+        "study_type": "ct thorax-chest",
+        "age": 21,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom definition as+",
+        "kvp": 80,
+        "pathology": "no_pathology (dataset label, not a radiologist review)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "28242a82469d5502c7a4e634ca826338c918a869b31f16c7f0dc63aa82eb482c",
+          "bytes": 23859175,
+          "shape": [
+            267,
+            267,
+            270
+          ],
+          "spacing_mm": [
+            1.5,
+            1.5,
+            1.5
+          ],
+          "affine": [
+            [
+              1.5,
+              0.0,
+              0.0,
+              -199.1084
+            ],
+            [
+              0.0,
+              1.5,
+              0.0,
+              -37.1084
+            ],
+            [
+              0.0,
+              0.0,
+              1.5,
+              -524.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "Hounsfield units (int16, no scaling); contrast in the heart and great vessels",
+          "start_window": {
+            "width": 400,
+            "centre": 40
+          },
+          "crop": {
+            "voxels": [
+              [
+                0,
+                267
+              ],
+              [
+                0,
+                267
+              ],
+              [
+                60,
+                270
+              ]
+            ],
+            "shape": [
+              267,
+              267,
+              210
+            ],
+            "start_voxel": [
+              128,
+              145,
+              108
+            ],
+            "start_note": "Opens through the heart.",
+            "note": "Cut to the chest: from the upper kidneys to the lower neck (315 mm); the abdomen below is left out. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "23aa1135f3b103785d2056e9962c6e705e596ec36e32a98e0448a430dc8043d2",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (rib_left masks have smaller RAS x than rib_right)",
+        "situs": "ok (heart apex, spleen and stomach on the left, liver on the right)",
+        "field_of_view": "Lower neck to the upper kidneys; both lungs complete.",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the organ masks (TotalSegmentator output, model-assisted) and any pathology",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "chest-mri-ts-s0139",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0139",
+      "region": "thorax",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the adult (18-65) chest and heart MRIs from University Hospital Basel ('usb'), twelve were compared on three planes (13 December 2026). One study chosen per plane: s0139 axial gradient echo (49 M), s0194 coronal (41 M) and s0596 sagittal (57 F). Alternatives: axial s0226 (32 M, misses the lung bases), s0288 (50 F) and s0096 (35 M, dark outlines around organs); coronal s0202 (64 M). Children's and 'idc' studies were not used.",
+      "meta": {
+        "age": 49,
+        "sex": "m",
+        "scanning_sequence": "GR",
+        "repetition_time_ms": 6.68,
+        "echo_time_ms": 2.39,
+        "sequence": "T1-weighted gradient echo, 3D type (from TR/TE).",
+        "slice_thickness_mm": 3.0,
+        "split": "train",
+        "study_type": "mri heart",
+        "manufacturer": "siemens",
+        "scanner_model": "Avanto_fit",
+        "field_strength_t": 1.5,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "Axial acquisition along the third voxel axis, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed). 96 slices every 3.0 mm.",
+          "sha256": "3e6e36e8fa9a5188327f5eb38745ea6117c29d9eb06e78c2a9a873f2c49aad3e",
+          "bytes": 9148867,
+          "shape": [
+            320,
+            230,
+            96
+          ],
+          "spacing_mm": [
+            1.25,
+            1.25,
+            3.0
+          ],
+          "affine": [
+            [
+              -1.25,
+              0.0,
+              0.0,
+              195.0555
+            ],
+            [
+              0.0,
+              -1.25,
+              0.0,
+              160.6135
+            ],
+            [
+              0.0,
+              0.0,
+              3.0,
+              -118.9347
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 3464, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [
+              [
+                0,
+                320
+              ],
+              [
+                0,
+                230
+              ],
+              [
+                0,
+                96
+              ]
+            ],
+            "shape": [
+              320,
+              230,
+              96
+            ],
+            "start_voxel": [
+              180,
+              100,
+              42
+            ],
+            "start_note": "Opens through the heart.",
+            "note": "Whole study: no cut needed. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "235cf49cb31e43d8ee7198d6d08cbd4c0715b05a3b5e5d491f72a97386773c58",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (liver on the right, spleen and stomach on the left)",
+        "field_of_view": "Lower neck to the upper abdomen.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the organ masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "chest-mri-ts-s0194",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0194",
+      "region": "thorax",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the adult (18-65) chest and heart MRIs from University Hospital Basel ('usb'), twelve were compared on three planes (13 December 2026). One study chosen per plane: s0139 axial gradient echo (49 M), s0194 coronal (41 M) and s0596 sagittal (57 F). Alternatives: axial s0226 (32 M, misses the lung bases), s0288 (50 F) and s0096 (35 M, dark outlines around organs); coronal s0202 (64 M). Children's and 'idc' studies were not used.",
+      "meta": {
+        "age": 41,
+        "sex": "m",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 600.0,
+        "echo_time_ms": 30.0,
+        "sequence": "Spin echo, dark-blood type (from TR/TE and the images); the signal inside the heart is uneven.",
+        "slice_thickness_mm": 7.0,
+        "split": "train",
+        "study_type": "mri chest-abdomen",
+        "manufacturer": "siemens",
+        "scanner_model": "Avanto_fit",
+        "field_strength_t": 1.5,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "coronal",
+          "orientation": "Coronal acquisition along the second voxel axis, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed). 30 slices every 7.7 mm.",
+          "sha256": "a526b569f4f1b012df5e68d4f0b5cd96a313fec7af219a3e684216d8811d86d7",
+          "bytes": 2965341,
+          "shape": [
+            320,
+            30,
+            320
+          ],
+          "spacing_mm": [
+            1.5,
+            7.7,
+            1.5
+          ],
+          "affine": [
+            [
+              1.5,
+              0.0,
+              0.0,
+              -238.5
+            ],
+            [
+              0.0,
+              7.7,
+              0.0,
+              -96.6049
+            ],
+            [
+              0.0,
+              0.0,
+              1.5,
+              -308.084
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 1401, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [
+              [
+                0,
+                320
+              ],
+              [
+                0,
+                30
+              ],
+              [
+                0,
+                320
+              ]
+            ],
+            "shape": [
+              320,
+              30,
+              320
+            ],
+            "start_voxel": [
+              150,
+              19,
+              90
+            ],
+            "start_note": "Opens through the heart.",
+            "note": "Whole study: no cut needed. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "24631b7438d064a8051a5ad3080d1166decdc9c5a9a698525d0e1c5d9614c1e0",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (liver on the right, spleen and heart apex on the left)",
+        "field_of_view": "Head and neck to the upper abdomen.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the organ masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "chest-mri-ts-s0596",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0596",
+      "region": "thorax",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the adult (18-65) chest and heart MRIs from University Hospital Basel ('usb'), twelve were compared on three planes (13 December 2026). One study chosen per plane: s0139 axial gradient echo (49 M), s0194 coronal (41 M) and s0596 sagittal (57 F). Alternatives: axial s0226 (32 M, misses the lung bases), s0288 (50 F) and s0096 (35 M, dark outlines around organs); coronal s0202 (64 M). Children's and 'idc' studies were not used.",
+      "meta": {
+        "age": 57,
+        "sex": "f",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 1400.0,
+        "echo_time_ms": 90.0,
+        "sequence": "T2-weighted spin echo, dark-blood type (from TR/TE and the images).",
+        "slice_thickness_mm": 6.0,
+        "split": "train",
+        "study_type": "mri heart",
+        "manufacturer": "siemens",
+        "scanner_model": "Avanto_fit",
+        "field_strength_t": 1.5,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "sagittal",
+          "orientation": "Sagittal acquisition along the first voxel axis, turned about 26 degrees towards the coronal plane (sform_code 2, qform_code 0; xyzt_units unset, mm assumed). 13 slices every 7.2 mm.",
+          "sha256": "62d15d3ff285a9a660ccde37907f7367063f79e0bd0e00274d21ffd9ac4dbde2",
+          "bytes": 836876,
+          "shape": [
+            13,
+            208,
+            256
+          ],
+          "spacing_mm": [
+            7.2,
+            1.4844,
+            1.4844
+          ],
+          "affine": [
+            [
+              6.4547,
+              -0.6577,
+              0.0,
+              3.0463
+            ],
+            [
+              3.1901,
+              1.3307,
+              0.0,
+              -133.3889
+            ],
+            [
+              0.0,
+              0.0,
+              1.4844,
+              -132.8207
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "MR signal, arbitrary units (int16, 0 to 725, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [
+              [
+                0,
+                13
+              ],
+              [
+                0,
+                208
+              ],
+              [
+                0,
+                256
+              ]
+            ],
+            "shape": [
+              13,
+              208,
+              256
+            ],
+            "start_voxel": [
+              6,
+              110,
+              95
+            ],
+            "start_note": "Opens through the heart.",
+            "note": "Whole study: no cut needed. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "363258f1127baa6542a5dcc76078bb87e8954d98d67a1879d407af17424105d5",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (liver towards the right, stomach and left kidney towards the left)",
+        "field_of_view": "13 slices through the middle of the chest only: the outer parts of both lungs are not covered.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the organ masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
       ]
     }
   ],

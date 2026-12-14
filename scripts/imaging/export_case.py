@@ -101,6 +101,11 @@ def main():
     # label has a "source_value", as that value in the case's one multi-label mask file (VerSe: the SEG series file).
     seg = next((s for s in case["series"] if s["modality"] == "SEG"), None)
     multi = None
+    # Where a label covers structures of several regions (the whole aorta), the ones in this case's 3D model come first;
+    # the others, and labels with none, get no 3D link (the link opens the model of the case's own region).
+    with open(os.path.join(REPO, "data", "anatomy", "concepts.json"), encoding="utf-8") as f:
+        regions_of = {c["id"]: c["regions"] for c in json.load(f)["concepts"]}
+    in_region = lambda t: t["concept_in_model"] and case.get("region") in regions_of.get(t["concept"], [])
     for k, entry in enumerate(ds.get("label_map", {}).get("labels", []), start=1):
         # A case can drop a mask that is plainly wrong on it (s0449: a "femur" on an elbow MRI); the record says why.
         if entry["label"] in case.get("exclude_labels", {}):
@@ -130,7 +135,8 @@ def main():
             "value": k,
             "label": entry["label"],
             "side": entry["side"],
-            "targets": [{"concept": t["concept"], "concept_in_model": t["concept_in_model"]} for t in entry["targets"]],
+            "targets": [{"concept": t["concept"], "concept_in_model": in_region(t)}
+                        for t in sorted(entry["targets"], key=lambda t: not in_region(t))],
             "colour": list(PALETTE[(k - 1) % len(PALETTE)]),
             "voxels": int(m.sum()),
         })
@@ -150,7 +156,7 @@ def main():
         "image": {"file": out_file, "modality": series["modality"],
                   "sha256": sha256(os.path.join(out, out_file)) if crop else series["sha256"],
                   **({"source_sha256": series["sha256"], "crop_voxels": crop["voxels"]} if crop else {}),
-                  "shape": list(img.shape), "window": starting_window(img, series["modality"]),
+                  "shape": list(img.shape), "window": series.get("start_window") or starting_window(img, series["modality"]),
                   # The written file's voxel-to-world affine (NIfTI RAS, mm). The viewer converts crop.start_voxel
                   # with it: its own volume may order slices differently from the file (e.g. an LAS header).
                   "affine": [[round(float(v), 6) for v in row] for row in img.affine]},

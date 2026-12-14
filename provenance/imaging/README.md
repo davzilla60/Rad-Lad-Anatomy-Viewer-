@@ -500,6 +500,43 @@ Found on Wikimedia Commons at the owner's request and downloaded with the owner'
 - The outlines are TotalSegmentator's own masks, including the kidneys and adrenal glands. They still need review. How
   each case was chosen, and the alternatives, are in `data/imaging/datasets.json`.
 
+## Chest imaging (13 December 2026)
+
+### Chest model
+
+- 252 structures, both sides shown together: 250 from Z-Anatomy and 2 from **BodyParts3D 4.0** (CC BY 4.0): the anterior
+  leaflets of the mitral (FJ2420) and tricuspid (FJ2421) valves, placed with the same fit as the abdomen organs.
+- **Lung segments:** cut from the lobes along the colours painted on them in Z-Anatomy, so they are surface patches, not
+  solid blocks. On the left, segments I+II and VII+VIII are joined.
+- **Missing:** phrenic and vagus nerves, thoracic duct, posterior interventricular (posterior descending) artery.
+  Innermost intercostal muscles are left out.
+
+### Chest radiographs
+
+Found on Wikimedia Commons at the owner's request and downloaded with the owner's approval.
+
+| Case | View | Commons file | Licence | Draft labels |
+|---|---|---|---|---|
+| `chest-xr-pa-1` | PA | [Normal posteroanterior (PA) chest radiograph](https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg) | CC0, Mikael Häggström | 24 |
+| `chest-xr-lateral-1` | Lateral, same person | [Normal lateral chest radiograph](https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_radiograph_(X-ray).jpg) | CC0, Mikael Häggström | 17 |
+| `chest-xr-pa-2` | PA, second person | [Chest X-ray](https://commons.wikimedia.org/wiki/File:Chest_X-ray.jpg) | **CC BY-SA 4.0**, Ptrump16: credit and share-alike required | 23 |
+
+- **Files:** the originals, unchanged, in `local/imaging/<case>/xray.jpg`. SHA-1 matches the Commons record.
+- **Side:** "Dx" and "Sin" markers on the first PA, an "R" marker on the second; the anatomy agrees on both.
+- **To check:** which dome of the diaphragm is which on the lateral film.
+- **Labels:** placed by Claude, not checked by a radiologist.
+
+### Chest CT and MRI
+
+- **`s0392` → `chest-ct-ts-s0392`**: 21-year-old man, contrast in the heart and arteries, "no_pathology", 1.5 mm, cut to
+  the chest. 82 outlines. Monitoring wires lie on the skin.
+- **`s0139` → `chest-mri-ts-s0139`**: 49-year-old man, axial T1 gradient echo. 26 outlines.
+- **`s0194` → `chest-mri-ts-s0194`**: 41-year-old man, coronal spin echo, 7.7 mm slices. 20 outlines.
+- **`s0596` → `chest-mri-ts-s0596`**: 57-year-old woman, sagittal T2, turned about 26 degrees, middle of the chest only.
+  18 outlines.
+- The MRI dataset does not say whether a study is normal. The outlines are TotalSegmentator's own masks and still need
+  review. How each case was chosen is in `data/imaging/datasets.json`.
+
 ## Ankle MRI (9 December 2026)
 
 Searched both TotalSegmentator datasets for ankle imaging. Neither has any mask below the knee, so ankle structures

@@ -22,6 +22,8 @@ Optionally (config key "bodyparts3d") it also adds named meshes straight from th
 archive (CC BY 4.0, --bodyparts3d <folder of FJ*.obj files>), scaled and moved onto the Z-Anatomy body.
 They are used where Z-Anatomy's own mesh is licence-restricted (kidneys) or missing (ileum).
 
+A config can also split a mesh into parts by its atlas materials (key "split_by_material"): the lung segments.
+
 The sidecar is the provenance link between the derived asset and the original atlas.
 """
 from __future__ import annotations
@@ -71,6 +73,31 @@ TISSUE_COLOURS = {
     "Suprarenal": (0.90, 0.74, 0.35, 1.0),
     "Urinary": (0.88, 0.78, 0.50, 1.0),
     "Peritoneum": (0.92, 0.84, 0.62, 1.0),
+    # Chest: lobes, segments (same colour for the same number on both sides), airways, heart.
+    "LungUpper": (0.88, 0.62, 0.62, 1.0),
+    "LungMiddle": (0.78, 0.66, 0.50, 1.0),
+    "LungLower": (0.72, 0.50, 0.58, 1.0),
+    "LungSegment1": (0.85, 0.42, 0.38, 1.0),
+    "LungSegment2": (0.92, 0.66, 0.32, 1.0),
+    "LungSegment3": (0.88, 0.82, 0.42, 1.0),
+    "LungSegment4": (0.52, 0.72, 0.38, 1.0),
+    "LungSegment5": (0.30, 0.64, 0.54, 1.0),
+    "LungSegment6": (0.36, 0.60, 0.80, 1.0),
+    "LungSegment7": (0.40, 0.44, 0.74, 1.0),
+    "LungSegment8": (0.62, 0.46, 0.76, 1.0),
+    "LungSegment9": (0.82, 0.50, 0.70, 1.0),
+    "LungSegment10": (0.66, 0.56, 0.46, 1.0),
+    "Airway": (0.80, 0.84, 0.80, 1.0),
+    "Pleura": (0.80, 0.74, 0.82, 1.0),
+    "PulmonaryArtery": (0.34, 0.42, 0.74, 1.0),  # carries dark blood: drawn blue, as in most textbooks
+    "PulmonaryVein": (0.86, 0.36, 0.34, 1.0),
+    "RightAtrium": (0.50, 0.46, 0.68, 1.0),
+    "RightVentricle": (0.44, 0.54, 0.76, 1.0),
+    "LeftAtrium": (0.84, 0.50, 0.46, 1.0),
+    "LeftVentricle": (0.72, 0.28, 0.26, 1.0),
+    "Valve": (0.92, 0.88, 0.74, 1.0),
+    "Thymus": (0.86, 0.74, 0.50, 1.0),
+    "LymphNode": (0.42, 0.68, 0.40, 1.0),
 }
 
 ORGAN_RULES = [
@@ -96,9 +123,24 @@ ORGAN_RULES = [
     (r"^Suprarenal gland", "Suprarenal"),
     (r"^Kidney", "Kidney"),
     (r"Ureter|Urinary bladder|Renal pelvis", "Urinary"),
+    (r"^Superior lobe of (left|right) lung", "LungUpper"),
+    (r"^Middle lobe of right lung", "LungMiddle"),
+    (r"^Inferior lobe of (left|right) lung", "LungLower"),
+    (r"bronchus|^Trachea$", "Airway"),
+    (r"^Pleura$", "Pleura"),
+    (r"lobe of thymus", "Thymus"),
+    (r"\bnodes?\b", "LymphNode"),
+    (r"^Right atrium$", "RightAtrium"),
+    (r"^Right ventricle$", "RightVentricle"),
+    (r"^Left atrium$", "LeftAtrium"),
+    (r"^Left ventricle$", "LeftVentricle"),
+    (r"leaflet", "Valve"),
+    (r"papillary muscle", "Muscle"),
 ]
 
 TISSUE_RULES = [
+    (r"^pulmonary artery", "PulmonaryArtery"),
+    (r"^pulmonary vein", "PulmonaryVein"),
     (r"cartil", "Cartilage"),
     (r"bone|osse", "Bone"),
     (r"ligament|capsul|joint", "Ligament"),
@@ -116,7 +158,7 @@ TOP_LEVEL = re.compile(r"^\d+: ")
 
 
 def tissue_for(material_name: str | None, object_cols: list[str], object_name: str = "") -> str:
-    if {"8: Visceral systems", "6: Lymphoid organs"} & set(object_cols):
+    if {"8: Visceral systems", "6: Lymphoid organs", "Heart"} & set(object_cols):
         for pattern, tissue in ORGAN_RULES:
             if re.search(pattern, object_name, re.IGNORECASE):
                 return tissue
@@ -276,6 +318,8 @@ def main():
     export_col = bpy.data.collections.new("RL_EXPORT")
     bpy.context.scene.collection.children.link(export_col)
     records = []
+    split_objects = {spec["object"] for spec in cfg.get("split_by_material", [])}
+    slot_of_face: dict[str, list[int]] = {}
     for obj in sorted(objs, key=lambda o: o.name):
         cols = sorted(c.name for c in obj.users_collection)
         src_name = obj.name
@@ -286,6 +330,8 @@ def main():
             continue
         mesh.transform(obj.matrix_world)
         src_mats = [s.material.name if s.material else None for s in obj.material_slots] or [None]
+        if src_name in split_objects:  # clearing the materials resets the faces' material numbers
+            slot_of_face[src_name] = [p.material_index for p in mesh.polygons]
         mesh.materials.clear()
         tissues = []
         for name in src_mats:
@@ -315,6 +361,41 @@ def main():
         })
         if src_name in cfg.get("concept_names", {}):
             records[-1]["concept_name"] = cfg["concept_names"][src_name]
+
+    # Parts of an exported mesh that the atlas marks only by material (the lung segments on each lobe's surface).
+    for spec in cfg.get("split_by_material", []):
+        src = bpy.data.objects[spec["object"] + ".__source"]
+        slots = {i for i, m in enumerate(src.material_slots) if m.material and m.material.name in spec["materials"]}
+        bm = bmesh.new()
+        bm.from_mesh(bpy.data.objects[spec["object"]].data)
+        face_slots = slot_of_face[spec["object"]]
+        bmesh.ops.delete(bm, geom=[f for i, f in enumerate(bm.faces) if face_slots[i] not in slots], context="FACES")
+        mesh = bpy.data.meshes.new(spec["name"])
+        bm.to_mesh(mesh)
+        bm.free()
+        assert len(mesh.polygons), spec["name"]
+        mesh.materials.clear()
+        mesh.materials.append(tissue_mat(spec["tissue"]))
+        mesh.polygons.foreach_set("material_index", [0] * len(mesh.polygons))
+        new = bpy.data.objects.new(spec["name"], mesh)
+        export_col.objects.link(new)
+        assert new.name == spec["name"], new.name
+        new["source_object"] = spec["name"]  # the viewer finds a structure by this
+        new["split_from"] = spec["object"]
+        new["laterality"] = "midline_or_unsided"
+        new["tissue"] = spec["tissue"]
+        records.append({
+            "node": new.name,
+            "source_object": spec["name"],
+            "split_from": {"object": spec["object"], "materials": spec["materials"]},
+            "source_type": src.type,
+            "source_collections": sorted(c.name for c in src.users_collection),
+            "source_materials": spec["materials"],
+            "tissues": [spec["tissue"]],
+            "laterality": new["laterality"],
+            "vertices": len(mesh.vertices),
+            "triangles": sum(len(p.vertices) - 2 for p in mesh.polygons),
+        })
 
     bp3d = cfg.get("bodyparts3d")
     if bp3d and not args.bodyparts3d:

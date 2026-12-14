@@ -574,6 +574,21 @@ limited to what a named reviewer approved.
   labels.
 - Details: `provenance/imaging/README.md`, "Abdomen imaging".
 
+## Step 27: chest 3D model, X-rays, CT and MRI (13 December 2026)
+
+- **3D:** new model `assets/models/regions/thorax.glb` (config `scripts/blender/configs/thorax.json`, manifest
+  `rl-model-thorax`): 252 structures, with an **Organs** panel of 13 views: lungs, lung segments, airways, lung vessels,
+  heart, valves, coronary arteries, great vessels, mediastinum, lymph nodes, chest wall, diaphragm and pleura.
+- **Extraction:** a mesh can be split by its painted materials (`split_by_material`), used for the 18 lung segments.
+- **Records:** new "Heart (chambers and valves)" system; the respiratory system is in use.
+- **CT and MRI:** `chest-ct-ts-s0392`, `chest-mri-ts-s0139` (axial), `chest-mri-ts-s0194` (coronal) and
+  `chest-mri-ts-s0596` (sagittal), with 82, 26, 20 and 18 ready-made outlines.
+- **Export:** a label that covers structures of several regions (the whole aorta) now links to the ones in the case's own
+  3D model; a label with none gets no 3D link. A series can set its opening window (`start_window`).
+- **X-rays:** PA and lateral of one healthy woman (Mikael Häggström, CC0) and a second PA (Ptrump16, CC BY-SA 4.0), with
+  24, 17 and 23 draft labels. A label can link to another region's model (`region`), e.g. the stomach on a chest film.
+- Details: `provenance/imaging/README.md`, "Chest imaging".
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

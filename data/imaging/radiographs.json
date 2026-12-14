@@ -3242,13 +3242,14 @@
         {
           "id": "heart",
           "name": "Heart (shadow)",
-          "concept": null,
+          "concept": "left-ventricle",
+          "region": "thorax",
           "point": [
             1412,
             800
           ],
           "confidence": "clear",
-          "note": "Not in the 3D model yet."
+          "note": "The 3D link opens the left ventricle in the chest model."
         },
         {
           "id": "stomach",
@@ -3685,6 +3686,798 @@
       "outstanding": [
         "Named reviewer: label positions",
         "Named reviewer: the small bright spot at the top of the right ureter on the 5 minute film (a stone, or the ureter seen end-on?)"
+      ]
+    },
+    {
+      "id": "chest-xr-pa-1",
+      "region": "thorax",
+      "side": "both",
+      "view": "Chest PA",
+      "view_note": "Front view taken from behind (PA). The patient's right is on the viewer's left.",
+      "side_basis": "'Dx' (right) is on the viewer's left and 'Sin' (left) on the right; the heart apex and aortic arch agree.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 13 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 (public domain dedication)",
+        "rights_status": "cleared (CC0, checked through the Commons API 13 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, M.D., CC0 1.0.",
+        "note": "Downloaded 13 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: a 21-year-old woman with left-sided chest pain after a collision in a soccer game; a normal chest with no sign of injury. The front and side views are the same person. No patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg",
+        "author": "Mikael Häggström, M.D. (Wikimedia Commons user, own work)",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"Normal posteroanterior (PA) chest radiograph (X-ray).jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "4cbbcf805291db949e4ff085ca3c7258b2823de21b2857ae684e6c91ff9a38a4",
+        "bytes": 906335,
+        "width": 1929,
+        "height": 2207,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 13 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "trachea",
+          "name": "Trachea",
+          "concept": "trachea",
+          "point": [
+            937,
+            355
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "aortic-arch",
+          "name": "Aortic arch (aortic knuckle)",
+          "concept": "aortic-arch",
+          "point": [
+            1098,
+            770
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "pulmonary-trunk",
+          "name": "Pulmonary trunk (left border)",
+          "concept": "pulmonary-trunk",
+          "point": [
+            1168,
+            1006
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "svc",
+          "name": "Superior vena cava (shadow)",
+          "concept": "superior-vena-cava",
+          "point": [
+            823,
+            1001
+          ],
+          "confidence": "probable",
+          "note": "It forms the straight edge above the right heart border."
+        },
+        {
+          "id": "hilum-right",
+          "name": "Right hilum (right pulmonary artery)",
+          "concept": "right-pulmonary-artery",
+          "point": [
+            689,
+            1109
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "hilum-left",
+          "name": "Left hilum (left pulmonary artery)",
+          "concept": "left-pulmonary-artery",
+          "point": [
+            1238,
+            953
+          ],
+          "confidence": "probable",
+          "note": "The left hilum normally sits slightly higher than the right."
+        },
+        {
+          "id": "right-atrium",
+          "name": "Right atrium",
+          "concept": "right-atrium",
+          "point": [
+            721,
+            1507
+          ],
+          "confidence": "clear",
+          "note": "The heart border on this side."
+        },
+        {
+          "id": "left-ventricle",
+          "name": "Left ventricle",
+          "concept": "left-ventricle",
+          "point": [
+            1362,
+            1593
+          ],
+          "confidence": "clear",
+          "note": "The heart border on this side."
+        },
+        {
+          "id": "lung-rul",
+          "name": "Right upper lobe (area)",
+          "concept": "superior-lobe-of-right-lung",
+          "point": [
+            484,
+            646
+          ],
+          "confidence": "probable",
+          "note": "The lobes overlap on a front view; this marks an area where this lobe lies."
+        },
+        {
+          "id": "lung-rml",
+          "name": "Right middle lobe (area)",
+          "concept": "middle-lobe-of-right-lung",
+          "point": [
+            581,
+            1593
+          ],
+          "confidence": "probable",
+          "note": "Lies against the right heart border; overlaps the lower lobe on a front view."
+        },
+        {
+          "id": "lung-rll",
+          "name": "Right lower lobe (area)",
+          "concept": "inferior-lobe-of-right-lung",
+          "point": [
+            355,
+            1722
+          ],
+          "confidence": "probable",
+          "note": "The lobes overlap on a front view; this marks an area where this lobe lies."
+        },
+        {
+          "id": "lung-lul",
+          "name": "Left upper lobe (area)",
+          "concept": "superior-lobe-of-left-lung",
+          "point": [
+            1486,
+            646
+          ],
+          "confidence": "probable",
+          "note": "The lobes overlap on a front view; this marks an area where this lobe lies."
+        },
+        {
+          "id": "lung-lll",
+          "name": "Left lower lobe (area)",
+          "concept": "inferior-lobe-of-left-lung",
+          "point": [
+            1593,
+            1690
+          ],
+          "confidence": "probable",
+          "note": "The lobes overlap on a front view; this marks an area where this lobe lies."
+        },
+        {
+          "id": "diaphragm-right",
+          "name": "Right dome of the diaphragm",
+          "concept": "diaphragm",
+          "point": [
+            603,
+            1771
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "diaphragm-left",
+          "name": "Left dome of the diaphragm",
+          "concept": "diaphragm",
+          "point": [
+            1539,
+            1821
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "cp-angle-right",
+          "name": "Right costophrenic angle",
+          "concept": "pleura",
+          "point": [
+            185,
+            1991
+          ],
+          "confidence": "clear",
+          "note": "The sharp corner between the diaphragm and ribs; fluid around the lung blunts it.",
+          "side": "right"
+        },
+        {
+          "id": "cp-angle-left",
+          "name": "Left costophrenic angle",
+          "concept": "pleura",
+          "point": [
+            1782,
+            1970
+          ],
+          "confidence": "clear",
+          "note": "The sharp corner between the diaphragm and ribs; fluid around the lung blunts it.",
+          "side": "left"
+        },
+        {
+          "id": "stomach",
+          "name": "Stomach (gas)",
+          "concept": "stomach",
+          "point": [
+            1313,
+            2045
+          ],
+          "confidence": "probable",
+          "region": "abdomen"
+        },
+        {
+          "id": "splenic-flexure",
+          "name": "Bowel gas near the splenic flexure",
+          "concept": "transverse-colon",
+          "point": [
+            1615,
+            1938
+          ],
+          "confidence": "probable",
+          "note": "Could also be part of the stomach.",
+          "region": "abdomen"
+        },
+        {
+          "id": "liver",
+          "name": "Liver (shadow)",
+          "concept": "liver",
+          "point": [
+            517,
+            2002
+          ],
+          "confidence": "clear",
+          "region": "abdomen"
+        },
+        {
+          "id": "clavicle-right",
+          "name": "Clavicle (right)",
+          "concept": "clavicle",
+          "point": [
+            517,
+            400
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "clavicle-left",
+          "name": "Clavicle (left)",
+          "concept": "clavicle",
+          "point": [
+            1389,
+            400
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "coracoid-right",
+          "name": "Coracoid process (right scapula)",
+          "concept": "scapula",
+          "point": [
+            121,
+            393
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "breast-right",
+          "name": "Breast shadow (right)",
+          "concept": null,
+          "point": [
+            355,
+            1507
+          ],
+          "confidence": "probable",
+          "note": "Soft tissue in front of the lung, not a lung change."
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
+    },
+    {
+      "id": "chest-xr-lateral-1",
+      "region": "thorax",
+      "side": "both",
+      "view": "Chest lateral",
+      "view_note": "Side view; the front of the chest is on the viewer's left. The raised arms cross the upper front part.",
+      "side_basis": "Both sides overlap on a side view. No side marker is visible.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 13 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 (public domain dedication)",
+        "rights_status": "cleared (CC0, checked through the Commons API 13 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, M.D., CC0 1.0.",
+        "note": "Downloaded 13 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: a 21-year-old woman with left-sided chest pain after a collision in a soccer game; a normal chest with no sign of injury. The front and side views are the same person. No patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_radiograph_(X-ray).jpg",
+        "author": "Mikael Häggström, M.D. (Wikimedia Commons user, own work)",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"Normal lateral chest radiograph (X-ray).jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "d22911286846412a02aa484ffb8140e46cd3f5a2aab4687b63645075fa4e793b",
+        "bytes": 1114909,
+        "width": 1769,
+        "height": 2453,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 13 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "trachea",
+          "name": "Trachea",
+          "concept": "trachea",
+          "point": [
+            766,
+            822
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "aortic-arch",
+          "name": "Aortic arch",
+          "concept": "aortic-arch",
+          "point": [
+            952,
+            806
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "rpa",
+          "name": "Right pulmonary artery",
+          "concept": "right-pulmonary-artery",
+          "point": [
+            784,
+            1092
+          ],
+          "confidence": "probable",
+          "note": "In front of the airway on a side view."
+        },
+        {
+          "id": "lul-bronchus",
+          "name": "Left upper lobe bronchus (end-on)",
+          "concept": "left-superior-lobar-bronchus",
+          "point": [
+            870,
+            1092
+          ],
+          "confidence": "probable",
+          "note": "The round dark spot: a bronchus seen straight down its length."
+        },
+        {
+          "id": "sternum",
+          "name": "Body of the sternum",
+          "concept": "body-of-sternum",
+          "point": [
+            276,
+            1125
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "retrosternal",
+          "name": "Retrosternal space",
+          "concept": null,
+          "point": [
+            433,
+            1125
+          ],
+          "confidence": "clear",
+          "note": "Lung in front of the heart and great vessels."
+        },
+        {
+          "id": "retrocardiac",
+          "name": "Retrocardiac space",
+          "concept": "inferior-lobe-of-left-lung",
+          "point": [
+            865,
+            1687
+          ],
+          "confidence": "clear",
+          "note": "Lower lobes of both lungs behind the heart."
+        },
+        {
+          "id": "right-ventricle",
+          "name": "Right ventricle",
+          "concept": "right-ventricle",
+          "point": [
+            400,
+            1600
+          ],
+          "confidence": "probable",
+          "note": "The front of the heart on a side view."
+        },
+        {
+          "id": "left-ventricle",
+          "name": "Left ventricle",
+          "concept": "left-ventricle",
+          "point": [
+            649,
+            1687
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "left-atrium",
+          "name": "Left atrium",
+          "concept": "left-atrium",
+          "point": [
+            746,
+            1373
+          ],
+          "confidence": "probable",
+          "note": "The upper back part of the heart."
+        },
+        {
+          "id": "oblique-fissure",
+          "name": "Oblique fissure",
+          "concept": null,
+          "point": [
+            919,
+            1326
+          ],
+          "confidence": "clear",
+          "note": "The fine line between the upper or middle lobe in front and the lower lobe behind. Which lung it belongs to is not certain."
+        },
+        {
+          "id": "diaphragm-left",
+          "name": "Left dome of the diaphragm",
+          "concept": "diaphragm",
+          "point": [
+            806,
+            1820
+          ],
+          "confidence": "probable",
+          "note": "Left because gas lies just under it."
+        },
+        {
+          "id": "diaphragm-right",
+          "name": "Right dome of the diaphragm",
+          "concept": "diaphragm",
+          "point": [
+            508,
+            1835
+          ],
+          "confidence": "probable",
+          "note": "Right because it can be followed all the way to the front; the heart hides the front of the left dome."
+        },
+        {
+          "id": "cp-angle",
+          "name": "Posterior costophrenic angle",
+          "concept": "pleura",
+          "point": [
+            1206,
+            2119
+          ],
+          "confidence": "clear",
+          "note": "The lowest part of the lung; small amounts of fluid show here first."
+        },
+        {
+          "id": "stomach",
+          "name": "Stomach (gas)",
+          "concept": "stomach",
+          "point": [
+            757,
+            2044
+          ],
+          "confidence": "probable",
+          "region": "abdomen"
+        },
+        {
+          "id": "vertebra",
+          "name": "Thoracic vertebral body",
+          "concept": null,
+          "point": [
+            1200,
+            1243
+          ],
+          "confidence": "clear",
+          "note": "The level is not counted on this film."
+        },
+        {
+          "id": "scapula",
+          "name": "Edge of the scapula",
+          "concept": "scapula",
+          "point": [
+            1176,
+            919
+          ],
+          "confidence": "probable"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions",
+        "Named reviewer: which dome of the diaphragm is which"
+      ]
+    },
+    {
+      "id": "chest-xr-pa-2",
+      "region": "thorax",
+      "side": "both",
+      "view": "Chest PA (second patient)",
+      "view_note": "Front view taken from behind (PA), upright. The patient's right is on the viewer's left.",
+      "side_basis": "The 'R pa' marker is on the viewer's left; the heart apex, aortic arch and stomach gas are on the other side.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 13 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International)",
+        "rights_status": "attribution and share-alike required (licence checked through the Commons API 13 December 2026)",
+        "basis": "Commons file page: own work by Ptrump16, CC BY-SA 4.0.",
+        "note": "Downloaded 13 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: a standard PA erect chest X-ray showing normal anatomy (Philips DigitalDiagnost Optimus); no age, sex or history given. A 10 cm scale bar is burnt into the right edge; no patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:Chest_X-ray.jpg",
+        "author": "Ptrump16 (Wikimedia Commons user, own work)",
+        "attribution": "Required. Credit: Ptrump16, \"Chest X-ray.jpg\", Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adaptations must be shared under the same licence."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "3829058fc26c4d2fee50cc7a5fb254069727e88d129e89677343d0ae27451186",
+        "bytes": 7943591,
+        "width": 4113,
+        "height": 4613,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 13 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "trachea",
+          "name": "Trachea",
+          "concept": "trachea",
+          "point": [
+            2147,
+            1107
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "aortic-arch",
+          "name": "Aortic arch (aortic knuckle)",
+          "concept": "aortic-arch",
+          "point": [
+            2407,
+            1559
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "pulmonary-trunk",
+          "name": "Pulmonary trunk (left border)",
+          "concept": "pulmonary-trunk",
+          "point": [
+            2441,
+            2034
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "svc",
+          "name": "Superior vena cava (shadow)",
+          "concept": "superior-vena-cava",
+          "point": [
+            1835,
+            1944
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "hilum-right",
+          "name": "Right hilum (right pulmonary artery)",
+          "concept": "right-pulmonary-artery",
+          "point": [
+            1559,
+            2192
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "hilum-left",
+          "name": "Left hilum (left pulmonary artery)",
+          "concept": "left-pulmonary-artery",
+          "point": [
+            2701,
+            2023
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "right-atrium",
+          "name": "Right atrium",
+          "concept": "right-atrium",
+          "point": [
+            1706,
+            2757
+          ],
+          "confidence": "clear",
+          "note": "The heart border on this side."
+        },
+        {
+          "id": "left-ventricle",
+          "name": "Left ventricle",
+          "concept": "left-ventricle",
+          "point": [
+            2904,
+            2780
+          ],
+          "confidence": "clear",
+          "note": "The heart border on this side."
+        },
+        {
+          "id": "lung-rul",
+          "name": "Right upper lobe (area)",
+          "concept": "superior-lobe-of-right-lung",
+          "point": [
+            1062,
+            1559
+          ],
+          "confidence": "probable",
+          "note": "The lobes overlap on a front view; this marks an area where this lobe lies."
+        },
+        {
+          "id": "lung-rml",
+          "name": "Right middle lobe (area)",
+          "concept": "middle-lobe-of-right-lung",
+          "point": [
+            1446,
+            2554
+          ],
+          "confidence": "probable",
+          "note": "Lies against the right heart border; overlaps the lower lobe on a front view."
+        },
+        {
+          "id": "lung-rll",
+          "name": "Right lower lobe (area)",
+          "concept": "inferior-lobe-of-right-lung",
+          "point": [
+            678,
+            2780
+          ],
+          "confidence": "probable",
+          "note": "The lobes overlap on a front view; this marks an area where this lobe lies."
+        },
+        {
+          "id": "lung-lul",
+          "name": "Left upper lobe (area)",
+          "concept": "superior-lobe-of-left-lung",
+          "point": [
+            3141,
+            1559
+          ],
+          "confidence": "probable",
+          "note": "The lobes overlap on a front view; this marks an area where this lobe lies."
+        },
+        {
+          "id": "lung-lll",
+          "name": "Left lower lobe (area)",
+          "concept": "inferior-lobe-of-left-lung",
+          "point": [
+            3390,
+            2847
+          ],
+          "confidence": "probable",
+          "note": "The lobes overlap on a front view; this marks an area where this lobe lies."
+        },
+        {
+          "id": "diaphragm-right",
+          "name": "Right dome of the diaphragm",
+          "concept": "diaphragm",
+          "point": [
+            1220,
+            2866
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "diaphragm-left",
+          "name": "Left dome of the diaphragm",
+          "concept": "diaphragm",
+          "point": [
+            3119,
+            3040
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "cp-angle-right",
+          "name": "Right costophrenic angle",
+          "concept": "pleura",
+          "point": [
+            226,
+            3367
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "cp-angle-left",
+          "name": "Left costophrenic angle",
+          "concept": "pleura",
+          "point": [
+            3819,
+            3412
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "stomach",
+          "name": "Stomach (gas above a fluid level)",
+          "concept": "stomach",
+          "point": [
+            3028,
+            3299
+          ],
+          "confidence": "clear",
+          "note": "The flat line is the top of the fluid: the patient was upright.",
+          "region": "abdomen"
+        },
+        {
+          "id": "splenic-flexure",
+          "name": "Bowel gas near the splenic flexure",
+          "concept": "transverse-colon",
+          "point": [
+            3469,
+            3774
+          ],
+          "confidence": "probable",
+          "region": "abdomen"
+        },
+        {
+          "id": "liver",
+          "name": "Liver (shadow)",
+          "concept": "liver",
+          "point": [
+            1017,
+            3390
+          ],
+          "confidence": "clear",
+          "region": "abdomen"
+        },
+        {
+          "id": "clavicle-right",
+          "name": "Clavicle (right)",
+          "concept": "clavicle",
+          "point": [
+            1040,
+            795
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "clavicle-left",
+          "name": "Clavicle (left)",
+          "concept": "clavicle",
+          "point": [
+            3254,
+            976
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "scapula-right",
+          "name": "Scapula (right)",
+          "concept": "scapula",
+          "point": [
+            169,
+            904
+          ],
+          "confidence": "clear",
+          "side": "right"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
       ]
     }
   ]

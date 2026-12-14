@@ -13,7 +13,7 @@ import registry from "../../data/imaging/radiographs.json";
 import { clear, h } from "../ui/dom";
 import { lockBrandLink, modeSwitch } from "../ui/mode-switch";
 
-interface Label { id: string; name: string; concept: string | null; point: number[]; confidence: string; side?: "left" | "right"; note?: string }
+interface Label { id: string; name: string; concept: string | null; point: number[]; confidence: string; side?: "left" | "right"; region?: string; note?: string }
 type XCase = (typeof registry.cases)[number] & { labels: Label[] };
 type LabelMode = "names" | "numbers" | "off";
 
@@ -190,10 +190,11 @@ function check(name: string, key: "grey" | "invert") {
   return h("label", { class: "row" }, input, name);
 }
 
-// A label's own side (a paired structure on a film of both sides) wins over the case's side.
-function atlasHref(concept: string, labelSide?: "left" | "right") {
-  const q = new URLSearchParams({ page: "viewer", region: S.c.region, structure: concept });
-  const side = labelSide ?? (S.c.side === "left" || S.c.side === "right" ? S.c.side : undefined);
+// A label's own side (a paired structure on a film of both sides) wins over the case's side, and its own region
+// (a structure in another region's model, e.g. the stomach on a chest film) over the case's region.
+function atlasHref(l: Label) {
+  const q = new URLSearchParams({ page: "viewer", region: l.region ?? S.c.region, structure: l.concept! });
+  const side = l.side ?? (S.c.side === "left" || S.c.side === "right" ? S.c.side : undefined);
   if (side) q.set("side", side);
   return `./?${q}`;
 }
@@ -207,7 +208,7 @@ function renderInfo() {
       h("span", { class: "xr-no" }, String(i + 1)),
       h("button", { type: "button", class: `xr-name${hidden(l) ? " masked" : ""}`, "aria-label": hidden(l) ? `Reveal label ${i + 1}` : `Show ${l.name} on the image`,
         onclick: () => pick(l.id, "list") }, hidden(l) ? "Reveal" : l.name),
-      l.concept && !hidden(l) ? h("a", { class: "atlas-link", href: atlasHref(l.concept, l.side), title: `Open the ${l.concept.replace(/-/g, " ")} in the 3D atlas` }, "3D ↗") : null);
+      l.concept && !hidden(l) ? h("a", { class: "atlas-link", href: atlasHref(l), title: `Open the ${l.concept.replace(/-/g, " ")} in the 3D atlas` }, "3D ↗") : null);
     li.addEventListener("pointerenter", () => setHot(l.id));
     li.addEventListener("pointerleave", () => setHot(null));
     return li;
@@ -224,7 +225,7 @@ function renderInfo() {
       h("strong", {}, p.name),
       h("p", {}, p.confidence === "probable" ? "Probable position: the outline is not clear on this image." : "Clearly seen on this image."),
       p.note ? h("p", {}, p.note) : null,
-      p.concept ? h("p", {}, "Part of the ", h("a", { href: atlasHref(p.concept, p.side) }, `${p.concept.replace(/-/g, " ")} in 3D ↗`)) : h("p", {}, "No 3D model link for this label yet.")) : null,
+      p.concept ? h("p", {}, "Part of the ", h("a", { href: atlasHref(p) }, `${p.concept.replace(/-/g, " ")} in 3D ↗`)) : h("p", {}, "No 3D model link for this label yet.")) : null,
     h("div", { class: "warn" }, `Draft labels placed by AI from the image. Not checked by a radiologist. ${/^cleared/.test(S.c.provenance.rights_status ?? "") ? "The image is public domain (CC0)." : "The image's rights are not yet cleared."}`),
     h("h3", {}, "About this image"),
     h("dl", {},

@@ -36,6 +36,9 @@ export function classify(node) {
     return { kind: "ligament", system: "articular" };
   }
   if (cols.includes("5: Cardiovascular system")) {
+    if (/^(left|right) (atrium|ventricle)$/.test(name)) return { kind: "heart-chamber", system: "heart" };
+    if (/leaflet/.test(name)) return { kind: "valve-leaflet", system: "heart" };
+    if (/papillary muscle/.test(name)) return { kind: "papillary-muscle", system: "heart" };
     if (t.includes("Vein") || /vein|venous/.test(name)) return { kind: "vein", system: "cardiovascular-venous" };
     return { kind: "artery", system: "cardiovascular-arterial" };
   }
@@ -50,11 +53,15 @@ export function classify(node) {
   if (cols.includes("8: Visceral systems") || cols.includes("6: Lymphoid organs")) {
     const kind = /segment of liver/.test(name) ? "organ-segment" : /duct|ureter/.test(name) ? "duct"
       : /omentum|mesocolon|meso-appendix/.test(name) ? "peritoneum" : /taenia/.test(name) ? "muscle-band" : "organ";
+    if (/segment of (left|right) lung/.test(name)) return { kind: "organ-segment", system: "respiratory" };
+    if (/bronchus|^trachea$/.test(name)) return { kind: "airway", system: "respiratory" };
+    if (/pleura/.test(name)) return { kind: "membrane", system: "respiratory" };
+    if (/\bnodes?\b/.test(name)) return { kind: "lymph-node", system: "lymphatic" };
     if (cols.includes("Respiratory system")) return { kind: "organ", system: "respiratory" };
     if (cols.includes("Urinary system")) return { kind, system: "urinary" };
     if (cols.includes("Endocrine glands")) return { kind, system: "endocrine" };
     if (cols.includes("Digestive system") || kind === "peritoneum") return { kind, system: "digestive" };
-    if (/spleen/.test(name)) return { kind, system: "lymphatic" };
+    if (/spleen|thymus/.test(name)) return { kind, system: "lymphatic" };
   }
   return { kind: "other", system: "other" };
 }

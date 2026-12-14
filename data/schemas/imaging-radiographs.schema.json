@@ -158,6 +158,11 @@
                     "probable"
                   ]
                 },
+                "region": {
+                  "description": "Only when the label's structure is in another region's 3D model than the film's own (e.g. the stomach on a chest film): the region its 3D link opens.",
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9-]*$"
+                },
                 "side": {
                   "description": "For a paired structure on a film that shows both sides: which side this label is. Used for the label's link to the 3D model.",
                   "enum": [

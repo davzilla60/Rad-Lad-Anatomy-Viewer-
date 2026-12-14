@@ -250,6 +250,42 @@
       }
     },
     {
+      "id": "accessory-hemi-azygos-vein",
+      "name": "Accessory hemi-azygos vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Accessory hemi-azygos vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4758",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena hemiazyga accessoria",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "accessory-pancreatic-duct",
       "name": "Accessory pancreatic duct",
       "source_ids": [
@@ -566,6 +602,156 @@
       "latin": {
         "value": "Fascia antebrachii",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-basal-segment-of-right-lung-sviii",
+      "name": "Anterior basal segment of right lung (SVIII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior basal segment of right lung (SVIII)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "anterior-basal-segmental-artery-of-left-lung",
+      "name": "Anterior basal segmental artery of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior basal segmental artery of left lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4103",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis basalis anterior pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-basal-segmental-artery-of-right-lung",
+      "name": "Anterior basal segmental artery of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior basal segmental artery of right lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4087",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis basalis anterior pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-basal-segmental-bronchus-of-left-lung-bviii",
+      "name": "Anterior basal segmental bronchus of left lung (BVIII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior basal segmental bronchus of left lung (BVIII)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "anterior-basal-segmental-bronchus-of-right-lung-bviii",
+      "name": "Anterior basal segmental bronchus of right lung (BVIII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior basal segmental bronchus of right lung (BVIII)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -894,6 +1080,45 @@
       }
     },
     {
+      "id": "anterior-interventricular-artery",
+      "name": "Anterior interventricular artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior interventricular artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Left anterior descending artery",
+        "LAD"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4143",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria interventricularis ant. arteriae coronariae sinistrae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "anterior-lateral-segment-of-liver-vi",
       "name": "Anterior lateral segment of liver (VI)",
       "source_ids": [
@@ -910,6 +1135,72 @@
         "abdomen"
       ],
       "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "anterior-leaflet-of-left-atrioventricular-valve",
+      "name": "Anterior leaflet of left atrioventricular valve",
+      "source_ids": [
+        {
+          "source": "src-bodyparts3d-4.0",
+          "id": "FMA7242"
+        }
+      ],
+      "kind": "valve-leaflet",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Anterior leaflet of mitral valve"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3989",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Cuspis anterior valvae atrioventricularis sinistrae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-leaflet-of-right-atrioventricular-valve",
+      "name": "Anterior leaflet of right atrioventricular valve",
+      "source_ids": [
+        {
+          "source": "src-bodyparts3d-4.0",
+          "id": "FMA7238"
+        }
+      ],
+      "kind": "valve-leaflet",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Anterior leaflet of tricuspid valve"
+      ],
       "aliases": [],
       "review": {
         "anatomy": "unreviewed",
@@ -1031,6 +1322,42 @@
         "imaging": "unreviewed",
         "rights": "unreviewed",
         "publication": "unpublished"
+      }
+    },
+    {
+      "id": "anterior-papillary-muscle-of-right-ventricle",
+      "name": "Anterior papillary muscle of right ventricle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior papillary muscle of right ventricle"
+        }
+      ],
+      "kind": "papillary-muscle",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4044",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus papillaris anterior ventriculi dextri",
+        "source": "src-zanatomy-ta2"
       }
     },
     {
@@ -1253,6 +1580,218 @@
       }
     },
     {
+      "id": "anterior-segment-of-left-lung-siii",
+      "name": "Anterior segment of left lung (SIII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior segment of left lung (SIII)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "anterior-segment-of-right-lung-siii",
+      "name": "Anterior segment of right lung (SIII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior segment of right lung (SIII)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "anterior-segmental-artery-of-left-lung",
+      "name": "Anterior segmental artery of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior segmental artery of left lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4096",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis anterior pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-segmental-artery-of-right-lung",
+      "name": "Anterior segmental artery of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior segmental artery of right lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4080",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis anterior pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-segmental-bronchus-of-left-lung-biii",
+      "name": "Anterior segmental bronchus of left lung (BIII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior segmental bronchus of left lung (BIII)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "anterior-segmental-bronchus-of-right-lung-biii",
+      "name": "Anterior segmental bronchus of right lung (BIII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior segmental bronchus of right lung (BIII)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "anterior-semilunar-leaflet-of-pulmonary-valve",
+      "name": "Anterior semilunar leaflet of pulmonary valve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior semilunar leaflet of pulmonary valve"
+        }
+      ],
+      "kind": "valve-leaflet",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4012",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Valvula semilunaris anterior valvae trunci pulmonalis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "anterior-sternoclavicular-ligament",
       "name": "Anterior sternoclavicular ligament",
       "source_ids": [
@@ -1396,6 +1935,390 @@
       },
       "latin": {
         "value": "Ligamentum tibiofibulare anterius",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-vein-of-left-lung",
+      "name": "Anterior vein of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior vein of left lung"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4121",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena anterior pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-vein-of-right-lung",
+      "name": "Anterior vein of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior vein of right lung"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4110",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena anterior pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anteromedial-basal-segment-of-left-lung-svii-sviii",
+      "name": "Anteromedial basal segment of left lung (SVII+SVIII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anteromedial basal segment of left lung (SVII+SVIII)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "aortic-arch",
+      "name": "Aortic arch",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Aortic arch"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Arch of aorta"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4177",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arcus aortae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "apical-segment-of-right-lung-si",
+      "name": "Apical segment of right lung (SI)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Apical segment of right lung (SI)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "apical-segmental-artery-of-left-lung",
+      "name": "Apical segmental artery of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Apical segmental artery of left lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4095",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis apicalis pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "apical-segmental-artery-of-right-lung",
+      "name": "Apical segmental artery of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Apical segmental artery of right lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4079",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis apicalis pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "apical-segmental-bronchus-of-right-lung-bi",
+      "name": "Apical segmental bronchus of right lung (BI)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Apical segmental bronchus of right lung (BI)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "apical-vein-of-right-lung",
+      "name": "Apical vein of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Apical vein of right lung"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4109",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena apicalis pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "apicoposterior-segment-of-left-lung-si-sii",
+      "name": "Apicoposterior segment of left lung (SI+SII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Apicoposterior segment of left lung (SI+SII)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "apicoposterior-segmental-bronchus-of-left-lung-bi-bii",
+      "name": "Apicoposterior segmental bronchus of left lung (BI+BII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Apicoposterior segmental bronchus of left lung (BI+BII)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "apicoposterior-vein-of-left-lung",
+      "name": "Apicoposterior vein of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Apicoposterior vein of left lung"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4120",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena apicoposterior pulmonis sinistri",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -2130,6 +3053,42 @@
       }
     },
     {
+      "id": "ascending-aorta",
+      "name": "Ascending aorta",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Ascending aorta"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4176",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Aorta ascendens",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "ascending-colon",
       "name": "Ascending colon",
       "source_ids": [
@@ -2312,6 +3271,42 @@
       }
     },
     {
+      "id": "azygos-vein",
+      "name": "Azygos vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Azygos vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4747",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena azyga",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "basilic-vein",
       "name": "Basilic vein",
       "source_ids": [
@@ -2386,6 +3381,42 @@
       }
     },
     {
+      "id": "bifurcation-of-pulmonary-trunk",
+      "name": "Bifurcation of pulmonary trunk",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Bifurcation of pulmonary trunk"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4076",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Bifurcatio trunci pulmonalis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "bile-duct",
       "name": "Bile duct",
       "source_ids": [
@@ -2435,7 +3466,8 @@
         "skeletal"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -2532,6 +3564,42 @@
       }
     },
     {
+      "id": "brachiocephalic-nodes",
+      "name": "Brachiocephalic nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Brachiocephalic nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "5255",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nodi brachiocephalici",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "brachiocephalic-trunk",
       "name": "Brachiocephalic trunk",
       "source_ids": [
@@ -2545,7 +3613,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -3055,6 +4124,44 @@
       }
     },
     {
+      "id": "circumflex-artery-of-heart",
+      "name": "Circumflex artery of heart",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Circumflex artery of heart"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Left circumflex artery"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4148",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria circumflexa cordis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "circumflex-scapular-artery",
       "name": "Circumflex scapular artery",
       "source_ids": [
@@ -3140,7 +4247,8 @@
         "skeletal"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -3176,7 +4284,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [
@@ -4172,6 +5281,78 @@
       }
     },
     {
+      "id": "coronary-sinus",
+      "name": "Coronary sinus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Coronary sinus"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4158",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Sinus coronarius",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "costal-cartilage-of-eighth-rib",
+      "name": "Costal cartilage of eighth rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Costal cartilage of eighth rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1140*8",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Cartilago costae octavae costae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "costal-cartilage-of-fifth-rib",
       "name": "Costal cartilage of fifth rib",
       "source_ids": [
@@ -4185,7 +5366,8 @@
         "skeletal"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -4221,7 +5403,8 @@
         "skeletal"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -4257,7 +5440,8 @@
         "skeletal"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -4280,6 +5464,42 @@
       }
     },
     {
+      "id": "costal-cartilage-of-ninth-rib",
+      "name": "Costal cartilage of ninth rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Costal cartilage of ninth rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1140*9",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Costa cartilago nonae costae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "costal-cartilage-of-second-rib",
       "name": "Costal cartilage of second rib",
       "source_ids": [
@@ -4293,7 +5513,8 @@
         "skeletal"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -4316,6 +5537,114 @@
       }
     },
     {
+      "id": "costal-cartilage-of-seventh-rib",
+      "name": "Costal cartilage of seventh rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Costal cartilage of seventh rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1140*7",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Cartilago costae septimi costae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "costal-cartilage-of-sixth-rib",
+      "name": "Costal cartilage of sixth rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Costal cartilage of sixth rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1140*6",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Cartilago costae sextae costae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "costal-cartilage-of-tenth-rib",
+      "name": "Costal cartilage of tenth rib",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Costal cartilage of tenth rib"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1140*10",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Cartilago costae decimae costae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "costal-cartilage-of-third-rib",
       "name": "Costal cartilage of third rib",
       "source_ids": [
@@ -4329,7 +5658,8 @@
         "skeletal"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -5291,7 +6621,8 @@
         "muscular"
       ],
       "regions": [
-        "abdomen"
+        "abdomen",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -7248,7 +8579,8 @@
         "skeletal"
       ],
       "regions": [
-        "abdomen"
+        "abdomen",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -7284,7 +8616,8 @@
         "skeletal"
       ],
       "regions": [
-        "abdomen"
+        "abdomen",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -7865,6 +9198,42 @@
       }
     },
     {
+      "id": "external-intercostal-muscles",
+      "name": "External intercostal muscles",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "External intercostal muscles"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2311",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculi intercostales externi",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "femoral-artery",
       "name": "Femoral artery",
       "source_ids": [
@@ -8365,7 +9734,8 @@
         "skeletal"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -8479,7 +9849,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -8515,7 +9886,8 @@
         "skeletal"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -9001,7 +10373,8 @@
         "skeletal"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -9382,6 +10755,42 @@
       }
     },
     {
+      "id": "great-cardiac-vein",
+      "name": "Great cardiac vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Great cardiac vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4159",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena magna cordis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "great-saphenous-vein",
       "name": "Great saphenous vein",
       "source_ids": [
@@ -9599,6 +11008,42 @@
       },
       "latin": {
         "value": "Regio calcanea",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "hemi-azygos-vein",
+      "name": "Hemi-azygos vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Hemi-azygos vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4764",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena hemiazyga",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -10261,6 +11706,78 @@
       }
     },
     {
+      "id": "inferior-basal-vein-of-left-lung",
+      "name": "Inferior basal vein of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior basal vein of left lung"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4128",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena basalis inferior pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-basal-vein-of-right-lung",
+      "name": "Inferior basal vein of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior basal vein of right lung"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4118",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena basalis inferior pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "inferior-extensor-retinaculum-of-ankle",
       "name": "Inferior extensor retinaculum of ankle",
       "source_ids": [
@@ -10517,6 +12034,280 @@
       }
     },
     {
+      "id": "inferior-leaflet-of-right-atrioventricular-valve",
+      "name": "Inferior leaflet of right atrioventricular valve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior leaflet of right atrioventricular valve"
+        }
+      ],
+      "kind": "valve-leaflet",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Posterior leaflet of tricuspid valve"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3985",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Cuspis inferior valvae atrioventricularis dextrae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-lingular-artery-of-left-lung",
+      "name": "Inferior lingular artery of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior lingular artery of left lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4099",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria lingularis inferior pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-lingular-segment-of-left-lung-sv",
+      "name": "Inferior lingular segment of left lung (SV)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior lingular segment of left lung (SV)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "inferior-lingular-segmental-bronchus-of-left-lung-bv",
+      "name": "Inferior lingular segmental bronchus of left lung (BV)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior lingular segmental bronchus of left lung (BV)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "inferior-lingular-vein-of-left-lung",
+      "name": "Inferior lingular vein of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior lingular vein of left lung"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4124",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena lingularis inferior pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-lobar-artery-of-right-lung",
+      "name": "Inferior lobar artery of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior lobar artery of right lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4085",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria lobaris inferior pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-lobe-of-left-lung",
+      "name": "Inferior lobe of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior lobe of left lung"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Left lower lobe"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3308",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Lobus inferior pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-lobe-of-right-lung",
+      "name": "Inferior lobe of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior lobe of right lung"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Right lower lobe"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3293",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Lobus inferior pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "inferior-medial-genicular-artery",
       "name": "Inferior medial genicular artery",
       "source_ids": [
@@ -10621,6 +12412,78 @@
       },
       "latin": {
         "value": "Vena mesenterica inferior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-papillary-muscle-of-left-ventricle",
+      "name": "Inferior papillary muscle of left ventricle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior papillary muscle of left ventricle"
+        }
+      ],
+      "kind": "papillary-muscle",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4068",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus papillaris inferior ventriculi sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-papillary-muscle-of-right-ventricle",
+      "name": "Inferior papillary muscle of right ventricle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior papillary muscle of right ventricle"
+        }
+      ],
+      "kind": "papillary-muscle",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4045",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus papillaris inferior ventriculi dextri",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -10735,6 +12598,44 @@
       }
     },
     {
+      "id": "inferior-tracheobronchial-nodes",
+      "name": "Inferior tracheobronchial nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior tracheobronchial nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Subcarinal nodes"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "5263",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nodi tracheobronchiales inferiores",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "inferior-transverse-scapular-ligament",
       "name": "Inferior transverse scapular ligament",
       "source_ids": [
@@ -10843,6 +12744,42 @@
       }
     },
     {
+      "id": "inferior-vein-of-left-ventricle",
+      "name": "Inferior vein of left ventricle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior vein of left ventricle"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4162",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena inferior ventriculi sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "inferior-vena-cava-abdominal-part",
       "name": "Inferior vena cava (abdominal part)",
       "source_ids": [
@@ -10883,7 +12820,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "abdomen"
+        "abdomen",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -11151,6 +13089,42 @@
       }
     },
     {
+      "id": "intercostal-nerves",
+      "name": "Intercostal nerves",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intercostal nerves"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "6471",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nervi intercostales",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "intercuneiform-interosseous-ligaments",
       "name": "Intercuneiform interosseous ligaments",
       "source_ids": [
@@ -11184,6 +13158,44 @@
       },
       "latin": {
         "value": "Ligamenta intercuneiformia interossea",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "intermediate-bronchus",
+      "name": "Intermediate bronchus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intermediate bronchus"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Bronchus intermedius"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3242",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Bronchus intermedius",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -11446,6 +13458,42 @@
       }
     },
     {
+      "id": "internal-intercostal-muscles",
+      "name": "Internal intercostal muscles",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Internal intercostal muscles"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "2312",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculi intercostales interni",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "internal-jugular-vein",
       "name": "Internal jugular vein",
       "source_ids": [
@@ -11495,7 +13543,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -11531,7 +13580,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -12133,6 +14183,42 @@
       }
     },
     {
+      "id": "intrapulmonary-nodes",
+      "name": "Intrapulmonary nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intrapulmonary nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "5267",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nodi intrapulmonales",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "ischiofemoral-ligament",
       "name": "Ischiofemoral ligament",
       "source_ids": [
@@ -12207,6 +14293,42 @@
       }
     },
     {
+      "id": "juxta-oesophageal-nodes",
+      "name": "Juxta-oesophageal nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Juxta-oesophageal nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "5264",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nodi juxtaoesophagei",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "kidney",
       "name": "Kidney",
       "source_ids": [
@@ -12244,6 +14366,182 @@
       "latin": {
         "value": "Ren",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lateral-basal-segment-of-left-lung-six",
+      "name": "Lateral basal segment of left lung (SIX)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral basal segment of left lung (SIX)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "lateral-basal-segment-of-right-lung-six",
+      "name": "Lateral basal segment of right lung (SIX)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral basal segment of right lung (SIX)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "lateral-basal-segmental-artery-of-left-lung",
+      "name": "Lateral basal segmental artery of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral basal segmental artery of left lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4104",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis basalis lateralis pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lateral-basal-segmental-artery-of-right-lung",
+      "name": "Lateral basal segmental artery of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral basal segmental artery of right lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4088",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis basalis lateralis pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lateral-basal-segmental-bronchus-of-left-lung-bix",
+      "name": "Lateral basal segmental bronchus of left lung (BIX)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral basal segmental bronchus of left lung (BIX)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "lateral-basal-segmental-bronchus-of-right-lung-bix",
+      "name": "Lateral basal segmental bronchus of right lung (BIX)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral basal segmental bronchus of right lung (BIX)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -12759,6 +15057,42 @@
       }
     },
     {
+      "id": "lateral-pericardial-nodes",
+      "name": "Lateral pericardial nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral pericardial nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "5259",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nodi pericardiaci latérales",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "lateral-plantar-artery",
       "name": "Lateral plantar artery",
       "source_ids": [
@@ -13015,6 +15349,94 @@
       }
     },
     {
+      "id": "lateral-segment-of-right-lung-siv",
+      "name": "Lateral segment of right lung (SIV)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral segment of right lung (SIV)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "lateral-segmental-artery-of-right-lung",
+      "name": "Lateral segmental artery of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral segmental artery of right lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4084",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis lateralis pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lateral-segmental-bronchus-of-right-lung-biv",
+      "name": "Lateral segmental bronchus of right lung (BIV)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral segmental bronchus of right lung (BIV)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "lateral-subtendinous-bursa-of-gastrocnemius-muscle",
       "name": "Lateral subtendinous bursa of gastrocnemius muscle",
       "source_ids": [
@@ -13163,6 +15585,42 @@
       }
     },
     {
+      "id": "lateral-vein-of-right-lung",
+      "name": "Lateral vein of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral vein of right lung"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4113",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena lateralis pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "latissimus-dorsi-muscle",
       "name": "Latissimus dorsi muscle",
       "source_ids": [
@@ -13227,6 +15685,78 @@
       }
     },
     {
+      "id": "left-atrium",
+      "name": "Left atrium",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left atrium"
+        }
+      ],
+      "kind": "heart-chamber",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4054",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Atrium sinistrum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "left-brachiocephalic-vein",
+      "name": "Left brachiocephalic vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left brachiocephalic vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4794",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena brachiocephalica sinistra",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "left-colic-artery",
       "name": "Left colic artery",
       "source_ids": [
@@ -13263,6 +15793,118 @@
       }
     },
     {
+      "id": "left-common-carotid-artery",
+      "name": "Left common carotid artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left common carotid artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4183",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Carotis communis sinistra",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "left-coronary-artery",
+      "name": "Left coronary artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left coronary artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Left main coronary artery"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4142",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria coronaria sinistra",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "left-coronary-leaflet",
+      "name": "Left coronary leaflet",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left coronary leaflet"
+        }
+      ],
+      "kind": "valve-leaflet",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Left coronary cusp (aortic valve)"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3996",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Valvula coronaria sinistra aortae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "left-gastric-artery",
       "name": "Left gastric artery",
       "source_ids": [
@@ -13295,6 +15937,150 @@
       },
       "latin": {
         "value": "Arteria gastrica sinistra",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "left-inferior-lobar-bronchus",
+      "name": "Left inferior lobar bronchus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left inferior lobar bronchus"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3258",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Bronchus lobaris inferior sinister",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "left-inferior-pulmonary-vein",
+      "name": "Left inferior pulmonary vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left inferior pulmonary vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4125",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena pulmonalis sinistra inferior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "left-lobe-of-thymus",
+      "name": "Left lobe of thymus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left lobe of thymus"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "7224",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Lobus thymi sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "left-main-bronchus",
+      "name": "Left main bronchus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left main bronchus"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3252",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Bronchus principalis sinister",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -13348,6 +16134,258 @@
         "imaging": "unreviewed",
         "rights": "unreviewed",
         "publication": "unpublished"
+      }
+    },
+    {
+      "id": "left-pulmonary-artery",
+      "name": "Left pulmonary artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left pulmonary artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4091",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria pulmonalis sinistra",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "left-semilunar-leaflet-of-pulmonary-valve",
+      "name": "Left semilunar leaflet of pulmonary valve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left semilunar leaflet of pulmonary valve"
+        }
+      ],
+      "kind": "valve-leaflet",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4011",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Valvula semilunaris sinistra valvae trunci pulmonalis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "left-subclavian-artery",
+      "name": "Left subclavian artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left subclavian artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4184",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria subclavia sinistra",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "left-subclavian-vein",
+      "name": "Left subclavian vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left subclavian vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "7211",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena subclavia sinistra",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "left-superior-lobar-bronchus",
+      "name": "Left superior lobar bronchus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left superior lobar bronchus"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3253",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Bronchus lobaris superior sinister",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "left-superior-pulmonary-vein",
+      "name": "Left superior pulmonary vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left superior pulmonary vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4119",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena pulmonalis sinistra superior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "left-ventricle",
+      "name": "Left ventricle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left ventricle"
+        }
+      ],
+      "kind": "heart-chamber",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4062",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ventriculus sinister",
+        "source": "src-zanatomy-ta2"
       }
     },
     {
@@ -13599,6 +16637,42 @@
       },
       "latin": {
         "value": "Linea alba",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lingular-vein-of-left-lung",
+      "name": "Lingular vein of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lingular vein of left lung"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4122",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena lingularis pulmonis sinistri",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -14243,7 +17317,8 @@
         "skeletal"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -14335,6 +17410,156 @@
       "latin": {
         "value": "Nervus cutaneus medialis antebrachii",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "medial-basal-segment-of-right-lung-svii",
+      "name": "Medial basal segment of right lung (SVII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial basal segment of right lung (SVII)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "medial-basal-segmental-artery-of-left-lung",
+      "name": "Medial basal segmental artery of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial basal segmental artery of left lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4105",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis basalis medialis pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "medial-basal-segmental-artery-of-right-lung",
+      "name": "Medial basal segmental artery of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial basal segmental artery of right lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4089",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis basalis medialis pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "medial-basal-segmental-bronchus-of-left-lung-bvii",
+      "name": "Medial basal segmental bronchus of left lung (BVII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial basal segmental bronchus of left lung (BVII)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "medial-basal-segmental-bronchus-of-right-lung-bvii",
+      "name": "Medial basal segmental bronchus of right lung (BVII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial basal segmental bronchus of right lung (BVII)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -15035,6 +18260,94 @@
       }
     },
     {
+      "id": "medial-segment-of-right-lung-sv",
+      "name": "Medial segment of right lung (SV)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial segment of right lung (SV)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "medial-segmental-artery-of-right-lung",
+      "name": "Medial segmental artery of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial segmental artery of right lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4083",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis medialis pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "medial-segmental-bronchus-of-right-lung-bv",
+      "name": "Medial segmental bronchus of right lung (BV)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial segmental bronchus of right lung (BV)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "medial-subtendinous-bursa-of-gastrocnemius-muscle",
       "name": "Medial subtendinous bursa of gastrocnemius muscle",
       "source_ids": [
@@ -15142,6 +18455,42 @@
       },
       "latin": {
         "value": "Ligamentum talocalcaneum mediale",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "medial-vein-of-right-lung",
+      "name": "Medial vein of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial vein of right lung"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4114",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena medialis pulmonalis dextri",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -15439,6 +18788,42 @@
       }
     },
     {
+      "id": "middle-cardiac-vein",
+      "name": "Middle cardiac vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Middle cardiac vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4165",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena media cordis interventricularis inferior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "middle-colic-artery",
       "name": "Middle colic artery",
       "source_ids": [
@@ -15569,6 +18954,116 @@
       },
       "latin": {
         "value": "Ligamentum glenohumerale medium",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "middle-lobar-artery-of-right-lung",
+      "name": "Middle lobar artery of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Middle lobar artery of right lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4082",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria lobaris media pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "middle-lobar-bronchus",
+      "name": "Middle lobar bronchus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Middle lobar bronchus"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3243",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Bronchus lobaris medius",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "middle-lobe-of-right-lung",
+      "name": "Middle lobe of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Middle lobe of right lung"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Right middle lobe"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3289",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Lobus medius pulmonis dextri",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -16364,7 +19859,8 @@
         "skeletal"
       ],
       "regions": [
-        "abdomen"
+        "abdomen",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -16383,6 +19879,70 @@
       },
       "latin": {
         "value": "Nona costa",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "node-of-arch-of-azygos-vein",
+      "name": "Node of arch of azygos vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Node of arch of azygos vein"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "non-coronary-leaflet",
+      "name": "Non-coronary leaflet",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Non-coronary leaflet"
+        }
+      ],
+      "kind": "valve-leaflet",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Non-coronary cusp (aortic valve)"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3997",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Valvula noncoronaria valvae aortae",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -16727,9 +20287,12 @@
         "digestive"
       ],
       "regions": [
-        "abdomen"
+        "abdomen",
+        "thorax"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Esophagus"
+      ],
       "aliases": [],
       "review": {
         "anatomy": "unreviewed",
@@ -17632,6 +21195,78 @@
       }
     },
     {
+      "id": "parasternal-nodes",
+      "name": "Parasternal nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Parasternal nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "5250",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nodi parasternales",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "paratracheal-thoracic-nodes",
+      "name": "Paratracheal thoracic nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Paratracheal thoracic nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "5260",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nodi paratracheales thoracis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "patella",
       "name": "Patella",
       "source_ids": [
@@ -17863,7 +21498,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [
@@ -18854,6 +22490,42 @@
       }
     },
     {
+      "id": "pleura",
+      "name": "Pleura",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Pleura"
+        }
+      ],
+      "kind": "membrane",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3322",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Pleura",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "popliteal-artery",
       "name": "Popliteal artery",
       "source_ids": [
@@ -19070,6 +22742,182 @@
       "latin": {
         "value": "Nervus cutaneus posterior antebrachii",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-basal-segment-of-left-lung-sx",
+      "name": "Posterior basal segment of left lung (SX)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior basal segment of left lung (SX)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "posterior-basal-segment-of-right-lung-sx",
+      "name": "Posterior basal segment of right lung (SX)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior basal segment of right lung (SX)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "posterior-basal-segmental-artery-of-left-lung",
+      "name": "Posterior basal segmental artery of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior basal segmental artery of left lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4106",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis basalis posterior pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-basal-segmental-artery-of-right-lung",
+      "name": "Posterior basal segmental artery of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior basal segmental artery of right lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4090",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis basalis posterior pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-basal-segmental-bronchus-of-left-lung-bx",
+      "name": "Posterior basal segmental bronchus of left lung (BX)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior basal segmental bronchus of left lung (BX)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "posterior-basal-segmental-bronchus-of-right-lung-bx",
+      "name": "Posterior basal segmental bronchus of right lung (BX)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior basal segmental bronchus of right lung (BX)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -19469,6 +23317,42 @@
       }
     },
     {
+      "id": "posterior-intercostal-arteries",
+      "name": "Posterior intercostal arteries",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior intercostal arteries"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4191",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteriae intercostales posteriores",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "posterior-interosseous-nerve-of-forearm",
       "name": "Posterior interosseous nerve of forearm",
       "source_ids": [
@@ -19529,6 +23413,44 @@
         "imaging": "unreviewed",
         "rights": "unreviewed",
         "publication": "unpublished"
+      }
+    },
+    {
+      "id": "posterior-leaflet-of-left-atrioventricular-valve",
+      "name": "Posterior leaflet of left atrioventricular valve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior leaflet of left atrioventricular valve"
+        }
+      ],
+      "kind": "valve-leaflet",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Posterior leaflet of mitral valve"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3990",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Cuspis posterior valvae atrioventricularis sinistrae",
+        "source": "src-zanatomy-ta2"
       }
     },
     {
@@ -19926,6 +23848,130 @@
       }
     },
     {
+      "id": "posterior-segment-of-right-lung-sii",
+      "name": "Posterior segment of right lung (SII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior segment of right lung (SII)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "posterior-segmental-artery-of-left-lung",
+      "name": "Posterior segmental artery of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior segmental artery of left lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4097",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis posterior pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-segmental-artery-of-right-lung",
+      "name": "Posterior segmental artery of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior segmental artery of right lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4081",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis posterior pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-segmental-bronchus-of-right-lung-bii",
+      "name": "Posterior segmental bronchus of right lung (BII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior segmental bronchus of right lung (BII)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "posterior-sternoclavicular-ligament",
       "name": "Posterior sternoclavicular ligament",
       "source_ids": [
@@ -20106,6 +24152,78 @@
       },
       "latin": {
         "value": "Ligamentum talotibiale posterius",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-vein-of-right-lung",
+      "name": "Posterior vein of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior vein of right lung"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4111",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena posterior pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "prepericardial-nodes",
+      "name": "Prepericardial nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Prepericardial nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "5258",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nodi prepericadiaci",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -20954,6 +25072,42 @@
       },
       "latin": {
         "value": "Ligamentum pubofemorale",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "pulmonary-trunk",
+      "name": "Pulmonary trunk",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Pulmonary trunk"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4075",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Truncus pulmonalis",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -21853,6 +26007,42 @@
       }
     },
     {
+      "id": "right-atrium",
+      "name": "Right atrium",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right atrium"
+        }
+      ],
+      "kind": "heart-chamber",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4022",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Atrium dextrum",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "right-brachiocephalic-vein",
       "name": "Right brachiocephalic vein",
       "source_ids": [
@@ -21866,7 +26056,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -21925,6 +26116,370 @@
       }
     },
     {
+      "id": "right-common-carotid-artery",
+      "name": "Right common carotid artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right common carotid artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4181",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Carotis communis dextra",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "right-coronary-artery",
+      "name": "Right coronary artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right coronary artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "RCA"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4131",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria coronaria dextra",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "right-coronary-leaflet",
+      "name": "Right coronary leaflet",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right coronary leaflet"
+        }
+      ],
+      "kind": "valve-leaflet",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Right coronary cusp (aortic valve)"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3995",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Valvula coronaria dextra aortae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "right-inferior-lobar-bronchus",
+      "name": "Right inferior lobar bronchus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right inferior lobar bronchus"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3246",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Bronchus lobaris inferior dexter",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "right-inferior-pulmonary-vein",
+      "name": "Right inferior pulmonary vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right inferior pulmonary vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4115",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena pulmonalis dextra inferior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "right-inferolateral-branch-of-right-coronary-artery",
+      "name": "Right inferolateral branch of right coronary artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right inferolateral branch of right coronary artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4141",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "(Ramus inferolateralis dexter arteriae coronariae dextrae)",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "right-lobe-of-thymus",
+      "name": "Right lobe of thymus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right lobe of thymus"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "7223",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Lobus thymi dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "right-main-bronchus",
+      "name": "Right main bronchus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right main bronchus"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3237",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Bronchus principalis dexter",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "right-pulmonary-artery",
+      "name": "Right pulmonary artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right pulmonary artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4077",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria pulmonalis dextra",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "right-semilunar-leaflet-of-pulmonary-valve",
+      "name": "Right semilunar leaflet of pulmonary valve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right semilunar leaflet of pulmonary valve"
+        }
+      ],
+      "kind": "valve-leaflet",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4010",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Valvula semilunaris dextra valvae trunci pulmonalis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "right-subclavian-artery",
       "name": "Right subclavian artery",
       "source_ids": [
@@ -21938,7 +26493,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -21974,7 +26530,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -21993,6 +26550,114 @@
       },
       "latin": {
         "value": "Vena subclavia dextra",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "right-superior-lobar-bronchus",
+      "name": "Right superior lobar bronchus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right superior lobar bronchus"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3238",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Bronchus lobaris superior dexter",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "right-superior-pulmonary-vein",
+      "name": "Right superior pulmonary vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right superior pulmonary vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4108",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena pulmonalis dextra superior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "right-ventricle",
+      "name": "Right ventricle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right ventricle"
+        }
+      ],
+      "kind": "heart-chamber",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4038",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Ventriculus dexter",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -22494,7 +27159,8 @@
         "skeletal"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -22792,7 +27458,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -22828,7 +27495,8 @@
         "skeletal"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -23039,6 +27707,116 @@
       }
     },
     {
+      "id": "septal-branches-of-anterior-interventricular-artery",
+      "name": "Septal branches of anterior interventricular artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Septal branches of anterior interventricular artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4147",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Rami sept. art. Intervent. ant. sept. arteriae coron. sinis.",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "septal-leaflet-of-right-atrioventricular-valve",
+      "name": "Septal leaflet of right atrioventricular valve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Septal leaflet of right atrioventricular valve"
+        }
+      ],
+      "kind": "valve-leaflet",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Septal leaflet of tricuspid valve"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3986",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Cuspis septalis valvae atrioventricularis dextrae",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "septal-papillary-muscle-of-right-ventricle",
+      "name": "Septal papillary muscle of right ventricle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Septal papillary muscle of right ventricle"
+        }
+      ],
+      "kind": "papillary-muscle",
+      "systems": [
+        "heart"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4046",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Musculus papillaris septalis ventriculi dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "serratus-anterior-muscle",
       "name": "Serratus anterior muscle",
       "source_ids": [
@@ -23052,7 +27830,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [
@@ -23166,7 +27945,8 @@
       ],
       "regions": [
         "shoulder",
-        "abdomen"
+        "abdomen",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -23311,7 +28091,8 @@
         "skeletal"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -23752,7 +28533,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [
@@ -25257,6 +30039,114 @@
       }
     },
     {
+      "id": "superior-basal-vein-of-left-lung",
+      "name": "Superior basal vein of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior basal vein of left lung"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4127",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena basalis superior pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-basal-vein-of-right-lung",
+      "name": "Superior basal vein of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior basal vein of right lung"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4117",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena basalis superior pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-diaphragmatic-nodes",
+      "name": "Superior diaphragmatic nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior diaphragmatic nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "5253",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nodi phrenici superiores",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "superior-extensor-retinaculum-of-ankle",
       "name": "Superior extensor retinaculum of ankle",
       "source_ids": [
@@ -25585,6 +30475,204 @@
       }
     },
     {
+      "id": "superior-lingular-artery-of-left-lung",
+      "name": "Superior lingular artery of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior lingular artery of left lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4100",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria lingularis superior pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-lingular-segment-of-left-lung-siv",
+      "name": "Superior lingular segment of left lung (SIV)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior lingular segment of left lung (SIV)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "superior-lingular-segmental-bronchus-of-left-lung-biv",
+      "name": "Superior lingular segmental bronchus of left lung (BIV)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior lingular segmental bronchus of left lung (BIV)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "superior-lingular-vein-of-left-lung",
+      "name": "Superior lingular vein of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior lingular vein of left lung"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4123",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena lingularis superior pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-lobar-artery-of-right-lung",
+      "name": "Superior lobar artery of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior lobar artery of right lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4078",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria lobaris superior pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-lobe-of-left-lung",
+      "name": "Superior lobe of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior lobe of left lung"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Left upper lobe"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3300",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Lobus superior pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "superior-lobe-of-right-lung",
       "name": "Superior lobe of right lung",
       "source_ids": [
@@ -25598,9 +30686,12 @@
         "respiratory"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Right upper lobe"
+      ],
       "aliases": [],
       "review": {
         "anatomy": "unreviewed",
@@ -25729,6 +30820,182 @@
       }
     },
     {
+      "id": "superior-segment-of-left-lung-svi",
+      "name": "Superior segment of left lung (SVI)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior segment of left lung (SVI)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "superior-segment-of-right-lung-svi",
+      "name": "Superior segment of right lung (SVI)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior segment of right lung (SVI)"
+        }
+      ],
+      "kind": "organ-segment",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "superior-segmental-artery-of-left-lung",
+      "name": "Superior segmental artery of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior segmental artery of left lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4102",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis superior pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-segmental-artery-of-right-lung",
+      "name": "Superior segmental artery of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior segmental artery of right lung"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4086",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Arteria segmentalis superior pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-segmental-bronchus-of-left-lung-bvi",
+      "name": "Superior segmental bronchus of left lung (BVI)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior segmental bronchus of left lung (BVI)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "superior-segmental-bronchus-of-right-lung-bvi",
+      "name": "Superior segmental bronchus of right lung (BVI)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior segmental bronchus of right lung (BVI)"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "superior-subscapular-nerve",
       "name": "Superior subscapular nerve",
       "source_ids": [
@@ -25797,6 +31064,42 @@
       },
       "latin": {
         "value": "Vena thyreoidea superior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-tracheobronchial-nodes",
+      "name": "Superior tracheobronchial nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior tracheobronchial nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "5262",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Nodi tracheobronchiales superiores",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -25905,6 +31208,114 @@
       },
       "latin": {
         "value": "Arteria collateralis ulnaris superior",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-vein-of-left-lung",
+      "name": "Superior vein of left lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior vein of left lung"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4126",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena superior pulmonis sinistri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-vein-of-right-lung",
+      "name": "Superior vein of right lung",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior vein of right lung"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4116",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena superior pulmonis dextri",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-vena-cava",
+      "name": "Superior vena cava",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior vena cava"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4745",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vena cava superior",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -26182,7 +31593,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -27037,7 +32449,8 @@
         "skeletal"
       ],
       "regions": [
-        "abdomen"
+        "abdomen",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -27227,7 +32640,8 @@
         "skeletal"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -27246,6 +32660,44 @@
       },
       "latin": {
         "value": "Tertia costa",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "thoracic-aorta",
+      "name": "Thoracic aorta",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Thoracic aorta"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [
+        "Descending thoracic aorta"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "4186",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Aorta thoracica",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -27694,6 +33146,42 @@
       }
     },
     {
+      "id": "trachea",
+      "name": "Trachea",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Trachea"
+        }
+      ],
+      "kind": "airway",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "3213",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Trachea",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "transverse-acetabular-ligament",
       "name": "Transverse acetabular ligament",
       "source_ids": [
@@ -28110,7 +33598,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [
@@ -28589,7 +34078,8 @@
         "skeletal"
       ],
       "regions": [
-        "abdomen"
+        "abdomen",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -29498,6 +34988,114 @@
       }
     },
     {
+      "id": "vertebra-t1",
+      "name": "Vertebra T1",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebra T1"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1063*1",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vertebra thoracis I",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vertebra-t10",
+      "name": "Vertebra T10",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebra T10"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1065*10",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vertebra thoracis X",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vertebra-t11",
+      "name": "Vertebra T11",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebra T11"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1065*11",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vertebra thoracis XI",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
       "id": "vertebra-t12",
       "name": "Vertebra T12",
       "source_ids": [
@@ -29511,7 +35109,8 @@
         "skeletal"
       ],
       "regions": [
-        "abdomen"
+        "abdomen",
+        "thorax"
       ],
       "synonyms": [],
       "aliases": [],
@@ -29530,6 +35129,294 @@
       },
       "latin": {
         "value": "Vertebra thoracis XII",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vertebra-t2",
+      "name": "Vertebra T2",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebra T2"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1059*2",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vertebra thoracis II",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vertebra-t3",
+      "name": "Vertebra T3",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebra T3"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1059*3",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vertebra thoracis III",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vertebra-t4",
+      "name": "Vertebra T4",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebra T4"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1059*4",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vertebra thoracis IV",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vertebra-t5",
+      "name": "Vertebra T5",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebra T5"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1059*5",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vertebra thoracis V",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vertebra-t6",
+      "name": "Vertebra T6",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebra T6"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1059*6",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vertebra thoracis VI",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vertebra-t7",
+      "name": "Vertebra T7",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebra T7"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1065*7",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vertebra thoracis VII",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vertebra-t8",
+      "name": "Vertebra T8",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebra T8"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1065*8",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vertebra thoracis VIII",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vertebra-t9",
+      "name": "Vertebra T9",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vertebra T9"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1065*9",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Vertebra thoracis IX",
         "source": "src-zanatomy-ta2"
       }
     },
@@ -29566,6 +35453,42 @@
       },
       "latin": {
         "value": "Vena vertebralis",
+        "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "xiphoid-process",
+      "name": "Xiphoid process",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Xiphoid process"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      },
+      "ontology": {
+        "ta2": {
+          "id": "1135",
+          "source": "src-zanatomy-ta2"
+        }
+      },
+      "latin": {
+        "value": "Processus xiphoideus",
         "source": "src-zanatomy-ta2"
       }
     },
