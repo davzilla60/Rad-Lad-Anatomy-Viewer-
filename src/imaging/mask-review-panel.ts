@@ -126,7 +126,7 @@ export class MaskReviewPanel {
     const stale = h("p", { class: "warn small", hidden: true });
     this.root.append(
       h("h2", {}, "Mask review"),
-      h("p", { class: "warn" }, "TotalSegmentator masks are automatic segmentations. None counts as checked until a named reviewer accepts it. Decisions are saved to data/imaging/mask-reviews/ and tied to this labels file's checksum."),
+      h("p", { class: "warn" }, "These outlines were made by software, not by a person. None counts as checked until a named reviewer accepts it. Decisions are saved to data/imaging/mask-reviews/ and tied to this labels file's checksum."),
       summary,
       h("label", { class: "stack" }, "Mask", pick),
       h("div", { class: "btn-row" },

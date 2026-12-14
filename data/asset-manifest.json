@@ -615,6 +615,61 @@
       "publication_status": "preview-only"
     },
     {
+      "id": "rl-model-dental",
+      "title": "Rad-Lad dental model: teeth, jaws, jaw joint, muscles, glands and nerves (GLB)",
+      "type": "derived-3d-model",
+      "role": "derived",
+      "distributed": true,
+      "author": "Rad-Lad (derived from Z-Anatomy / BodyParts3D)",
+      "copyright_holder": "Z-Anatomy contributors and DBCLS; Rad-Lad modifications",
+      "source_url": null,
+      "repository": "this repository",
+      "version": "0.1.0",
+      "doi": null,
+      "licence": "CC-BY-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "Derived from Z-Anatomy (CC BY-SA 4.0) and BodyParts3D (DBCLS, CC BY-SA 2.1 JP). Modified by Rad-Lad. Distributed under CC BY-SA 4.0.",
+      "required_attribution": "Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0; BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan; modified by Rad-Lad",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution",
+        "ShareAlike (this file and any adaptation stay CC BY-SA 4.0)",
+        "Indicate changes"
+      ],
+      "modifications": [
+        "Selected structures from Z-Anatomy by name (scripts/blender/configs/dental.json): 28 permanent teeth, gums, jaws, skull and upper neck bones, jaw joint, muscles, tongue, salivary glands, and the nerves and vessels of the teeth",
+        "Added 2 structures from BodyParts3D 4.0 that Z-Anatomy lacks: the anterior leaflets of the mitral and tricuspid valves; stretched 7.57% in height and moved to fit the Z-Anatomy body (see the config)",
+        "Modifiers evaluated (subdivision capped at level 1; curve resolution reduced) and world transforms baked",
+        "Original materials replaced with simple tissue colours",
+        "Exported to GLB (Y-up); no other geometric editing"
+      ],
+      "evidence": [
+        "provenance/derived/dental.json",
+        "scripts/blender/extract_region.py"
+      ],
+      "files": [
+        {
+          "path": "assets/models/regions/dental.glb",
+          "sha256": "SEE_SIDECAR"
+        }
+      ],
+      "derived_from": [
+        "src-zanatomy-template",
+        "src-bodyparts3d"
+      ],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-15",
+        "reviewer": null,
+        "notes": "No restricted (Dundee inner ear / Cowley kidney) structures in selection. Anatomy, laterality and naming review pending. The atlas has no third molars (wisdom teeth), no separate enamel, dentine or pulp, and no separate superior alveolar nerves."
+      },
+      "publication_status": "preview-only"
+    },
+    {
       "id": "rl-model-body-hub",
       "title": "Rad-Lad full-body navigation model (GLB, skin-region patches)",
       "type": "derived-3d-model",
@@ -940,6 +995,59 @@
       ],
       "derived_from": [],
       "verification": { "status": "Under review", "date": "2026-12-05", "reviewer": null, "notes": "Release identified and archive checksum matches Zenodo. usb subset: CC BY 4.0 per record. idc subset: Unverified (collection-level terms unknown). Outstanding: privacy check, IDC tracing, mask review, named reviewer." },
+      "publication_status": "not-publishable"
+    },
+    {
+      "id": "p2-sts-3d-tooth",
+      "title": "STS-3D-Tooth (STS-Tooth: a multi-modal dental dataset) - dental cone-beam CT with tooth masks",
+      "type": "imaging-dataset",
+      "role": "phase-2-quarantine",
+      "distributed": false,
+      "author": "Yaqi Wang et al.",
+      "copyright_holder": "Not stated (dataset authors)",
+      "source_url": "https://zenodo.org/records/10597292",
+      "repository": "Zenodo record 10597292; single files taken from the Hugging Face mirror MedOtter/STS-3D-Tooth",
+      "version": "as of 15 December 2026",
+      "doi": "10.5281/zenodo.10597292",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_notice": null,
+      "required_attribution": "STS-3D-Tooth dataset, Wang Y et al. (CC BY 4.0), doi:10.5281/zenodo.10597292. Cite: Sci Data 12, 117 (2025), doi:10.1038/s41597-024-04306-9. Changes: the tooth mask was split into numbered teeth and jaw outlines were added (AI draft).",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution and citation",
+        "Indicate changes",
+        "No additional restrictions on recipients"
+      ],
+      "additional_terms": "The licence is stated on the Zenodo record. The files came from a mirror, not from Zenodo itself, and were not compared with the Zenodo copy.",
+      "contents": "22 labelled region-of-interest scans (512 x 512 x 400 voxels, about 0.15 mm) with one mask each in which all teeth share one value.",
+      "evidence": [
+        "provenance/imaging/README.md",
+        "data/imaging/datasets.json (case dental-ct-sts-019)"
+      ],
+      "files": [
+        {
+          "path": "(local, git-ignored) local/sources/dental/cbct-sts3d/cases/ROI_L_019/ct.nii.gz",
+          "bytes": 84004314,
+          "sha256": "5c0944eec6dc1ae0593a19dc44561e19782a02fa119540531ff70f09e61d97a5",
+          "note": "Downloaded 15 December 2026 with the owner's approval; the checksum matches the mirror's record."
+        },
+        {
+          "path": "(local, git-ignored) local/sources/dental/cbct-sts3d/masks/ (22 masks)",
+          "sha256": "SEE data/imaging/datasets.json (the mask used)"
+        }
+      ],
+      "derived_from": [],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-15",
+        "reviewer": null,
+        "notes": "Licence read from the Zenodo record. Outstanding: privacy sign-off, mirror against Zenodo, left and right, named reviewer."
+      },
       "publication_status": "not-publishable"
     },
     {

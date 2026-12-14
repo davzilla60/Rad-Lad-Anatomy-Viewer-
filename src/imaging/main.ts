@@ -18,6 +18,8 @@ import { lockBrandLink, modeSwitch } from "../ui/mode-switch";
 interface LabelRow {
   value: number;
   label: string;
+  /** Full name to show as it is (teeth: number, jaw and side). */
+  name?: string;
   side: "left" | "right" | null;
   targets: { concept: string; concept_in_model: boolean }[];
   colour: [number, number, number];
@@ -45,9 +47,12 @@ const heartWindows = (doc: VesselDoc) => [
     : [{ id: "arteries", name: "Contrast arteries", width: 800, centre: 250 }]),
   CT_WINDOWS[0], CT_WINDOWS[1], CT_WINDOWS[3],
 ];
+/** Dental cone-beam CT: enamel is far brighter than bone, and there is no lung or chest to look at. */
+const DENTAL_WINDOWS = [{ id: "teeth", name: "Teeth", width: 3400, centre: 1100 }, { id: "bone", name: "Bone", width: 2400, centre: 600 }, { id: "metal", name: "Fillings and crowns", width: 1600, centre: 2300 }, { id: "soft", name: "Soft tissue", width: 800, centre: 50 }];
 /** CT has fixed Hounsfield windows. MR signal has no fixed scale: the export's window (1st to 99.5th percentile of
  *  the body) and a narrower one for soft tissue contrast; window/level drag does the rest. */
-function windowsFor(exp: CaseExport, vessels: VesselDoc | null) {
+function windowsFor(exp: CaseExport, vessels: VesselDoc | null, region: string) {
+  if (region === "dental") return DENTAL_WINDOWS;
   if (vessels) return heartWindows(vessels);
   if (!isMr(exp)) return CT_WINDOWS;
   const w = exp.image.window;
@@ -61,6 +66,7 @@ const DEFAULT_CASE = "shoulder-ct-ts-s0197";
 
 const words = (id: string) => id.replace(/[-_]/g, " ").replace(/\b(\d)\b/, "$1").replace(/^./, (c) => c.toUpperCase());
 function labelName(r: LabelRow): string {
+  if (r.name) return r.name;
   if (r.targets.length === 1) {
     const base = words(r.targets[0].concept);
     return r.side && !/^(left|right)\b/i.test(base) ? `${base} (${r.side})` : base;
@@ -302,7 +308,7 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
   });
   // Window
   const winOut = h("output", {});
-  const winBtns = windowsFor(exp, vessels).map((w) => h("button", { type: "button", onclick: () => viewer.setWindow(w.width, w.centre) }, w.name));
+  const winBtns = windowsFor(exp, vessels, region).map((w) => h("button", { type: "button", onclick: () => viewer.setWindow(w.width, w.centre) }, w.name));
   // Overlay
   const show = h("input", { type: "checkbox", checked: masksOn }) as HTMLInputElement;
   if (!masksOn) viewer.setOverlay({ visible: false });
@@ -514,7 +520,7 @@ function renderInfo(rec: (typeof registry.cases)[number], ds: (typeof registry.d
   const ct = rec.series.find((s) => s.modality !== "SEG")!;
   const checks = rec.checks as Record<string, string | undefined>;
   // Fields a source does not give (e.g. VerSe has no study type) are left out rather than shown as "undefined".
-  const study = [m.study_type, `${m.manufacturer} ${m.scanner_model}`,
+  const study = [m.study_type, [m.manufacturer, m.scanner_model].filter(Boolean).join(" "),
     ...(isMr(exp)
       ? [m.field_strength_t != null ? `${m.field_strength_t} T` : undefined, m.repetition_time_ms != null ? `TR ${m.repetition_time_ms} / TE ${m.echo_time_ms} ms` : undefined]
       : [m.kvp == null ? undefined : typeof m.kvp === "number" ? `${m.kvp} kVp` : m.kvp]),

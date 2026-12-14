@@ -28,6 +28,8 @@ export function classify(node) {
   const name = baseName(node.source_object).toLowerCase();
   const t = node.tissues;
   if (cols.includes("9: Regions of human body")) return { kind: "surface-region", system: "integumentary" };
+  if (node.source_collections.includes("Teeth")) return { kind: "tooth", system: "dental" };
+  if (name === "gingiva") return { kind: "gum", system: "dental" };
   if (cols.includes("1: Skeletal system")) return { kind: "bone", system: "skeletal" };
   if (cols.includes("3: Joints")) {
     if (/membrane/.test(name)) return { kind: "membrane", system: "articular" };
@@ -53,6 +55,9 @@ export function classify(node) {
   if (cols.includes("8: Visceral systems") || cols.includes("6: Lymphoid organs")) {
     const kind = /segment of liver/.test(name) ? "organ-segment" : /duct|ureter/.test(name) ? "duct"
       : /omentum|mesocolon|meso-appendix/.test(name) ? "peritoneum" : /taenia/.test(name) ? "muscle-band" : "organ";
+    if (/pharynx$/.test(name)) return { kind: "organ", system: "respiratory" };
+    if (/^soft palate$/.test(name)) return { kind: "organ", system: "digestive" };
+    if (/tonsil/.test(name)) return { kind: "organ", system: "lymphatic" };
     if (/segment of (left|right) lung/.test(name)) return { kind: "organ-segment", system: "respiratory" };
     if (/bronchus|^trachea$/.test(name)) return { kind: "airway", system: "respiratory" };
     if (/pleura/.test(name)) return { kind: "membrane", system: "respiratory" };

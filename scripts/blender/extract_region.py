@@ -98,6 +98,12 @@ TISSUE_COLOURS = {
     "Valve": (0.92, 0.88, 0.74, 1.0),
     "Thymus": (0.86, 0.74, 0.50, 1.0),
     "LymphNode": (0.42, 0.68, 0.40, 1.0),
+    # Mouth and teeth.
+    "Tooth": (0.97, 0.95, 0.88, 1.0),
+    "Gingiva": (0.86, 0.50, 0.50, 1.0),
+    "Tongue": (0.78, 0.40, 0.42, 1.0),
+    "SalivaryGland": (0.90, 0.72, 0.42, 1.0),
+    "Mucosa": (0.84, 0.56, 0.56, 1.0),
 }
 
 ORGAN_RULES = [
@@ -136,6 +142,10 @@ ORGAN_RULES = [
     (r"^Left ventricle$", "LeftVentricle"),
     (r"leaflet", "Valve"),
     (r"papillary muscle", "Muscle"),
+    (r"^Gingiva$", "Gingiva"),
+    (r"^Tongue$", "Tongue"),
+    (r"(parotid|submandibular|sublingual) (gland|duct)", "SalivaryGland"),
+    (r"^Soft palate$|^Uvula|^Palatine tonsil|pharynx$", "Mucosa"),
 ]
 
 TISSUE_RULES = [
@@ -162,6 +172,8 @@ def tissue_for(material_name: str | None, object_cols: list[str], object_name: s
         for pattern, tissue in ORGAN_RULES:
             if re.search(pattern, object_name, re.IGNORECASE):
                 return tissue
+    if "Teeth" in object_cols:
+        return "Tooth"
     probe = (material_name or "").lower()
     for pattern, tissue in TISSUE_RULES:
         if re.search(pattern, probe):
@@ -329,6 +341,8 @@ def main():
             bpy.data.meshes.remove(mesh)
             continue
         mesh.transform(obj.matrix_world)
+        if obj.matrix_world.determinant() < 0:
+            mesh.flip_normals()  # the atlas mirrors the right side to make the left, which turns surfaces inside out
         src_mats = [s.material.name if s.material else None for s in obj.material_slots] or [None]
         if src_name in split_objects:  # clearing the materials resets the faces' material numbers
             slot_of_face[src_name] = [p.material_index for p in mesh.polygons]

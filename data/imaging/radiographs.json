@@ -4479,6 +4479,2969 @@
       "outstanding": [
         "Named reviewer: label positions"
       ]
+    },
+    {
+      "id": "dental-xr-opg-1",
+      "region": "dental",
+      "side": "both",
+      "view": "OPG (age 16, impacted wisdom teeth)",
+      "view_note": "One image that sweeps round both jaws, so the patient's right is on the viewer's left. Teeth carry their dentist numbers (FDI): 11 to 18 upper right, 21 to 28 upper left, 31 to 38 lower left, 41 to 48 lower right.",
+      "side_basis": "No side marker is visible; the usual display is assumed (patient right on the viewer’s left).",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude at the project owner's request; the owner approved the download in the development chat on 15 December 2026.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC BY 3.0 (Creative Commons Attribution 3.0 Unported)",
+        "rights_status": "attribution required (licence checked through the Commons API 15 December 2026)",
+        "basis": "Commons file page: CC BY 3.0, author Coronation Dental Specialty Group.",
+        "note": "Downloaded 15 December 2026 from upload.wikimedia.org (SHA-1 90571fd2f0ec611ff7d988d1637435e61efc896d). The local copy is the original file, unchanged. Commons description: a 16-year-old with impacted wisdom teeth. No patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:Basic_panoramic_radiograph.jpg",
+        "author": "Coronation Dental Specialty Group",
+        "attribution": "Required. Credit: Coronation Dental Specialty Group, \"Basic panoramic radiograph.jpg\", Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "412c0cf9de917b71d9634276ccb97ca566ccfba34c6ca9444d2772cacc120eb5",
+        "bytes": 328462,
+        "width": 2843,
+        "height": 1384,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 15 December 2026, in image pixels (x right, y down). Not checked by a dentist or radiologist.",
+      "labels": [
+        {
+          "id": "tooth-18",
+          "name": "18 Upper right wisdom tooth (third molar)",
+          "concept": null,
+          "point": [
+            576,
+            329
+          ],
+          "confidence": "clear",
+          "tag": "18",
+          "note": "Not through the gum yet: impacted. The 3D model has no wisdom teeth.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-17",
+          "name": "17 Upper right second molar",
+          "concept": "upper-second-molar-tooth",
+          "point": [
+            658,
+            494
+          ],
+          "confidence": "clear",
+          "tag": "17",
+          "side": "right"
+        },
+        {
+          "id": "tooth-16",
+          "name": "16 Upper right first molar",
+          "concept": "upper-first-molar-tooth",
+          "point": [
+            815,
+            531
+          ],
+          "confidence": "clear",
+          "tag": "16",
+          "side": "right"
+        },
+        {
+          "id": "tooth-15",
+          "name": "15 Upper right second premolar",
+          "concept": "upper-second-premolar",
+          "point": [
+            953,
+            524
+          ],
+          "confidence": "clear",
+          "tag": "15",
+          "side": "right"
+        },
+        {
+          "id": "tooth-14",
+          "name": "14 Upper right first premolar",
+          "concept": "upper-first-premolar",
+          "point": [
+            1052,
+            554
+          ],
+          "confidence": "clear",
+          "tag": "14",
+          "side": "right"
+        },
+        {
+          "id": "tooth-13",
+          "name": "13 Upper right canine",
+          "concept": "upper-canine",
+          "point": [
+            1167,
+            554
+          ],
+          "confidence": "clear",
+          "tag": "13",
+          "side": "right"
+        },
+        {
+          "id": "tooth-12",
+          "name": "12 Upper right lateral incisor",
+          "concept": "upper-lateral-incisor",
+          "point": [
+            1264,
+            554
+          ],
+          "confidence": "clear",
+          "tag": "12",
+          "side": "right"
+        },
+        {
+          "id": "tooth-11",
+          "name": "11 Upper right central incisor",
+          "concept": "upper-medial-incisor",
+          "point": [
+            1384,
+            554
+          ],
+          "confidence": "clear",
+          "tag": "11",
+          "side": "right"
+        },
+        {
+          "id": "tooth-21",
+          "name": "21 Upper left central incisor",
+          "concept": "upper-medial-incisor",
+          "point": [
+            1526,
+            554
+          ],
+          "confidence": "clear",
+          "tag": "21",
+          "side": "left"
+        },
+        {
+          "id": "tooth-22",
+          "name": "22 Upper left lateral incisor",
+          "concept": "upper-lateral-incisor",
+          "point": [
+            1638,
+            554
+          ],
+          "confidence": "clear",
+          "tag": "22",
+          "side": "left"
+        },
+        {
+          "id": "tooth-23",
+          "name": "23 Upper left canine",
+          "concept": "upper-canine",
+          "point": [
+            1739,
+            554
+          ],
+          "confidence": "clear",
+          "tag": "23",
+          "side": "left"
+        },
+        {
+          "id": "tooth-24",
+          "name": "24 Upper left first premolar",
+          "concept": "upper-first-premolar",
+          "point": [
+            1845,
+            554
+          ],
+          "confidence": "clear",
+          "tag": "24",
+          "side": "left"
+        },
+        {
+          "id": "tooth-25",
+          "name": "25 Upper left second premolar",
+          "concept": "upper-second-premolar",
+          "point": [
+            1945,
+            539
+          ],
+          "confidence": "clear",
+          "tag": "25",
+          "side": "left"
+        },
+        {
+          "id": "tooth-26",
+          "name": "26 Upper left first molar",
+          "concept": "upper-first-molar-tooth",
+          "point": [
+            2075,
+            531
+          ],
+          "confidence": "clear",
+          "tag": "26",
+          "side": "left"
+        },
+        {
+          "id": "tooth-27",
+          "name": "27 Upper left second molar",
+          "concept": "upper-second-molar-tooth",
+          "point": [
+            2233,
+            524
+          ],
+          "confidence": "clear",
+          "tag": "27",
+          "side": "left"
+        },
+        {
+          "id": "tooth-28",
+          "name": "28 Upper left wisdom tooth (third molar)",
+          "concept": null,
+          "point": [
+            2319,
+            352
+          ],
+          "confidence": "clear",
+          "tag": "28",
+          "note": "Not through the gum yet: impacted. The 3D model has no wisdom teeth.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-48",
+          "name": "48 Lower right wisdom tooth (third molar)",
+          "concept": null,
+          "point": [
+            546,
+            733
+          ],
+          "confidence": "clear",
+          "tag": "48",
+          "note": "Not through the gum yet: impacted. The 3D model has no wisdom teeth.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-47",
+          "name": "47 Lower right second molar",
+          "concept": "lower-second-molar-tooth",
+          "point": [
+            711,
+            741
+          ],
+          "confidence": "clear",
+          "tag": "47",
+          "side": "right"
+        },
+        {
+          "id": "tooth-46",
+          "name": "46 Lower right first molar",
+          "concept": "lower-first-molar-tooth",
+          "point": [
+            886,
+            748
+          ],
+          "confidence": "clear",
+          "tag": "46",
+          "side": "right"
+        },
+        {
+          "id": "tooth-45",
+          "name": "45 Lower right second premolar",
+          "concept": "lower-second-premolar",
+          "point": [
+            1032,
+            763
+          ],
+          "confidence": "clear",
+          "tag": "45",
+          "side": "right"
+        },
+        {
+          "id": "tooth-44",
+          "name": "44 Lower right first premolar",
+          "concept": "lower-first-premolar",
+          "point": [
+            1137,
+            778
+          ],
+          "confidence": "clear",
+          "tag": "44",
+          "side": "right"
+        },
+        {
+          "id": "tooth-43",
+          "name": "43 Lower right canine",
+          "concept": "lower-canine",
+          "point": [
+            1234,
+            793
+          ],
+          "confidence": "clear",
+          "tag": "43",
+          "side": "right"
+        },
+        {
+          "id": "tooth-42",
+          "name": "42 Lower right lateral incisor",
+          "concept": "lower-lateral-incisor",
+          "point": [
+            1324,
+            838
+          ],
+          "confidence": "clear",
+          "tag": "42",
+          "side": "right"
+        },
+        {
+          "id": "tooth-41",
+          "name": "41 Lower right central incisor",
+          "concept": "lower-medial-incisor",
+          "point": [
+            1414,
+            838
+          ],
+          "confidence": "clear",
+          "tag": "41",
+          "side": "right"
+        },
+        {
+          "id": "tooth-31",
+          "name": "31 Lower left central incisor",
+          "concept": "lower-medial-incisor",
+          "point": [
+            1489,
+            838
+          ],
+          "confidence": "clear",
+          "tag": "31",
+          "side": "left"
+        },
+        {
+          "id": "tooth-32",
+          "name": "32 Lower left lateral incisor",
+          "concept": "lower-lateral-incisor",
+          "point": [
+            1571,
+            808
+          ],
+          "confidence": "clear",
+          "tag": "32",
+          "side": "left"
+        },
+        {
+          "id": "tooth-33",
+          "name": "33 Lower left canine",
+          "concept": "lower-canine",
+          "point": [
+            1656,
+            823
+          ],
+          "confidence": "clear",
+          "tag": "33",
+          "side": "left"
+        },
+        {
+          "id": "tooth-34",
+          "name": "34 Lower left first premolar",
+          "concept": "lower-first-premolar",
+          "point": [
+            1758,
+            793
+          ],
+          "confidence": "clear",
+          "tag": "34",
+          "side": "left"
+        },
+        {
+          "id": "tooth-35",
+          "name": "35 Lower left second premolar",
+          "concept": "lower-second-premolar",
+          "point": [
+            1855,
+            778
+          ],
+          "confidence": "clear",
+          "tag": "35",
+          "side": "left"
+        },
+        {
+          "id": "tooth-36",
+          "name": "36 Lower left first molar",
+          "concept": "lower-first-molar-tooth",
+          "point": [
+            2005,
+            756
+          ],
+          "confidence": "clear",
+          "tag": "36",
+          "side": "left"
+        },
+        {
+          "id": "tooth-37",
+          "name": "37 Lower left second molar",
+          "concept": "lower-second-molar-tooth",
+          "point": [
+            2185,
+            741
+          ],
+          "confidence": "clear",
+          "tag": "37",
+          "side": "left"
+        },
+        {
+          "id": "tooth-38",
+          "name": "38 Lower left wisdom tooth (third molar)",
+          "concept": null,
+          "point": [
+            2364,
+            771
+          ],
+          "confidence": "clear",
+          "tag": "38",
+          "note": "Not through the gum yet: impacted. The 3D model has no wisdom teeth.",
+          "side": "left"
+        },
+        {
+          "id": "condyle-right",
+          "name": "Condyle of the mandible (right)",
+          "concept": "mandible",
+          "point": [
+            112,
+            172
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "condyle-left",
+          "name": "Condyle of the mandible (left)",
+          "concept": "mandible",
+          "point": [
+            2768,
+            202
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "ramus-right",
+          "name": "Ramus of the mandible (right)",
+          "concept": "mandible",
+          "point": [
+            224,
+            554
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "angle-left",
+          "name": "Angle of the mandible (left)",
+          "concept": "mandible",
+          "point": [
+            2656,
+            913
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "canal-left",
+          "name": "Mandibular canal (left)",
+          "concept": "inferior-alveolar-nerve",
+          "point": [
+            2529,
+            696
+          ],
+          "confidence": "probable",
+          "note": "Carries the nerve and artery of the lower teeth.",
+          "side": "left"
+        },
+        {
+          "id": "mental-foramen-left",
+          "name": "Mental foramen (left)",
+          "concept": "mental-nerve",
+          "point": [
+            1875,
+            1103
+          ],
+          "confidence": "probable",
+          "note": "The small dark spot below the premolars, where the nerve comes out to the chin.",
+          "side": "left"
+        },
+        {
+          "id": "sinus-right",
+          "name": "Maxillary sinus (right)",
+          "concept": "maxilla",
+          "point": [
+            898,
+            105
+          ],
+          "confidence": "probable",
+          "note": "Air space above the upper back teeth.",
+          "side": "right"
+        },
+        {
+          "id": "hard-palate",
+          "name": "Hard palate",
+          "concept": "maxilla",
+          "point": [
+            1047,
+            187
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "septum",
+          "name": "Nasal septum",
+          "concept": "vomer",
+          "point": [
+            1432,
+            75
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "hyoid-right",
+          "name": "Hyoid bone (right part)",
+          "concept": "hyoid-bone",
+          "point": [
+            239,
+            1152
+          ],
+          "confidence": "clear",
+          "note": "An OPG wraps round the neck, so the hyoid shows on both sides.",
+          "side": "right"
+        },
+        {
+          "id": "hyoid-left",
+          "name": "Hyoid bone (left part)",
+          "concept": "hyoid-bone",
+          "point": [
+            2641,
+            1160
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "bite-block",
+          "name": "Bite block (not anatomy)",
+          "concept": null,
+          "point": [
+            1432,
+            706
+          ],
+          "confidence": "clear",
+          "note": "The patient bites on it to keep the front teeth in focus."
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions",
+        "Named reviewer: confirm left and right; no marker on the film"
+      ]
+    },
+    {
+      "id": "dental-xr-opg-2",
+      "region": "dental",
+      "side": "both",
+      "view": "OPG (adult with fillings)",
+      "view_note": "One image that sweeps round both jaws, so the patient's right is on the viewer's left. Teeth carry their dentist numbers (FDI): 11 to 18 upper right, 21 to 28 upper left, 31 to 38 lower left, 41 to 48 lower right.",
+      "side_basis": "'R' is on the viewer's left and 'L' on the right.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude at the project owner's request; the owner approved the download in the development chat on 15 December 2026.",
+        "origin": "Zenodo",
+        "licence": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+        "rights_status": "attribution required (licence read from the Zenodo record 15 December 2026)",
+        "basis": "Zenodo record 4457648, Panoramic radiography database (Fretes López et al.), 598 panoramic radiographs.",
+        "note": "File 379.jpg, taken 15 December 2026 out of the zip on Zenodo, which was not downloaded whole. Twelve files were compared; this one has all 28 teeth. The local copy is the original file, unchanged. The exam date (20/09/2018) and exposure settings are burnt into the image by the source; no name or other patient details are visible.",
+        "url": "https://zenodo.org/records/4457648",
+        "author": "Vicente Reinaldo Fretes López, Carlos G. Adorno, Julio César Mello Román, José Luis Vázquez Noguera, Ricardo Gariba Silva, Horacio Legal-Ayala, Jorge Daniel Mello-Román, Ricardo Daniel Escobar Torres, Jacques Facon",
+        "attribution": "Required. Credit: Fretes López VR, Adorno CG, Mello Román JC et al., \"Panoramic radiography database\", Zenodo, doi:10.5281/zenodo.4457648, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "9ad3a9c77b40d5f04da78ae128a5464ad6e8eaf43ac47a81ae3083814bd18ed4",
+        "bytes": 837232,
+        "width": 2041,
+        "height": 1024,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 15 December 2026, in image pixels (x right, y down). Not checked by a dentist or radiologist.",
+      "labels": [
+        {
+          "id": "tooth-17",
+          "name": "17 Upper right second molar",
+          "concept": "upper-second-molar-tooth",
+          "point": [
+            500,
+            446
+          ],
+          "confidence": "clear",
+          "tag": "17",
+          "side": "right"
+        },
+        {
+          "id": "tooth-16",
+          "name": "16 Upper right first molar",
+          "concept": "upper-first-molar-tooth",
+          "point": [
+            607,
+            473
+          ],
+          "confidence": "clear",
+          "tag": "16",
+          "side": "right"
+        },
+        {
+          "id": "tooth-15",
+          "name": "15 Upper right second premolar",
+          "concept": "upper-second-premolar",
+          "point": [
+            698,
+            473
+          ],
+          "confidence": "clear",
+          "tag": "15",
+          "side": "right"
+        },
+        {
+          "id": "tooth-14",
+          "name": "14 Upper right first premolar",
+          "concept": "upper-first-premolar",
+          "point": [
+            757,
+            473
+          ],
+          "confidence": "clear",
+          "tag": "14",
+          "side": "right"
+        },
+        {
+          "id": "tooth-13",
+          "name": "13 Upper right canine",
+          "concept": "upper-canine",
+          "point": [
+            822,
+            483
+          ],
+          "confidence": "clear",
+          "tag": "13",
+          "side": "right"
+        },
+        {
+          "id": "tooth-12",
+          "name": "12 Upper right lateral incisor",
+          "concept": "upper-lateral-incisor",
+          "point": [
+            892,
+            526
+          ],
+          "confidence": "clear",
+          "tag": "12",
+          "side": "right"
+        },
+        {
+          "id": "tooth-11",
+          "name": "11 Upper right central incisor",
+          "concept": "upper-medial-incisor",
+          "point": [
+            967,
+            537
+          ],
+          "confidence": "clear",
+          "tag": "11",
+          "side": "right"
+        },
+        {
+          "id": "tooth-21",
+          "name": "21 Upper left central incisor",
+          "concept": "upper-medial-incisor",
+          "point": [
+            1047,
+            537
+          ],
+          "confidence": "clear",
+          "tag": "21",
+          "side": "left"
+        },
+        {
+          "id": "tooth-22",
+          "name": "22 Upper left lateral incisor",
+          "concept": "upper-lateral-incisor",
+          "point": [
+            1120,
+            537
+          ],
+          "confidence": "clear",
+          "tag": "22",
+          "side": "left"
+        },
+        {
+          "id": "tooth-23",
+          "name": "23 Upper left canine",
+          "concept": "upper-canine",
+          "point": [
+            1192,
+            505
+          ],
+          "confidence": "clear",
+          "tag": "23",
+          "side": "left"
+        },
+        {
+          "id": "tooth-24",
+          "name": "24 Upper left first premolar",
+          "concept": "upper-first-premolar",
+          "point": [
+            1257,
+            483
+          ],
+          "confidence": "clear",
+          "tag": "24",
+          "side": "left"
+        },
+        {
+          "id": "tooth-25",
+          "name": "25 Upper left second premolar",
+          "concept": "upper-second-premolar",
+          "point": [
+            1325,
+            483
+          ],
+          "confidence": "clear",
+          "tag": "25",
+          "side": "left"
+        },
+        {
+          "id": "tooth-26",
+          "name": "26 Upper left first molar",
+          "concept": "upper-first-molar-tooth",
+          "point": [
+            1409,
+            473
+          ],
+          "confidence": "clear",
+          "tag": "26",
+          "side": "left"
+        },
+        {
+          "id": "tooth-27",
+          "name": "27 Upper left second molar",
+          "concept": "upper-second-molar-tooth",
+          "point": [
+            1499,
+            462
+          ],
+          "confidence": "clear",
+          "tag": "27",
+          "side": "left"
+        },
+        {
+          "id": "tooth-47",
+          "name": "47 Lower right second molar",
+          "concept": "lower-second-molar-tooth",
+          "point": [
+            505,
+            612
+          ],
+          "confidence": "clear",
+          "tag": "47",
+          "note": "The bright area in the crown is a filling.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-46",
+          "name": "46 Lower right first molar",
+          "concept": "lower-first-molar-tooth",
+          "point": [
+            618,
+            655
+          ],
+          "confidence": "clear",
+          "tag": "46",
+          "note": "The bright area in the crown is a filling.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-45",
+          "name": "45 Lower right second premolar",
+          "concept": "lower-second-premolar",
+          "point": [
+            714,
+            677
+          ],
+          "confidence": "clear",
+          "tag": "45",
+          "side": "right"
+        },
+        {
+          "id": "tooth-44",
+          "name": "44 Lower right first premolar",
+          "concept": "lower-first-premolar",
+          "point": [
+            787,
+            687
+          ],
+          "confidence": "clear",
+          "tag": "44",
+          "side": "right"
+        },
+        {
+          "id": "tooth-43",
+          "name": "43 Lower right canine",
+          "concept": "lower-canine",
+          "point": [
+            857,
+            698
+          ],
+          "confidence": "clear",
+          "tag": "43",
+          "side": "right"
+        },
+        {
+          "id": "tooth-42",
+          "name": "42 Lower right lateral incisor",
+          "concept": "lower-lateral-incisor",
+          "point": [
+            924,
+            687
+          ],
+          "confidence": "clear",
+          "tag": "42",
+          "side": "right"
+        },
+        {
+          "id": "tooth-41",
+          "name": "41 Lower right central incisor",
+          "concept": "lower-medial-incisor",
+          "point": [
+            980,
+            687
+          ],
+          "confidence": "clear",
+          "tag": "41",
+          "side": "right"
+        },
+        {
+          "id": "tooth-31",
+          "name": "31 Lower left central incisor",
+          "concept": "lower-medial-incisor",
+          "point": [
+            1033,
+            687
+          ],
+          "confidence": "clear",
+          "tag": "31",
+          "side": "left"
+        },
+        {
+          "id": "tooth-32",
+          "name": "32 Lower left lateral incisor",
+          "concept": "lower-lateral-incisor",
+          "point": [
+            1090,
+            687
+          ],
+          "confidence": "clear",
+          "tag": "32",
+          "side": "left"
+        },
+        {
+          "id": "tooth-33",
+          "name": "33 Lower left canine",
+          "concept": "lower-canine",
+          "point": [
+            1155,
+            698
+          ],
+          "confidence": "clear",
+          "tag": "33",
+          "side": "left"
+        },
+        {
+          "id": "tooth-34",
+          "name": "34 Lower left first premolar",
+          "concept": "lower-first-premolar",
+          "point": [
+            1233,
+            698
+          ],
+          "confidence": "clear",
+          "tag": "34",
+          "side": "left"
+        },
+        {
+          "id": "tooth-35",
+          "name": "35 Lower left second premolar",
+          "concept": "lower-second-premolar",
+          "point": [
+            1311,
+            687
+          ],
+          "confidence": "clear",
+          "tag": "35",
+          "side": "left"
+        },
+        {
+          "id": "tooth-36",
+          "name": "36 Lower left first molar",
+          "concept": "lower-first-molar-tooth",
+          "point": [
+            1407,
+            655
+          ],
+          "confidence": "clear",
+          "tag": "36",
+          "note": "The bright area in the crown is a filling.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-37",
+          "name": "37 Lower left second molar",
+          "concept": "lower-second-molar-tooth",
+          "point": [
+            1509,
+            634
+          ],
+          "confidence": "clear",
+          "tag": "37",
+          "note": "Bright lines run down the roots: it looks root-filled.",
+          "side": "left"
+        },
+        {
+          "id": "condyle-right",
+          "name": "Condyle of the mandible (right)",
+          "concept": "mandible",
+          "point": [
+            70,
+            172
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "condyle-left",
+          "name": "Condyle of the mandible (left)",
+          "concept": "mandible",
+          "point": [
+            1832,
+            177
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "ramus-right",
+          "name": "Ramus of the mandible (right)",
+          "concept": "mandible",
+          "point": [
+            97,
+            451
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "angle-left",
+          "name": "Angle of the mandible (left)",
+          "concept": "mandible",
+          "point": [
+            1794,
+            666
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "canal-right",
+          "name": "Mandibular canal (right)",
+          "concept": "inferior-alveolar-nerve",
+          "point": [
+            193,
+            569
+          ],
+          "confidence": "probable",
+          "note": "Carries the nerve and artery of the lower teeth.",
+          "side": "right"
+        },
+        {
+          "id": "mental-foramen-left",
+          "name": "Mental foramen (left)",
+          "concept": "mental-nerve",
+          "point": [
+            1343,
+            843
+          ],
+          "confidence": "probable",
+          "note": "The small dark spot below the premolars, where the nerve comes out to the chin.",
+          "side": "left"
+        },
+        {
+          "id": "sinus-right",
+          "name": "Maxillary sinus (right)",
+          "concept": "maxilla",
+          "point": [
+            569,
+            161
+          ],
+          "confidence": "probable",
+          "note": "Air space above the upper back teeth.",
+          "side": "right"
+        },
+        {
+          "id": "sinus-left",
+          "name": "Maxillary sinus (left)",
+          "concept": "maxilla",
+          "point": [
+            1386,
+            161
+          ],
+          "confidence": "probable",
+          "side": "left"
+        },
+        {
+          "id": "hard-palate",
+          "name": "Hard palate",
+          "concept": "maxilla",
+          "point": [
+            752,
+            249
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "septum",
+          "name": "Nasal septum",
+          "concept": "vomer",
+          "point": [
+            1015,
+            150
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "hyoid-left",
+          "name": "Hyoid bone (left part)",
+          "concept": "hyoid-bone",
+          "point": [
+            1638,
+            849
+          ],
+          "confidence": "probable",
+          "side": "left"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
+    },
+    {
+      "id": "dental-xr-opg-child-1",
+      "region": "dental",
+      "side": "both",
+      "view": "Child OPG: all baby teeth",
+      "view_note": "One image that sweeps round both jaws, so the patient's right is on the viewer's left. Baby teeth are numbered 51 to 85 and adult teeth 11 to 48 (FDI). All 20 baby teeth are in place, with the adult teeth forming above and below them.",
+      "side_basis": "'L' is at the lower right of the film.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude at the project owner's request; the owner approved the download in the development chat on 15 December 2026.",
+        "origin": "figshare (Children's Dental Panoramic Radiographs Dataset)",
+        "licence": "CC0 1.0 (public domain dedication)",
+        "rights_status": "no attribution required; credited anyway (licence read from the figshare API 15 December 2026)",
+        "basis": "figshare record 21621705, described in Scientific Data, doi:10.1038/s41597-023-02237-5.",
+        "note": "File cate6_0002.png from 'Supplemental content-93', taken 15 December 2026 out of the zip on figshare, which was not downloaded whole. Fifteen files were compared; this one shows all 20 baby teeth clearly. The local copy is the original file, unchanged. The dataset's patients are aged 2 to 13; this child's own age is not given in the file. No patient details are visible.",
+        "url": "https://doi.org/10.6084/m9.figshare.21621705.v1",
+        "author": "Yifan Zhang, Fan Ye, Lingxiao Chen, Feng Xu, Xiaodiao Chen, Hongkun Wu, Yaqi Wang, Xingru Huang, Mingguo Cao, Yunxiang Li",
+        "attribution": "Not required (CC0). Suggested credit: Zhang Y et al., \"Children’s Dental Panoramic Radiographs Dataset\", figshare, doi:10.6084/m9.figshare.21621705.v1."
+      },
+      "image": {
+        "file": "xray.png",
+        "sha256": "db67df85cd400285ddfede66441a002a1dc834fcf9763596539168c1d7c7501a",
+        "bytes": 1059412,
+        "width": 2000,
+        "height": 942,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 15 December 2026, in image pixels (x right, y down). Not checked by a dentist or radiologist.",
+      "labels": [
+        {
+          "id": "tooth-55",
+          "name": "55 Upper right baby second molar",
+          "concept": null,
+          "point": [
+            732,
+            470
+          ],
+          "confidence": "clear",
+          "tag": "55",
+          "note": "Baby tooth. Adult tooth 15 (second premolar) takes its place. The 3D model has adult teeth only.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-54",
+          "name": "54 Upper right baby first molar",
+          "concept": null,
+          "point": [
+            802,
+            480
+          ],
+          "confidence": "clear",
+          "tag": "54",
+          "note": "Baby tooth. Adult tooth 14 (first premolar) takes its place. The 3D model has adult teeth only.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-53",
+          "name": "53 Upper right baby canine",
+          "concept": null,
+          "point": [
+            865,
+            500
+          ],
+          "confidence": "clear",
+          "tag": "53",
+          "note": "Baby tooth. Adult tooth 13 (canine) takes its place. The 3D model has adult teeth only.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-52",
+          "name": "52 Upper right baby lateral incisor",
+          "concept": null,
+          "point": [
+            928,
+            510
+          ],
+          "confidence": "clear",
+          "tag": "52",
+          "note": "Baby tooth. Adult tooth 12 (lateral incisor) takes its place. The 3D model has adult teeth only.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-51",
+          "name": "51 Upper right baby central incisor",
+          "concept": null,
+          "point": [
+            984,
+            525
+          ],
+          "confidence": "clear",
+          "tag": "51",
+          "note": "Baby tooth. Adult tooth 11 (central incisor) takes its place. The 3D model has adult teeth only.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-61",
+          "name": "61 Upper left baby central incisor",
+          "concept": null,
+          "point": [
+            1043,
+            525
+          ],
+          "confidence": "clear",
+          "tag": "61",
+          "note": "Baby tooth. Adult tooth 21 (central incisor) takes its place. The 3D model has adult teeth only.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-62",
+          "name": "62 Upper left baby lateral incisor",
+          "concept": null,
+          "point": [
+            1097,
+            515
+          ],
+          "confidence": "clear",
+          "tag": "62",
+          "note": "Baby tooth. Adult tooth 22 (lateral incisor) takes its place. The 3D model has adult teeth only.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-63",
+          "name": "63 Upper left baby canine",
+          "concept": null,
+          "point": [
+            1157,
+            510
+          ],
+          "confidence": "clear",
+          "tag": "63",
+          "note": "Baby tooth. Adult tooth 23 (canine) takes its place. The 3D model has adult teeth only.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-64",
+          "name": "64 Upper left baby first molar",
+          "concept": null,
+          "point": [
+            1215,
+            490
+          ],
+          "confidence": "clear",
+          "tag": "64",
+          "note": "Baby tooth. Adult tooth 24 (first premolar) takes its place. The 3D model has adult teeth only.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-65",
+          "name": "65 Upper left baby second molar",
+          "concept": null,
+          "point": [
+            1285,
+            485
+          ],
+          "confidence": "clear",
+          "tag": "65",
+          "note": "Baby tooth. Adult tooth 25 (second premolar) takes its place. The 3D model has adult teeth only.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-85",
+          "name": "85 Lower right baby second molar",
+          "concept": null,
+          "point": [
+            737,
+            560
+          ],
+          "confidence": "clear",
+          "tag": "85",
+          "note": "Baby tooth. Adult tooth 45 (second premolar) takes its place. The 3D model has adult teeth only.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-84",
+          "name": "84 Lower right baby first molar",
+          "concept": null,
+          "point": [
+            810,
+            575
+          ],
+          "confidence": "clear",
+          "tag": "84",
+          "note": "Baby tooth. Adult tooth 44 (first premolar) takes its place. The 3D model has adult teeth only.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-83",
+          "name": "83 Lower right baby canine",
+          "concept": null,
+          "point": [
+            870,
+            580
+          ],
+          "confidence": "clear",
+          "tag": "83",
+          "note": "Baby tooth. Adult tooth 43 (canine) takes its place. The 3D model has adult teeth only.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-82",
+          "name": "82 Lower right baby lateral incisor",
+          "concept": null,
+          "point": [
+            919,
+            592
+          ],
+          "confidence": "clear",
+          "tag": "82",
+          "note": "Baby tooth. Adult tooth 42 (lateral incisor) takes its place. The 3D model has adult teeth only.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-81",
+          "name": "81 Lower right baby central incisor",
+          "concept": null,
+          "point": [
+            959,
+            632
+          ],
+          "confidence": "clear",
+          "tag": "81",
+          "note": "Baby tooth. Adult tooth 41 (central incisor) takes its place. The 3D model has adult teeth only.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-71",
+          "name": "71 Lower left baby central incisor",
+          "concept": null,
+          "point": [
+            1000,
+            592
+          ],
+          "confidence": "clear",
+          "tag": "71",
+          "note": "Baby tooth. Adult tooth 31 (central incisor) takes its place. The 3D model has adult teeth only.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-72",
+          "name": "72 Lower left baby lateral incisor",
+          "concept": null,
+          "point": [
+            1040,
+            632
+          ],
+          "confidence": "clear",
+          "tag": "72",
+          "note": "Baby tooth. Adult tooth 32 (lateral incisor) takes its place. The 3D model has adult teeth only.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-73",
+          "name": "73 Lower left baby canine",
+          "concept": null,
+          "point": [
+            1087,
+            592
+          ],
+          "confidence": "clear",
+          "tag": "73",
+          "note": "Baby tooth. Adult tooth 33 (canine) takes its place. The 3D model has adult teeth only.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-74",
+          "name": "74 Lower left baby first molar",
+          "concept": null,
+          "point": [
+            1145,
+            605
+          ],
+          "confidence": "clear",
+          "tag": "74",
+          "note": "Baby tooth. Adult tooth 34 (first premolar) takes its place. The 3D model has adult teeth only.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-75",
+          "name": "75 Lower left baby second molar",
+          "concept": null,
+          "point": [
+            1222,
+            565
+          ],
+          "confidence": "clear",
+          "tag": "75",
+          "note": "Baby tooth. Adult tooth 35 (second premolar) takes its place. The 3D model has adult teeth only.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-16",
+          "name": "16 Upper right first molar (not through yet)",
+          "concept": "upper-first-molar-tooth",
+          "point": [
+            680,
+            345
+          ],
+          "confidence": "clear",
+          "tag": "16",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-15",
+          "name": "15 Upper right second premolar (not through yet)",
+          "concept": "upper-second-premolar",
+          "point": [
+            752,
+            370
+          ],
+          "confidence": "probable",
+          "tag": "15",
+          "note": "Hidden behind the roots of 55, so the position is approximate. Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-14",
+          "name": "14 Upper right first premolar (not through yet)",
+          "concept": "upper-first-premolar",
+          "point": [
+            822,
+            370
+          ],
+          "confidence": "clear",
+          "tag": "14",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-13",
+          "name": "13 Upper right canine (not through yet)",
+          "concept": "upper-canine",
+          "point": [
+            875,
+            315
+          ],
+          "confidence": "clear",
+          "tag": "13",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-12",
+          "name": "12 Upper right lateral incisor (not through yet)",
+          "concept": "upper-lateral-incisor",
+          "point": [
+            917,
+            405
+          ],
+          "confidence": "clear",
+          "tag": "12",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-11",
+          "name": "11 Upper right central incisor (not through yet)",
+          "concept": "upper-medial-incisor",
+          "point": [
+            965,
+            360
+          ],
+          "confidence": "clear",
+          "tag": "11",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-21",
+          "name": "21 Upper left central incisor (not through yet)",
+          "concept": "upper-medial-incisor",
+          "point": [
+            1045,
+            375
+          ],
+          "confidence": "clear",
+          "tag": "21",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-22",
+          "name": "22 Upper left lateral incisor (not through yet)",
+          "concept": "upper-lateral-incisor",
+          "point": [
+            1115,
+            405
+          ],
+          "confidence": "clear",
+          "tag": "22",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-23",
+          "name": "23 Upper left canine (not through yet)",
+          "concept": "upper-canine",
+          "point": [
+            1162,
+            325
+          ],
+          "confidence": "clear",
+          "tag": "23",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-24",
+          "name": "24 Upper left first premolar (not through yet)",
+          "concept": "upper-first-premolar",
+          "point": [
+            1207,
+            395
+          ],
+          "confidence": "clear",
+          "tag": "24",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-25",
+          "name": "25 Upper left second premolar (not through yet)",
+          "concept": "upper-second-premolar",
+          "point": [
+            1262,
+            372
+          ],
+          "confidence": "probable",
+          "tag": "25",
+          "note": "Hidden behind the roots of 65, so the position is approximate. Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-26",
+          "name": "26 Upper left first molar (not through yet)",
+          "concept": "upper-first-molar-tooth",
+          "point": [
+            1340,
+            365
+          ],
+          "confidence": "clear",
+          "tag": "26",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-46",
+          "name": "46 Lower right first molar (not through yet)",
+          "concept": "lower-first-molar-tooth",
+          "point": [
+            607,
+            615
+          ],
+          "confidence": "clear",
+          "tag": "46",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-45",
+          "name": "45 Lower right second premolar (not through yet)",
+          "concept": "lower-second-premolar",
+          "point": [
+            685,
+            685
+          ],
+          "confidence": "clear",
+          "tag": "45",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-44",
+          "name": "44 Lower right first premolar (not through yet)",
+          "concept": "lower-first-premolar",
+          "point": [
+            785,
+            710
+          ],
+          "confidence": "clear",
+          "tag": "44",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-43",
+          "name": "43 Lower right canine (not through yet)",
+          "concept": "lower-canine",
+          "point": [
+            832,
+            775
+          ],
+          "confidence": "clear",
+          "tag": "43",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-42",
+          "name": "42 Lower right lateral incisor (not through yet)",
+          "concept": "lower-lateral-incisor",
+          "point": [
+            890,
+            725
+          ],
+          "confidence": "clear",
+          "tag": "42",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-41",
+          "name": "41 Lower right central incisor (not through yet)",
+          "concept": "lower-medial-incisor",
+          "point": [
+            940,
+            770
+          ],
+          "confidence": "clear",
+          "tag": "41",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-31",
+          "name": "31 Lower left central incisor (not through yet)",
+          "concept": "lower-medial-incisor",
+          "point": [
+            987,
+            725
+          ],
+          "confidence": "clear",
+          "tag": "31",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-32",
+          "name": "32 Lower left lateral incisor (not through yet)",
+          "concept": "lower-lateral-incisor",
+          "point": [
+            1032,
+            770
+          ],
+          "confidence": "clear",
+          "tag": "32",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-33",
+          "name": "33 Lower left canine (not through yet)",
+          "concept": "lower-canine",
+          "point": [
+            1084,
+            780
+          ],
+          "confidence": "clear",
+          "tag": "33",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-34",
+          "name": "34 Lower left first premolar (not through yet)",
+          "concept": "lower-first-premolar",
+          "point": [
+            1155,
+            730
+          ],
+          "confidence": "clear",
+          "tag": "34",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-35",
+          "name": "35 Lower left second premolar (not through yet)",
+          "concept": "lower-second-premolar",
+          "point": [
+            1255,
+            695
+          ],
+          "confidence": "clear",
+          "tag": "35",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-36",
+          "name": "36 Lower left first molar (not through yet)",
+          "concept": "lower-first-molar-tooth",
+          "point": [
+            1360,
+            630
+          ],
+          "confidence": "clear",
+          "tag": "36",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "condyle-right",
+          "name": "Condyle of the mandible (right)",
+          "concept": "mandible",
+          "point": [
+            300,
+            290
+          ],
+          "confidence": "probable",
+          "side": "right"
+        },
+        {
+          "id": "condyle-left",
+          "name": "Condyle of the mandible (left)",
+          "concept": "mandible",
+          "point": [
+            1690,
+            285
+          ],
+          "confidence": "probable",
+          "side": "left"
+        },
+        {
+          "id": "ramus-right",
+          "name": "Ramus of the mandible (right)",
+          "concept": "mandible",
+          "point": [
+            400,
+            560
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "ramus-left",
+          "name": "Ramus of the mandible (left)",
+          "concept": "mandible",
+          "point": [
+            1570,
+            560
+          ],
+          "confidence": "clear",
+          "side": "left"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions",
+        "Named reviewer: confirm the tooth numbers"
+      ]
+    },
+    {
+      "id": "dental-xr-opg-child-2",
+      "region": "dental",
+      "side": "both",
+      "view": "Child OPG (age 9): baby and adult teeth",
+      "view_note": "One image that sweeps round both jaws, so the patient's right is on the viewer's left. Baby teeth are numbered 51 to 85 and adult teeth 11 to 48 (FDI). Nine baby teeth are left; the rest have been replaced by adult teeth.",
+      "side_basis": "No side marker is visible; the usual display is assumed (patient right on the viewer’s left).",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude at the project owner's request; the owner approved the download in the development chat on 15 December 2026.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC BY 3.0 (Creative Commons Attribution 3.0 Unported)",
+        "rights_status": "attribution required (licence checked through the Commons API 15 December 2026)",
+        "basis": "Commons file page: CC BY 3.0, author Coronation Dental Specialty Group.",
+        "note": "Downloaded 15 December 2026 from upload.wikimedia.org (SHA-1 d4f878981dc30252147bf6a3722c032103631666). The local copy is the original file, unchanged. Commons description: a 9-year-old in mixed dentition. No patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:Mixed_dentition_pan.jpg",
+        "author": "Coronation Dental Specialty Group",
+        "attribution": "Required. Credit: Coronation Dental Specialty Group, \"Mixed dentition pan.jpg\", Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "ff5b73af8507711614fad1a8c6ccf4fa2080febd980c72ac4df5a9e086ca2409",
+        "bytes": 1234233,
+        "width": 2699,
+        "height": 1136,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 15 December 2026, in image pixels (x right, y down). Not checked by a dentist or radiologist.",
+      "labels": [
+        {
+          "id": "tooth-55",
+          "name": "55 Upper right baby second molar",
+          "concept": null,
+          "point": [
+            905,
+            610
+          ],
+          "confidence": "clear",
+          "tag": "55",
+          "note": "There is a bright filling where 54 and 55 meet. Baby tooth. Adult tooth 15 (second premolar) takes its place. The 3D model has adult teeth only.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-54",
+          "name": "54 Upper right baby first molar",
+          "concept": null,
+          "point": [
+            1003,
+            610
+          ],
+          "confidence": "clear",
+          "tag": "54",
+          "note": "There is a bright filling where 54 and 55 meet. Baby tooth. Adult tooth 14 (first premolar) takes its place. The 3D model has adult teeth only.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-53",
+          "name": "53 Upper right baby canine",
+          "concept": null,
+          "point": [
+            1078,
+            610
+          ],
+          "confidence": "clear",
+          "tag": "53",
+          "note": "Baby tooth. Adult tooth 13 (canine) takes its place. The 3D model has adult teeth only.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-63",
+          "name": "63 Upper left baby canine",
+          "concept": null,
+          "point": [
+            1553,
+            610
+          ],
+          "confidence": "clear",
+          "tag": "63",
+          "note": "Baby tooth. Adult tooth 23 (canine) takes its place. The 3D model has adult teeth only.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-64",
+          "name": "64 Upper left baby first molar",
+          "concept": null,
+          "point": [
+            1635,
+            610
+          ],
+          "confidence": "clear",
+          "tag": "64",
+          "note": "Baby tooth. Adult tooth 24 (first premolar) takes its place. The 3D model has adult teeth only.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-65",
+          "name": "65 Upper left baby second molar",
+          "concept": null,
+          "point": [
+            1753,
+            610
+          ],
+          "confidence": "clear",
+          "tag": "65",
+          "note": "Baby tooth. Adult tooth 25 (second premolar) takes its place. The 3D model has adult teeth only.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-85",
+          "name": "85 Lower right baby second molar",
+          "concept": null,
+          "point": [
+            975,
+            727
+          ],
+          "confidence": "clear",
+          "tag": "85",
+          "note": "Baby tooth. Adult tooth 45 (second premolar) takes its place. The 3D model has adult teeth only.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-74",
+          "name": "74 Lower left baby first molar",
+          "concept": null,
+          "point": [
+            1557,
+            732
+          ],
+          "confidence": "clear",
+          "tag": "74",
+          "note": "Baby tooth. Adult tooth 34 (first premolar) takes its place. The 3D model has adult teeth only.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-75",
+          "name": "75 Lower left baby second molar",
+          "concept": null,
+          "point": [
+            1671,
+            732
+          ],
+          "confidence": "clear",
+          "tag": "75",
+          "note": "Baby tooth. Adult tooth 35 (second premolar) takes its place. The 3D model has adult teeth only.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-18",
+          "name": "18 Upper right wisdom tooth (third molar) (not through yet)",
+          "concept": null,
+          "point": [
+            612,
+            391
+          ],
+          "confidence": "clear",
+          "tag": "18",
+          "note": "Adult tooth still forming in the jaw. The 3D model has no wisdom teeth.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-17",
+          "name": "17 Upper right second molar (not through yet)",
+          "concept": "upper-second-molar-tooth",
+          "point": [
+            705,
+            464
+          ],
+          "confidence": "clear",
+          "tag": "17",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-16",
+          "name": "16 Upper right first molar",
+          "concept": "upper-first-molar-tooth",
+          "point": [
+            800,
+            600
+          ],
+          "confidence": "clear",
+          "tag": "16",
+          "side": "right"
+        },
+        {
+          "id": "tooth-15",
+          "name": "15 Upper right second premolar (not through yet)",
+          "concept": "upper-second-premolar",
+          "point": [
+            912,
+            495
+          ],
+          "confidence": "clear",
+          "tag": "15",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-14",
+          "name": "14 Upper right first premolar (not through yet)",
+          "concept": "upper-first-premolar",
+          "point": [
+            996,
+            505
+          ],
+          "confidence": "clear",
+          "tag": "14",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-13",
+          "name": "13 Upper right canine (not through yet)",
+          "concept": "upper-canine",
+          "point": [
+            1107,
+            482
+          ],
+          "confidence": "clear",
+          "tag": "13",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-12",
+          "name": "12 Upper right lateral incisor",
+          "concept": "upper-lateral-incisor",
+          "point": [
+            1157,
+            600
+          ],
+          "confidence": "clear",
+          "tag": "12",
+          "side": "right"
+        },
+        {
+          "id": "tooth-11",
+          "name": "11 Upper right central incisor",
+          "concept": "upper-medial-incisor",
+          "point": [
+            1251,
+            590
+          ],
+          "confidence": "clear",
+          "tag": "11",
+          "side": "right"
+        },
+        {
+          "id": "tooth-21",
+          "name": "21 Upper left central incisor",
+          "concept": "upper-medial-incisor",
+          "point": [
+            1362,
+            590
+          ],
+          "confidence": "clear",
+          "tag": "21",
+          "side": "left"
+        },
+        {
+          "id": "tooth-22",
+          "name": "22 Upper left lateral incisor",
+          "concept": "upper-lateral-incisor",
+          "point": [
+            1471,
+            600
+          ],
+          "confidence": "clear",
+          "tag": "22",
+          "side": "left"
+        },
+        {
+          "id": "tooth-23",
+          "name": "23 Upper left canine (not through yet)",
+          "concept": "upper-canine",
+          "point": [
+            1516,
+            491
+          ],
+          "confidence": "clear",
+          "tag": "23",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-24",
+          "name": "24 Upper left first premolar (not through yet)",
+          "concept": "upper-first-premolar",
+          "point": [
+            1635,
+            505
+          ],
+          "confidence": "clear",
+          "tag": "24",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-25",
+          "name": "25 Upper left second premolar (not through yet)",
+          "concept": "upper-second-premolar",
+          "point": [
+            1744,
+            500
+          ],
+          "confidence": "clear",
+          "tag": "25",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-26",
+          "name": "26 Upper left first molar",
+          "concept": "upper-first-molar-tooth",
+          "point": [
+            1880,
+            600
+          ],
+          "confidence": "clear",
+          "tag": "26",
+          "side": "left"
+        },
+        {
+          "id": "tooth-27",
+          "name": "27 Upper left second molar (not through yet)",
+          "concept": "upper-second-molar-tooth",
+          "point": [
+            1994,
+            473
+          ],
+          "confidence": "clear",
+          "tag": "27",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-28",
+          "name": "28 Upper left wisdom tooth (third molar) (not through yet)",
+          "concept": null,
+          "point": [
+            2089,
+            400
+          ],
+          "confidence": "clear",
+          "tag": "28",
+          "note": "Adult tooth still forming in the jaw. The 3D model has no wisdom teeth.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-48",
+          "name": "48 Lower right wisdom tooth (third molar) (not through yet)",
+          "concept": null,
+          "point": [
+            562,
+            709
+          ],
+          "confidence": "probable",
+          "tag": "48",
+          "note": "Early bud: only the outline shows. Adult tooth still forming in the jaw. The 3D model has no wisdom teeth.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-47",
+          "name": "47 Lower right second molar (not through yet)",
+          "concept": "lower-second-molar-tooth",
+          "point": [
+            694,
+            782
+          ],
+          "confidence": "clear",
+          "tag": "47",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-46",
+          "name": "46 Lower right first molar",
+          "concept": "lower-first-molar-tooth",
+          "point": [
+            839,
+            718
+          ],
+          "confidence": "clear",
+          "tag": "46",
+          "side": "right"
+        },
+        {
+          "id": "tooth-45",
+          "name": "45 Lower right second premolar (not through yet)",
+          "concept": "lower-second-premolar",
+          "point": [
+            962,
+            845
+          ],
+          "confidence": "clear",
+          "tag": "45",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "right"
+        },
+        {
+          "id": "tooth-44",
+          "name": "44 Lower right first premolar",
+          "concept": "lower-first-premolar",
+          "point": [
+            1069,
+            736
+          ],
+          "confidence": "clear",
+          "tag": "44",
+          "side": "right"
+        },
+        {
+          "id": "tooth-43",
+          "name": "43 Lower right canine",
+          "concept": "lower-canine",
+          "point": [
+            1153,
+            727
+          ],
+          "confidence": "clear",
+          "tag": "43",
+          "side": "right"
+        },
+        {
+          "id": "tooth-42",
+          "name": "42 Lower right lateral incisor",
+          "concept": "lower-lateral-incisor",
+          "point": [
+            1222,
+            762
+          ],
+          "confidence": "clear",
+          "tag": "42",
+          "side": "right"
+        },
+        {
+          "id": "tooth-41",
+          "name": "41 Lower right central incisor",
+          "concept": "lower-medial-incisor",
+          "point": [
+            1287,
+            718
+          ],
+          "confidence": "clear",
+          "tag": "41",
+          "side": "right"
+        },
+        {
+          "id": "tooth-31",
+          "name": "31 Lower left central incisor",
+          "concept": "lower-medial-incisor",
+          "point": [
+            1348,
+            762
+          ],
+          "confidence": "clear",
+          "tag": "31",
+          "side": "left"
+        },
+        {
+          "id": "tooth-32",
+          "name": "32 Lower left lateral incisor",
+          "concept": "lower-lateral-incisor",
+          "point": [
+            1413,
+            718
+          ],
+          "confidence": "clear",
+          "tag": "32",
+          "side": "left"
+        },
+        {
+          "id": "tooth-33",
+          "name": "33 Lower left canine",
+          "concept": "lower-canine",
+          "point": [
+            1480,
+            740
+          ],
+          "confidence": "clear",
+          "tag": "33",
+          "side": "left"
+        },
+        {
+          "id": "tooth-34",
+          "name": "34 Lower left first premolar (not through yet)",
+          "concept": "lower-first-premolar",
+          "point": [
+            1585,
+            864
+          ],
+          "confidence": "clear",
+          "tag": "34",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-35",
+          "name": "35 Lower left second premolar (not through yet)",
+          "concept": "lower-second-premolar",
+          "point": [
+            1698,
+            882
+          ],
+          "confidence": "clear",
+          "tag": "35",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-36",
+          "name": "36 Lower left first molar",
+          "concept": "lower-first-molar-tooth",
+          "point": [
+            1825,
+            736
+          ],
+          "confidence": "clear",
+          "tag": "36",
+          "side": "left"
+        },
+        {
+          "id": "tooth-37",
+          "name": "37 Lower left second molar (not through yet)",
+          "concept": "lower-second-molar-tooth",
+          "point": [
+            2016,
+            791
+          ],
+          "confidence": "clear",
+          "tag": "37",
+          "note": "Adult tooth still forming in the jaw.",
+          "side": "left"
+        },
+        {
+          "id": "tooth-38",
+          "name": "38 Lower left wisdom tooth (third molar) (not through yet)",
+          "concept": null,
+          "point": [
+            2162,
+            718
+          ],
+          "confidence": "probable",
+          "tag": "38",
+          "note": "Faint: early bud. Adult tooth still forming in the jaw. The 3D model has no wisdom teeth.",
+          "side": "left"
+        },
+        {
+          "id": "condyle-right",
+          "name": "Condyle of the mandible (right)",
+          "concept": "mandible",
+          "point": [
+            225,
+            330
+          ],
+          "confidence": "probable",
+          "side": "right"
+        },
+        {
+          "id": "ramus-right",
+          "name": "Ramus of the mandible (right)",
+          "concept": "mandible",
+          "point": [
+            300,
+            555
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "ramus-left",
+          "name": "Ramus of the mandible (left)",
+          "concept": "mandible",
+          "point": [
+            2430,
+            555
+          ],
+          "confidence": "clear",
+          "side": "left"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions",
+        "Named reviewer: confirm the tooth numbers",
+        "Named reviewer: confirm left and right; no marker on the film"
+      ]
+    },
+    {
+      "id": "dental-xr-ceph-1",
+      "region": "dental",
+      "side": "both",
+      "view": "Lateral ceph: anatomy",
+      "view_note": "Side view; the face points to the viewer's right. Taken with the head held still at a fixed distance, so sizes and angles can be compared between visits.",
+      "side_basis": "Both sides overlap on a side view. No side marker is visible.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude at the project owner's request; the owner approved the download in the development chat on 15 December 2026.",
+        "origin": "figshare (Aariz dataset)",
+        "licence": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+        "rights_status": "attribution required (licence read from the DataCite record and the paper 15 December 2026; the licence field in the figshare API was blank)",
+        "basis": "Aariz cephalometric dataset, doi:10.6084/m9.figshare.27986417.v1, described in Scientific Data, doi:10.1038/s41597-025-05542-3. The paper reports written patient consent.",
+        "note": "File cl7ww1jcm9cdc084f9lqu9qpa.bmp, taken 15 December 2026 out of the zip on figshare, which was not downloaded whole. Twelve files were compared; four with blurred patient text along the bottom were ruled out. The local copy is the same image saved as PNG without loss. Device Rotograph EVO, 0.135 mm per pixel. No patient details are visible.",
+        "url": "https://doi.org/10.6084/m9.figshare.27986417.v1",
+        "author": "Muhammad Anwaar Khalid, Kanwal Zulfiqar, Ulfat Bashir, Areeba Shaheen, Rida Iqbal, Zarnab Rizwan, Ghina Rizwan, Muhammad Moazam Fraz",
+        "attribution": "Required. Credit: Khalid MA, Zulfiqar K, Bashir U et al., Aariz cephalometric dataset, figshare, doi:10.6084/m9.figshare.27986417.v1, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), and the paper doi:10.1038/s41597-025-05542-3."
+      },
+      "image": {
+        "file": "xray.png",
+        "sha256": "07dbc730baa6860cf9aa5d1f8469d8f0e8da6ee0a29af0b7161af695b839e89e",
+        "bytes": 1650925,
+        "width": 2198,
+        "height": 2719,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 15 December 2026, in image pixels (x right, y down). Not checked by a dentist or radiologist.",
+      "labels": [
+        {
+          "id": "frontal-sinus",
+          "name": "Frontal sinus",
+          "concept": "frontal-bone",
+          "point": [
+            1480,
+            680
+          ],
+          "confidence": "clear",
+          "note": "Air space in the forehead bone."
+        },
+        {
+          "id": "sella",
+          "name": "Sella turcica",
+          "concept": "sphenoid-bone",
+          "point": [
+            655,
+            950
+          ],
+          "confidence": "clear",
+          "note": "The hollow that holds the pituitary gland."
+        },
+        {
+          "id": "sphenoid-sinus",
+          "name": "Sphenoid sinus",
+          "concept": "sphenoid-bone",
+          "point": [
+            735,
+            1025
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "nasal-bone",
+          "name": "Nasal bone",
+          "concept": "nasal-bone",
+          "point": [
+            1565,
+            905
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "maxillary-sinus",
+          "name": "Maxillary sinus",
+          "concept": "maxilla",
+          "point": [
+            1120,
+            1270
+          ],
+          "confidence": "clear",
+          "note": "Both sinuses overlap on a side view."
+        },
+        {
+          "id": "hard-palate",
+          "name": "Hard palate",
+          "concept": "maxilla",
+          "point": [
+            1200,
+            1397
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "soft-palate",
+          "name": "Soft palate",
+          "concept": "soft-palate",
+          "point": [
+            790,
+            1445
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "nasopharynx",
+          "name": "Nasopharynx (air)",
+          "concept": "nasopharynx",
+          "point": [
+            740,
+            1345
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "oropharynx",
+          "name": "Oropharynx (air)",
+          "concept": "oropharynx",
+          "point": [
+            612,
+            1700
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "ramus",
+          "name": "Ramus of the mandible",
+          "concept": "mandible",
+          "point": [
+            740,
+            1700
+          ],
+          "confidence": "clear",
+          "note": "Both sides overlap."
+        },
+        {
+          "id": "body",
+          "name": "Body of the mandible",
+          "concept": "mandible",
+          "point": [
+            1150,
+            1960
+          ],
+          "confidence": "clear",
+          "note": "Both sides overlap."
+        },
+        {
+          "id": "chin",
+          "name": "Chin (mandibular symphysis)",
+          "concept": "mandible",
+          "point": [
+            1390,
+            1990
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "upper-incisor",
+          "name": "Upper incisor",
+          "concept": "upper-medial-incisor",
+          "point": [
+            1600,
+            1600
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lower-incisor",
+          "name": "Lower incisor",
+          "concept": "lower-medial-incisor",
+          "point": [
+            1470,
+            1760
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "upper-molar-1",
+          "name": "Upper first molar",
+          "concept": "upper-first-molar-tooth",
+          "point": [
+            1140,
+            1590
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "upper-molar-2",
+          "name": "Upper second molar",
+          "concept": "upper-second-molar-tooth",
+          "point": [
+            1000,
+            1540
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lower-molar-1",
+          "name": "Lower first molar",
+          "concept": "lower-first-molar-tooth",
+          "point": [
+            1100,
+            1705
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lower-molar-2",
+          "name": "Lower second molar",
+          "concept": "lower-second-molar-tooth",
+          "point": [
+            935,
+            1685
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "hyoid",
+          "name": "Hyoid bone",
+          "concept": "hyoid-bone",
+          "point": [
+            845,
+            2190
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "atlas",
+          "name": "Atlas (C1), back arch",
+          "concept": "atlas-c1",
+          "point": [
+            70,
+            1690
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "axis",
+          "name": "Axis (C2)",
+          "concept": "axis-c2",
+          "point": [
+            440,
+            1760
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "c3",
+          "name": "Third neck vertebra (C3)",
+          "concept": "vertebra-c3",
+          "point": [
+            480,
+            1970
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "c4",
+          "name": "Fourth neck vertebra (C4)",
+          "concept": "vertebra-c4",
+          "point": [
+            440,
+            2170
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "ear-rods",
+          "name": "Ear rods (not anatomy)",
+          "concept": null,
+          "point": [
+            395,
+            1255
+          ],
+          "confidence": "clear",
+          "note": "They sit in the ears and hold the head still, so films can be compared."
+        },
+        {
+          "id": "forehead-rest",
+          "name": "Forehead rest with ruler (not anatomy)",
+          "concept": null,
+          "point": [
+            1800,
+            790
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "metal",
+          "name": "Metal object, probably jewellery (not anatomy)",
+          "concept": null,
+          "point": [
+            430,
+            1500
+          ],
+          "confidence": "probable"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
+    },
+    {
+      "id": "dental-xr-ceph-1-landmarks",
+      "region": "dental",
+      "side": "both",
+      "view": "Lateral ceph: measuring points",
+      "view_note": "Side view; the face points to the viewer's right. The same film as the anatomy view, with the 29 points orthodontists use for measuring.",
+      "side_basis": "Both sides overlap on a side view. No side marker is visible.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude at the project owner's request; the owner approved the download in the development chat on 15 December 2026.",
+        "origin": "figshare (Aariz dataset)",
+        "licence": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+        "rights_status": "attribution required (licence read from the DataCite record and the paper 15 December 2026; the licence field in the figshare API was blank)",
+        "basis": "Aariz cephalometric dataset, doi:10.6084/m9.figshare.27986417.v1, described in Scientific Data, doi:10.1038/s41597-025-05542-3. The paper reports written patient consent.",
+        "note": "File cl7ww1jcm9cdc084f9lqu9qpa.bmp, taken 15 December 2026 out of the zip on figshare, which was not downloaded whole. Twelve files were compared; four with blurred patient text along the bottom were ruled out. The local copy is the same image saved as PNG without loss. Device Rotograph EVO, 0.135 mm per pixel. No patient details are visible.",
+        "url": "https://doi.org/10.6084/m9.figshare.27986417.v1",
+        "author": "Muhammad Anwaar Khalid, Kanwal Zulfiqar, Ulfat Bashir, Areeba Shaheen, Rida Iqbal, Zarnab Rizwan, Ghina Rizwan, Muhammad Moazam Fraz",
+        "attribution": "Required. Credit: Khalid MA, Zulfiqar K, Bashir U et al., Aariz cephalometric dataset, figshare, doi:10.6084/m9.figshare.27986417.v1, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), and the paper doi:10.1038/s41597-025-05542-3."
+      },
+      "image": {
+        "file": "xray.png",
+        "sha256": "07dbc730baa6860cf9aa5d1f8469d8f0e8da6ee0a29af0b7161af695b839e89e",
+        "bytes": 1650925,
+        "width": 2198,
+        "height": 2719,
+        "colour_tinted": false
+      },
+      "labels_note": "Points come from the dataset: placed by its senior orthodontists, not by AI. \"Clear\" means its junior orthodontists agreed within 2 mm; \"probable\" means they differed by more. Most of the junior points are identical to the senior ones, so this is not a fully separate check. Names and notes written by Claude (AI).",
+      "labels": [
+        {
+          "id": "a",
+          "name": "A point (A)",
+          "concept": "maxilla",
+          "point": [
+            1481,
+            1448
+          ],
+          "confidence": "clear",
+          "tag": "A",
+          "note": "Deepest point on the front of the upper jaw."
+        },
+        {
+          "id": "ans",
+          "name": "Anterior nasal spine (ANS)",
+          "concept": "maxilla",
+          "point": [
+            1511,
+            1422
+          ],
+          "confidence": "clear",
+          "tag": "ANS",
+          "note": "Front tip of the hard palate."
+        },
+        {
+          "id": "b",
+          "name": "B point (B)",
+          "concept": "mandible",
+          "point": [
+            1417,
+            1895
+          ],
+          "confidence": "probable",
+          "tag": "B",
+          "note": "Deepest point on the front of the lower jaw. The two groups of orthodontists differ by 4 mm here."
+        },
+        {
+          "id": "me",
+          "name": "Menton (Me)",
+          "concept": "mandible",
+          "point": [
+            1414,
+            2105
+          ],
+          "confidence": "probable",
+          "tag": "Me",
+          "note": "Lowest point of the chin. The two groups of orthodontists differ by 5 mm here."
+        },
+        {
+          "id": "n",
+          "name": "Nasion (N)",
+          "concept": "nasal-bone",
+          "point": [
+            1510,
+            779
+          ],
+          "confidence": "clear",
+          "tag": "N",
+          "note": "Where the forehead bone meets the nasal bones."
+        },
+        {
+          "id": "or",
+          "name": "Orbitale (Or)",
+          "concept": "maxilla",
+          "point": [
+            1374,
+            1114
+          ],
+          "confidence": "clear",
+          "tag": "Or",
+          "note": "Lowest point of the rim of the eye socket."
+        },
+        {
+          "id": "pog",
+          "name": "Pogonion (Pog)",
+          "concept": "mandible",
+          "point": [
+            1450,
+            1990
+          ],
+          "confidence": "clear",
+          "tag": "Pog",
+          "note": "Most forward point of the bony chin."
+        },
+        {
+          "id": "pns",
+          "name": "Posterior nasal spine (PNS)",
+          "concept": "palatine-bone",
+          "point": [
+            946,
+            1431
+          ],
+          "confidence": "clear",
+          "tag": "PNS",
+          "note": "Back tip of the hard palate."
+        },
+        {
+          "id": "pn",
+          "name": "Pronasale (nose tip)",
+          "concept": null,
+          "point": [
+            1870,
+            1331
+          ],
+          "confidence": "clear",
+          "tag": "Pn"
+        },
+        {
+          "id": "r",
+          "name": "Ramus point (R)",
+          "concept": "mandible",
+          "point": [
+            554,
+            1546
+          ],
+          "confidence": "clear",
+          "tag": "R",
+          "note": "A point on the back edge of the ramus."
+        },
+        {
+          "id": "s",
+          "name": "Sella (S)",
+          "concept": "sphenoid-bone",
+          "point": [
+            660,
+            952
+          ],
+          "confidence": "clear",
+          "tag": "S",
+          "note": "Centre of the hollow for the pituitary gland."
+        },
+        {
+          "id": "ar",
+          "name": "Articulare (Ar)",
+          "concept": "mandible",
+          "point": [
+            495,
+            1312
+          ],
+          "confidence": "probable",
+          "tag": "Ar",
+          "note": "Where the back of the jaw crosses the skull base. The two groups of orthodontists differ by 6 mm here."
+        },
+        {
+          "id": "co",
+          "name": "Condylion (Co)",
+          "concept": "mandible",
+          "point": [
+            529,
+            1172
+          ],
+          "confidence": "clear",
+          "tag": "Co",
+          "note": "Top of the jaw condyle."
+        },
+        {
+          "id": "gn",
+          "name": "Gnathion (Gn)",
+          "concept": "mandible",
+          "point": [
+            1445,
+            2059
+          ],
+          "confidence": "clear",
+          "tag": "Gn",
+          "note": "Between Pogonion and Menton."
+        },
+        {
+          "id": "go",
+          "name": "Gonion (Go)",
+          "concept": "mandible",
+          "point": [
+            633,
+            1864
+          ],
+          "confidence": "clear",
+          "tag": "Go",
+          "note": "Corner of the jaw angle."
+        },
+        {
+          "id": "po",
+          "name": "Porion (Po)",
+          "concept": "temporal-bone",
+          "point": [
+            412,
+            1165
+          ],
+          "confidence": "probable",
+          "tag": "Po",
+          "note": "Top of the ear canal. The two groups of orthodontists differ by 3 mm here."
+        },
+        {
+          "id": "lpm",
+          "name": "Lower second premolar, cusp tip (LPM)",
+          "concept": "lower-second-premolar",
+          "point": [
+            1222,
+            1679
+          ],
+          "confidence": "clear",
+          "tag": "LPM"
+        },
+        {
+          "id": "lit",
+          "name": "Lower incisor, tip (LIT)",
+          "concept": "lower-medial-incisor",
+          "point": [
+            1530,
+            1653
+          ],
+          "confidence": "clear",
+          "tag": "LIT"
+        },
+        {
+          "id": "lmt",
+          "name": "Lower molar, cusp tip (LMT)",
+          "concept": "lower-first-molar-tooth",
+          "point": [
+            1153,
+            1672
+          ],
+          "confidence": "clear",
+          "tag": "LMT"
+        },
+        {
+          "id": "upm",
+          "name": "Upper second premolar, cusp tip (UPM)",
+          "concept": "upper-second-premolar",
+          "point": [
+            1267,
+            1676
+          ],
+          "confidence": "clear",
+          "tag": "UPM"
+        },
+        {
+          "id": "uia",
+          "name": "Upper incisor, root tip (UIA)",
+          "concept": "upper-medial-incisor",
+          "point": [
+            1438,
+            1453
+          ],
+          "confidence": "probable",
+          "tag": "UIA",
+          "note": "The two groups of orthodontists differ by 3 mm here."
+        },
+        {
+          "id": "uit",
+          "name": "Upper incisor, tip (UIT)",
+          "concept": "upper-medial-incisor",
+          "point": [
+            1653,
+            1684
+          ],
+          "confidence": "clear",
+          "tag": "UIT"
+        },
+        {
+          "id": "umt",
+          "name": "Upper molar, cusp tip (UMT)",
+          "concept": "upper-first-molar-tooth",
+          "point": [
+            1181,
+            1645
+          ],
+          "confidence": "clear",
+          "tag": "UMT"
+        },
+        {
+          "id": "lia",
+          "name": "Lower incisor, root tip (LIA)",
+          "concept": "lower-medial-incisor",
+          "point": [
+            1336,
+            1893
+          ],
+          "confidence": "clear",
+          "tag": "LIA"
+        },
+        {
+          "id": "li",
+          "name": "Labrale inferius (lower lip)",
+          "concept": null,
+          "point": [
+            1698,
+            1748
+          ],
+          "confidence": "clear",
+          "tag": "Li"
+        },
+        {
+          "id": "ls",
+          "name": "Labrale superius (upper lip)",
+          "concept": null,
+          "point": [
+            1774,
+            1600
+          ],
+          "confidence": "clear",
+          "tag": "Ls"
+        },
+        {
+          "id": "st-n",
+          "name": "Soft tissue nasion (N’)",
+          "concept": null,
+          "point": [
+            1584,
+            807
+          ],
+          "confidence": "clear",
+          "tag": "N’",
+          "note": "Skin over nasion."
+        },
+        {
+          "id": "st-pog",
+          "name": "Soft tissue pogonion (Pog’)",
+          "concept": null,
+          "point": [
+            1601,
+            1976
+          ],
+          "confidence": "clear",
+          "tag": "Pog’",
+          "note": "Skin over the bony chin."
+        },
+        {
+          "id": "sn",
+          "name": "Subnasale (Sn)",
+          "concept": null,
+          "point": [
+            1722,
+            1457
+          ],
+          "confidence": "clear",
+          "tag": "Sn",
+          "note": "Where the nose meets the upper lip."
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
     }
   ]
 }

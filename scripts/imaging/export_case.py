@@ -134,6 +134,7 @@ def main():
         table.append({
             "value": k,
             "label": entry["label"],
+            **({"name": entry["name"]} if entry.get("name") else {}),  # shown as it is, e.g. with the tooth number
             "side": entry["side"],
             "targets": [{"concept": t["concept"], "concept_in_model": in_region(t)}
                         for t in sorted(entry["targets"], key=lambda t: not in_region(t))],

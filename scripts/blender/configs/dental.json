@@ -1,0 +1,20 @@
+{
+  "id": "dental",
+  "description": "Teeth, gums, jaws, jaw joint, chewing muscles, floor of the mouth, salivary glands, and the nerves and vessels of the teeth, with the skull and upper neck bones for reading an OPG and a lateral ceph.",
+  "side": "both",
+  "bbox_min": [
+    -0.2,
+    -0.25,
+    1.4
+  ],
+  "bbox_max": [
+    0.2,
+    0.2,
+    1.8
+  ],
+  "include_collections": [],
+  "include_name_regex": "^(Upper medial incisor|Upper lateral incisor|Upper canine|Upper first premolar|Upper second premolar|Upper first molar tooth|Upper second molar tooth|Lower medial incisor|Lower lateral incisor|Lower canine|Lower first premolar|Lower second premolar|Lower first molar tooth|Lower second molar tooth|Gingiva|Mandible|Maxilla|Palatine bone|Zygomatic bone|Temporal bone|Sphenoid bone|Frontal bone|Nasal bone|Ethmoid bone|Vomer|Inferior nasal concha bone|Lacrimal bone|Occipital bone|Parietal bone|Hyoid bone|Atlas \\(C1\\)|Axis \\(C2\\)|Vertebra C3|Vertebra C4|Articular capsule of temporomandibular joint|Articular disc of temporomandibular joint|Lateral temporomandibular ligament|Sphenomandibular ligament|Stylomandibular ligament|Superficial part of masseter|Deep part of masseter|Temporalis muscle|Medial pterygoid muscle|Superior head of lateral pterygoid muscle|Inferior head of lateral pterygoid muscle|Bucinator|Orbicularis oris muscle|Mentalis muscle|Depressor labii inferioris|Depressor anguli oris|Levator labii superioris|Levator anguli oris|Anterior belly of digastric muscle|Intermediate tendon of digastric muscle|Posterior belly of digastric muscle|Mylohyoid muscle|Geniohyoid muscle|Genioglossus muscle|Hyoglossus muscle|Stylohyoid muscle|Tongue|Soft palate|Uvula of palate|Palatine tonsil|Parotid gland|\\(Accessory parotid gland\\)|Parotid duct|Submandibular gland|Submandibular duct|Sublingual gland|Nasopharynx|Oropharynx|Trigeminal nerve \\(V\\)|Maxillary nerve|Anterior division of mandibular nerve|Posterior division of mandibular nerve|Inferior alveolar nerve|Mental nerve|Lingual nerve|Buccal nerve|Nerve to mylohyoid muscle|Facial nerve \\(VII\\)|Hypoglossal nerve \\(XII\\)|External carotid artery|Maxillary artery|Inferior alveolar artery|Mental branch of inferior alveolar artery|Mylohyoid branch of inferior alveolar artery|Posterior superior alveolar artery|Infra-orbital artery|Descending palatine artery|Greater palatine artery|Buccal artery|Facial artery|Submental artery|Maxillary veins|Retromandibular vein|Facial vein|Lingual vein|Submental vein)(\\.[lr])?$",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "max_subsurf_level": 1,
+  "output": "assets/models/regions/dental.glb"
+}

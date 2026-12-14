@@ -10,9 +10,14 @@
 .xr-pin circle { fill: #72da7a; stroke: #1a1a1a; stroke-width: 1.5; }
 .xr-pin rect { fill: rgba(20, 24, 18, .82); stroke: #72da7a; stroke-width: 1; }
 .xr-pin text { fill: #fff; }
+.xr-pin.baby rect { fill: #ffd28a; stroke: #7a4a00; }
+.xr-pin.baby text { fill: #2b1a00; }
+.tooth-key span { display: inline-block; padding: 1px 5px; border-radius: 4px; border: 1px solid #72da7a; background: #141812; color: #fff; font-weight: 600; }
+.tooth-key span.baby { background: #ffd28a; border-color: #7a4a00; color: #2b1a00; }
 .xr-pin.probable line { stroke-dasharray: 4 3; }
 .xr-pin.probable rect { stroke-dasharray: 3 2; }
 .xr-pin.hot rect, .xr-pin.picked rect { fill: #6a8060; stroke: #ffd84d; }
+.xr-pin.hot text, .xr-pin.picked text { fill: #fff; }
 .xr-pin.hot circle, .xr-pin.picked circle { fill: #ffd84d; r: 6px; }
 .xr-pin.picked line { stroke-width: 2; opacity: 1; }
 /* Test mode: numbered pins */

@@ -597,3 +597,42 @@ and the three places labelled as calcium outside the coronary arteries (s0532): 
 
 **Limits:** on s0532 the far circumflex and the last part of the right coronary cannot be followed. s0877 stops just above the left
 main origin. Scoring scans use 3 mm slices, so these are for learning the anatomy, not for working out a score.
+
+## Dental imaging (15 December 2026)
+
+The owner approved these downloads on 15 December 2026. Originals are in `local/sources/dental/` (outside Git). No MRI, by request.
+
+| Case | Source | Licence |
+|---|---|---|
+| `dental-xr-opg-1` | "Basic panoramic radiograph.jpg", Coronation Dental Specialty Group, Wikimedia Commons | CC BY 3.0 |
+| `dental-xr-opg-2` | Panoramic radiography database, Fretes López et al., doi:10.5281/zenodo.4457648, file 379.jpg | CC BY 4.0 |
+| `dental-xr-opg-child-1` | Children's Dental Panoramic Radiographs Dataset, Zhang et al., doi:10.6084/m9.figshare.21621705.v1, cate6_0002.png | CC0 |
+| `dental-xr-opg-child-2` | "Mixed dentition pan.jpg", Coronation Dental Specialty Group, Wikimedia Commons | CC BY 3.0 |
+| `dental-xr-ceph-1`, `dental-xr-ceph-1-landmarks` | Aariz dataset, Khalid et al., doi:10.6084/m9.figshare.27986417.v1 | CC BY 4.0 |
+| `dental-ct-sts-019` | STS-3D-Tooth, Wang et al., doi:10.5281/zenodo.10597292, scan ROI_L_019 | CC BY 4.0 |
+
+**How they were chosen:** 12 OPGs and 12 cephs were taken out of the source zips and compared. Four cephs have blurred patient text
+along the bottom edge and were ruled out, because the blurring may not hide it fully. For the CT, all 22 tooth masks were compared
+and only the image of the scan with both whole arches was downloaded.
+
+Fifteen children's OPGs from the figshare set were compared; the chosen one shows all 20 baby teeth clearly.
+
+**Children's tooth numbers** are AI drafts, not checked by a dentist. Adult teeth that look as if they have not come through are
+marked "not through yet". 15 and 25 on the younger child, and the 38 bud on the 9-year-old, are marked "probable". Baby teeth have
+no 3D link, because the model has adult teeth only.
+
+**Teeth on the CT:** the dataset's mask has one value for every tooth, although its description suggests numbered teeth.
+`split_teeth.py` tightens it and splits it from hand-placed points, numbered by position. Checked by overlay on about 20 slices;
+not checked by a dentist.
+
+**Ceph points:** the dataset's senior orthodontists placed them. Points where the junior ones differ by more than 2 mm are marked
+"probable" (B point, Menton, Articulare, Porion, upper incisor root tip). Most junior points are identical to the senior ones, so
+the two sets are not independent.
+
+**Limits:**
+- Left and right: OPG 1 and the 9-year-old's OPG have no marker, and nothing in the CT confirms its header. OPG 2 has R and L markers; the younger
+  child's has an L. That child's age is not given (the dataset covers ages 2 to 13).
+- OPG 2 has its exam date and exposure settings burnt in; no name is visible.
+- The CT is 8 cm wide: teeth 47 and 48 touch the edge, and the lowest root tips and the jaw's lower border are cut off.
+- Cone-beam CT values are not true Hounsfield units.
+- The CT came from a Hugging Face mirror and was not compared with the Zenodo copy.

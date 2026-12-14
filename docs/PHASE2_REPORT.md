@@ -603,6 +603,21 @@ limited to what a named reviewer approved.
 - All artery labels are AI drafts and unreviewed, so the learner view does not show them.
 - Details: `provenance/imaging/README.md`, "Heart imaging".
 
+## Step 29: dental section with OPGs, a lateral ceph and a cone-beam CT (15 December 2026)
+
+- **3D:** new region "Dental (teeth and jaws)", model `assets/models/regions/dental.glb` (config
+  `scripts/blender/configs/dental.json`, manifest `rl-model-dental`): 183 structures and nine views. The atlas has 28 teeth:
+  no wisdom teeth, and no separate enamel, dentine or pulp. Teeth can be searched by number. New system "Teeth and gums".
+- **Fix for every model:** the atlas makes left-side structures by mirroring, which left their surfaces inside out.
+  `src/viewer/winding.ts` turns them round when a model loads, and the extraction script now exports them correctly.
+- **X-rays:** two OPGs (44 and 39 draft labels) and a lateral ceph shown twice: anatomy (26 draft labels) and the dataset's
+  29 measuring points. Two children's OPGs show the baby tooth numbers (51 to 85): one with all 20 baby teeth (48 draft labels)
+  and a 9-year-old with nine left (44). Baby numbers are amber, adult numbers dark, with a key beside the image. A label can have a short `tag`, drawn on the spot (`src/xray/tags.ts`): tooth numbers, "ANS".
+- **CT:** `dental-ct-sts-019`, a 0.15 mm cone-beam scan of both arches with 34 outlines: 30 numbered teeth, both jaws and the
+  air in both sinuses. The dataset marks all teeth alike; `scripts/imaging/split_teeth.py` splits and numbers them (AI draft).
+- **CT page:** dental windows (Teeth, Bone, Fillings and crowns, Soft tissue); a label can carry its full `name`.
+- Details: `provenance/imaging/README.md`, "Dental imaging".
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

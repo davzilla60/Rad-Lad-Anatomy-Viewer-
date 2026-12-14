@@ -1190,6 +1190,538 @@
           "Only L1-L5 are mapped. An L6 (value 25) or T13 (value 28) on a case would be a variant with no object in the model and stays unmapped."
         ]
       }
+    },
+    {
+      "id": "sts-3d-tooth",
+      "title": "STS-3D-Tooth, ROI part (Wang et al.): dental cone-beam CT",
+      "asset": "p2-sts-3d-tooth",
+      "modality": "CT",
+      "format": "NIfTI, one scan and one tooth mask (a single value for all teeth) per case",
+      "coordinate_space": "NIfTI world space (mm); the mask shares the CT grid",
+      "label_origin": "the dataset's tooth outline, split into single teeth and numbered by Claude (AI); the jaw and sinus outlines were made by brightness",
+      "review_status": "draft",
+      "label_map": {
+        "note": "Values come from scripts/imaging/split_teeth.py: FDI tooth numbers, 101 to 104 for the jaws and sinuses. The dataset does not number its teeth.",
+        "source_labels": "STS-3D-Tooth: 1 = tooth",
+        "labels": [
+          {
+            "label": "tooth_17",
+            "name": "17 Upper right second molar",
+            "source_value": 17,
+            "side": "right",
+            "targets": [
+              {
+                "za_object": "Upper second molar tooth",
+                "concept": "upper-second-molar-tooth",
+                "ta2": "910*17",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_16",
+            "name": "16 Upper right first molar",
+            "source_value": 16,
+            "side": "right",
+            "targets": [
+              {
+                "za_object": "Upper first molar tooth",
+                "concept": "upper-first-molar-tooth",
+                "ta2": "910*16",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_15",
+            "name": "15 Upper right second premolar",
+            "source_value": 15,
+            "side": "right",
+            "targets": [
+              {
+                "za_object": "Upper second premolar",
+                "concept": "upper-second-premolar",
+                "ta2": "909*15",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_14",
+            "name": "14 Upper right first premolar",
+            "source_value": 14,
+            "side": "right",
+            "targets": [
+              {
+                "za_object": "Upper first premolar",
+                "concept": "upper-first-premolar",
+                "ta2": "909*14",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_13",
+            "name": "13 Upper right canine",
+            "source_value": 13,
+            "side": "right",
+            "targets": [
+              {
+                "za_object": "Upper canine",
+                "concept": "upper-canine",
+                "ta2": "907*13",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_12",
+            "name": "12 Upper right lateral incisor",
+            "source_value": 12,
+            "side": "right",
+            "targets": [
+              {
+                "za_object": "Upper lateral incisor",
+                "concept": "upper-lateral-incisor",
+                "ta2": "906*12",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_11",
+            "name": "11 Upper right central incisor",
+            "source_value": 11,
+            "side": "right",
+            "targets": [
+              {
+                "za_object": "Upper medial incisor",
+                "concept": "upper-medial-incisor",
+                "ta2": "906*11",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_21",
+            "name": "21 Upper left central incisor",
+            "source_value": 21,
+            "side": "left",
+            "targets": [
+              {
+                "za_object": "Upper medial incisor",
+                "concept": "upper-medial-incisor",
+                "ta2": "906*11",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_22",
+            "name": "22 Upper left lateral incisor",
+            "source_value": 22,
+            "side": "left",
+            "targets": [
+              {
+                "za_object": "Upper lateral incisor",
+                "concept": "upper-lateral-incisor",
+                "ta2": "906*12",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_23",
+            "name": "23 Upper left canine",
+            "source_value": 23,
+            "side": "left",
+            "targets": [
+              {
+                "za_object": "Upper canine",
+                "concept": "upper-canine",
+                "ta2": "907*13",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_24",
+            "name": "24 Upper left first premolar",
+            "source_value": 24,
+            "side": "left",
+            "targets": [
+              {
+                "za_object": "Upper first premolar",
+                "concept": "upper-first-premolar",
+                "ta2": "909*14",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_25",
+            "name": "25 Upper left second premolar",
+            "source_value": 25,
+            "side": "left",
+            "targets": [
+              {
+                "za_object": "Upper second premolar",
+                "concept": "upper-second-premolar",
+                "ta2": "909*15",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_26",
+            "name": "26 Upper left first molar",
+            "source_value": 26,
+            "side": "left",
+            "targets": [
+              {
+                "za_object": "Upper first molar tooth",
+                "concept": "upper-first-molar-tooth",
+                "ta2": "910*16",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_27",
+            "name": "27 Upper left second molar",
+            "source_value": 27,
+            "side": "left",
+            "targets": [
+              {
+                "za_object": "Upper second molar tooth",
+                "concept": "upper-second-molar-tooth",
+                "ta2": "910*17",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_48",
+            "name": "48 Lower right wisdom tooth",
+            "source_value": 48,
+            "side": "right",
+            "targets": [],
+            "concept_status": "not in the atlas (it has no wisdom teeth)"
+          },
+          {
+            "label": "tooth_47",
+            "name": "47 Lower right second molar",
+            "source_value": 47,
+            "side": "right",
+            "targets": [
+              {
+                "za_object": "Lower second molar tooth",
+                "concept": "lower-second-molar-tooth",
+                "ta2": "910*37",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_46",
+            "name": "46 Lower right first molar",
+            "source_value": 46,
+            "side": "right",
+            "targets": [
+              {
+                "za_object": "Lower first molar tooth",
+                "concept": "lower-first-molar-tooth",
+                "ta2": "910*36",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_45",
+            "name": "45 Lower right second premolar",
+            "source_value": 45,
+            "side": "right",
+            "targets": [
+              {
+                "za_object": "Lower second premolar",
+                "concept": "lower-second-premolar",
+                "ta2": "909*35",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_44",
+            "name": "44 Lower right first premolar",
+            "source_value": 44,
+            "side": "right",
+            "targets": [
+              {
+                "za_object": "Lower first premolar",
+                "concept": "lower-first-premolar",
+                "ta2": "909*34",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_43",
+            "name": "43 Lower right canine",
+            "source_value": 43,
+            "side": "right",
+            "targets": [
+              {
+                "za_object": "Lower canine",
+                "concept": "lower-canine",
+                "ta2": "907*33",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_42",
+            "name": "42 Lower right lateral incisor",
+            "source_value": 42,
+            "side": "right",
+            "targets": [
+              {
+                "za_object": "Lower lateral incisor",
+                "concept": "lower-lateral-incisor",
+                "ta2": "906*32",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_41",
+            "name": "41 Lower right central incisor",
+            "source_value": 41,
+            "side": "right",
+            "targets": [
+              {
+                "za_object": "Lower medial incisor",
+                "concept": "lower-medial-incisor",
+                "ta2": "906*31",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_31",
+            "name": "31 Lower left central incisor",
+            "source_value": 31,
+            "side": "left",
+            "targets": [
+              {
+                "za_object": "Lower medial incisor",
+                "concept": "lower-medial-incisor",
+                "ta2": "906*31",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_32",
+            "name": "32 Lower left lateral incisor",
+            "source_value": 32,
+            "side": "left",
+            "targets": [
+              {
+                "za_object": "Lower lateral incisor",
+                "concept": "lower-lateral-incisor",
+                "ta2": "906*32",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_33",
+            "name": "33 Lower left canine",
+            "source_value": 33,
+            "side": "left",
+            "targets": [
+              {
+                "za_object": "Lower canine",
+                "concept": "lower-canine",
+                "ta2": "907*33",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_34",
+            "name": "34 Lower left first premolar",
+            "source_value": 34,
+            "side": "left",
+            "targets": [
+              {
+                "za_object": "Lower first premolar",
+                "concept": "lower-first-premolar",
+                "ta2": "909*34",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_35",
+            "name": "35 Lower left second premolar",
+            "source_value": 35,
+            "side": "left",
+            "targets": [
+              {
+                "za_object": "Lower second premolar",
+                "concept": "lower-second-premolar",
+                "ta2": "909*35",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_36",
+            "name": "36 Lower left first molar",
+            "source_value": 36,
+            "side": "left",
+            "targets": [
+              {
+                "za_object": "Lower first molar tooth",
+                "concept": "lower-first-molar-tooth",
+                "ta2": "910*36",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_37",
+            "name": "37 Lower left second molar",
+            "source_value": 37,
+            "side": "left",
+            "targets": [
+              {
+                "za_object": "Lower second molar tooth",
+                "concept": "lower-second-molar-tooth",
+                "ta2": "910*37",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tooth_38",
+            "name": "38 Lower left wisdom tooth",
+            "source_value": 38,
+            "side": "left",
+            "targets": [],
+            "concept_status": "not in the atlas (it has no wisdom teeth)"
+          },
+          {
+            "label": "lower_jaw",
+            "name": "Lower jaw (mandible)",
+            "source_value": 101,
+            "side": null,
+            "targets": [
+              {
+                "za_object": "Mandible",
+                "concept": "mandible",
+                "ta2": "835",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "upper_jaw",
+            "name": "Upper jaw (maxilla and joined bone)",
+            "source_value": 102,
+            "side": null,
+            "targets": [
+              {
+                "za_object": "Maxilla",
+                "concept": "maxilla",
+                "ta2": "756",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "maxillary_sinus_right",
+            "name": "Maxillary sinus air (right)",
+            "source_value": 103,
+            "side": "right",
+            "targets": [],
+            "concept_status": "not in the atlas"
+          },
+          {
+            "label": "maxillary_sinus_left",
+            "name": "Maxillary sinus air (left)",
+            "source_value": 104,
+            "side": "left",
+            "targets": [],
+            "concept_status": "not in the atlas"
+          }
+        ],
+        "not_available": "No mandibular canal, gum or muscle outlines: the canal lies at or below the bottom edge of the scan for most of its length.",
+        "mapping_notes": [
+          "Wisdom teeth (38, 48) and the maxillary sinuses have no structure in the 3D model."
+        ]
+      }
     }
   ],
   "cases": [
@@ -4785,6 +5317,135 @@
       "outstanding": [
         "Named reviewer: the artery labels (AI draft, data/imaging/vessels), the organ masks and any pathology",
         "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "dental-ct-sts-019",
+      "title": "Cone-beam CT of both jaws",
+      "dataset": "sts-3d-tooth",
+      "source_case": "ROI_L_019",
+      "region": "dental",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The 22 tooth masks of the labelled ROI set were compared (15 December 2026). ROI_L_019 is the only one showing both whole arches with the roots; most scans cover one side or one jaw. Only its image was downloaded.",
+      "meta": {
+        "study_type": "dental cone-beam CT",
+        "manufacturer": null,
+        "scanner_model": null,
+        "kvp": null,
+        "age": null,
+        "sex": null,
+        "pathology": "not given by the dataset"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "source_file": "ROI/Labeled/Image/ROI_L_019.nii.gz",
+          "sha256": "5c0944eec6dc1ae0593a19dc44561e19782a02fa119540531ff70f09e61d97a5",
+          "bytes": 84004314,
+          "shape": [
+            512,
+            512,
+            400
+          ],
+          "spacing_mm": [
+            0.15625,
+            0.15625,
+            0.15
+          ],
+          "orientation": "LAS, not oblique",
+          "affine": [
+            [
+              -0.15625,
+              -0.0,
+              0.0,
+              40.0
+            ],
+            [
+              -0.0,
+              0.15625,
+              -0.0,
+              -39.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.15,
+              -29.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "values": "HU-like numbers (int16). Cone-beam CT is not calibrated, so do not read them as true Hounsfield units.",
+          "start_window": {
+            "width": 3400,
+            "centre": 1100
+          },
+          "crop": {
+            "voxels": [
+              [
+                0,
+                512
+              ],
+              [
+                0,
+                512
+              ],
+              [
+                0,
+                400
+              ]
+            ],
+            "shape": [
+              512,
+              512,
+              400
+            ],
+            "start_voxel": [
+              60,
+              280,
+              150
+            ],
+            "start_note": "Opens in the crown of tooth 46.",
+            "note": "Whole scan, not cut: the crop entry only sets where the viewer opens."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "teeth_draft.nii.gz",
+          "sha256": "51d6ca6c140454699c1d07eddf84bc1f3cdb3ec4e49bdfcc52c9d40bd0578e98",
+          "bytes": 2678404,
+          "made_by": "scripts/imaging/split_teeth.py",
+          "source_mask": {
+            "file": "ROI/Labeled/Mask/ROI_L_019.nii.gz",
+            "sha256": "d81c3bd4e27b63c181c7b2f3a1ca2a2288f537ea0b054e18321ae1d898541325"
+          },
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "source_files": {
+        "root": "local/sources/dental/cbct-sts3d/cases",
+        "from": "https://huggingface.co/datasets/MedOtter/STS-3D-Tooth"
+      },
+      "checks": {
+        "field_of_view": "An 8 cm round scan, so the back of the jaw is cut off on both sides. Teeth 47 and 48 touch the edge: only part of 48 is in view. The lowest root tips and the lower border of the jaw are cut off.",
+        "side": "Left and right follow the file header. Nothing in the scan confirms them (no marker), so treat the side as unproven.",
+        "pathology": "Seen but not reviewed: teeth 25 and 27 have metal crowns and root fillings, which cause streaks; tooth 38 lies buried in the bone; the lower front teeth are crowded; soft tissue lines the left sinus.",
+        "contrast": "Cone-beam CT shows teeth and bone in fine detail but soft tissue poorly.",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: tooth numbers and outlines (AI draft)",
+        "Left and right",
+        "Rights/privacy sign-off for p2-sts-3d-tooth (manifest)"
       ]
     }
   ],

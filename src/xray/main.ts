@@ -10,10 +10,13 @@ import "../styles.css";
 import "../imaging/imaging.css";
 import "./xray.css";
 import registry from "../../data/imaging/radiographs.json";
+import { placeTags } from "./tags";
 import { clear, h } from "../ui/dom";
 import { lockBrandLink, modeSwitch } from "../ui/mode-switch";
 
-interface Label { id: string; name: string; concept: string | null; point: number[]; confidence: string; side?: "left" | "right"; region?: string; note?: string }
+// Dentist (FDI) numbers of baby teeth: 51-55, 61-65, 71-75, 81-85.
+const BABY_TOOTH = /^[5-8][1-5]$/;
+interface Label { id: string; name: string; tag?: string; concept: string | null; point: number[]; confidence: string; side?: "left" | "right"; region?: string; note?: string }
 type XCase = (typeof registry.cases)[number] & { labels: Label[] };
 type LabelMode = "names" | "numbers" | "off";
 
@@ -91,9 +94,9 @@ function draw() {
   overlay.setAttribute("viewBox", `0 0 ${W} ${H}`);
   overlay.setAttribute("width", String(W));
   overlay.setAttribute("height", String(H));
-  const shown = S.c.labels.filter((l) => S.mode !== "off" || l.id === S.picked);
+  const visible = S.c.labels.filter((l) => S.mode !== "off" || l.id === S.picked);
   if (S.mode === "numbers") {
-    for (const l of shown) {
+    for (const l of visible) {
       const [x, y] = toScreen(l.point);
       const g = svg("g", { class: `xr-pin num${l.id === S.picked ? " picked" : ""}${l.id === S.hot ? " hot" : ""}`, "data-id": l.id });
       g.append(svg("circle", { cx: x, cy: y, r: 11 }), svg("text", { x, y: y + 4.5, "text-anchor": "middle" }, String(labelNo(l.id))));
@@ -101,6 +104,18 @@ function draw() {
     }
     return;
   }
+  // Short tags (tooth numbers, measuring points) sit on the spot; the full name is in the list and the hover line.
+  // A picked or pointed-at one is drawn last, on top.
+  const short = visible.filter((l) => l.tag).sort((a, b) => Number(a.id === S.picked || a.id === S.hot) - Number(b.id === S.picked || b.id === S.hot));
+  const shown = visible.filter((l) => !l.tag);
+  const spots = placeTags(short.map((l) => { const [x, y] = toScreen(l.point); return { x, y, w: l.tag!.length * 7.5 + 9, h: 19, centred: /^\d+$/.test(l.tag!) }; }));
+  short.forEach((l, i) => {
+    const [px, py] = toScreen(l.point), t = spots[i];
+    const g = svg("g", { class: `xr-pin short${BABY_TOOTH.test(l.tag!) ? " baby" : ""}${l.id === S.picked ? " picked" : ""}${l.id === S.hot ? " hot" : ""}${l.confidence === "probable" ? " probable" : ""}`, "data-id": l.id });
+    if (!/^\d+$/.test(l.tag!)) g.append(svg("line", { x1: px, y1: py, x2: t.x, y2: t.y }), svg("circle", { cx: px, cy: py, r: 3.5 }));
+    g.append(svg("rect", { x: t.x - t.w / 2, y: t.y - t.h / 2, width: t.w, height: t.h, rx: 4, ry: 4 }), svg("text", { x: t.x, y: t.y + 4.5, "text-anchor": "middle" }, l.tag!), svg("title", {}, l.name));
+    overlay.append(g);
+  });
   // Names: tags in two columns at the image's left and right edges (kept inside the stage), spread so they never overlap.
   const imgL = Math.max(8, S.view.x + 8), imgR = Math.min(W - 8, S.view.x + S.c.image.width * S.view.s - 8);
   const mid = S.view.x + (S.c.image.width * S.view.s) / 2;
@@ -163,6 +178,7 @@ function renderControls() {
         onclick: () => { S.mode = m; S.revealed.clear(); renderControls(); renderInfo(); draw(); writeUrl(); } },
         m === "names" ? "Names" : m === "numbers" ? "Test me" : "Off"))),
     h("p", { class: "hint" }, S.mode === "numbers" ? "Numbered pins: name each one, then reveal it in the list." : S.mode === "off" ? "Pick a name in the list to see where it is." : "Click a label or a name for details."),
+    S.c.labels.some((l) => BABY_TOOTH.test(l.tag ?? "")) ? h("p", { class: "hint tooth-key" }, h("span", { class: "baby" }, "51–85"), " baby teeth ", h("span", {}, "11–48"), " adult teeth") : null,
     h("h3", {}, "Zoom"),
     h("div", { class: "btn-row" },
       h("button", { type: "button", "aria-label": "Zoom in", onclick: () => zoomAt(1.25, stage.clientWidth / 2, stage.clientHeight / 2) }, "+"),
@@ -226,7 +242,7 @@ function renderInfo() {
       h("p", {}, p.confidence === "probable" ? "Probable position: the outline is not clear on this image." : "Clearly seen on this image."),
       p.note ? h("p", {}, p.note) : null,
       p.concept ? h("p", {}, "Part of the ", h("a", { href: atlasHref(p) }, `${p.concept.replace(/-/g, " ")} in 3D ↗`)) : h("p", {}, "No 3D model link for this label yet.")) : null,
-    h("div", { class: "warn" }, `Draft labels placed by AI from the image. Not checked by a radiologist. ${/^cleared/.test(S.c.provenance.rights_status ?? "") ? "The image is public domain (CC0)." : "The image's rights are not yet cleared."}`),
+    h("div", { class: "warn" }, `${/placed by Claude/.test(S.c.labels_note ?? "") ? "Draft labels placed by AI from the image." : "Draft. The points come from the image's source, not from AI."} Not checked by a radiologist. ${/^cleared/.test(S.c.provenance.rights_status ?? "") ? "The image is public domain (CC0)." : "The image's rights are not yet cleared."}`),
     h("h3", {}, "About this image"),
     h("dl", {},
       h("dt", {}, "View"), h("dd", {}, c.view),

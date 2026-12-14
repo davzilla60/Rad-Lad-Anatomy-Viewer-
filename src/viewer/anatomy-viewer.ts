@@ -2,6 +2,7 @@
 // It knows nothing about anatomy: callers address meshes by glTF node name.
 import * as THREE from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
+import { turnOutwards } from "./winding";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { CSS2DObject, CSS2DRenderer } from "three/examples/jsm/renderers/CSS2DRenderer.js";
 import type { PlaneName, ViewName } from "../core/types";
@@ -142,6 +143,7 @@ export class AnatomyViewer {
       const key = (child.userData.source_object as string | undefined) ?? child.name;
       const meshes: THREE.Mesh[] = [];
       child.traverse((o) => { if (o instanceof THREE.Mesh) meshes.push(o); });
+      turnOutwards(meshes.map((m) => m.geometry));
       const baseColours: THREE.Color[][] = [];
       const caps: THREE.Mesh[] = [];
       for (const m of meshes) {

@@ -137,6 +137,12 @@
                   "type": "string",
                   "minLength": 1
                 },
+                "tag": {
+                  "description": "Short text drawn on the spot instead of the full name at the edge (a tooth number, a measuring point).",
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 5
+                },
                 "concept": {
                   "type": [
                     "string",

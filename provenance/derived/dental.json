@@ -1,0 +1,4201 @@
+{
+  "asset_output": "assets/models/regions/dental.glb",
+  "config_id": "dental",
+  "config": {
+    "id": "dental",
+    "description": "Teeth, gums, jaws, jaw joint, chewing muscles, floor of the mouth, salivary glands, and the nerves and vessels of the teeth, with the skull and upper neck bones for reading an OPG and a lateral ceph.",
+    "side": "both",
+    "bbox_min": [
+      -0.2,
+      -0.25,
+      1.4
+    ],
+    "bbox_max": [
+      0.2,
+      0.2,
+      1.8
+    ],
+    "include_collections": [],
+    "include_name_regex": "^(Upper medial incisor|Upper lateral incisor|Upper canine|Upper first premolar|Upper second premolar|Upper first molar tooth|Upper second molar tooth|Lower medial incisor|Lower lateral incisor|Lower canine|Lower first premolar|Lower second premolar|Lower first molar tooth|Lower second molar tooth|Gingiva|Mandible|Maxilla|Palatine bone|Zygomatic bone|Temporal bone|Sphenoid bone|Frontal bone|Nasal bone|Ethmoid bone|Vomer|Inferior nasal concha bone|Lacrimal bone|Occipital bone|Parietal bone|Hyoid bone|Atlas \\(C1\\)|Axis \\(C2\\)|Vertebra C3|Vertebra C4|Articular capsule of temporomandibular joint|Articular disc of temporomandibular joint|Lateral temporomandibular ligament|Sphenomandibular ligament|Stylomandibular ligament|Superficial part of masseter|Deep part of masseter|Temporalis muscle|Medial pterygoid muscle|Superior head of lateral pterygoid muscle|Inferior head of lateral pterygoid muscle|Bucinator|Orbicularis oris muscle|Mentalis muscle|Depressor labii inferioris|Depressor anguli oris|Levator labii superioris|Levator anguli oris|Anterior belly of digastric muscle|Intermediate tendon of digastric muscle|Posterior belly of digastric muscle|Mylohyoid muscle|Geniohyoid muscle|Genioglossus muscle|Hyoglossus muscle|Stylohyoid muscle|Tongue|Soft palate|Uvula of palate|Palatine tonsil|Parotid gland|\\(Accessory parotid gland\\)|Parotid duct|Submandibular gland|Submandibular duct|Sublingual gland|Nasopharynx|Oropharynx|Trigeminal nerve \\(V\\)|Maxillary nerve|Anterior division of mandibular nerve|Posterior division of mandibular nerve|Inferior alveolar nerve|Mental nerve|Lingual nerve|Buccal nerve|Nerve to mylohyoid muscle|Facial nerve \\(VII\\)|Hypoglossal nerve \\(XII\\)|External carotid artery|Maxillary artery|Inferior alveolar artery|Mental branch of inferior alveolar artery|Mylohyoid branch of inferior alveolar artery|Posterior superior alveolar artery|Infra-orbital artery|Descending palatine artery|Greater palatine artery|Buccal artery|Facial artery|Submental artery|Maxillary veins|Retromandibular vein|Facial vein|Lingual vein|Submental vein)(\\.[lr])?$",
+    "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+    "max_subsurf_level": 1,
+    "output": "assets/models/regions/dental.glb"
+  },
+  "source_file": "Startup.blend",
+  "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+  "blender_version": "5.3.0",
+  "output_sha256": "ebc0dc3095094b8da81ed9990f9986f097e67693fecd866e4591f896b3c24ea7",
+  "output_bytes": 6779048,
+  "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
+  "excluded_restricted_matches": [],
+  "node_count": 183,
+  "triangles_total": 317095,
+  "nodes": [
+    {
+      "node": "(Accessory parotid gland).l",
+      "source_object": "(Accessory parotid gland).l",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "left",
+      "vertices": 108,
+      "triangles": 212
+    },
+    {
+      "node": "(Accessory parotid gland).r",
+      "source_object": "(Accessory parotid gland).r",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "right",
+      "vertices": 108,
+      "triangles": 212
+    },
+    {
+      "node": "Anterior belly of digastric muscle.l",
+      "source_object": "Anterior belly of digastric muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trigeminal nerve (V)",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ingestion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 198,
+      "triangles": 392
+    },
+    {
+      "node": "Anterior belly of digastric muscle.r",
+      "source_object": "Anterior belly of digastric muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trigeminal nerve (V)",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ingestion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 198,
+      "triangles": 392
+    },
+    {
+      "node": "Anterior division of mandibular nerve.l",
+      "source_object": "Anterior division of mandibular nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 66,
+      "triangles": 104
+    },
+    {
+      "node": "Anterior division of mandibular nerve.r",
+      "source_object": "Anterior division of mandibular nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 66,
+      "triangles": 104
+    },
+    {
+      "node": "Articular capsule of temporomandibular joint.l",
+      "source_object": "Articular capsule of temporomandibular joint.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Head",
+        "Temporomandibular joint"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 900,
+      "triangles": 1800
+    },
+    {
+      "node": "Articular capsule of temporomandibular joint.r",
+      "source_object": "Articular capsule of temporomandibular joint.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Head",
+        "Temporomandibular joint"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 900,
+      "triangles": 1800
+    },
+    {
+      "node": "Articular disc of temporomandibular joint.l",
+      "source_object": "Articular disc of temporomandibular joint.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Head",
+        "Temporomandibular joint"
+      ],
+      "source_materials": [
+        "Cartilage",
+        "Bone-1",
+        "Suture-1"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage",
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 146,
+      "triangles": 288
+    },
+    {
+      "node": "Articular disc of temporomandibular joint.r",
+      "source_object": "Articular disc of temporomandibular joint.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Head",
+        "Temporomandibular joint"
+      ],
+      "source_materials": [
+        "Cartilage",
+        "Bone-1",
+        "Suture-1"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage",
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 146,
+      "triangles": 288
+    },
+    {
+      "node": "Atlas (C1)",
+      "source_object": "Atlas (C1)",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Cervical vertebrae",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1106,
+      "triangles": 2194
+    },
+    {
+      "node": "Axis (C2)",
+      "source_object": "Axis (C2)",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Cervical vertebrae",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1168,
+      "triangles": 2334
+    },
+    {
+      "node": "Buccal artery.l",
+      "source_object": "Buccal artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 126,
+      "triangles": 240
+    },
+    {
+      "node": "Buccal artery.r",
+      "source_object": "Buccal artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 126,
+      "triangles": 240
+    },
+    {
+      "node": "Buccal nerve.l",
+      "source_object": "Buccal nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 252,
+      "triangles": 448
+    },
+    {
+      "node": "Buccal nerve.r",
+      "source_object": "Buccal nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 252,
+      "triangles": 448
+    },
+    {
+      "node": "Bucinator.l",
+      "source_object": "Bucinator.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 444,
+      "triangles": 884
+    },
+    {
+      "node": "Bucinator.r",
+      "source_object": "Bucinator.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 444,
+      "triangles": 884
+    },
+    {
+      "node": "Deep part of masseter.l",
+      "source_object": "Deep part of masseter.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 497,
+      "triangles": 994
+    },
+    {
+      "node": "Deep part of masseter.r",
+      "source_object": "Deep part of masseter.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 497,
+      "triangles": 994
+    },
+    {
+      "node": "Depressor anguli oris.l",
+      "source_object": "Depressor anguli oris.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 299,
+      "triangles": 594
+    },
+    {
+      "node": "Depressor anguli oris.r",
+      "source_object": "Depressor anguli oris.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 299,
+      "triangles": 594
+    },
+    {
+      "node": "Depressor labii inferioris.l",
+      "source_object": "Depressor labii inferioris.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 418,
+      "triangles": 832
+    },
+    {
+      "node": "Depressor labii inferioris.r",
+      "source_object": "Depressor labii inferioris.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 418,
+      "triangles": 832
+    },
+    {
+      "node": "Descending palatine artery.l",
+      "source_object": "Descending palatine artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 294,
+      "triangles": 576
+    },
+    {
+      "node": "Descending palatine artery.r",
+      "source_object": "Descending palatine artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 294,
+      "triangles": 576
+    },
+    {
+      "node": "Ethmoid bone",
+      "source_object": "Ethmoid bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-7",
+        "Suture-3",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 5082,
+      "triangles": 10130
+    },
+    {
+      "node": "External carotid artery.l",
+      "source_object": "External carotid artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Neck",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "node": "External carotid artery.r",
+      "source_object": "External carotid artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Neck",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "node": "Facial artery.l",
+      "source_object": "Facial artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 222,
+      "triangles": 432
+    },
+    {
+      "node": "Facial artery.r",
+      "source_object": "Facial artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 222,
+      "triangles": 432
+    },
+    {
+      "node": "Facial nerve (VII).l",
+      "source_object": "Facial nerve (VII).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Facial nerve (VII)",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 2472,
+      "triangles": 4608
+    },
+    {
+      "node": "Facial nerve (VII).r",
+      "source_object": "Facial nerve (VII).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Facial nerve (VII)",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 2472,
+      "triangles": 4608
+    },
+    {
+      "node": "Facial vein.l",
+      "source_object": "Facial vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Neck",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 294,
+      "triangles": 576
+    },
+    {
+      "node": "Facial vein.r",
+      "source_object": "Facial vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Neck",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 294,
+      "triangles": 576
+    },
+    {
+      "node": "Frontal bone",
+      "source_object": "Frontal bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Suture-1",
+        "Suture-2",
+        "Suture-4",
+        "Suture-6",
+        "Suture-7",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3902,
+      "triangles": 7776
+    },
+    {
+      "node": "Genioglossus muscle.l",
+      "source_object": "Genioglossus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Hypoglossal nerve (XII)",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Ingestion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1875,
+      "triangles": 3746
+    },
+    {
+      "node": "Genioglossus muscle.r",
+      "source_object": "Genioglossus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Hypoglossal nerve (XII)",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Ingestion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1875,
+      "triangles": 3746
+    },
+    {
+      "node": "Geniohyoid muscle.l",
+      "source_object": "Geniohyoid muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 267,
+      "triangles": 530
+    },
+    {
+      "node": "Geniohyoid muscle.r",
+      "source_object": "Geniohyoid muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 267,
+      "triangles": 530
+    },
+    {
+      "node": "Gingiva",
+      "source_object": "Gingiva",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Gingiva"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 12304,
+      "triangles": 24596
+    },
+    {
+      "node": "Greater palatine artery.l",
+      "source_object": "Greater palatine artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 174,
+      "triangles": 336
+    },
+    {
+      "node": "Greater palatine artery.r",
+      "source_object": "Greater palatine artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 174,
+      "triangles": 336
+    },
+    {
+      "node": "Hyoglossus muscle.l",
+      "source_object": "Hyoglossus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Hypoglossal nerve (XII)",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Ingestion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 714,
+      "triangles": 1424
+    },
+    {
+      "node": "Hyoglossus muscle.r",
+      "source_object": "Hyoglossus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Hypoglossal nerve (XII)",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Ingestion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 714,
+      "triangles": 1424
+    },
+    {
+      "node": "Hyoid bone",
+      "source_object": "Hyoid bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Extracranial bones of head",
+        "Head",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 664,
+      "triangles": 1324
+    },
+    {
+      "node": "Hypoglossal nerve (XII).l",
+      "source_object": "Hypoglossal nerve (XII).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Hypoglossal nerve (XII)",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Bone-4"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 1488,
+      "triangles": 2752
+    },
+    {
+      "node": "Hypoglossal nerve (XII).r",
+      "source_object": "Hypoglossal nerve (XII).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Hypoglossal nerve (XII)",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Bone-4"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 1488,
+      "triangles": 2752
+    },
+    {
+      "node": "Inferior alveolar artery.l",
+      "source_object": "Inferior alveolar artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 438,
+      "triangles": 864
+    },
+    {
+      "node": "Inferior alveolar artery.r",
+      "source_object": "Inferior alveolar artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 438,
+      "triangles": 864
+    },
+    {
+      "node": "Inferior alveolar nerve.l",
+      "source_object": "Inferior alveolar nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 1608,
+      "triangles": 2880
+    },
+    {
+      "node": "Inferior alveolar nerve.r",
+      "source_object": "Inferior alveolar nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 1608,
+      "triangles": 2880
+    },
+    {
+      "node": "Inferior head of lateral pterygoid muscle.l",
+      "source_object": "Inferior head of lateral pterygoid muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 164,
+      "triangles": 326
+    },
+    {
+      "node": "Inferior head of lateral pterygoid muscle.r",
+      "source_object": "Inferior head of lateral pterygoid muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 164,
+      "triangles": 326
+    },
+    {
+      "node": "Inferior nasal concha bone.l",
+      "source_object": "Inferior nasal concha bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 238,
+      "triangles": 476
+    },
+    {
+      "node": "Inferior nasal concha bone.r",
+      "source_object": "Inferior nasal concha bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 238,
+      "triangles": 476
+    },
+    {
+      "node": "Infra-orbital artery.l",
+      "source_object": "Infra-orbital artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Infra-orbital artery.r",
+      "source_object": "Infra-orbital artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Intermediate tendon of digastric muscle.l",
+      "source_object": "Intermediate tendon of digastric muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament",
+        "Tendon"
+      ],
+      "tissues": [
+        "Ligament",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 116,
+      "triangles": 228
+    },
+    {
+      "node": "Intermediate tendon of digastric muscle.r",
+      "source_object": "Intermediate tendon of digastric muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament",
+        "Tendon"
+      ],
+      "tissues": [
+        "Ligament",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 116,
+      "triangles": 228
+    },
+    {
+      "node": "Lacrimal bone.l",
+      "source_object": "Lacrimal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Suture-1",
+        "Suture-3",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 296,
+      "triangles": 588
+    },
+    {
+      "node": "Lacrimal bone.r",
+      "source_object": "Lacrimal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Suture-1",
+        "Suture-3",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 296,
+      "triangles": 588
+    },
+    {
+      "node": "Lateral temporomandibular ligament.l",
+      "source_object": "Lateral temporomandibular ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Head",
+        "Temporomandibular joint"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 40,
+      "triangles": 76
+    },
+    {
+      "node": "Lateral temporomandibular ligament.r",
+      "source_object": "Lateral temporomandibular ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Head",
+        "Temporomandibular joint"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 40,
+      "triangles": 76
+    },
+    {
+      "node": "Levator anguli oris.l",
+      "source_object": "Levator anguli oris.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 165,
+      "triangles": 330
+    },
+    {
+      "node": "Levator anguli oris.r",
+      "source_object": "Levator anguli oris.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 165,
+      "triangles": 330
+    },
+    {
+      "node": "Levator labii superioris.l",
+      "source_object": "Levator labii superioris.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 272,
+      "triangles": 540
+    },
+    {
+      "node": "Levator labii superioris.r",
+      "source_object": "Levator labii superioris.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 272,
+      "triangles": 540
+    },
+    {
+      "node": "Lingual nerve.l",
+      "source_object": "Lingual nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 234,
+      "triangles": 440
+    },
+    {
+      "node": "Lingual nerve.r",
+      "source_object": "Lingual nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 234,
+      "triangles": 440
+    },
+    {
+      "node": "Lingual vein.l",
+      "source_object": "Lingual vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Lingual vein.r",
+      "source_object": "Lingual vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Lower canine.l",
+      "source_object": "Lower canine.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Digestive system",
+        "Head",
+        "Inferior teeth",
+        "Mandible",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 640,
+      "triangles": 1276
+    },
+    {
+      "node": "Lower canine.r",
+      "source_object": "Lower canine.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Digestive system",
+        "Head",
+        "Inferior teeth",
+        "Mandible",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 640,
+      "triangles": 1276
+    },
+    {
+      "node": "Lower first molar tooth.l",
+      "source_object": "Lower first molar tooth.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Digestive system",
+        "Head",
+        "Inferior teeth",
+        "Mandible",
+        "Posterior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Dentine",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 2260,
+      "triangles": 4508
+    },
+    {
+      "node": "Lower first molar tooth.r",
+      "source_object": "Lower first molar tooth.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Digestive system",
+        "Head",
+        "Inferior teeth",
+        "Mandible",
+        "Posterior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Dentine",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 2260,
+      "triangles": 4508
+    },
+    {
+      "node": "Lower first premolar.l",
+      "source_object": "Lower first premolar.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Digestive system",
+        "Head",
+        "Inferior teeth",
+        "Mandible",
+        "Posterior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 613,
+      "triangles": 1222
+    },
+    {
+      "node": "Lower first premolar.r",
+      "source_object": "Lower first premolar.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Digestive system",
+        "Head",
+        "Inferior teeth",
+        "Mandible",
+        "Posterior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 613,
+      "triangles": 1222
+    },
+    {
+      "node": "Lower lateral incisor.l",
+      "source_object": "Lower lateral incisor.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Digestive system",
+        "Head",
+        "Inferior teeth",
+        "Mandible",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 522,
+      "triangles": 1040
+    },
+    {
+      "node": "Lower lateral incisor.r",
+      "source_object": "Lower lateral incisor.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Digestive system",
+        "Head",
+        "Inferior teeth",
+        "Mandible",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 522,
+      "triangles": 1040
+    },
+    {
+      "node": "Lower medial incisor.l",
+      "source_object": "Lower medial incisor.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Digestive system",
+        "Head",
+        "Inferior teeth",
+        "Mandible",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 494,
+      "triangles": 984
+    },
+    {
+      "node": "Lower medial incisor.r",
+      "source_object": "Lower medial incisor.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Digestive system",
+        "Head",
+        "Inferior teeth",
+        "Mandible",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 494,
+      "triangles": 984
+    },
+    {
+      "node": "Lower second molar tooth.l",
+      "source_object": "Lower second molar tooth.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Digestive system",
+        "Head",
+        "Inferior teeth",
+        "Mandible",
+        "Posterior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 840,
+      "triangles": 1676
+    },
+    {
+      "node": "Lower second molar tooth.r",
+      "source_object": "Lower second molar tooth.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Digestive system",
+        "Head",
+        "Inferior teeth",
+        "Mandible",
+        "Posterior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 840,
+      "triangles": 1676
+    },
+    {
+      "node": "Lower second premolar.l",
+      "source_object": "Lower second premolar.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Digestive system",
+        "Head",
+        "Inferior teeth",
+        "Mandible",
+        "Posterior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 592,
+      "triangles": 1180
+    },
+    {
+      "node": "Lower second premolar.r",
+      "source_object": "Lower second premolar.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Digestive system",
+        "Head",
+        "Inferior teeth",
+        "Mandible",
+        "Posterior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 592,
+      "triangles": 1180
+    },
+    {
+      "node": "Mandible",
+      "source_object": "Mandible",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Extracranial bones of head",
+        "Head",
+        "Mandible"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage",
+        "Suture-1"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 9388,
+      "triangles": 18838
+    },
+    {
+      "node": "Maxilla.l",
+      "source_object": "Maxilla.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head",
+        "Right maxilla"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Suture",
+        "Suture-5",
+        "Suture-3",
+        "Suture-4",
+        "Suture-6",
+        "Suture-7",
+        "Suture-2"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 2399,
+      "triangles": 4798
+    },
+    {
+      "node": "Maxilla.r",
+      "source_object": "Maxilla.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head",
+        "Right maxilla"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Suture",
+        "Suture-5",
+        "Suture-3",
+        "Suture-4",
+        "Suture-6",
+        "Suture-7",
+        "Suture-2"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 2399,
+      "triangles": 4798
+    },
+    {
+      "node": "Maxillary artery.l",
+      "source_object": "Maxillary artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 846,
+      "triangles": 1584
+    },
+    {
+      "node": "Maxillary artery.r",
+      "source_object": "Maxillary artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 846,
+      "triangles": 1584
+    },
+    {
+      "node": "Maxillary nerve.l",
+      "source_object": "Maxillary nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 738,
+      "triangles": 1336
+    },
+    {
+      "node": "Maxillary nerve.r",
+      "source_object": "Maxillary nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 738,
+      "triangles": 1336
+    },
+    {
+      "node": "Maxillary veins.l",
+      "source_object": "Maxillary veins.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 246,
+      "triangles": 480
+    },
+    {
+      "node": "Maxillary veins.r",
+      "source_object": "Maxillary veins.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 246,
+      "triangles": 480
+    },
+    {
+      "node": "Medial pterygoid muscle.l",
+      "source_object": "Medial pterygoid muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 249,
+      "triangles": 496
+    },
+    {
+      "node": "Medial pterygoid muscle.r",
+      "source_object": "Medial pterygoid muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 249,
+      "triangles": 496
+    },
+    {
+      "node": "Mental branch of inferior alveolar artery.l",
+      "source_object": "Mental branch of inferior alveolar artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 108,
+      "triangles": 192
+    },
+    {
+      "node": "Mental branch of inferior alveolar artery.r",
+      "source_object": "Mental branch of inferior alveolar artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 108,
+      "triangles": 192
+    },
+    {
+      "node": "Mental nerve.l",
+      "source_object": "Mental nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 270,
+      "triangles": 456
+    },
+    {
+      "node": "Mental nerve.r",
+      "source_object": "Mental nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 270,
+      "triangles": 456
+    },
+    {
+      "node": "Mentalis muscle.l",
+      "source_object": "Mentalis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 85,
+      "triangles": 166
+    },
+    {
+      "node": "Mentalis muscle.r",
+      "source_object": "Mentalis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 85,
+      "triangles": 166
+    },
+    {
+      "node": "Mylohyoid branch of inferior alveolar artery.l",
+      "source_object": "Mylohyoid branch of inferior alveolar artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 282,
+      "triangles": 528
+    },
+    {
+      "node": "Mylohyoid branch of inferior alveolar artery.r",
+      "source_object": "Mylohyoid branch of inferior alveolar artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 282,
+      "triangles": 528
+    },
+    {
+      "node": "Mylohyoid muscle.l",
+      "source_object": "Mylohyoid muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trigeminal nerve (V)",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Masticator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 561,
+      "triangles": 1122
+    },
+    {
+      "node": "Mylohyoid muscle.r",
+      "source_object": "Mylohyoid muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trigeminal nerve (V)",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Masticator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 561,
+      "triangles": 1122
+    },
+    {
+      "node": "Nasal bone.l",
+      "source_object": "Nasal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Suture-4",
+        "Suture-3",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 148,
+      "triangles": 292
+    },
+    {
+      "node": "Nasal bone.r",
+      "source_object": "Nasal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Suture-4",
+        "Suture-3",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 148,
+      "triangles": 292
+    },
+    {
+      "node": "Nasopharynx",
+      "source_object": "Nasopharynx",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Mucosa"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 978,
+      "triangles": 1952
+    },
+    {
+      "node": "Nerve to mylohyoid muscle.l",
+      "source_object": "Nerve to mylohyoid muscle.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 324,
+      "triangles": 592
+    },
+    {
+      "node": "Nerve to mylohyoid muscle.r",
+      "source_object": "Nerve to mylohyoid muscle.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 324,
+      "triangles": 592
+    },
+    {
+      "node": "Occipital bone",
+      "source_object": "Occipital bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Suture-1",
+        "Suture-2",
+        "Suture-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3757,
+      "triangles": 7531
+    },
+    {
+      "node": "Orbicularis oris muscle.l",
+      "source_object": "Orbicularis oris muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 940,
+      "triangles": 1880
+    },
+    {
+      "node": "Orbicularis oris muscle.r",
+      "source_object": "Orbicularis oris muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 940,
+      "triangles": 1880
+    },
+    {
+      "node": "Oropharynx",
+      "source_object": "Oropharynx",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Mucosa"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1274,
+      "triangles": 2544
+    },
+    {
+      "node": "Palatine bone.l",
+      "source_object": "Palatine bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Suture-2",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 732,
+      "triangles": 1460
+    },
+    {
+      "node": "Palatine bone.r",
+      "source_object": "Palatine bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Suture-2",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 732,
+      "triangles": 1460
+    },
+    {
+      "node": "Palatine tonsil.l",
+      "source_object": "Palatine tonsil.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Head",
+        "Lymphoid system"
+      ],
+      "source_materials": [
+        "Lymph-2"
+      ],
+      "tissues": [
+        "Mucosa"
+      ],
+      "laterality": "left",
+      "vertices": 86,
+      "triangles": 168
+    },
+    {
+      "node": "Palatine tonsil.r",
+      "source_object": "Palatine tonsil.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Head",
+        "Lymphoid system"
+      ],
+      "source_materials": [
+        "Lymph-2"
+      ],
+      "tissues": [
+        "Mucosa"
+      ],
+      "laterality": "right",
+      "vertices": 86,
+      "triangles": 168
+    },
+    {
+      "node": "Parietal bone.l",
+      "source_object": "Parietal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Suture-1",
+        "Suture-2",
+        "Suture-3",
+        "Suture-6"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 3443,
+      "triangles": 6886
+    },
+    {
+      "node": "Parietal bone.r",
+      "source_object": "Parietal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Suture-1",
+        "Suture-2",
+        "Suture-3",
+        "Suture-4",
+        "Suture-6"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 3386,
+      "triangles": 6780
+    },
+    {
+      "node": "Parotid duct.l",
+      "source_object": "Parotid duct.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Parotid duct.r",
+      "source_object": "Parotid duct.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Parotid gland.l",
+      "source_object": "Parotid gland.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "left",
+      "vertices": 854,
+      "triangles": 1704
+    },
+    {
+      "node": "Parotid gland.r",
+      "source_object": "Parotid gland.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "right",
+      "vertices": 854,
+      "triangles": 1704
+    },
+    {
+      "node": "Posterior belly of digastric muscle.l",
+      "source_object": "Posterior belly of digastric muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial nerve (VII)",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ingestion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 638,
+      "triangles": 1276
+    },
+    {
+      "node": "Posterior belly of digastric muscle.r",
+      "source_object": "Posterior belly of digastric muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial nerve (VII)",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ingestion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 638,
+      "triangles": 1276
+    },
+    {
+      "node": "Posterior division of mandibular nerve.l",
+      "source_object": "Posterior division of mandibular nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 90,
+      "triangles": 152
+    },
+    {
+      "node": "Posterior division of mandibular nerve.r",
+      "source_object": "Posterior division of mandibular nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 90,
+      "triangles": 152
+    },
+    {
+      "node": "Posterior superior alveolar artery.l",
+      "source_object": "Posterior superior alveolar artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 222,
+      "triangles": 432
+    },
+    {
+      "node": "Posterior superior alveolar artery.r",
+      "source_object": "Posterior superior alveolar artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 222,
+      "triangles": 432
+    },
+    {
+      "node": "Retromandibular vein.l",
+      "source_object": "Retromandibular vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Retromandibular vein.r",
+      "source_object": "Retromandibular vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Soft palate",
+      "source_object": "Soft palate",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Mucosa"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1884,
+      "triangles": 3764
+    },
+    {
+      "node": "Sphenoid bone",
+      "source_object": "Sphenoid bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Suture-1",
+        "Suture-2",
+        "Suture-3",
+        "Suture-6",
+        "Suture-7",
+        "Suture-8"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3650,
+      "triangles": 7308
+    },
+    {
+      "node": "Sphenomandibular ligament.l",
+      "source_object": "Sphenomandibular ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Cranial syndesmosis",
+        "Head"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 146,
+      "triangles": 288
+    },
+    {
+      "node": "Sphenomandibular ligament.r",
+      "source_object": "Sphenomandibular ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Cranial syndesmosis",
+        "Head"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 146,
+      "triangles": 288
+    },
+    {
+      "node": "Stylohyoid muscle.l",
+      "source_object": "Stylohyoid muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial nerve (VII)",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 349,
+      "triangles": 694
+    },
+    {
+      "node": "Stylohyoid muscle.r",
+      "source_object": "Stylohyoid muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial nerve (VII)",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 349,
+      "triangles": 694
+    },
+    {
+      "node": "Stylomandibular ligament.l",
+      "source_object": "Stylomandibular ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Cranial syndesmosis",
+        "Head"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 24,
+      "triangles": 44
+    },
+    {
+      "node": "Stylomandibular ligament.r",
+      "source_object": "Stylomandibular ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Cranial syndesmosis",
+        "Head"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 24,
+      "triangles": 44
+    },
+    {
+      "node": "Sublingual gland.l",
+      "source_object": "Sublingual gland.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "left",
+      "vertices": 164,
+      "triangles": 324
+    },
+    {
+      "node": "Sublingual gland.r",
+      "source_object": "Sublingual gland.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "right",
+      "vertices": 164,
+      "triangles": 324
+    },
+    {
+      "node": "Submandibular duct.l",
+      "source_object": "Submandibular duct.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Submandibular duct.r",
+      "source_object": "Submandibular duct.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Submandibular gland.l",
+      "source_object": "Submandibular gland.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "left",
+      "vertices": 198,
+      "triangles": 392
+    },
+    {
+      "node": "Submandibular gland.r",
+      "source_object": "Submandibular gland.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "right",
+      "vertices": 198,
+      "triangles": 392
+    },
+    {
+      "node": "Submental artery.l",
+      "source_object": "Submental artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 378,
+      "triangles": 720
+    },
+    {
+      "node": "Submental artery.r",
+      "source_object": "Submental artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 378,
+      "triangles": 720
+    },
+    {
+      "node": "Submental vein.l",
+      "source_object": "Submental vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 198,
+      "triangles": 384
+    },
+    {
+      "node": "Submental vein.r",
+      "source_object": "Submental vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 198,
+      "triangles": 384
+    },
+    {
+      "node": "Superficial part of masseter.l",
+      "source_object": "Superficial part of masseter.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 702,
+      "triangles": 1404
+    },
+    {
+      "node": "Superficial part of masseter.r",
+      "source_object": "Superficial part of masseter.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 702,
+      "triangles": 1404
+    },
+    {
+      "node": "Superior head of lateral pterygoid muscle.l",
+      "source_object": "Superior head of lateral pterygoid muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 115,
+      "triangles": 226
+    },
+    {
+      "node": "Superior head of lateral pterygoid muscle.r",
+      "source_object": "Superior head of lateral pterygoid muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 115,
+      "triangles": 226
+    },
+    {
+      "node": "Temporal bone.l",
+      "source_object": "Temporal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Suture-1",
+        "Suture-2",
+        "Suture-4",
+        "Suture-7",
+        "Cartilage",
+        "Suture-6"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 7051,
+      "triangles": 14094
+    },
+    {
+      "node": "Temporal bone.r",
+      "source_object": "Temporal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Suture-1",
+        "Suture-2",
+        "Suture-4",
+        "Suture-7",
+        "Cartilage",
+        "Suture-6"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 7051,
+      "triangles": 14094
+    },
+    {
+      "node": "Temporalis muscle.l",
+      "source_object": "Temporalis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 5126,
+      "triangles": 10260
+    },
+    {
+      "node": "Temporalis muscle.r",
+      "source_object": "Temporalis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 5126,
+      "triangles": 10260
+    },
+    {
+      "node": "Tongue",
+      "source_object": "Tongue",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Tongue"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 343,
+      "triangles": 682
+    },
+    {
+      "node": "Trigeminal nerve (V).l",
+      "source_object": "Trigeminal nerve (V).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 228,
+      "triangles": 400
+    },
+    {
+      "node": "Trigeminal nerve (V).r",
+      "source_object": "Trigeminal nerve (V).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 228,
+      "triangles": 400
+    },
+    {
+      "node": "Upper canine.l",
+      "source_object": "Upper canine.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 737,
+      "triangles": 1470
+    },
+    {
+      "node": "Upper canine.r",
+      "source_object": "Upper canine.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 737,
+      "triangles": 1470
+    },
+    {
+      "node": "Upper first molar tooth.l",
+      "source_object": "Upper first molar tooth.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Posterior teeth",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 1090,
+      "triangles": 2176
+    },
+    {
+      "node": "Upper first molar tooth.r",
+      "source_object": "Upper first molar tooth.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Posterior teeth",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 1090,
+      "triangles": 2176
+    },
+    {
+      "node": "Upper first premolar.l",
+      "source_object": "Upper first premolar.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Posterior teeth",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 844,
+      "triangles": 1684
+    },
+    {
+      "node": "Upper first premolar.r",
+      "source_object": "Upper first premolar.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Posterior teeth",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 844,
+      "triangles": 1684
+    },
+    {
+      "node": "Upper lateral incisor.l",
+      "source_object": "Upper lateral incisor.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 729,
+      "triangles": 1454
+    },
+    {
+      "node": "Upper lateral incisor.r",
+      "source_object": "Upper lateral incisor.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 729,
+      "triangles": 1454
+    },
+    {
+      "node": "Upper medial incisor.l",
+      "source_object": "Upper medial incisor.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 686,
+      "triangles": 1368
+    },
+    {
+      "node": "Upper medial incisor.r",
+      "source_object": "Upper medial incisor.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 686,
+      "triangles": 1368
+    },
+    {
+      "node": "Upper second molar tooth.l",
+      "source_object": "Upper second molar tooth.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Posterior teeth",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 924,
+      "triangles": 1844
+    },
+    {
+      "node": "Upper second molar tooth.r",
+      "source_object": "Upper second molar tooth.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Posterior teeth",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 924,
+      "triangles": 1844
+    },
+    {
+      "node": "Upper second premolar.l",
+      "source_object": "Upper second premolar.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Posterior teeth",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 779,
+      "triangles": 1554
+    },
+    {
+      "node": "Upper second premolar.r",
+      "source_object": "Upper second premolar.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Posterior teeth",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 779,
+      "triangles": 1554
+    },
+    {
+      "node": "Uvula of palate",
+      "source_object": "Uvula of palate",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Mucosa"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 753,
+      "triangles": 1502
+    },
+    {
+      "node": "Vertebra C3",
+      "source_object": "Vertebra C3",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Cervical vertebrae",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1216,
+      "triangles": 2440
+    },
+    {
+      "node": "Vertebra C4",
+      "source_object": "Vertebra C4",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Cervical vertebrae",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 972,
+      "triangles": 1940
+    },
+    {
+      "node": "Vomer",
+      "source_object": "Vomer",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-1"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 514,
+      "triangles": 1022
+    },
+    {
+      "node": "Zygomatic bone.l",
+      "source_object": "Zygomatic bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-8",
+        "Suture-1",
+        "Suture-3",
+        "Suture-4",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 666,
+      "triangles": 1328
+    },
+    {
+      "node": "Zygomatic bone.r",
+      "source_object": "Zygomatic bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-8",
+        "Suture-1",
+        "Suture-3",
+        "Suture-4",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 666,
+      "triangles": 1328
+    }
+  ]
+}
