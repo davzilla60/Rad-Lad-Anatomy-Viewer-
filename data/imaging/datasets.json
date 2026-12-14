@@ -4547,6 +4547,245 @@
         "Named reviewer: the organ masks (TotalSegmentator output, model-assisted) and any pathology on the images",
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
       ]
+    },
+    {
+      "id": "heart-ct-ts-s0532",
+      "title": "Plain scan, for calcium scoring",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s0532",
+      "region": "heart",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the 'ct heart' studies in meta.csv, plain and contrast scans were compared on axial slices (15 December 2026). s0532 chosen as the plain (calcium scoring type) scan: calcium in the left main, LAD, circumflex and right coronary arteries, plus calcium outside the coronaries. Alternatives: s1084 (41 M), s1333, s1254, s0782; several others had no calcium.",
+      "meta": {
+        "study_type": "ct heart",
+        "age": 56,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom definition flash",
+        "kvp": 120,
+        "pathology": "no_pathology (dataset label, not a radiologist review)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "db3c9e7097c9e0ce411d9564c220dd73faa7bc1d98db6f2e2b2c0a08ab18e6c7",
+          "bytes": 1841892,
+          "shape": [
+            115,
+            115,
+            99
+          ],
+          "spacing_mm": [
+            1.5,
+            1.5,
+            1.5
+          ],
+          "affine": [
+            [
+              1.5,
+              0.0,
+              0.0,
+              -109.3311
+            ],
+            [
+              0.0,
+              1.5,
+              0.0,
+              113.1689
+            ],
+            [
+              0.0,
+              0.0,
+              1.5,
+              127.5
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "Hounsfield units (int16, no scaling); no contrast (aorta about 46 HU)",
+          "start_window": {
+            "width": 400,
+            "centre": 50
+          },
+          "start_layout": "single",
+          "start_masks": false,
+          "crop": {
+            "voxels": [
+              [
+                8,
+                112
+              ],
+              [
+                0,
+                95
+              ],
+              [
+                18,
+                99
+              ]
+            ],
+            "shape": [
+              104,
+              95,
+              81
+            ],
+            "start_voxel": [
+              52,
+              40,
+              54
+            ],
+            "start_note": "Opens where the left main divides.",
+            "note": "Cut tightly to the heart so it fills the screen. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "fd461e17d219bca805bbc2911abf8e6ffceb7d8925e31f3a7cc5653a3748b3c5",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (heart apex on the left)",
+        "contrast": "No contrast: the type of scan used for calcium scoring. Calcium counts from 130 HU; hover over a spot to read its value.",
+        "field_of_view": "The heart only. The back edge of the heart touches the edge of the scan. Resampled to 1.5 mm by the dataset (scoring scans use 3 mm slices), so it is for learning the anatomy, not for a score.",
+        "pathology": "The dataset says 'no pathology', but there is clear calcium in the coronary arteries.",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the artery labels (AI draft, data/imaging/vessels), the organ masks and any pathology",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "heart-ct-ts-s0877",
+      "title": "Contrast scan, coronary arteries",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s0877",
+      "region": "heart",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the 'ct heart' studies in meta.csv, plain and contrast scans were compared on axial slices (15 December 2026). s0877 chosen as the contrast scan: bright arteries with little motion. Alternatives: s0839, s0356, s0956, s0738, s0338, s0368; s0977 (bypass wires) and s0980 (pacemaker) were not used.",
+      "meta": {
+        "study_type": "ct heart",
+        "age": 47,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom definition flash",
+        "kvp": 100,
+        "pathology": "no_pathology (dataset label, not a radiologist review)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "6728e78b9e3151b9f60092448df773e5958dfa707e84d940aecd00bc5a6be467",
+          "bytes": 3971773,
+          "shape": [
+            199,
+            199,
+            75
+          ],
+          "spacing_mm": [
+            1.5,
+            1.5,
+            1.5
+          ],
+          "affine": [
+            [
+              1.5,
+              0.0,
+              0.0,
+              -152.709
+            ],
+            [
+              0.0,
+              1.5,
+              0.0,
+              -0.209
+            ],
+            [
+              0.0,
+              0.0,
+              1.5,
+              129.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "values": "Hounsfield units (int16, no scaling); contrast in the left heart, aorta and coronary arteries (aorta about 650 HU)",
+          "start_window": {
+            "width": 800,
+            "centre": 250
+          },
+          "start_layout": "single",
+          "start_masks": false,
+          "crop": {
+            "voxels": [
+              [
+                40,
+                138
+              ],
+              [
+                45,
+                128
+              ],
+              [
+                5,
+                75
+              ]
+            ],
+            "shape": [
+              98,
+              83,
+              70
+            ],
+            "start_voxel": [
+              35,
+              45,
+              55
+            ],
+            "start_note": "Opens where the right coronary, LAD and circumflex arteries are all in view.",
+            "note": "Cut tightly to the heart so it fills the screen. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "0c3571bf8bf000a5b24624e01c60b6839d7200bffaddfd258036f6721bc356ec",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (heart apex on the left)",
+        "contrast": "Contrast scan: the arteries are bright, so their course is easy to follow. Not for calcium scoring. A different patient from the plain scan.",
+        "field_of_view": "The heart only; the scan stops just above the left main origin. Resampled to 1.5 mm by the dataset, so narrowings cannot be judged.",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the artery labels (AI draft, data/imaging/vessels), the organ masks and any pathology",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
     }
   ],
   "annotations": []

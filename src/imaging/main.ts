@@ -12,6 +12,7 @@ import manifest from "../../data/asset-manifest.json";
 import { parseUrlState } from "../core/url-state";
 import { clear, h } from "../ui/dom";
 import type { CtViewer, Layout, Plane } from "./ct-viewer";
+import { VesselOverlay, loadVessels, type VesselDoc } from "./vessel-overlay";
 import { lockBrandLink, modeSwitch } from "../ui/mode-switch";
 
 interface LabelRow {
@@ -37,9 +38,17 @@ const CT_WINDOWS: { id: string; name: string; width: number; centre: number }[] 
   { id: "mediastinum", name: "Mediastinum", width: 350, centre: 50 },
   { id: "lung", name: "Lung", width: 1500, centre: -600 },
 ];
+/** Heart scans: the calcium window, the 130 HU cut-off used in calcium scoring (plain scans), and contrast arteries. */
+const heartWindows = (doc: VesselDoc) => [
+  ...(doc.calcium_cutoff
+    ? [{ id: "calcium", name: "Calcium", width: 400, centre: 50 }, { id: "cutoff", name: "130 HU cut-off", width: 2, centre: 130 }]
+    : [{ id: "arteries", name: "Contrast arteries", width: 800, centre: 250 }]),
+  CT_WINDOWS[0], CT_WINDOWS[1], CT_WINDOWS[3],
+];
 /** CT has fixed Hounsfield windows. MR signal has no fixed scale: the export's window (1st to 99.5th percentile of
  *  the body) and a narrower one for soft tissue contrast; window/level drag does the rest. */
-function windowsFor(exp: CaseExport) {
+function windowsFor(exp: CaseExport, vessels: VesselDoc | null) {
+  if (vessels) return heartWindows(vessels);
   if (!isMr(exp)) return CT_WINDOWS;
   const w = exp.image.window;
   return [
@@ -101,13 +110,15 @@ async function main() {
   // A 2D MRI series (thick slices in one plane) is shown only in that plane: other planes would be reconstructions
   // it cannot support. The other plane buttons open the region's scan acquired in that plane, if there is one.
   const acquiredOnly = isMr(exp) && !!acquired;
+  // How a case opens: one plane filling the stage (heart), and with the organ masks off so they do not tint the vessels.
+  const opening = rec.series.find((s) => s.modality !== "SEG") as { start_layout?: Layout; start_masks?: boolean };
   const startPlane: Plane = acquiredOnly ? acquired! : (state.plane as Plane) ?? acquired ?? "axial";
   status.textContent = "Loading Cornerstone3D…";
   const { CtViewer, PLANE_COLOURS } = await import("./ct-viewer");
   const colours = Object.fromEntries(exp.table.map((r) => [r.value, r.colour]));
   const segmentNames = Object.fromEntries(exp.table.map((r) => [r.value, labelName(r)]));
   const layoutParam = new URLSearchParams(location.search).get("layout");
-  const layout: Layout = acquiredOnly || layoutParam === "single" || (!layoutParam && isMr(exp)) ? "single" : "three";
+  const layout: Layout = acquiredOnly || layoutParam === "single" || (!layoutParam && (isMr(exp) || opening.start_layout === "single")) ? "single" : "three";
   const elements = Object.fromEntries(PLANES.map((p) => [p, $(`vp-${p}`) as HTMLDivElement])) as Record<Plane, HTMLDivElement>;
   showLayout(layout, startPlane);
   let viewer: CtViewer;
@@ -145,8 +156,11 @@ async function main() {
   if (state.slice !== undefined) await viewer.setSlice(state.slice);
   else if (!wanted && !startVoxel) await viewer.setSlice(viewer.sliceCount() / 2);
   const hooks: Hooks = {};
-  const ui = buildControls(viewer, exp, rec.region, PLANE_COLOURS, hooks, acquiredOnly ? planeLinks(rec, acquired!) : null);
   const learner = new URLSearchParams(location.search).get("learner") === "1";
+  // Artery paths (heart). The learner view shows reviewed ones only, like everything else there.
+  const loaded = await loadVessels(rec.id);
+  const vessels = loaded && { ...loaded, vessels: loaded.vessels.filter((v) => !learner || v.review_status === "reviewed") };
+  const ui = buildControls(viewer, exp, rec.region, PLANE_COLOURS, hooks, acquiredOnly ? planeLinks(rec, acquired!) : null, vessels, opening.start_masks !== false);
   if (learner) { await startLearnerView(viewer, rec, exp, ui, state.structure, state.side ?? null); return; }
   if (wanted) { await viewer.jumpToLabel(wanted.value); ui.highlight(wanted.value); }
 
@@ -238,7 +252,7 @@ function planeLinks(rec: (typeof registry.cases)[number], acquired: Plane): Reco
 }
 
 function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeColours: Record<Plane, string>, hooks: Hooks,
-  links: Record<Plane, string | null> | null) {
+  links: Record<Plane, string | null> | null, vessels: VesselDoc | null, masksOn: boolean) {
   const side = $("controls");
   clear(side);
   const byValue = new Map(exp.table.map((r) => [r.value, r]));
@@ -288,9 +302,10 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
   });
   // Window
   const winOut = h("output", {});
-  const winBtns = windowsFor(exp).map((w) => h("button", { type: "button", onclick: () => viewer.setWindow(w.width, w.centre) }, w.name));
+  const winBtns = windowsFor(exp, vessels).map((w) => h("button", { type: "button", onclick: () => viewer.setWindow(w.width, w.centre) }, w.name));
   // Overlay
-  const show = h("input", { type: "checkbox", checked: true }) as HTMLInputElement;
+  const show = h("input", { type: "checkbox", checked: masksOn }) as HTMLInputElement;
+  if (!masksOn) viewer.setOverlay({ visible: false });
   const outline = h("input", { type: "checkbox", checked: true }) as HTMLInputElement;
   const fill = h("input", { type: "range", min: 0, max: 100, value: 45, "aria-label": "Label fill opacity" }) as HTMLInputElement;
   show.addEventListener("change", () => viewer.setOverlay({ visible: show.checked }));
@@ -326,6 +341,7 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
   }));
 
   side.append(
+    vessels?.vessels.length ? vesselSection(viewer, vessels, region) : "",
     ...(links ? [] : [h("section", {}, h("h3", {}, "Layout"), h("div", { class: "btn-row" }, layoutBtns))]),
     h("section", {}, h("h3", {}, "Plane"), h("div", { class: "btn-row" }, planeBtns),
       h("div", { class: "small muted" }, links
@@ -339,7 +355,7 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
       h("label", { class: "row" }, bounce, " Back and forth (off: loop to the start)"),
       h("div", { class: "small muted" }, "Plays the active plane. Space: play/pause.")),
     h("section", {}, h("h3", {}, "Window"), h("div", { class: "btn-row" }, winBtns), h("div", { class: "small muted" }, winOut, " · applies to all planes")),
-    h("section", {}, h("h3", {}, "Labels"),
+    h("section", {}, h("h3", {}, vessels ? "Organ labels" : "Labels"),
       h("label", { class: "row" }, show, " Show labels"),
       h("label", { class: "row" }, outline, " Outline"),
       h("label", { class: "row" }, "Fill ", fill),
@@ -440,6 +456,29 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
   };
 }
 
+/** The artery list: names on or off, one by one or together, and a jump to each. */
+function vesselSection(viewer: CtViewer, doc: VesselDoc, region: string) {
+  const overlay = new VesselOverlay(viewer, doc.vessels, PLANES);
+  const all = h("input", { type: "checkbox", checked: true }) as HTMLInputElement;
+  all.addEventListener("change", () => overlay.setVisible(all.checked));
+  const row = (v: VesselDoc["vessels"][number]) => {
+    const cb = h("input", { type: "checkbox", checked: true, "aria-label": `Show ${v.name}` }) as HTMLInputElement;
+    cb.addEventListener("change", () => overlay.setVesselVisible(v.id, cb.checked));
+    return h("li", {}, cb, h("span", { class: "swatch", style: `background: rgb(${v.colour.join(",")})` }),
+      h("button", { type: "button", class: "link", title: v.note ?? "Go to this artery", onclick: () => {
+        if (v.concept) current = { structure: v.concept, side: null };
+        void viewer.goTo(v.points[Math.floor(v.points.length / 3)]);
+      } }, v.name, v.confidence === "probable" ? h("span", { class: "muted small" }, " (probable)") : ""),
+      v.concept ? h("a", { class: "atlas-link small", href: atlasHref(region, v.concept, null), target: "_blank", rel: "noopener", title: `Open ${v.name} in the 3D atlas (generic model, not this patient)` }, "3D ↗") : "");
+  };
+  const others = doc.vessels.filter((v) => v.kind !== "artery");
+  return h("section", { id: "vessels" }, h("h3", {}, "Coronary arteries"),
+    h("label", { class: "row" }, all, " Show artery names"),
+    h("ul", { class: "labels" }, doc.vessels.filter((v) => v.kind === "artery").map(row)),
+    others.length ? [h("p", { class: "small muted" }, "Calcium that is not in a coronary artery:"), h("ul", { class: "labels" }, others.map(row))] : "",
+    h("p", { class: "small muted" }, `Draft labels placed by AI, not checked by a radiologist. “?” on the image means probable. ${doc.note ?? ""}`));
+}
+
 /** Cine loop for the active plane. One slice per tick; a tick is skipped while the previous move is still running. */
 function makeCine(viewer: CtViewer, fps: () => number, bounce: () => boolean, onState: (playing: boolean) => void) {
   let timer = 0, dir = 1, busy = false;
@@ -528,7 +567,7 @@ function otherScans(rec: (typeof registry.cases)[number]) {
       const q = new URLSearchParams({ dataset: c.id });
       for (const k of ["structure", "side", "learner"]) { const v = here.get(k); if (v) q.set(k, v); }
       const seq = (c.meta as { sequence?: string }).sequence?.split(" ")[0];
-      const what = [ds?.modality ?? "Scan", img.acquisition_plane, seq].filter(Boolean).join(", ");
+      const what = [ds?.modality ?? "Scan", (c as { title?: string }).title?.toLowerCase(), img.acquisition_plane, seq].filter(Boolean).join(", ");
       return h("li", {}, h("a", { href: `?${q}` }, what), ` · ${c.source_case}, ${c.review_status}`);
     })),
     h("p", { class: "small muted" }, "Each scan is a different patient. The structure you arrived with is kept."));

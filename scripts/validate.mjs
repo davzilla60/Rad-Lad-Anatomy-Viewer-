@@ -3,7 +3,7 @@
 import Ajv from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import { readdirSync } from "node:fs";
-import { DATA_FILES, annotationFiles, educationFiles, maskReviewFiles, loadAll, readJson } from "./lib/data.mjs";
+import { DATA_FILES, annotationFiles, educationFiles, maskReviewFiles, vesselFiles, loadAll, readJson } from "./lib/data.mjs";
 
 const errors = [];
 const warn = [];
@@ -19,6 +19,7 @@ for (const [p, s] of Object.entries(DATA_FILES)) check(p, s);
 for (const p of educationFiles()) check(p, "education");
 for (const p of annotationFiles()) check(p, "imaging-annotations");
 for (const p of maskReviewFiles()) check(p, "imaging-mask-reviews");
+for (const p of vesselFiles()) check(p, "imaging-vessels");
 
 const all = loadAll();
 const dup = (arr, what) => {
@@ -108,6 +109,26 @@ for (const p of annotationFiles()) {
     needConcept(a.concept, `${p} ${a.id}`);
     if (a.case !== doc.case) errors.push(`${p} ${a.id}: case differs from the file's case`);
     if ((a.points || []).length !== (a.voxels || []).length) errors.push(`${p} ${a.id}: points and voxels differ in length`);
+  }
+}
+for (const p of vesselFiles()) {
+  const doc = readJson(p);
+  if (doc.case !== p.split("/").pop().replace(/\.json$/, "")) errors.push(`${p}: file name must be the case id (${doc.case})`);
+  const rec = all.imaging.cases.find((c) => c.id === doc.case);
+  if (!rec) { errors.push(`${p}: unknown imaging case '${doc.case}'`); continue; }
+  const img = rec.series.find((s) => s.modality !== "SEG");
+  const box = img.crop?.voxels ?? img.shape.map((n) => [0, n]);
+  dup((doc.vessels || []).map((v) => v.id), `${p} vessel id`);
+  for (const v of doc.vessels || []) {
+    if (v.concept) {
+      needConcept(v.concept, `${p} ${v.id}`);
+      if (!all.concepts.find((k) => k.id === v.concept)?.regions.includes(rec.region)) errors.push(`${p} ${v.id}: ${v.concept} is not in region ${rec.region}`);
+    }
+    // Points are LPS mm; these scans have axis-aligned affines (RAS), so each axis can be checked on its own.
+    for (const q of v.points) {
+      const ijk = [-q[0], -q[1], q[2]].map((x, i) => (x - img.affine[i][3]) / img.affine[i][i]);
+      if (ijk.some((x, i) => x < box[i][0] - 0.5 || x > box[i][1] - 0.5)) { errors.push(`${p} ${v.id}: a point lies outside the image`); break; }
+    }
   }
 }
 for (const s of [...(await import("./lib/data.mjs")).dataSources(all)]) if (!assetIds.has(s)) errors.push(`data source '${s}' not in asset manifest`);

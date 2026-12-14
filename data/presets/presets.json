@@ -357,6 +357,158 @@
       "view": "anterior",
       "focus": ["pleura"],
       "review_status": "draft"
+    },
+    {
+      "id": "heart-valves",
+      "name": "Valves",
+      "region": "heart",
+      "description": "The four valves and the papillary muscles inside see-through chambers.",
+      "isolate": [
+        "right-atrium",
+        "right-ventricle",
+        "left-atrium",
+        "left-ventricle",
+        "anterior-leaflet-of-left-atrioventricular-valve",
+        "anterior-leaflet-of-right-atrioventricular-valve",
+        "anterior-semilunar-leaflet-of-pulmonary-valve",
+        "inferior-leaflet-of-right-atrioventricular-valve",
+        "left-coronary-leaflet",
+        "left-semilunar-leaflet-of-pulmonary-valve",
+        "non-coronary-leaflet",
+        "posterior-leaflet-of-left-atrioventricular-valve",
+        "right-coronary-leaflet",
+        "right-semilunar-leaflet-of-pulmonary-valve",
+        "septal-leaflet-of-right-atrioventricular-valve",
+        "anterior-papillary-muscle-of-right-ventricle",
+        "inferior-papillary-muscle-of-left-ventricle",
+        "inferior-papillary-muscle-of-right-ventricle",
+        "septal-papillary-muscle-of-right-ventricle"
+      ],
+      "hidden": [],
+      "opacity": {
+        "right-atrium": 0.15,
+        "right-ventricle": 0.15,
+        "left-atrium": 0.15,
+        "left-ventricle": 0.15
+      },
+      "label_structures": [
+        "anterior-leaflet-of-left-atrioventricular-valve",
+        "anterior-leaflet-of-right-atrioventricular-valve",
+        "anterior-semilunar-leaflet-of-pulmonary-valve",
+        "inferior-leaflet-of-right-atrioventricular-valve",
+        "left-coronary-leaflet",
+        "left-semilunar-leaflet-of-pulmonary-valve",
+        "non-coronary-leaflet",
+        "posterior-leaflet-of-left-atrioventricular-valve",
+        "right-coronary-leaflet",
+        "right-semilunar-leaflet-of-pulmonary-valve",
+        "septal-leaflet-of-right-atrioventricular-valve",
+        "anterior-papillary-muscle-of-right-ventricle",
+        "inferior-papillary-muscle-of-left-ventricle",
+        "inferior-papillary-muscle-of-right-ventricle",
+        "septal-papillary-muscle-of-right-ventricle"
+      ],
+      "labels": true,
+      "view": "anterior",
+      "focus": [
+        "right-atrium",
+        "right-ventricle",
+        "left-atrium",
+        "left-ventricle"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "id": "heart-coronaries",
+      "name": "Coronary arteries and veins",
+      "region": "heart",
+      "description": "The coronary arteries and cardiac veins over a faded heart. The atlas has no separate posterior interventricular (posterior descending) artery.",
+      "isolate": [
+        "right-coronary-artery",
+        "left-coronary-artery",
+        "anterior-interventricular-artery",
+        "circumflex-artery-of-heart",
+        "septal-branches-of-anterior-interventricular-artery",
+        "right-inferolateral-branch-of-right-coronary-artery",
+        "coronary-sinus",
+        "great-cardiac-vein",
+        "middle-cardiac-vein",
+        "inferior-vein-of-left-ventricle",
+        "right-atrium",
+        "right-ventricle",
+        "left-atrium",
+        "left-ventricle",
+        "ascending-aorta"
+      ],
+      "hidden": [],
+      "opacity": {
+        "right-atrium": 0.25,
+        "right-ventricle": 0.25,
+        "left-atrium": 0.25,
+        "left-ventricle": 0.25,
+        "ascending-aorta": 0.25
+      },
+      "label_structures": [
+        "right-coronary-artery",
+        "left-coronary-artery",
+        "anterior-interventricular-artery",
+        "circumflex-artery-of-heart",
+        "septal-branches-of-anterior-interventricular-artery",
+        "right-inferolateral-branch-of-right-coronary-artery",
+        "coronary-sinus",
+        "great-cardiac-vein",
+        "middle-cardiac-vein",
+        "inferior-vein-of-left-ventricle"
+      ],
+      "labels": true,
+      "view": "anterior",
+      "focus": [
+        "right-atrium",
+        "right-ventricle",
+        "left-atrium",
+        "left-ventricle"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "id": "heart-calcium-arteries",
+      "name": "Arteries for calcium scoring",
+      "region": "heart",
+      "description": "The four arteries reported in calcium scoring: left main, left anterior descending (LAD), circumflex (LCx) and right coronary (RCA), over a faded heart.",
+      "isolate": [
+        "left-coronary-artery",
+        "anterior-interventricular-artery",
+        "circumflex-artery-of-heart",
+        "right-coronary-artery",
+        "right-atrium",
+        "right-ventricle",
+        "left-atrium",
+        "left-ventricle",
+        "ascending-aorta"
+      ],
+      "hidden": [],
+      "opacity": {
+        "right-atrium": 0.25,
+        "right-ventricle": 0.25,
+        "left-atrium": 0.25,
+        "left-ventricle": 0.25,
+        "ascending-aorta": 0.25
+      },
+      "label_structures": [
+        "left-coronary-artery",
+        "anterior-interventricular-artery",
+        "circumflex-artery-of-heart",
+        "right-coronary-artery"
+      ],
+      "labels": true,
+      "view": "anterior",
+      "focus": [
+        "right-atrium",
+        "right-ventricle",
+        "left-atrium",
+        "left-ventricle"
+      ],
+      "review_status": "draft"
     }
   ]
 }

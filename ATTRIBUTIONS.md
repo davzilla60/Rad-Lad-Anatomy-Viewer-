@@ -15,7 +15,7 @@ The 3D models in `assets/models/` are **derived works**. They are distributed un
 - **BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International**
   Version 4.0, taken directly from the archive above for the kidneys, suprarenal glands, ureters, renal arteries,
   stomach, jejunum and ileum in the abdomen model, and two heart valve leaflets (anterior mitral and anterior
-  tricuspid) in the thorax model.
+  tricuspid) in the thorax and heart models.
 
 **Changes made by Rad-Lad:** structures were selected by region, modifiers evaluated (subdivision
 capped, curve detail reduced), world transforms baked, materials replaced with plain tissue

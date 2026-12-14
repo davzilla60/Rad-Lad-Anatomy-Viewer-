@@ -601,6 +601,19 @@ export class CtViewer {
     this.render();
   }
 
+  /** For drawing over a plane: a point's distance from the slice shown (mm), its canvas position, and the scale. */
+  projection(p: Plane) {
+    const vp = this.vp(p);
+    const cam = vp.getCamera();
+    const n = cam.viewPlaneNormal!, f = cam.focalPoint!, up = cam.viewUp!;
+    const a = vp.worldToCanvas(f), b = vp.worldToCanvas([f[0] + up[0] * 10, f[1] + up[1] * 10, f[2] + up[2] * 10]);
+    return {
+      distance: (q: Types.Point3) => (q[0] - f[0]) * n[0] + (q[1] - f[1]) * n[1] + (q[2] - f[2]) * n[2],
+      toCanvas: (q: Types.Point3) => vp.worldToCanvas(q) as [number, number],
+      pxPerMm: Math.hypot(b[0] - a[0], b[1] - a[1]) / 10,
+    };
+  }
+
   /** Label value and image value (CT number or MR signal) under a canvas position (CSS pixels relative to that plane's element). */
   sample(p: Plane, x: number, y: number): { label: number; hu: number | null; ijk: Types.Point3 } | null {
     const world = this.vp(p).canvasToWorld([x, y] as Types.Point2);

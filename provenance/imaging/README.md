@@ -578,3 +578,22 @@ can only be shown as hand annotations.
 - **Privacy:** the series 9 headers have no patient name, ID, dates, institution or private tags.
 - **Pathology:** a gout cohort. Hallux valgus is visible; tophi or erosions may be present. Not a normal-anatomy case
   until a named reviewer has checked it.
+
+## Heart imaging (15 December 2026)
+
+Both scans are 'ct heart' studies from TotalSegmentator CT v2.0.1, already on disk; nothing new was downloaded. They are two
+different patients, resampled to 1.5 mm by the dataset.
+
+| Case | Patient | Scan | Used for |
+|---|---|---|---|
+| `heart-ct-ts-s0532` | 56 M | plain, 120 kVp | calcium in the left main, LAD, circumflex and right coronary arteries |
+| `heart-ct-ts-s0877` | 47 F | contrast, 100 kVp | the course of each artery |
+
+**Artery paths** (`data/imaging/vessels/`): AI drafts, not checked by a radiologist. On s0877 they are lowest-cost paths through
+the contrast between hand-placed points. On s0532 they were placed by hand. Both were checked by overlay on the slices.
+
+**Less certain, marked "probable":** the ramus/marginal branch and the posterior descending artery (s0877); the diagonal branch,
+and the three places labelled as calcium outside the coronary arteries (s0532): aortic root wall, aortic valve and near the mitral valve.
+
+**Limits:** on s0532 the far circumflex and the last part of the right coronary cannot be followed. s0877 stops just above the left
+main origin. Scoring scans use 3 mm slices, so these are for learning the anatomy, not for working out a score.

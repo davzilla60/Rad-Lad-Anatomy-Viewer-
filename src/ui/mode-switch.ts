@@ -99,7 +99,7 @@ export function regionImaging(region: string, lock = false): { kind: "xray" | "c
     const plane = img.acquisition_plane ? img.acquisition_plane[0].toUpperCase() + img.acquisition_plane.slice(1) : "Three planes";
     return {
       kind: (modality === "CT" ? "ct" : "mri") as "ct" | "mri",
-      label: [plane, modality === "CT" ? null : seq].filter(Boolean).join(", "),
+      label: (c as { title?: string }).title ?? [plane, modality === "CT" ? null : seq].filter(Boolean).join(", "),
       href: `./imaging.html?dataset=${encodeURIComponent(c.id)}${tail}`, side: c.side,
     };
   });

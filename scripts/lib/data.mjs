@@ -35,6 +35,9 @@ export function annotationFiles(kind = "annotations") {
 /** Per-case segmentation mask review files written by the CT page (data/imaging/mask-reviews/<case>.json). */
 export const maskReviewFiles = () => annotationFiles("mask-reviews");
 
+/** Per-case artery centre lines (data/imaging/vessels/<case>.json). */
+export const vesselFiles = () => annotationFiles("vessels");
+
 export function loadAll() {
   const d = Object.fromEntries(Object.keys(DATA_FILES).map((p) => [p, readJson(p)]));
   return {

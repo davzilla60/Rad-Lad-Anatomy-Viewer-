@@ -1,0 +1,889 @@
+{
+  "asset_output": "assets/models/regions/heart.glb",
+  "config_id": "heart",
+  "config": {
+    "id": "heart",
+    "description": "Thorax: lungs (lobes, segments), airways, heart, great and pulmonary vessels, mediastinum and chest wall, for the Phase 2 chest module. Everything is taken by name. The lung segments are surface patches: Z-Anatomy colours each lobe's surface by bronchopulmonary segment, and split_by_material turns those colours into separate structures.",
+    "side": "both",
+    "bbox_min": [
+      -0.35,
+      -0.3,
+      1.0
+    ],
+    "bbox_max": [
+      0.35,
+      0.3,
+      1.6
+    ],
+    "include_collections": [],
+    "include_name_regex": "^(Right atrium|Right ventricle|Left atrium|Left ventricle|Right coronary artery|Left coronary artery|Anterior interventricular artery|Circumflex artery of heart|Septal branches of anterior interventricular artery|Right inferolateral branch of right coronary artery|Coronary sinus|Great cardiac vein|Middle cardiac vein|Inferior vein of left ventricle|Pulmonary trunk|Bifurcation of pulmonary trunk|Right pulmonary artery|Left pulmonary artery|Right superior pulmonary vein|Right inferior pulmonary vein|Left superior pulmonary vein|Left inferior pulmonary vein|Ascending aorta|Aortic arch|Superior vena cava|Inferior vena cava \\(thoracic part\\)|Anterior semilunar leaflet of pulmonary valve|Inferior leaflet of right atrioventricular valve|Left coronary leaflet|Left semilunar leaflet of pulmonary valve|Non-coronary leaflet|Posterior leaflet of left atrioventricular valve|Right coronary leaflet|Right semilunar leaflet of pulmonary valve|Septal leaflet of right atrioventricular valve|Anterior papillary muscle of right ventricle|Inferior papillary muscle of left ventricle|Inferior papillary muscle of right ventricle|Septal papillary muscle of right ventricle)(\\.[lr])?$",
+    "exclude_collections_any": [
+      "Head"
+    ],
+    "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+    "max_subsurf_level": 1,
+    "output": "assets/models/regions/heart.glb",
+    "no_subsurf_name_regex": "intercostal muscles|^(Diaphragm|Pleura$|Serratus|Sternocostal|Clavicular head|Scapula|Transversus|.* leaflet)",
+    "bodyparts3d": {
+      "source": "src-bodyparts3d-4.0",
+      "archive": "partof_BP3D_4.0_obj_99.zip",
+      "archive_sha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+      "transform": {
+        "scale": [
+          1,
+          1,
+          1.0757
+        ],
+        "offset_m": [
+          0,
+          0.0982,
+          -0.0153
+        ]
+      },
+      "transform_basis": "Z-Anatomy stretched the same BodyParts3D body by 7.6% in height. Measured from the gallbladder and duodenum, which are in both: after this transform the duodenum matches within 0.1 mm (median) and the gallbladder within 1.3 mm.",
+      "structures": [
+        {
+          "name": "Anterior leaflet of left atrioventricular valve",
+          "fma": "FMA7242",
+          "files": [
+            "FJ2420"
+          ],
+          "tissue": "Valve",
+          "kind": "valve-leaflet",
+          "system": "heart"
+        },
+        {
+          "name": "Anterior leaflet of right atrioventricular valve",
+          "fma": "FMA7238",
+          "files": [
+            "FJ2421"
+          ],
+          "tissue": "Valve",
+          "kind": "valve-leaflet",
+          "system": "heart"
+        }
+      ]
+    }
+  },
+  "source_file": "Startup.blend",
+  "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+  "blender_version": "5.3.0",
+  "output_sha256": "1271db06213f030eb5fa34e3870da1458321a88ac6189621aa91f1daf6a79d19",
+  "output_bytes": 3015748,
+  "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
+  "excluded_restricted_matches": [],
+  "node_count": 41,
+  "triangles_total": 153252,
+  "nodes": [
+    {
+      "node": "Anterior interventricular artery",
+      "source_object": "Anterior interventricular artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Arteries of heart",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 996,
+      "triangles": 1920
+    },
+    {
+      "node": "Anterior papillary muscle of right ventricle",
+      "source_object": "Anterior papillary muscle of right ventricle",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Trapezius"
+      ],
+      "tissues": [
+        "Muscle"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 774,
+      "triangles": 1544
+    },
+    {
+      "node": "Anterior semilunar leaflet of pulmonary valve",
+      "source_object": "Anterior semilunar leaflet of pulmonary valve",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1275,
+      "triangles": 2546
+    },
+    {
+      "node": "Aortic arch",
+      "source_object": "Aortic arch",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Ascending aorta",
+      "source_object": "Ascending aorta",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Bifurcation of pulmonary trunk",
+      "source_object": "Bifurcation of pulmonary trunk",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 108,
+      "triangles": 192
+    },
+    {
+      "node": "Circumflex artery of heart",
+      "source_object": "Circumflex artery of heart",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Arteries of heart",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1404,
+      "triangles": 2736
+    },
+    {
+      "node": "Coronary sinus",
+      "source_object": "Coronary sinus",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Cardiac veins",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 126,
+      "triangles": 240
+    },
+    {
+      "node": "Great cardiac vein",
+      "source_object": "Great cardiac vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Cardiac veins",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1272,
+      "triangles": 2448
+    },
+    {
+      "node": "Inferior leaflet of right atrioventricular valve",
+      "source_object": "Inferior leaflet of right atrioventricular valve",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 4912,
+      "triangles": 9852
+    },
+    {
+      "node": "Inferior papillary muscle of left ventricle",
+      "source_object": "Inferior papillary muscle of left ventricle",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Trapezius"
+      ],
+      "tissues": [
+        "Muscle"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 782,
+      "triangles": 1560
+    },
+    {
+      "node": "Inferior papillary muscle of right ventricle",
+      "source_object": "Inferior papillary muscle of right ventricle",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Trapezius"
+      ],
+      "tissues": [
+        "Muscle"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 547,
+      "triangles": 1090
+    },
+    {
+      "node": "Inferior vein of left ventricle",
+      "source_object": "Inferior vein of left ventricle",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Cardiac veins",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1008,
+      "triangles": 1968
+    },
+    {
+      "node": "Inferior vena cava (thoracic part)",
+      "source_object": "Inferior vena cava (thoracic part)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Left atrium",
+      "source_object": "Left atrium",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Trapezius"
+      ],
+      "tissues": [
+        "LeftAtrium"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2609,
+      "triangles": 5105
+    },
+    {
+      "node": "Left coronary artery",
+      "source_object": "Left coronary artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Arteries of heart",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Left coronary leaflet",
+      "source_object": "Left coronary leaflet",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 459,
+      "triangles": 914
+    },
+    {
+      "node": "Left inferior pulmonary vein",
+      "source_object": "Left inferior pulmonary vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left inferior pulmonary vein'",
+        "Pulmonary veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 84,
+      "triangles": 144
+    },
+    {
+      "node": "Left pulmonary artery",
+      "source_object": "Left pulmonary artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left pulmonary artery'",
+        "Pulmonary arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 174,
+      "triangles": 336
+    },
+    {
+      "node": "Left semilunar leaflet of pulmonary valve",
+      "source_object": "Left semilunar leaflet of pulmonary valve",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 998,
+      "triangles": 1992
+    },
+    {
+      "node": "Left superior pulmonary vein",
+      "source_object": "Left superior pulmonary vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left superior pulmonary vein'",
+        "Pulmonary veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 90,
+      "triangles": 144
+    },
+    {
+      "node": "Left ventricle",
+      "source_object": "Left ventricle",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Trapezius"
+      ],
+      "tissues": [
+        "LeftVentricle"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 11306,
+      "triangles": 22252
+    },
+    {
+      "node": "Middle cardiac vein",
+      "source_object": "Middle cardiac vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Cardiac veins",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2742,
+      "triangles": 5328
+    },
+    {
+      "node": "Non-coronary leaflet",
+      "source_object": "Non-coronary leaflet",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 160,
+      "triangles": 316
+    },
+    {
+      "node": "Posterior leaflet of left atrioventricular valve",
+      "source_object": "Posterior leaflet of left atrioventricular valve",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3798,
+      "triangles": 7640
+    },
+    {
+      "node": "Pulmonary trunk",
+      "source_object": "Pulmonary trunk",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 138,
+      "triangles": 230
+    },
+    {
+      "node": "Right atrium",
+      "source_object": "Right atrium",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Trapezius"
+      ],
+      "tissues": [
+        "RightAtrium"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 11458,
+      "triangles": 22682
+    },
+    {
+      "node": "Right coronary artery",
+      "source_object": "Right coronary artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Arteries of heart",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2340,
+      "triangles": 4512
+    },
+    {
+      "node": "Right coronary leaflet",
+      "source_object": "Right coronary leaflet",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 461,
+      "triangles": 918
+    },
+    {
+      "node": "Right inferior pulmonary vein",
+      "source_object": "Right inferior pulmonary vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary veins",
+        "Right inferior pulmonary vein'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 60,
+      "triangles": 96
+    },
+    {
+      "node": "Right inferolateral branch of right coronary artery",
+      "source_object": "Right inferolateral branch of right coronary artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Arteries of heart",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1584,
+      "triangles": 3072
+    },
+    {
+      "node": "Right pulmonary artery",
+      "source_object": "Right pulmonary artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Right pulonary artery'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Right semilunar leaflet of pulmonary valve",
+      "source_object": "Right semilunar leaflet of pulmonary valve",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1372,
+      "triangles": 2735
+    },
+    {
+      "node": "Right superior pulmonary vein",
+      "source_object": "Right superior pulmonary vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left superior pulmonary vein'",
+        "Pulmonary veins",
+        "Right superior pulmonary vein'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "node": "Right ventricle",
+      "source_object": "Right ventricle",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Trapezius"
+      ],
+      "tissues": [
+        "RightVentricle"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 11328,
+      "triangles": 22322
+    },
+    {
+      "node": "Septal branches of anterior interventricular artery",
+      "source_object": "Septal branches of anterior interventricular artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Arteries of heart",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 612,
+      "triangles": 1152
+    },
+    {
+      "node": "Septal leaflet of right atrioventricular valve",
+      "source_object": "Septal leaflet of right atrioventricular valve",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 4506,
+      "triangles": 9040
+    },
+    {
+      "node": "Septal papillary muscle of right ventricle",
+      "source_object": "Septal papillary muscle of right ventricle",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Trapezius"
+      ],
+      "tissues": [
+        "Muscle"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 424,
+      "triangles": 844
+    },
+    {
+      "node": "Superior vena cava",
+      "source_object": "Superior vena cava",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Anterior leaflet of left atrioventricular valve",
+      "source": "src-bodyparts3d-4.0",
+      "source_object": "Anterior leaflet of left atrioventricular valve",
+      "source_ids": [
+        "FMA7242"
+      ],
+      "source_files": [
+        {
+          "file": "FJ2420.obj",
+          "sha256": "7ec357bf6715654ebc451fc9e28b93d1a90bded9365f21bb50efd1dacd4c7323"
+        }
+      ],
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "valve-leaflet",
+      "system": "heart",
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3463,
+      "triangles": 6971
+    },
+    {
+      "node": "Anterior leaflet of right atrioventricular valve",
+      "source": "src-bodyparts3d-4.0",
+      "source_object": "Anterior leaflet of right atrioventricular valve",
+      "source_ids": [
+        "FMA7238"
+      ],
+      "source_files": [
+        {
+          "file": "FJ2421.obj",
+          "sha256": "37559cb7b78bd7e1f30104560f72c2c065949f0dc6508140ac1eb1afeaa25bd5"
+        }
+      ],
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "valve-leaflet",
+      "system": "heart",
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3762,
+      "triangles": 7547
+    }
+  ]
+}

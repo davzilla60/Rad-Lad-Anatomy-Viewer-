@@ -1,0 +1,64 @@
+{
+  "id": "heart",
+  "description": "Heart: chambers, valves, coronary arteries, cardiac veins and the roots of the great vessels. A subset of the thorax config, for a region of its own.",
+  "side": "both",
+  "bbox_min": [
+    -0.35,
+    -0.3,
+    1.0
+  ],
+  "bbox_max": [
+    0.35,
+    0.3,
+    1.6
+  ],
+  "include_collections": [],
+  "include_name_regex": "^(Right atrium|Right ventricle|Left atrium|Left ventricle|Right coronary artery|Left coronary artery|Anterior interventricular artery|Circumflex artery of heart|Septal branches of anterior interventricular artery|Right inferolateral branch of right coronary artery|Coronary sinus|Great cardiac vein|Middle cardiac vein|Inferior vein of left ventricle|Pulmonary trunk|Bifurcation of pulmonary trunk|Right pulmonary artery|Left pulmonary artery|Right superior pulmonary vein|Right inferior pulmonary vein|Left superior pulmonary vein|Left inferior pulmonary vein|Ascending aorta|Aortic arch|Superior vena cava|Inferior vena cava \\(thoracic part\\)|Anterior semilunar leaflet of pulmonary valve|Inferior leaflet of right atrioventricular valve|Left coronary leaflet|Left semilunar leaflet of pulmonary valve|Non-coronary leaflet|Posterior leaflet of left atrioventricular valve|Right coronary leaflet|Right semilunar leaflet of pulmonary valve|Septal leaflet of right atrioventricular valve|Anterior papillary muscle of right ventricle|Inferior papillary muscle of left ventricle|Inferior papillary muscle of right ventricle|Septal papillary muscle of right ventricle)(\\.[lr])?$",
+  "exclude_collections_any": [
+    "Head"
+  ],
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "max_subsurf_level": 1,
+  "output": "assets/models/regions/heart.glb",
+  "no_subsurf_name_regex": "intercostal muscles|^(Diaphragm|Pleura$|Serratus|Sternocostal|Clavicular head|Scapula|Transversus|.* leaflet)",
+  "bodyparts3d": {
+    "source": "src-bodyparts3d-4.0",
+    "archive": "partof_BP3D_4.0_obj_99.zip",
+    "archive_sha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "transform": {
+      "scale": [
+        1,
+        1,
+        1.0757
+      ],
+      "offset_m": [
+        0,
+        0.0982,
+        -0.0153
+      ]
+    },
+    "transform_basis": "Z-Anatomy stretched the same BodyParts3D body by 7.6% in height. Measured from the gallbladder and duodenum, which are in both: after this transform the duodenum matches within 0.1 mm (median) and the gallbladder within 1.3 mm.",
+    "structures": [
+      {
+        "name": "Anterior leaflet of left atrioventricular valve",
+        "fma": "FMA7242",
+        "files": [
+          "FJ2420"
+        ],
+        "tissue": "Valve",
+        "kind": "valve-leaflet",
+        "system": "heart"
+      },
+      {
+        "name": "Anterior leaflet of right atrioventricular valve",
+        "fma": "FMA7238",
+        "files": [
+          "FJ2421"
+        ],
+        "tissue": "Valve",
+        "kind": "valve-leaflet",
+        "system": "heart"
+      }
+    ]
+  }
+}

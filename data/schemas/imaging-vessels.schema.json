@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rad-lad.local/schemas/imaging-vessels.schema.json",
+  "title": "Vessel centre lines for one imaging case",
+  "description": "Traced paths of small arteries, so the CT page can name an artery on every slice it crosses. Coordinates and text only; no image data. Points are in patient space (LPS, mm), as in the annotation files.",
+  "type": "object",
+  "required": ["case", "coordinate_space", "author", "created", "method", "vessels"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "case": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,80}$" },
+    "coordinate_space": { "const": "LPS-mm" },
+    "author": { "type": "string" },
+    "created": { "type": "string", "format": "date" },
+    "method": { "type": "string" },
+    "note": { "type": "string" },
+    "calcium_cutoff": { "type": "boolean", "description": "True on a plain scan: the page offers the 130 HU cut-off window." },
+    "vessels": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "short", "kind", "concept", "confidence", "review_status", "colour", "points"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+          "name": { "type": "string" },
+          "short": { "type": "string", "maxLength": 32, "description": "Text drawn on the image." },
+          "kind": { "enum": ["artery", "not-coronary"], "description": "not-coronary: calcium near the arteries that does not belong to one." },
+          "concept": { "type": ["string", "null"], "description": "Null when the atlas has no separate structure for it." },
+          "confidence": { "enum": ["clear", "probable"] },
+          "review_status": { "enum": ["unreviewed", "reviewed"] },
+          "colour": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "integer", "minimum": 0, "maximum": 255 } },
+          "note": { "type": "string" },
+          "points": { "type": "array", "minItems": 2, "maxItems": 500, "items": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number" } } }
+        }
+      }
+    }
+  }
+}

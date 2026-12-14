@@ -589,6 +589,20 @@ limited to what a named reviewer approved.
   24, 17 and 23 draft labels. A label can link to another region's model (`region`), e.g. the stomach on a chest film.
 - Details: `provenance/imaging/README.md`, "Chest imaging".
 
+## Step 28: heart section with artery labels on CT (15 December 2026)
+
+- **New region "Heart"**, separate from Thorax, with its own model `assets/models/regions/heart.glb` (config
+  `scripts/blender/configs/heart.json`, manifest `rl-model-heart`): 41 structures and the views Valves, Coronary arteries
+  and veins, and Arteries for calcium scoring.
+- **CT:** `heart-ct-ts-s0532` (plain, calcium scoring type) and `heart-ct-ts-s0877` (contrast), cut tightly to the heart.
+  They open as one large axial image with the organ masks off (`start_layout`, `start_masks` on the series).
+- **Artery names:** new files `data/imaging/vessels/<case>.json` (schema `imaging-vessels`) hold each artery's centre line
+  in patient space. `src/imaging/vessel-overlay.ts` draws a hollow outline and the name on every slice the artery crosses,
+  in all three planes. Calcium outside the coronary arteries has its own entries.
+- **Windows:** heart cases offer Calcium and 130 HU cut-off (plain) or Contrast arteries (contrast). No score is worked out.
+- All artery labels are AI drafts and unreviewed, so the learner view does not show them.
+- Details: `provenance/imaging/README.md`, "Heart imaging".
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

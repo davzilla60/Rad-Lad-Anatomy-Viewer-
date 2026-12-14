@@ -26,6 +26,34 @@
       "viewer": { "asset": "rl-model-wrist-hand-right", "sides": ["right"], "focus": ["scaphoid-bone", "lunate-bone", "capitate-bone", "hamate-bone", "pisiform-bone", "trapezium-bone"], "view": "anterior", "default_systems": ["skeletal"] }
     },
     {
+      "id": "heart",
+      "name": "Heart",
+      "group": "thorax",
+      "status": "planned",
+      "preview_status": "available",
+      "viewer": {
+        "asset": "rl-model-heart",
+        "sides": [
+          "right",
+          "left"
+        ],
+        "both_sides": true,
+        "focus": [
+          "right-atrium",
+          "right-ventricle",
+          "left-atrium",
+          "left-ventricle"
+        ],
+        "view": "anterior",
+        "default_systems": [
+          "heart",
+          "cardiovascular-arterial",
+          "cardiovascular-venous"
+        ],
+        "presets_title": "Views"
+      }
+    },
+    {
       "id": "hand", "name": "Hand and fingers", "group": "upper-limb", "status": "available",
       "hub_collections": ["Palm", "Region of hand", "Region of digits of hand", "Nail plate", "Nail"],
       "viewer": { "asset": "rl-model-wrist-hand-right", "sides": ["right"], "focus": ["third-metacarpal-bone", "proximal-phalanx-of-third-finger-of-hand", "first-metacarpal-bone", "fifth-metacarpal-bone"], "view": "anterior", "default_systems": ["skeletal"] }
