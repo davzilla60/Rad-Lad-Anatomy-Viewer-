@@ -1,0 +1,212 @@
+{
+  "id": "thorax",
+  "description": "Thorax: lungs (lobes, segments), airways, heart, great and pulmonary vessels, mediastinum and chest wall, for the Phase 2 chest module. Everything is taken by name. The lung segments are surface patches: Z-Anatomy colours each lobe's surface by bronchopulmonary segment, and split_by_material turns those colours into separate structures.",
+  "side": "both",
+  "bbox_min": [
+    -0.35,
+    -0.3,
+    1.0
+  ],
+  "bbox_max": [
+    0.35,
+    0.3,
+    1.6
+  ],
+  "include_collections": [],
+  "include_name_regex": "^((Superior|Inferior) lobe of (left|right) lung|Middle lobe of right lung|Pleura|Trachea|(Left|Right) main bronchus|(Left|Right) (superior|inferior) lobar bronchus|Intermediate bronchus|Middle lobar bronchus|[A-Z][a-z]+( basal| lingular)? segmental bronchus of (left|right) lung \\(B[IVX+B]+\\)|Pulmonary trunk|Bifurcation of pulmonary trunk|(Left|Right) pulmonary artery|(Superior|Middle|Inferior) lobar artery of right lung|[A-Z][a-z]+( basal)? segmental artery of (left|right) lung|(Superior|Inferior) lingular artery of left lung|(Left|Right) (superior|inferior) pulmonary vein|(Anterior|Apical|Apicoposterior|Lateral|Lingular|Medial|Posterior|Superior|Superior basal|Inferior basal|Superior lingular|Inferior lingular) vein of (left|right) lung|(Left|Right) (atrium|ventricle)|(Anterior|Left|Right) semilunar leaflet of pulmonary valve|(Left|Right) coronary leaflet|Non-coronary leaflet|(Inferior|Septal) leaflet of right atrioventricular valve|Posterior leaflet of left atrioventricular valve|(Anterior|Inferior|Septal) papillary muscle of right ventricle|Inferior papillary muscle of left ventricle|(Left|Right) coronary artery|Anterior interventricular artery|Circumflex artery of heart|Septal branches of anterior interventricular artery|Right inferolateral branch of right coronary artery|Coronary sinus|(Great|Middle) cardiac vein|Inferior vein of left ventricle|Ascending aorta|Aortic arch|Thoracic aorta|Brachiocephalic trunk|(Left|Right) common carotid artery|(Left|Right) subclavian artery|Superior vena cava|Inferior vena cava \\(thoracic part\\)|(Left|Right) (brachiocephalic|subclavian) vein|Azygos vein|Hemi-azygos vein|Accessory hemi-azygos vein|Internal thoracic (artery|veins)|Posterior intercostal arteries|(First|Second) posterior intercostal artery|Supreme intercostal artery|Oesophagus|(Left|Right) lobe of thymus|Vagus nerve \\(X\\)|Intercostal nerves|Paratracheal thoracic nodes|(Superior|Inferior) tracheobronchial nodes|Node of arch of azygos vein|Intrapulmonary nodes|Brachiocephalic nodes|Juxta-oesophageal nodes|Lateral pericardial nodes|Prepericardial nodes|Parasternal nodes|Superior diaphragmatic nodes|Diaphragm|(External|Internal) intercostal muscles|Transversus thoracis muscle|Pectoralis minor muscle|(Clavicular|Sternocostal) head of pectoralis major muscle|Serratus anterior muscle|Manubrium of sternum|Body of sternum|Xiphoid process|(First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth) rib|Costal cartilage of (first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth) rib|Clavicle|Scapula|Vertebra T(1[0-2]?|[2-9]))(\\.[lr])?$",
+  "exclude_collections_any": [
+    "Head"
+  ],
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "max_subsurf_level": 1,
+  "output": "assets/models/regions/thorax.glb",
+  "no_subsurf_name_regex": "intercostal muscles|^(Diaphragm|Pleura$|Serratus|Sternocostal|Clavicular head|Scapula|Transversus|.* leaflet)",
+  "split_by_material": [
+    {
+      "object": "Superior lobe of right lung",
+      "materials": [
+        "Lung-1"
+      ],
+      "name": "Apical segment of right lung (SI)",
+      "tissue": "LungSegment1"
+    },
+    {
+      "object": "Superior lobe of right lung",
+      "materials": [
+        "Lung-2"
+      ],
+      "name": "Posterior segment of right lung (SII)",
+      "tissue": "LungSegment2"
+    },
+    {
+      "object": "Superior lobe of right lung",
+      "materials": [
+        "Lung-3"
+      ],
+      "name": "Anterior segment of right lung (SIII)",
+      "tissue": "LungSegment3"
+    },
+    {
+      "object": "Middle lobe of right lung",
+      "materials": [
+        "Lung-4"
+      ],
+      "name": "Lateral segment of right lung (SIV)",
+      "tissue": "LungSegment4"
+    },
+    {
+      "object": "Middle lobe of right lung",
+      "materials": [
+        "Lung-5"
+      ],
+      "name": "Medial segment of right lung (SV)",
+      "tissue": "LungSegment5"
+    },
+    {
+      "object": "Superior lobe of left lung",
+      "materials": [
+        "Lung-1",
+        "Lung-2"
+      ],
+      "name": "Apicoposterior segment of left lung (SI+SII)",
+      "tissue": "LungSegment1"
+    },
+    {
+      "object": "Superior lobe of left lung",
+      "materials": [
+        "Lung-3"
+      ],
+      "name": "Anterior segment of left lung (SIII)",
+      "tissue": "LungSegment3"
+    },
+    {
+      "object": "Superior lobe of left lung",
+      "materials": [
+        "Lung-4"
+      ],
+      "name": "Superior lingular segment of left lung (SIV)",
+      "tissue": "LungSegment4"
+    },
+    {
+      "object": "Superior lobe of left lung",
+      "materials": [
+        "Lung-5"
+      ],
+      "name": "Inferior lingular segment of left lung (SV)",
+      "tissue": "LungSegment5"
+    },
+    {
+      "object": "Inferior lobe of right lung",
+      "materials": [
+        "Lung-6"
+      ],
+      "name": "Superior segment of right lung (SVI)",
+      "tissue": "LungSegment6"
+    },
+    {
+      "object": "Inferior lobe of right lung",
+      "materials": [
+        "Lung-7"
+      ],
+      "name": "Medial basal segment of right lung (SVII)",
+      "tissue": "LungSegment7"
+    },
+    {
+      "object": "Inferior lobe of right lung",
+      "materials": [
+        "Lung-8"
+      ],
+      "name": "Anterior basal segment of right lung (SVIII)",
+      "tissue": "LungSegment8"
+    },
+    {
+      "object": "Inferior lobe of right lung",
+      "materials": [
+        "Lung-9"
+      ],
+      "name": "Lateral basal segment of right lung (SIX)",
+      "tissue": "LungSegment9"
+    },
+    {
+      "object": "Inferior lobe of right lung",
+      "materials": [
+        "Lung-1"
+      ],
+      "name": "Posterior basal segment of right lung (SX)",
+      "tissue": "LungSegment10"
+    },
+    {
+      "object": "Inferior lobe of left lung",
+      "materials": [
+        "Lung-6"
+      ],
+      "name": "Superior segment of left lung (SVI)",
+      "tissue": "LungSegment6"
+    },
+    {
+      "object": "Inferior lobe of left lung",
+      "materials": [
+        "Lung-7",
+        "Lung-8"
+      ],
+      "name": "Anteromedial basal segment of left lung (SVII+SVIII)",
+      "tissue": "LungSegment8"
+    },
+    {
+      "object": "Inferior lobe of left lung",
+      "materials": [
+        "Lung-9"
+      ],
+      "name": "Lateral basal segment of left lung (SIX)",
+      "tissue": "LungSegment9"
+    },
+    {
+      "object": "Inferior lobe of left lung",
+      "materials": [
+        "Lung-1"
+      ],
+      "name": "Posterior basal segment of left lung (SX)",
+      "tissue": "LungSegment10"
+    }
+  ],
+  "bodyparts3d": {
+    "source": "src-bodyparts3d-4.0",
+    "archive": "partof_BP3D_4.0_obj_99.zip",
+    "archive_sha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "transform": {
+      "scale": [
+        1,
+        1,
+        1.0757
+      ],
+      "offset_m": [
+        0,
+        0.0982,
+        -0.0153
+      ]
+    },
+    "transform_basis": "Z-Anatomy stretched the same BodyParts3D body by 7.6% in height. Measured from the gallbladder and duodenum, which are in both: after this transform the duodenum matches within 0.1 mm (median) and the gallbladder within 1.3 mm.",
+    "structures": [
+      {
+        "name": "Anterior leaflet of left atrioventricular valve",
+        "fma": "FMA7242",
+        "files": [
+          "FJ2420"
+        ],
+        "tissue": "Valve",
+        "kind": "valve-leaflet",
+        "system": "heart"
+      },
+      {
+        "name": "Anterior leaflet of right atrioventricular valve",
+        "fma": "FMA7238",
+        "files": [
+          "FJ2421"
+        ],
+        "tissue": "Valve",
+        "kind": "valve-leaflet",
+        "system": "heart"
+      }
+    ]
+  }
+}

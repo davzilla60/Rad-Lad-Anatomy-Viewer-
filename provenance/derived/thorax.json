@@ -1,0 +1,5733 @@
+{
+  "asset_output": "assets/models/regions/thorax.glb",
+  "config_id": "thorax",
+  "config": {
+    "id": "thorax",
+    "description": "Thorax: lungs (lobes, segments), airways, heart, great and pulmonary vessels, mediastinum and chest wall, for the Phase 2 chest module. Everything is taken by name. The lung segments are surface patches: Z-Anatomy colours each lobe's surface by bronchopulmonary segment, and split_by_material turns those colours into separate structures.",
+    "side": "both",
+    "bbox_min": [
+      -0.35,
+      -0.3,
+      1.0
+    ],
+    "bbox_max": [
+      0.35,
+      0.3,
+      1.6
+    ],
+    "include_collections": [],
+    "include_name_regex": "^((Superior|Inferior) lobe of (left|right) lung|Middle lobe of right lung|Pleura|Trachea|(Left|Right) main bronchus|(Left|Right) (superior|inferior) lobar bronchus|Intermediate bronchus|Middle lobar bronchus|[A-Z][a-z]+( basal| lingular)? segmental bronchus of (left|right) lung \\(B[IVX+B]+\\)|Pulmonary trunk|Bifurcation of pulmonary trunk|(Left|Right) pulmonary artery|(Superior|Middle|Inferior) lobar artery of right lung|[A-Z][a-z]+( basal)? segmental artery of (left|right) lung|(Superior|Inferior) lingular artery of left lung|(Left|Right) (superior|inferior) pulmonary vein|(Anterior|Apical|Apicoposterior|Lateral|Lingular|Medial|Posterior|Superior|Superior basal|Inferior basal|Superior lingular|Inferior lingular) vein of (left|right) lung|(Left|Right) (atrium|ventricle)|(Anterior|Left|Right) semilunar leaflet of pulmonary valve|(Left|Right) coronary leaflet|Non-coronary leaflet|(Inferior|Septal) leaflet of right atrioventricular valve|Posterior leaflet of left atrioventricular valve|(Anterior|Inferior|Septal) papillary muscle of right ventricle|Inferior papillary muscle of left ventricle|(Left|Right) coronary artery|Anterior interventricular artery|Circumflex artery of heart|Septal branches of anterior interventricular artery|Right inferolateral branch of right coronary artery|Coronary sinus|(Great|Middle) cardiac vein|Inferior vein of left ventricle|Ascending aorta|Aortic arch|Thoracic aorta|Brachiocephalic trunk|(Left|Right) common carotid artery|(Left|Right) subclavian artery|Superior vena cava|Inferior vena cava \\(thoracic part\\)|(Left|Right) (brachiocephalic|subclavian) vein|Azygos vein|Hemi-azygos vein|Accessory hemi-azygos vein|Internal thoracic (artery|veins)|Posterior intercostal arteries|(First|Second) posterior intercostal artery|Supreme intercostal artery|Oesophagus|(Left|Right) lobe of thymus|Vagus nerve \\(X\\)|Intercostal nerves|Paratracheal thoracic nodes|(Superior|Inferior) tracheobronchial nodes|Node of arch of azygos vein|Intrapulmonary nodes|Brachiocephalic nodes|Juxta-oesophageal nodes|Lateral pericardial nodes|Prepericardial nodes|Parasternal nodes|Superior diaphragmatic nodes|Diaphragm|(External|Internal) intercostal muscles|Transversus thoracis muscle|Pectoralis minor muscle|(Clavicular|Sternocostal) head of pectoralis major muscle|Serratus anterior muscle|Manubrium of sternum|Body of sternum|Xiphoid process|(First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth) rib|Costal cartilage of (first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth) rib|Clavicle|Scapula|Vertebra T(1[0-2]?|[2-9]))(\\.[lr])?$",
+    "exclude_collections_any": [
+      "Head"
+    ],
+    "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+    "max_subsurf_level": 1,
+    "output": "assets/models/regions/thorax.glb",
+    "no_subsurf_name_regex": "intercostal muscles|^(Diaphragm|Pleura$|Serratus|Sternocostal|Clavicular head|Scapula|Transversus|.* leaflet)",
+    "split_by_material": [
+      {
+        "object": "Superior lobe of right lung",
+        "materials": [
+          "Lung-1"
+        ],
+        "name": "Apical segment of right lung (SI)",
+        "tissue": "LungSegment1"
+      },
+      {
+        "object": "Superior lobe of right lung",
+        "materials": [
+          "Lung-2"
+        ],
+        "name": "Posterior segment of right lung (SII)",
+        "tissue": "LungSegment2"
+      },
+      {
+        "object": "Superior lobe of right lung",
+        "materials": [
+          "Lung-3"
+        ],
+        "name": "Anterior segment of right lung (SIII)",
+        "tissue": "LungSegment3"
+      },
+      {
+        "object": "Middle lobe of right lung",
+        "materials": [
+          "Lung-4"
+        ],
+        "name": "Lateral segment of right lung (SIV)",
+        "tissue": "LungSegment4"
+      },
+      {
+        "object": "Middle lobe of right lung",
+        "materials": [
+          "Lung-5"
+        ],
+        "name": "Medial segment of right lung (SV)",
+        "tissue": "LungSegment5"
+      },
+      {
+        "object": "Superior lobe of left lung",
+        "materials": [
+          "Lung-1",
+          "Lung-2"
+        ],
+        "name": "Apicoposterior segment of left lung (SI+SII)",
+        "tissue": "LungSegment1"
+      },
+      {
+        "object": "Superior lobe of left lung",
+        "materials": [
+          "Lung-3"
+        ],
+        "name": "Anterior segment of left lung (SIII)",
+        "tissue": "LungSegment3"
+      },
+      {
+        "object": "Superior lobe of left lung",
+        "materials": [
+          "Lung-4"
+        ],
+        "name": "Superior lingular segment of left lung (SIV)",
+        "tissue": "LungSegment4"
+      },
+      {
+        "object": "Superior lobe of left lung",
+        "materials": [
+          "Lung-5"
+        ],
+        "name": "Inferior lingular segment of left lung (SV)",
+        "tissue": "LungSegment5"
+      },
+      {
+        "object": "Inferior lobe of right lung",
+        "materials": [
+          "Lung-6"
+        ],
+        "name": "Superior segment of right lung (SVI)",
+        "tissue": "LungSegment6"
+      },
+      {
+        "object": "Inferior lobe of right lung",
+        "materials": [
+          "Lung-7"
+        ],
+        "name": "Medial basal segment of right lung (SVII)",
+        "tissue": "LungSegment7"
+      },
+      {
+        "object": "Inferior lobe of right lung",
+        "materials": [
+          "Lung-8"
+        ],
+        "name": "Anterior basal segment of right lung (SVIII)",
+        "tissue": "LungSegment8"
+      },
+      {
+        "object": "Inferior lobe of right lung",
+        "materials": [
+          "Lung-9"
+        ],
+        "name": "Lateral basal segment of right lung (SIX)",
+        "tissue": "LungSegment9"
+      },
+      {
+        "object": "Inferior lobe of right lung",
+        "materials": [
+          "Lung-1"
+        ],
+        "name": "Posterior basal segment of right lung (SX)",
+        "tissue": "LungSegment10"
+      },
+      {
+        "object": "Inferior lobe of left lung",
+        "materials": [
+          "Lung-6"
+        ],
+        "name": "Superior segment of left lung (SVI)",
+        "tissue": "LungSegment6"
+      },
+      {
+        "object": "Inferior lobe of left lung",
+        "materials": [
+          "Lung-7",
+          "Lung-8"
+        ],
+        "name": "Anteromedial basal segment of left lung (SVII+SVIII)",
+        "tissue": "LungSegment8"
+      },
+      {
+        "object": "Inferior lobe of left lung",
+        "materials": [
+          "Lung-9"
+        ],
+        "name": "Lateral basal segment of left lung (SIX)",
+        "tissue": "LungSegment9"
+      },
+      {
+        "object": "Inferior lobe of left lung",
+        "materials": [
+          "Lung-1"
+        ],
+        "name": "Posterior basal segment of left lung (SX)",
+        "tissue": "LungSegment10"
+      }
+    ],
+    "bodyparts3d": {
+      "source": "src-bodyparts3d-4.0",
+      "archive": "partof_BP3D_4.0_obj_99.zip",
+      "archive_sha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+      "transform": {
+        "scale": [
+          1,
+          1,
+          1.0757
+        ],
+        "offset_m": [
+          0,
+          0.0982,
+          -0.0153
+        ]
+      },
+      "transform_basis": "Z-Anatomy stretched the same BodyParts3D body by 7.6% in height. Measured from the gallbladder and duodenum, which are in both: after this transform the duodenum matches within 0.1 mm (median) and the gallbladder within 1.3 mm.",
+      "structures": [
+        {
+          "name": "Anterior leaflet of left atrioventricular valve",
+          "fma": "FMA7242",
+          "files": [
+            "FJ2420"
+          ],
+          "tissue": "Valve",
+          "kind": "valve-leaflet",
+          "system": "heart"
+        },
+        {
+          "name": "Anterior leaflet of right atrioventricular valve",
+          "fma": "FMA7238",
+          "files": [
+            "FJ2421"
+          ],
+          "tissue": "Valve",
+          "kind": "valve-leaflet",
+          "system": "heart"
+        }
+      ]
+    }
+  },
+  "source_file": "Startup.blend",
+  "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+  "blender_version": "5.3.0",
+  "output_sha256": "9a1cfd8eff77b585c578a25ed1dc44c896c1ebd09d4ccecc5a4d44e360ea1d02",
+  "output_bytes": 17559792,
+  "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
+  "excluded_restricted_matches": [],
+  "node_count": 252,
+  "triangles_total": 986490,
+  "nodes": [
+    {
+      "node": "Accessory hemi-azygos vein",
+      "source_object": "Accessory hemi-azygos vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 462,
+      "triangles": 912
+    },
+    {
+      "node": "Anterior basal segmental artery of left lung",
+      "source_object": "Anterior basal segmental artery of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left pulmonary artery'",
+        "Pulmonary arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 486,
+      "triangles": 912
+    },
+    {
+      "node": "Anterior basal segmental artery of right lung",
+      "source_object": "Anterior basal segmental artery of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Right pulonary artery'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 288,
+      "triangles": 528
+    },
+    {
+      "node": "Anterior basal segmental bronchus of left lung (BVIII)",
+      "source_object": "Anterior basal segmental bronchus of left lung (BVIII)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-8"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 132,
+      "triangles": 240
+    },
+    {
+      "node": "Anterior basal segmental bronchus of right lung (BVIII)",
+      "source_object": "Anterior basal segmental bronchus of right lung (BVIII)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-8"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 258,
+      "triangles": 480
+    },
+    {
+      "node": "Anterior interventricular artery",
+      "source_object": "Anterior interventricular artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Arteries of heart",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 996,
+      "triangles": 1920
+    },
+    {
+      "node": "Anterior papillary muscle of right ventricle",
+      "source_object": "Anterior papillary muscle of right ventricle",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Trapezius"
+      ],
+      "tissues": [
+        "Muscle"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 774,
+      "triangles": 1544
+    },
+    {
+      "node": "Anterior segmental artery of left lung",
+      "source_object": "Anterior segmental artery of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left pulmonary artery'",
+        "Pulmonary arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 612,
+      "triangles": 1152
+    },
+    {
+      "node": "Anterior segmental artery of right lung",
+      "source_object": "Anterior segmental artery of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Right pulonary artery'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 528,
+      "triangles": 960
+    },
+    {
+      "node": "Anterior segmental bronchus of left lung (BIII)",
+      "source_object": "Anterior segmental bronchus of left lung (BIII)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-3"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 318,
+      "triangles": 576
+    },
+    {
+      "node": "Anterior segmental bronchus of right lung (BIII)",
+      "source_object": "Anterior segmental bronchus of right lung (BIII)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-3"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 450,
+      "triangles": 816
+    },
+    {
+      "node": "Anterior semilunar leaflet of pulmonary valve",
+      "source_object": "Anterior semilunar leaflet of pulmonary valve",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1275,
+      "triangles": 2546
+    },
+    {
+      "node": "Anterior vein of left lung",
+      "source_object": "Anterior vein of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left superior pulmonary vein'",
+        "Pulmonary veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 258,
+      "triangles": 480
+    },
+    {
+      "node": "Anterior vein of right lung",
+      "source_object": "Anterior vein of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left superior pulmonary vein'",
+        "Pulmonary veins",
+        "Right superior pulmonary vein'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 204,
+      "triangles": 384
+    },
+    {
+      "node": "Aortic arch",
+      "source_object": "Aortic arch",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Apical segmental artery of left lung",
+      "source_object": "Apical segmental artery of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left pulmonary artery'",
+        "Pulmonary arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 336,
+      "triangles": 624
+    },
+    {
+      "node": "Apical segmental artery of right lung",
+      "source_object": "Apical segmental artery of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Right pulonary artery'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 834,
+      "triangles": 1536
+    },
+    {
+      "node": "Apical segmental bronchus of right lung (BI)",
+      "source_object": "Apical segmental bronchus of right lung (BI)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-1"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 600,
+      "triangles": 1104
+    },
+    {
+      "node": "Apical vein of right lung",
+      "source_object": "Apical vein of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left superior pulmonary vein'",
+        "Pulmonary veins",
+        "Right superior pulmonary vein'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 510,
+      "triangles": 960
+    },
+    {
+      "node": "Apicoposterior segmental bronchus of left lung (BI+BII)",
+      "source_object": "Apicoposterior segmental bronchus of left lung (BI+BII)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-1"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 678,
+      "triangles": 1248
+    },
+    {
+      "node": "Apicoposterior vein of left lung",
+      "source_object": "Apicoposterior vein of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left superior pulmonary vein'",
+        "Pulmonary veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1248,
+      "triangles": 2352
+    },
+    {
+      "node": "Ascending aorta",
+      "source_object": "Ascending aorta",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Azygos vein",
+      "source_object": "Azygos vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 462,
+      "triangles": 912
+    },
+    {
+      "node": "Bifurcation of pulmonary trunk",
+      "source_object": "Bifurcation of pulmonary trunk",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 108,
+      "triangles": 192
+    },
+    {
+      "node": "Body of sternum",
+      "source_object": "Body of sternum",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Sternum",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-7",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2240,
+      "triangles": 4466
+    },
+    {
+      "node": "Brachiocephalic nodes",
+      "source_object": "Brachiocephalic nodes",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-1"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 258,
+      "triangles": 504
+    },
+    {
+      "node": "Brachiocephalic trunk",
+      "source_object": "Brachiocephalic trunk",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Circumflex artery of heart",
+      "source_object": "Circumflex artery of heart",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Arteries of heart",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1404,
+      "triangles": 2736
+    },
+    {
+      "node": "Clavicle.l",
+      "source_object": "Clavicle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of pectoral girdle",
+        "Bones of upper limb",
+        "Bonus collection",
+        "Left upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 789,
+      "triangles": 1550
+    },
+    {
+      "node": "Clavicle.r",
+      "source_object": "Clavicle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of pectoral girdle",
+        "Bones of upper limb",
+        "Bonus collection",
+        "Right upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 789,
+      "triangles": 1550
+    },
+    {
+      "node": "Clavicular head of pectoralis major muscle.l",
+      "source_object": "Clavicular head of pectoralis major muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Lateral pectoral nerve",
+        "Muscles",
+        "Pectoralis major muscle",
+        "Superficial muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 425,
+      "triangles": 850
+    },
+    {
+      "node": "Clavicular head of pectoralis major muscle.r",
+      "source_object": "Clavicular head of pectoralis major muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Lateral pectoral nerve",
+        "Muscles",
+        "Pectoralis major muscle",
+        "Superficial muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 425,
+      "triangles": 850
+    },
+    {
+      "node": "Coronary sinus",
+      "source_object": "Coronary sinus",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Cardiac veins",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 126,
+      "triangles": 240
+    },
+    {
+      "node": "Costal cartilage of eighth rib.l",
+      "source_object": "Costal cartilage of eighth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 1314,
+      "triangles": 2624
+    },
+    {
+      "node": "Costal cartilage of eighth rib.r",
+      "source_object": "Costal cartilage of eighth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 1314,
+      "triangles": 2624
+    },
+    {
+      "node": "Costal cartilage of fifth rib.l",
+      "source_object": "Costal cartilage of fifth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 3248,
+      "triangles": 6492
+    },
+    {
+      "node": "Costal cartilage of fifth rib.r",
+      "source_object": "Costal cartilage of fifth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 3248,
+      "triangles": 6492
+    },
+    {
+      "node": "Costal cartilage of first rib.l",
+      "source_object": "Costal cartilage of first rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 1388,
+      "triangles": 2772
+    },
+    {
+      "node": "Costal cartilage of first rib.r",
+      "source_object": "Costal cartilage of first rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 1388,
+      "triangles": 2772
+    },
+    {
+      "node": "Costal cartilage of fourth rib.l",
+      "source_object": "Costal cartilage of fourth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 2238,
+      "triangles": 4472
+    },
+    {
+      "node": "Costal cartilage of fourth rib.r",
+      "source_object": "Costal cartilage of fourth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 2238,
+      "triangles": 4472
+    },
+    {
+      "node": "Costal cartilage of ninth rib.l",
+      "source_object": "Costal cartilage of ninth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 984,
+      "triangles": 1964
+    },
+    {
+      "node": "Costal cartilage of ninth rib.r",
+      "source_object": "Costal cartilage of ninth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 984,
+      "triangles": 1964
+    },
+    {
+      "node": "Costal cartilage of second rib.l",
+      "source_object": "Costal cartilage of second rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 1706,
+      "triangles": 3408
+    },
+    {
+      "node": "Costal cartilage of second rib.r",
+      "source_object": "Costal cartilage of second rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 1706,
+      "triangles": 3408
+    },
+    {
+      "node": "Costal cartilage of seventh rib.l",
+      "source_object": "Costal cartilage of seventh rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 6884,
+      "triangles": 13764
+    },
+    {
+      "node": "Costal cartilage of seventh rib.r",
+      "source_object": "Costal cartilage of seventh rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 6884,
+      "triangles": 13764
+    },
+    {
+      "node": "Costal cartilage of sixth rib.l",
+      "source_object": "Costal cartilage of sixth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 4062,
+      "triangles": 8120
+    },
+    {
+      "node": "Costal cartilage of sixth rib.r",
+      "source_object": "Costal cartilage of sixth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 4062,
+      "triangles": 8120
+    },
+    {
+      "node": "Costal cartilage of tenth rib.l",
+      "source_object": "Costal cartilage of tenth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 764,
+      "triangles": 1524
+    },
+    {
+      "node": "Costal cartilage of tenth rib.r",
+      "source_object": "Costal cartilage of tenth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 764,
+      "triangles": 1524
+    },
+    {
+      "node": "Costal cartilage of third rib.l",
+      "source_object": "Costal cartilage of third rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 1802,
+      "triangles": 3600
+    },
+    {
+      "node": "Costal cartilage of third rib.r",
+      "source_object": "Costal cartilage of third rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Costal cartilages",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 1802,
+      "triangles": 3600
+    },
+    {
+      "node": "Diaphragm",
+      "source_object": "Diaphragm",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Diaphragm",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 4796,
+      "triangles": 9592
+    },
+    {
+      "node": "Eighth rib.l",
+      "source_object": "Eighth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 4137,
+      "triangles": 8270
+    },
+    {
+      "node": "Eighth rib.r",
+      "source_object": "Eighth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 4137,
+      "triangles": 8270
+    },
+    {
+      "node": "Eleventh rib.l",
+      "source_object": "Eleventh rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Floating ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 2519,
+      "triangles": 5034
+    },
+    {
+      "node": "Eleventh rib.r",
+      "source_object": "Eleventh rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Floating ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 2519,
+      "triangles": 5034
+    },
+    {
+      "node": "External intercostal muscles.l",
+      "source_object": "External intercostal muscles.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 20663,
+      "triangles": 41410
+    },
+    {
+      "node": "External intercostal muscles.r",
+      "source_object": "External intercostal muscles.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 20663,
+      "triangles": 41410
+    },
+    {
+      "node": "Fifth rib.l",
+      "source_object": "Fifth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 4690,
+      "triangles": 9376
+    },
+    {
+      "node": "Fifth rib.r",
+      "source_object": "Fifth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 4690,
+      "triangles": 9376
+    },
+    {
+      "node": "First posterior intercostal artery.l",
+      "source_object": "First posterior intercostal artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 222,
+      "triangles": 432
+    },
+    {
+      "node": "First posterior intercostal artery.r",
+      "source_object": "First posterior intercostal artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 270,
+      "triangles": 528
+    },
+    {
+      "node": "First rib.l",
+      "source_object": "First rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 1607,
+      "triangles": 3210
+    },
+    {
+      "node": "First rib.r",
+      "source_object": "First rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 1607,
+      "triangles": 3210
+    },
+    {
+      "node": "Fourth rib.l",
+      "source_object": "Fourth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 4325,
+      "triangles": 8646
+    },
+    {
+      "node": "Fourth rib.r",
+      "source_object": "Fourth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 4325,
+      "triangles": 8646
+    },
+    {
+      "node": "Great cardiac vein",
+      "source_object": "Great cardiac vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Cardiac veins",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1272,
+      "triangles": 2448
+    },
+    {
+      "node": "Hemi-azygos vein",
+      "source_object": "Hemi-azygos vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 294,
+      "triangles": 576
+    },
+    {
+      "node": "Inferior basal vein of left lung",
+      "source_object": "Inferior basal vein of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left inferior pulmonary vein'",
+        "Pulmonary veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 432,
+      "triangles": 816
+    },
+    {
+      "node": "Inferior basal vein of right lung",
+      "source_object": "Inferior basal vein of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary veins",
+        "Right inferior pulmonary vein'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 798,
+      "triangles": 1488
+    },
+    {
+      "node": "Inferior leaflet of right atrioventricular valve",
+      "source_object": "Inferior leaflet of right atrioventricular valve",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 4912,
+      "triangles": 9852
+    },
+    {
+      "node": "Inferior lingular artery of left lung",
+      "source_object": "Inferior lingular artery of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left pulmonary artery'",
+        "Pulmonary arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 276,
+      "triangles": 528
+    },
+    {
+      "node": "Inferior lingular segmental bronchus of left lung (BV)",
+      "source_object": "Inferior lingular segmental bronchus of left lung (BV)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-8"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 186,
+      "triangles": 336
+    },
+    {
+      "node": "Inferior lingular vein of left lung",
+      "source_object": "Inferior lingular vein of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left superior pulmonary vein'",
+        "Pulmonary veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 228,
+      "triangles": 432
+    },
+    {
+      "node": "Inferior lobar artery of right lung",
+      "source_object": "Inferior lobar artery of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Right pulonary artery'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Inferior lobe of left lung",
+      "source_object": "Inferior lobe of left lung",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-base",
+        "Lung-6",
+        "Lung-7",
+        "Lung-8",
+        "Lung-9",
+        "Lung-1"
+      ],
+      "tissues": [
+        "LungLower"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 4637,
+      "triangles": 9258
+    },
+    {
+      "node": "Inferior lobe of right lung",
+      "source_object": "Inferior lobe of right lung",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-base",
+        "Lung-6",
+        "Lung-7",
+        "Lung-8",
+        "Lung-9",
+        "Lung-1"
+      ],
+      "tissues": [
+        "LungLower"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 4231,
+      "triangles": 8452
+    },
+    {
+      "node": "Inferior papillary muscle of left ventricle",
+      "source_object": "Inferior papillary muscle of left ventricle",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Trapezius"
+      ],
+      "tissues": [
+        "Muscle"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 782,
+      "triangles": 1560
+    },
+    {
+      "node": "Inferior papillary muscle of right ventricle",
+      "source_object": "Inferior papillary muscle of right ventricle",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Trapezius"
+      ],
+      "tissues": [
+        "Muscle"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 547,
+      "triangles": 1090
+    },
+    {
+      "node": "Inferior tracheobronchial nodes",
+      "source_object": "Inferior tracheobronchial nodes",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-8"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 860,
+      "triangles": 1680
+    },
+    {
+      "node": "Inferior vein of left ventricle",
+      "source_object": "Inferior vein of left ventricle",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Cardiac veins",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1008,
+      "triangles": 1968
+    },
+    {
+      "node": "Inferior vena cava (thoracic part)",
+      "source_object": "Inferior vena cava (thoracic part)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Intercostal nerves.l",
+      "source_object": "Intercostal nerves.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Intercostal nerves",
+        "Nerves",
+        "Peripheral nervous system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-8"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 4362,
+      "triangles": 8592
+    },
+    {
+      "node": "Intercostal nerves.r",
+      "source_object": "Intercostal nerves.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Intercostal nerves",
+        "Nerves",
+        "Peripheral nervous system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-8"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 4362,
+      "triangles": 8592
+    },
+    {
+      "node": "Intermediate bronchus.r",
+      "source_object": "Intermediate bronchus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Internal intercostal muscles.l",
+      "source_object": "Internal intercostal muscles.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 20049,
+      "triangles": 40184
+    },
+    {
+      "node": "Internal intercostal muscles.r",
+      "source_object": "Internal intercostal muscles.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 20049,
+      "triangles": 40184
+    },
+    {
+      "node": "Internal thoracic artery.l",
+      "source_object": "Internal thoracic artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 222,
+      "triangles": 432
+    },
+    {
+      "node": "Internal thoracic artery.r",
+      "source_object": "Internal thoracic artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 222,
+      "triangles": 432
+    },
+    {
+      "node": "Internal thoracic veins.l",
+      "source_object": "Internal thoracic veins.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 294,
+      "triangles": 576
+    },
+    {
+      "node": "Internal thoracic veins.r",
+      "source_object": "Internal thoracic veins.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 294,
+      "triangles": 576
+    },
+    {
+      "node": "Intrapulmonary nodes",
+      "source_object": "Intrapulmonary nodes",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-4"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1978,
+      "triangles": 3864
+    },
+    {
+      "node": "Juxta-oesophageal nodes",
+      "source_object": "Juxta-oesophageal nodes",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-4"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 860,
+      "triangles": 1680
+    },
+    {
+      "node": "Lateral basal segmental artery of left lung",
+      "source_object": "Lateral basal segmental artery of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left pulmonary artery'",
+        "Pulmonary arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 510,
+      "triangles": 960
+    },
+    {
+      "node": "Lateral basal segmental artery of right lung",
+      "source_object": "Lateral basal segmental artery of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Right pulonary artery'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 258,
+      "triangles": 480
+    },
+    {
+      "node": "Lateral basal segmental bronchus of left lung (BIX)",
+      "source_object": "Lateral basal segmental bronchus of left lung (BIX)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-1"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 204,
+      "triangles": 384
+    },
+    {
+      "node": "Lateral basal segmental bronchus of right lung (BIX)",
+      "source_object": "Lateral basal segmental bronchus of right lung (BIX)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-1"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 408,
+      "triangles": 768
+    },
+    {
+      "node": "Lateral pericardial nodes",
+      "source_object": "Lateral pericardial nodes",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-1"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 344,
+      "triangles": 672
+    },
+    {
+      "node": "Lateral segmental artery of right lung",
+      "source_object": "Lateral segmental artery of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Right pulonary artery'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 312,
+      "triangles": 576
+    },
+    {
+      "node": "Lateral segmental bronchus of right lung (BIV)",
+      "source_object": "Lateral segmental bronchus of right lung (BIV)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-4"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 288,
+      "triangles": 528
+    },
+    {
+      "node": "Lateral vein of right lung",
+      "source_object": "Lateral vein of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left superior pulmonary vein'",
+        "Pulmonary veins",
+        "Right superior pulmonary vein'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 414,
+      "triangles": 768
+    },
+    {
+      "node": "Left atrium",
+      "source_object": "Left atrium",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Trapezius"
+      ],
+      "tissues": [
+        "LeftAtrium"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2609,
+      "triangles": 5105
+    },
+    {
+      "node": "Left brachiocephalic vein",
+      "source_object": "Left brachiocephalic vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Left common carotid artery",
+      "source_object": "Left common carotid artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Neck",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Left coronary artery",
+      "source_object": "Left coronary artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Arteries of heart",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Left coronary leaflet",
+      "source_object": "Left coronary leaflet",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 459,
+      "triangles": 914
+    },
+    {
+      "node": "Left inferior lobar bronchus",
+      "source_object": "Left inferior lobar bronchus",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Left inferior pulmonary vein",
+      "source_object": "Left inferior pulmonary vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left inferior pulmonary vein'",
+        "Pulmonary veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 84,
+      "triangles": 144
+    },
+    {
+      "node": "Left lobe of thymus",
+      "source_object": "Left lobe of thymus",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Lymphoid system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "Thymus"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 4596,
+      "triangles": 9188
+    },
+    {
+      "node": "Left main bronchus",
+      "source_object": "Left main bronchus",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Left pulmonary artery",
+      "source_object": "Left pulmonary artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left pulmonary artery'",
+        "Pulmonary arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 174,
+      "triangles": 336
+    },
+    {
+      "node": "Left semilunar leaflet of pulmonary valve",
+      "source_object": "Left semilunar leaflet of pulmonary valve",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 998,
+      "triangles": 1992
+    },
+    {
+      "node": "Left subclavian artery",
+      "source_object": "Left subclavian artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Left subclavian vein",
+      "source_object": "Left subclavian vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Left superior lobar bronchus",
+      "source_object": "Left superior lobar bronchus",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 108,
+      "triangles": 192
+    },
+    {
+      "node": "Left superior pulmonary vein",
+      "source_object": "Left superior pulmonary vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left superior pulmonary vein'",
+        "Pulmonary veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 90,
+      "triangles": 144
+    },
+    {
+      "node": "Left ventricle",
+      "source_object": "Left ventricle",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Trapezius"
+      ],
+      "tissues": [
+        "LeftVentricle"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 11306,
+      "triangles": 22252
+    },
+    {
+      "node": "Lingular vein of left lung",
+      "source_object": "Lingular vein of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left superior pulmonary vein'",
+        "Pulmonary veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 60,
+      "triangles": 96
+    },
+    {
+      "node": "Manubrium of sternum",
+      "source_object": "Manubrium of sternum",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bones of pectoral girdle",
+        "Sternum",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1336,
+      "triangles": 2662
+    },
+    {
+      "node": "Medial basal segmental artery of left lung",
+      "source_object": "Medial basal segmental artery of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left pulmonary artery'",
+        "Pulmonary arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 180,
+      "triangles": 336
+    },
+    {
+      "node": "Medial basal segmental artery of right lung",
+      "source_object": "Medial basal segmental artery of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Right pulonary artery'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 132,
+      "triangles": 240
+    },
+    {
+      "node": "Medial basal segmental bronchus of left lung (BVII)",
+      "source_object": "Medial basal segmental bronchus of left lung (BVII)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-7"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 510,
+      "triangles": 960
+    },
+    {
+      "node": "Medial basal segmental bronchus of right lung (BVII)",
+      "source_object": "Medial basal segmental bronchus of right lung (BVII)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-7"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 156,
+      "triangles": 288
+    },
+    {
+      "node": "Medial segmental artery of right lung",
+      "source_object": "Medial segmental artery of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Right pulonary artery'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 306,
+      "triangles": 576
+    },
+    {
+      "node": "Medial segmental bronchus of right lung (BV)",
+      "source_object": "Medial segmental bronchus of right lung (BV)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-5"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 288,
+      "triangles": 528
+    },
+    {
+      "node": "Medial vein of right lung",
+      "source_object": "Medial vein of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left superior pulmonary vein'",
+        "Pulmonary veins",
+        "Right superior pulmonary vein'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 282,
+      "triangles": 528
+    },
+    {
+      "node": "Middle cardiac vein",
+      "source_object": "Middle cardiac vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Cardiac veins",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2742,
+      "triangles": 5328
+    },
+    {
+      "node": "Middle lobar artery of right lung",
+      "source_object": "Middle lobar artery of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Right pulonary artery'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Middle lobar bronchus.r",
+      "source_object": "Middle lobar bronchus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Middle lobe of right lung",
+      "source_object": "Middle lobe of right lung",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-base",
+        "Lung-4",
+        "Lung-5"
+      ],
+      "tissues": [
+        "LungMiddle"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3708,
+      "triangles": 7396
+    },
+    {
+      "node": "Ninth rib.l",
+      "source_object": "Ninth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 3891,
+      "triangles": 7778
+    },
+    {
+      "node": "Ninth rib.r",
+      "source_object": "Ninth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 3891,
+      "triangles": 7778
+    },
+    {
+      "node": "Node of arch of azygos vein",
+      "source_object": "Node of arch of azygos vein",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-2"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 86,
+      "triangles": 168
+    },
+    {
+      "node": "Non-coronary leaflet",
+      "source_object": "Non-coronary leaflet",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 160,
+      "triangles": 316
+    },
+    {
+      "node": "Oesophagus",
+      "source_object": "Oesophagus",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive canal",
+        "Digestive system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Oesophagus"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2784,
+      "triangles": 5568
+    },
+    {
+      "node": "Parasternal nodes.l",
+      "source_object": "Parasternal nodes.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-5"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "left",
+      "vertices": 688,
+      "triangles": 1344
+    },
+    {
+      "node": "Parasternal nodes.r",
+      "source_object": "Parasternal nodes.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-5"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "right",
+      "vertices": 688,
+      "triangles": 1344
+    },
+    {
+      "node": "Paratracheal thoracic nodes",
+      "source_object": "Paratracheal thoracic nodes",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-4"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 860,
+      "triangles": 1680
+    },
+    {
+      "node": "Pectoralis minor muscle.l",
+      "source_object": "Pectoralis minor muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2067,
+      "triangles": 4142
+    },
+    {
+      "node": "Pectoralis minor muscle.r",
+      "source_object": "Pectoralis minor muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2067,
+      "triangles": 4142
+    },
+    {
+      "node": "Pleura",
+      "source_object": "Pleura",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Pleura"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 13768,
+      "triangles": 27504
+    },
+    {
+      "node": "Posterior basal segmental artery of left lung",
+      "source_object": "Posterior basal segmental artery of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left pulmonary artery'",
+        "Pulmonary arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 534,
+      "triangles": 1008
+    },
+    {
+      "node": "Posterior basal segmental artery of right lung",
+      "source_object": "Posterior basal segmental artery of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Right pulonary artery'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 180,
+      "triangles": 336
+    },
+    {
+      "node": "Posterior basal segmental bronchus of left lung (BX)",
+      "source_object": "Posterior basal segmental bronchus of left lung (BX)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-2"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Posterior basal segmental bronchus of right lung (BX)",
+      "source_object": "Posterior basal segmental bronchus of right lung (BX)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-2"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 384,
+      "triangles": 720
+    },
+    {
+      "node": "Posterior intercostal arteries.l",
+      "source_object": "Posterior intercostal arteries.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 3678,
+      "triangles": 7248
+    },
+    {
+      "node": "Posterior intercostal arteries.r",
+      "source_object": "Posterior intercostal arteries.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 4206,
+      "triangles": 8304
+    },
+    {
+      "node": "Posterior leaflet of left atrioventricular valve",
+      "source_object": "Posterior leaflet of left atrioventricular valve",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3798,
+      "triangles": 7640
+    },
+    {
+      "node": "Posterior segmental artery of left lung",
+      "source_object": "Posterior segmental artery of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left pulmonary artery'",
+        "Pulmonary arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 414,
+      "triangles": 768
+    },
+    {
+      "node": "Posterior segmental artery of right lung",
+      "source_object": "Posterior segmental artery of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Right pulonary artery'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 234,
+      "triangles": 432
+    },
+    {
+      "node": "Posterior segmental bronchus of right lung (BII)",
+      "source_object": "Posterior segmental bronchus of right lung (BII)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-2"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 444,
+      "triangles": 816
+    },
+    {
+      "node": "Posterior vein of right lung",
+      "source_object": "Posterior vein of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left superior pulmonary vein'",
+        "Pulmonary veins",
+        "Right superior pulmonary vein'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 648,
+      "triangles": 1200
+    },
+    {
+      "node": "Prepericardial nodes",
+      "source_object": "Prepericardial nodes",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-6"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 344,
+      "triangles": 672
+    },
+    {
+      "node": "Pulmonary trunk",
+      "source_object": "Pulmonary trunk",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 138,
+      "triangles": 230
+    },
+    {
+      "node": "Right atrium",
+      "source_object": "Right atrium",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Trapezius"
+      ],
+      "tissues": [
+        "RightAtrium"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 11458,
+      "triangles": 22682
+    },
+    {
+      "node": "Right brachiocephalic vein",
+      "source_object": "Right brachiocephalic vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Right common carotid artery",
+      "source_object": "Right common carotid artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Neck",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Right coronary artery",
+      "source_object": "Right coronary artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Arteries of heart",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2340,
+      "triangles": 4512
+    },
+    {
+      "node": "Right coronary leaflet",
+      "source_object": "Right coronary leaflet",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 461,
+      "triangles": 918
+    },
+    {
+      "node": "Right inferior lobar bronchus",
+      "source_object": "Right inferior lobar bronchus",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Right inferior pulmonary vein",
+      "source_object": "Right inferior pulmonary vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary veins",
+        "Right inferior pulmonary vein'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 60,
+      "triangles": 96
+    },
+    {
+      "node": "Right inferolateral branch of right coronary artery",
+      "source_object": "Right inferolateral branch of right coronary artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Arteries of heart",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1584,
+      "triangles": 3072
+    },
+    {
+      "node": "Right lobe of thymus",
+      "source_object": "Right lobe of thymus",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Lymphoid system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "Thymus"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3228,
+      "triangles": 6452
+    },
+    {
+      "node": "Right main bronchus",
+      "source_object": "Right main bronchus",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Right pulmonary artery",
+      "source_object": "Right pulmonary artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Right pulonary artery'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Right semilunar leaflet of pulmonary valve",
+      "source_object": "Right semilunar leaflet of pulmonary valve",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1372,
+      "triangles": 2735
+    },
+    {
+      "node": "Right subclavian artery",
+      "source_object": "Right subclavian artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Right subclavian vein",
+      "source_object": "Right subclavian vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Right superior lobar bronchus",
+      "source_object": "Right superior lobar bronchus",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Right superior pulmonary vein",
+      "source_object": "Right superior pulmonary vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left superior pulmonary vein'",
+        "Pulmonary veins",
+        "Right superior pulmonary vein'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "node": "Right ventricle",
+      "source_object": "Right ventricle",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Trapezius"
+      ],
+      "tissues": [
+        "RightVentricle"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 11328,
+      "triangles": 22322
+    },
+    {
+      "node": "Scapula.l",
+      "source_object": "Scapula.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of pectoral girdle",
+        "Bones of upper limb",
+        "Bonus collection",
+        "Left upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 12690,
+      "triangles": 25326
+    },
+    {
+      "node": "Scapula.r",
+      "source_object": "Scapula.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of pectoral girdle",
+        "Bones of upper limb",
+        "Bonus collection",
+        "Right upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 12690,
+      "triangles": 25326
+    },
+    {
+      "node": "Second posterior intercostal artery.l",
+      "source_object": "Second posterior intercostal artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 414,
+      "triangles": 816
+    },
+    {
+      "node": "Second posterior intercostal artery.r",
+      "source_object": "Second posterior intercostal artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 414,
+      "triangles": 816
+    },
+    {
+      "node": "Second rib.l",
+      "source_object": "Second rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 2684,
+      "triangles": 5364
+    },
+    {
+      "node": "Second rib.r",
+      "source_object": "Second rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 2684,
+      "triangles": 5364
+    },
+    {
+      "node": "Septal branches of anterior interventricular artery",
+      "source_object": "Septal branches of anterior interventricular artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Arteries of heart",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 612,
+      "triangles": 1152
+    },
+    {
+      "node": "Septal leaflet of right atrioventricular valve",
+      "source_object": "Septal leaflet of right atrioventricular valve",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 4506,
+      "triangles": 9040
+    },
+    {
+      "node": "Septal papillary muscle of right ventricle",
+      "source_object": "Septal papillary muscle of right ventricle",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Heart",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Trapezius"
+      ],
+      "tissues": [
+        "Muscle"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 424,
+      "triangles": 844
+    },
+    {
+      "node": "Serratus anterior muscle.l",
+      "source_object": "Serratus anterior muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Long thoracic nerve",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 12618,
+      "triangles": 25240
+    },
+    {
+      "node": "Serratus anterior muscle.r",
+      "source_object": "Serratus anterior muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Long thoracic nerve",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 12618,
+      "triangles": 25240
+    },
+    {
+      "node": "Seventh rib.l",
+      "source_object": "Seventh rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 4890,
+      "triangles": 9776
+    },
+    {
+      "node": "Seventh rib.r",
+      "source_object": "Seventh rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 4890,
+      "triangles": 9776
+    },
+    {
+      "node": "Sixth rib.l",
+      "source_object": "Sixth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 5078,
+      "triangles": 10132
+    },
+    {
+      "node": "Sixth rib.r",
+      "source_object": "Sixth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 5078,
+      "triangles": 10132
+    },
+    {
+      "node": "Sternocostal head of pectoralis major muscle.l",
+      "source_object": "Sternocostal head of pectoralis major muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Lateral pectoral nerve",
+        "Muscles",
+        "Pectoralis major muscle",
+        "Superficial muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1611,
+      "triangles": 3222
+    },
+    {
+      "node": "Sternocostal head of pectoralis major muscle.r",
+      "source_object": "Sternocostal head of pectoralis major muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Lateral pectoral nerve",
+        "Muscles",
+        "Pectoralis major muscle",
+        "Superficial muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1611,
+      "triangles": 3222
+    },
+    {
+      "node": "Superior basal vein of left lung",
+      "source_object": "Superior basal vein of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left inferior pulmonary vein'",
+        "Pulmonary veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 408,
+      "triangles": 768
+    },
+    {
+      "node": "Superior basal vein of right lung",
+      "source_object": "Superior basal vein of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary veins",
+        "Right inferior pulmonary vein'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 612,
+      "triangles": 1152
+    },
+    {
+      "node": "Superior diaphragmatic nodes",
+      "source_object": "Superior diaphragmatic nodes",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-3"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 516,
+      "triangles": 1008
+    },
+    {
+      "node": "Superior lingular artery of left lung",
+      "source_object": "Superior lingular artery of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left pulmonary artery'",
+        "Pulmonary arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 354,
+      "triangles": 672
+    },
+    {
+      "node": "Superior lingular segmental bronchus of left lung (BIV)",
+      "source_object": "Superior lingular segmental bronchus of left lung (BIV)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-4"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 186,
+      "triangles": 336
+    },
+    {
+      "node": "Superior lingular vein of left lung",
+      "source_object": "Superior lingular vein of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left superior pulmonary vein'",
+        "Pulmonary veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 180,
+      "triangles": 336
+    },
+    {
+      "node": "Superior lobar artery of right lung",
+      "source_object": "Superior lobar artery of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Right pulonary artery'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Superior lobe of left lung",
+      "source_object": "Superior lobe of left lung",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-base",
+        "Lung-1",
+        "Lung-2",
+        "Lung-3",
+        "Lung-4",
+        "Lung-5"
+      ],
+      "tissues": [
+        "LungUpper"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 4662,
+      "triangles": 9290
+    },
+    {
+      "node": "Superior lobe of right lung",
+      "source_object": "Superior lobe of right lung",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-base",
+        "Lung-1",
+        "Lung-2",
+        "Lung-3"
+      ],
+      "tissues": [
+        "LungUpper"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3902,
+      "triangles": 7748
+    },
+    {
+      "node": "Superior segmental artery of left lung",
+      "source_object": "Superior segmental artery of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left pulmonary artery'",
+        "Pulmonary arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 360,
+      "triangles": 672
+    },
+    {
+      "node": "Superior segmental artery of right lung",
+      "source_object": "Superior segmental artery of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary arteries",
+        "Right pulonary artery'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary artery"
+      ],
+      "tissues": [
+        "PulmonaryArtery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 726,
+      "triangles": 1344
+    },
+    {
+      "node": "Superior segmental bronchus of left lung (BVI)",
+      "source_object": "Superior segmental bronchus of left lung (BVI)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-6"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 396,
+      "triangles": 720
+    },
+    {
+      "node": "Superior segmental bronchus of right lung (BVI)",
+      "source_object": "Superior segmental bronchus of right lung (BVI)",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi-6"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 798,
+      "triangles": 1488
+    },
+    {
+      "node": "Superior tracheobronchial nodes",
+      "source_object": "Superior tracheobronchial nodes",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-2"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 430,
+      "triangles": 840
+    },
+    {
+      "node": "Superior vein of left lung",
+      "source_object": "Superior vein of left lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left inferior pulmonary vein'",
+        "Pulmonary veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 774,
+      "triangles": 1440
+    },
+    {
+      "node": "Superior vein of right lung",
+      "source_object": "Superior vein of right lung",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Pulmonary veins",
+        "Right inferior pulmonary vein'",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Pulmonary vein"
+      ],
+      "tissues": [
+        "PulmonaryVein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 642,
+      "triangles": 1200
+    },
+    {
+      "node": "Superior vena cava",
+      "source_object": "Superior vena cava",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Supreme intercostal artery.l",
+      "source_object": "Supreme intercostal artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Supreme intercostal artery.r",
+      "source_object": "Supreme intercostal artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Tenth rib.l",
+      "source_object": "Tenth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 3515,
+      "triangles": 7026
+    },
+    {
+      "node": "Tenth rib.r",
+      "source_object": "Tenth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 3515,
+      "triangles": 7026
+    },
+    {
+      "node": "Third rib.l",
+      "source_object": "Third rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 3492,
+      "triangles": 6980
+    },
+    {
+      "node": "Third rib.r",
+      "source_object": "Third rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 3492,
+      "triangles": 6980
+    },
+    {
+      "node": "Thoracic aorta",
+      "source_object": "Thoracic aorta",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Trachea",
+      "source_object": "Trachea",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Bronchi",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bronchi"
+      ],
+      "tissues": [
+        "Airway"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2400,
+      "triangles": 4756
+    },
+    {
+      "node": "Transversus thoracis muscle.l",
+      "source_object": "Transversus thoracis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 820,
+      "triangles": 1670
+    },
+    {
+      "node": "Transversus thoracis muscle.r",
+      "source_object": "Transversus thoracis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 820,
+      "triangles": 1670
+    },
+    {
+      "node": "Twelfth rib.l",
+      "source_object": "Twelfth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Floating ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 1503,
+      "triangles": 3002
+    },
+    {
+      "node": "Twelfth rib.r",
+      "source_object": "Twelfth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Floating ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 1503,
+      "triangles": 3002
+    },
+    {
+      "node": "Vertebra T1",
+      "source_object": "Vertebra T1",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 973,
+      "triangles": 1946
+    },
+    {
+      "node": "Vertebra T10",
+      "source_object": "Vertebra T10",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1529,
+      "triangles": 3058
+    },
+    {
+      "node": "Vertebra T11",
+      "source_object": "Vertebra T11",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 899,
+      "triangles": 1798
+    },
+    {
+      "node": "Vertebra T12",
+      "source_object": "Vertebra T12",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1293,
+      "triangles": 2586
+    },
+    {
+      "node": "Vertebra T2",
+      "source_object": "Vertebra T2",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1071,
+      "triangles": 2142
+    },
+    {
+      "node": "Vertebra T3",
+      "source_object": "Vertebra T3",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1172,
+      "triangles": 2344
+    },
+    {
+      "node": "Vertebra T4",
+      "source_object": "Vertebra T4",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1108,
+      "triangles": 2216
+    },
+    {
+      "node": "Vertebra T5",
+      "source_object": "Vertebra T5",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1076,
+      "triangles": 2152
+    },
+    {
+      "node": "Vertebra T6",
+      "source_object": "Vertebra T6",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 890,
+      "triangles": 1780
+    },
+    {
+      "node": "Vertebra T7",
+      "source_object": "Vertebra T7",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1397,
+      "triangles": 2794
+    },
+    {
+      "node": "Vertebra T8",
+      "source_object": "Vertebra T8",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 868,
+      "triangles": 1733
+    },
+    {
+      "node": "Vertebra T9",
+      "source_object": "Vertebra T9",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1489,
+      "triangles": 2978
+    },
+    {
+      "node": "Xiphoid process",
+      "source_object": "Xiphoid process",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Sternum",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-8",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 459,
+      "triangles": 913
+    },
+    {
+      "node": "Apical segment of right lung (SI)",
+      "source_object": "Apical segment of right lung (SI)",
+      "split_from": {
+        "object": "Superior lobe of right lung",
+        "materials": [
+          "Lung-1"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-1"
+      ],
+      "tissues": [
+        "LungSegment1"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 775,
+      "triangles": 1470
+    },
+    {
+      "node": "Posterior segment of right lung (SII)",
+      "source_object": "Posterior segment of right lung (SII)",
+      "split_from": {
+        "object": "Superior lobe of right lung",
+        "materials": [
+          "Lung-2"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-2"
+      ],
+      "tissues": [
+        "LungSegment2"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1241,
+      "triangles": 2378
+    },
+    {
+      "node": "Anterior segment of right lung (SIII)",
+      "source_object": "Anterior segment of right lung (SIII)",
+      "split_from": {
+        "object": "Superior lobe of right lung",
+        "materials": [
+          "Lung-3"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-3"
+      ],
+      "tissues": [
+        "LungSegment3"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1625,
+      "triangles": 3154
+    },
+    {
+      "node": "Lateral segment of right lung (SIV)",
+      "source_object": "Lateral segment of right lung (SIV)",
+      "split_from": {
+        "object": "Middle lobe of right lung",
+        "materials": [
+          "Lung-4"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-4"
+      ],
+      "tissues": [
+        "LungSegment4"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2291,
+      "triangles": 4454
+    },
+    {
+      "node": "Medial segment of right lung (SV)",
+      "source_object": "Medial segment of right lung (SV)",
+      "split_from": {
+        "object": "Middle lobe of right lung",
+        "materials": [
+          "Lung-5"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-5"
+      ],
+      "tissues": [
+        "LungSegment5"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1419,
+      "triangles": 2738
+    },
+    {
+      "node": "Apicoposterior segment of left lung (SI+SII)",
+      "source_object": "Apicoposterior segment of left lung (SI+SII)",
+      "split_from": {
+        "object": "Superior lobe of left lung",
+        "materials": [
+          "Lung-1",
+          "Lung-2"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-1",
+        "Lung-2"
+      ],
+      "tissues": [
+        "LungSegment1"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1471,
+      "triangles": 2854
+    },
+    {
+      "node": "Anterior segment of left lung (SIII)",
+      "source_object": "Anterior segment of left lung (SIII)",
+      "split_from": {
+        "object": "Superior lobe of left lung",
+        "materials": [
+          "Lung-3"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-3"
+      ],
+      "tissues": [
+        "LungSegment3"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1193,
+      "triangles": 2242
+    },
+    {
+      "node": "Superior lingular segment of left lung (SIV)",
+      "source_object": "Superior lingular segment of left lung (SIV)",
+      "split_from": {
+        "object": "Superior lobe of left lung",
+        "materials": [
+          "Lung-4"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-4"
+      ],
+      "tissues": [
+        "LungSegment4"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 957,
+      "triangles": 1746
+    },
+    {
+      "node": "Inferior lingular segment of left lung (SV)",
+      "source_object": "Inferior lingular segment of left lung (SV)",
+      "split_from": {
+        "object": "Superior lobe of left lung",
+        "materials": [
+          "Lung-5"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-5"
+      ],
+      "tissues": [
+        "LungSegment5"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 837,
+      "triangles": 1586
+    },
+    {
+      "node": "Superior segment of right lung (SVI)",
+      "source_object": "Superior segment of right lung (SVI)",
+      "split_from": {
+        "object": "Inferior lobe of right lung",
+        "materials": [
+          "Lung-6"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-6"
+      ],
+      "tissues": [
+        "LungSegment6"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1649,
+      "triangles": 3168
+    },
+    {
+      "node": "Medial basal segment of right lung (SVII)",
+      "source_object": "Medial basal segment of right lung (SVII)",
+      "split_from": {
+        "object": "Inferior lobe of right lung",
+        "materials": [
+          "Lung-7"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-7"
+      ],
+      "tissues": [
+        "LungSegment7"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 385,
+      "triangles": 686
+    },
+    {
+      "node": "Anterior basal segment of right lung (SVIII)",
+      "source_object": "Anterior basal segment of right lung (SVIII)",
+      "split_from": {
+        "object": "Inferior lobe of right lung",
+        "materials": [
+          "Lung-8"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-8"
+      ],
+      "tissues": [
+        "LungSegment8"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 541,
+      "triangles": 1024
+    },
+    {
+      "node": "Lateral basal segment of right lung (SIX)",
+      "source_object": "Lateral basal segment of right lung (SIX)",
+      "split_from": {
+        "object": "Inferior lobe of right lung",
+        "materials": [
+          "Lung-9"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-9"
+      ],
+      "tissues": [
+        "LungSegment9"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 627,
+      "triangles": 1152
+    },
+    {
+      "node": "Posterior basal segment of right lung (SX)",
+      "source_object": "Posterior basal segment of right lung (SX)",
+      "split_from": {
+        "object": "Inferior lobe of right lung",
+        "materials": [
+          "Lung-1"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-1"
+      ],
+      "tissues": [
+        "LungSegment10"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1001,
+      "triangles": 1898
+    },
+    {
+      "node": "Superior segment of left lung (SVI)",
+      "source_object": "Superior segment of left lung (SVI)",
+      "split_from": {
+        "object": "Inferior lobe of left lung",
+        "materials": [
+          "Lung-6"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-6"
+      ],
+      "tissues": [
+        "LungSegment6"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1193,
+      "triangles": 2300
+    },
+    {
+      "node": "Anteromedial basal segment of left lung (SVII+SVIII)",
+      "source_object": "Anteromedial basal segment of left lung (SVII+SVIII)",
+      "split_from": {
+        "object": "Inferior lobe of left lung",
+        "materials": [
+          "Lung-7",
+          "Lung-8"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-7",
+        "Lung-8"
+      ],
+      "tissues": [
+        "LungSegment8"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1213,
+      "triangles": 2312
+    },
+    {
+      "node": "Lateral basal segment of left lung (SIX)",
+      "source_object": "Lateral basal segment of left lung (SIX)",
+      "split_from": {
+        "object": "Inferior lobe of left lung",
+        "materials": [
+          "Lung-9"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-9"
+      ],
+      "tissues": [
+        "LungSegment9"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1057,
+      "triangles": 1988
+    },
+    {
+      "node": "Posterior basal segment of left lung (SX)",
+      "source_object": "Posterior basal segment of left lung (SX)",
+      "split_from": {
+        "object": "Inferior lobe of left lung",
+        "materials": [
+          "Lung-1"
+        ]
+      },
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Lungs",
+        "Respiratory system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lung-1"
+      ],
+      "tissues": [
+        "LungSegment10"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1049,
+      "triangles": 2004
+    },
+    {
+      "node": "Anterior leaflet of left atrioventricular valve",
+      "source": "src-bodyparts3d-4.0",
+      "source_object": "Anterior leaflet of left atrioventricular valve",
+      "source_ids": [
+        "FMA7242"
+      ],
+      "source_files": [
+        {
+          "file": "FJ2420.obj",
+          "sha256": "7ec357bf6715654ebc451fc9e28b93d1a90bded9365f21bb50efd1dacd4c7323"
+        }
+      ],
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "valve-leaflet",
+      "system": "heart",
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3463,
+      "triangles": 6971
+    },
+    {
+      "node": "Anterior leaflet of right atrioventricular valve",
+      "source": "src-bodyparts3d-4.0",
+      "source_object": "Anterior leaflet of right atrioventricular valve",
+      "source_ids": [
+        "FMA7238"
+      ],
+      "source_files": [
+        {
+          "file": "FJ2421.obj",
+          "sha256": "37559cb7b78bd7e1f30104560f72c2c065949f0dc6508140ac1eb1afeaa25bd5"
+        }
+      ],
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "valve-leaflet",
+      "system": "heart",
+      "tissues": [
+        "Valve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3762,
+      "triangles": 7547
+    }
+  ]
+}
