@@ -1,0 +1,1278 @@
+{
+  "asset_output": "assets/models/regions/sinuses.glb",
+  "config_id": "sinuses",
+  "config": {
+    "id": "sinuses",
+    "description": "Paranasal sinuses and nose: frontal, ethmoid, sphenoid and maxillary sinuses, the nasal cavity lining, septum and conchae, the face bones around them and the upper teeth below the maxillary sinus floor.",
+    "side": "both",
+    "bbox_min": [
+      -0.2,
+      -0.25,
+      1.0
+    ],
+    "bbox_max": [
+      0.2,
+      0.2,
+      1.8
+    ],
+    "include_collections": [],
+    "include_name_regex": "^(Frontal\\ bone|Ethmoid\\ bone|Sphenoid\\ bone|Maxilla|Zygomatic\\ bone|Nasal\\ bone|Lacrimal\\ bone|Palatine\\ bone|Vomer|Inferior\\ nasal\\ concha\\ bone|Nasal\\ septal\\ cartilage|Lateral\\ process\\ of\\ nasal\\ septal\\ cartilage|Sinus\\ of\\ frontal\\ bone|Sinus\\ of\\ sphenoid\\ bone|Anterior\\ cells\\ of\\ ethmoid\\ bone|Middle\\ cells\\ of\\ ethmoid\\ bone|Posterior\\ cells\\ of\\ ethmoid\\ bone|Mucosa\\ of\\ nasal\\ cavity|Upper\\ first\\ premolar|Upper\\ second\\ premolar|Upper\\ first\\ molar\\ tooth|Upper\\ second\\ molar\\ tooth|Upper\\ canine|Upper\\ medial\\ incisor|Upper\\ lateral\\ incisor|Optic nerve \\(II\\)|Olfactory nerve \\(I\\)|Sclera|Cornea)(\\.[lr])?$",
+    "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea\\b|labyrinth|semicircular|^vestibul(e|ar)|kidney|renal|^white matter of telencephalon)",
+    "max_subsurf_level": 1,
+    "tissue_by_name": {
+      "Sinus of frontal bone": "AirCell",
+      "Sinus of sphenoid bone": "AirCell",
+      "Anterior cells of ethmoid bone": "AirCell",
+      "Middle cells of ethmoid bone": "AirCell",
+      "Posterior cells of ethmoid bone": "AirCell",
+      "Sclera": "Eye",
+      "Cornea": "Eye"
+    },
+    "output": "assets/models/regions/sinuses.glb",
+    "derived_meshes": [
+      {
+        "name": "Maxillary sinus.r",
+        "file": "assets/derived-meshes/maxillary_sinus_r.obj",
+        "tissue": "AirCell",
+        "kind": "air-sinus",
+        "system": "respiratory",
+        "source": "rl-mesh-maxillary-sinus",
+        "source_id": "maxillary-sinus.r",
+        "made_by": "scripts/models/ct_maxillary_sinus.py (fit record assets/derived-meshes/maxillary_sinus_fit.json)"
+      },
+      {
+        "name": "Maxillary sinus.l",
+        "file": "assets/derived-meshes/maxillary_sinus_l.obj",
+        "tissue": "AirCell",
+        "kind": "air-sinus",
+        "system": "respiratory",
+        "source": "rl-mesh-maxillary-sinus",
+        "source_id": "maxillary-sinus.l",
+        "made_by": "scripts/models/ct_maxillary_sinus.py (fit record assets/derived-meshes/maxillary_sinus_fit.json)"
+      }
+    ]
+  },
+  "source_file": "Startup.blend",
+  "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+  "blender_version": "5.3.0",
+  "output_sha256": "bf2de7f97df75b5eb3098e6c96cf21205cfdc4d642d3551862ea789b5d3a23fe",
+  "output_bytes": 2806748,
+  "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
+  "excluded_restricted_matches": [],
+  "node_count": 52,
+  "triangles_total": 120834,
+  "nodes": [
+    {
+      "node": "Anterior cells of ethmoid bone.l",
+      "source_object": "Anterior cells of ethmoid bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system"
+      ],
+      "source_materials": [
+        null
+      ],
+      "tissues": [
+        "AirCell"
+      ],
+      "laterality": "left",
+      "vertices": 372,
+      "triangles": 736
+    },
+    {
+      "node": "Anterior cells of ethmoid bone.r",
+      "source_object": "Anterior cells of ethmoid bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system"
+      ],
+      "source_materials": [
+        null
+      ],
+      "tissues": [
+        "AirCell"
+      ],
+      "laterality": "right",
+      "vertices": 372,
+      "triangles": 736
+    },
+    {
+      "node": "Cornea.l",
+      "source_object": "Cornea.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Cornea"
+      ],
+      "tissues": [
+        "Eye"
+      ],
+      "laterality": "left",
+      "vertices": 1346,
+      "triangles": 2688
+    },
+    {
+      "node": "Cornea.r",
+      "source_object": "Cornea.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Cornea"
+      ],
+      "tissues": [
+        "Eye"
+      ],
+      "laterality": "right",
+      "vertices": 1346,
+      "triangles": 2688
+    },
+    {
+      "node": "Ethmoid bone",
+      "source_object": "Ethmoid bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-7",
+        "Suture-3",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 5082,
+      "triangles": 10130
+    },
+    {
+      "node": "Frontal bone",
+      "source_object": "Frontal bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Suture-1",
+        "Suture-2",
+        "Suture-4",
+        "Suture-6",
+        "Suture-7",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3902,
+      "triangles": 7776
+    },
+    {
+      "node": "Inferior nasal concha bone.l",
+      "source_object": "Inferior nasal concha bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 238,
+      "triangles": 476
+    },
+    {
+      "node": "Inferior nasal concha bone.r",
+      "source_object": "Inferior nasal concha bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 238,
+      "triangles": 476
+    },
+    {
+      "node": "Lacrimal bone.l",
+      "source_object": "Lacrimal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Suture-1",
+        "Suture-3",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 296,
+      "triangles": 588
+    },
+    {
+      "node": "Lacrimal bone.r",
+      "source_object": "Lacrimal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Suture-1",
+        "Suture-3",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 296,
+      "triangles": 588
+    },
+    {
+      "node": "Lateral process of nasal septal cartilage.l",
+      "source_object": "Lateral process of nasal septal cartilage.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 174,
+      "triangles": 347
+    },
+    {
+      "node": "Lateral process of nasal septal cartilage.r",
+      "source_object": "Lateral process of nasal septal cartilage.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 174,
+      "triangles": 347
+    },
+    {
+      "node": "Maxilla.l",
+      "source_object": "Maxilla.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head",
+        "Right maxilla"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Suture",
+        "Suture-5",
+        "Suture-3",
+        "Suture-4",
+        "Suture-6",
+        "Suture-7",
+        "Suture-2"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 2399,
+      "triangles": 4798
+    },
+    {
+      "node": "Maxilla.r",
+      "source_object": "Maxilla.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head",
+        "Right maxilla"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Suture",
+        "Suture-5",
+        "Suture-3",
+        "Suture-4",
+        "Suture-6",
+        "Suture-7",
+        "Suture-2"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 2399,
+      "triangles": 4798
+    },
+    {
+      "node": "Middle cells of ethmoid bone.l",
+      "source_object": "Middle cells of ethmoid bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system"
+      ],
+      "source_materials": [
+        null
+      ],
+      "tissues": [
+        "AirCell"
+      ],
+      "laterality": "left",
+      "vertices": 484,
+      "triangles": 960
+    },
+    {
+      "node": "Middle cells of ethmoid bone.r",
+      "source_object": "Middle cells of ethmoid bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system"
+      ],
+      "source_materials": [
+        null
+      ],
+      "tissues": [
+        "AirCell"
+      ],
+      "laterality": "right",
+      "vertices": 484,
+      "triangles": 960
+    },
+    {
+      "node": "Mucosa of nasal cavity",
+      "source_object": "Mucosa of nasal cavity",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Other"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 4860,
+      "triangles": 9808
+    },
+    {
+      "node": "Nasal bone.l",
+      "source_object": "Nasal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Suture-4",
+        "Suture-3",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 148,
+      "triangles": 292
+    },
+    {
+      "node": "Nasal bone.r",
+      "source_object": "Nasal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Suture-4",
+        "Suture-3",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 148,
+      "triangles": 292
+    },
+    {
+      "node": "Nasal septal cartilage",
+      "source_object": "Nasal septal cartilage",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cartilages",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 182,
+      "triangles": 360
+    },
+    {
+      "node": "Olfactory nerve (I).l",
+      "source_object": "Olfactory nerve (I).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Olfactory nerve (I)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 2622,
+      "triangles": 4600
+    },
+    {
+      "node": "Olfactory nerve (I).r",
+      "source_object": "Olfactory nerve (I).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Olfactory nerve (I)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 2622,
+      "triangles": 4600
+    },
+    {
+      "node": "Optic nerve (II).l",
+      "source_object": "Optic nerve (II).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Optic nerve (II)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 162,
+      "triangles": 296
+    },
+    {
+      "node": "Optic nerve (II).r",
+      "source_object": "Optic nerve (II).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Optic nerve (II)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 162,
+      "triangles": 296
+    },
+    {
+      "node": "Palatine bone.l",
+      "source_object": "Palatine bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Suture-2",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 732,
+      "triangles": 1460
+    },
+    {
+      "node": "Palatine bone.r",
+      "source_object": "Palatine bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Suture-2",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 732,
+      "triangles": 1460
+    },
+    {
+      "node": "Posterior cells of ethmoid bone.l",
+      "source_object": "Posterior cells of ethmoid bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system"
+      ],
+      "source_materials": [
+        null
+      ],
+      "tissues": [
+        "AirCell"
+      ],
+      "laterality": "left",
+      "vertices": 614,
+      "triangles": 1216
+    },
+    {
+      "node": "Posterior cells of ethmoid bone.r",
+      "source_object": "Posterior cells of ethmoid bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system"
+      ],
+      "source_materials": [
+        null
+      ],
+      "tissues": [
+        "AirCell"
+      ],
+      "laterality": "right",
+      "vertices": 614,
+      "triangles": 1216
+    },
+    {
+      "node": "Sclera.l",
+      "source_object": "Sclera.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Eye"
+      ],
+      "tissues": [
+        "Eye"
+      ],
+      "laterality": "left",
+      "vertices": 2305,
+      "triangles": 4544
+    },
+    {
+      "node": "Sclera.r",
+      "source_object": "Sclera.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Eye"
+      ],
+      "tissues": [
+        "Eye"
+      ],
+      "laterality": "right",
+      "vertices": 2305,
+      "triangles": 4544
+    },
+    {
+      "node": "Sinus of frontal bone",
+      "source_object": "Sinus of frontal bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Suture-1"
+      ],
+      "tissues": [
+        "AirCell"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 770,
+      "triangles": 1504
+    },
+    {
+      "node": "Sinus of sphenoid bone",
+      "source_object": "Sinus of sphenoid bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Suture-1"
+      ],
+      "tissues": [
+        "AirCell"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 210,
+      "triangles": 384
+    },
+    {
+      "node": "Sphenoid bone",
+      "source_object": "Sphenoid bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Suture-1",
+        "Suture-2",
+        "Suture-3",
+        "Suture-6",
+        "Suture-7",
+        "Suture-8"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3650,
+      "triangles": 7308
+    },
+    {
+      "node": "Upper canine.l",
+      "source_object": "Upper canine.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 737,
+      "triangles": 1470
+    },
+    {
+      "node": "Upper canine.r",
+      "source_object": "Upper canine.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 737,
+      "triangles": 1470
+    },
+    {
+      "node": "Upper first molar tooth.l",
+      "source_object": "Upper first molar tooth.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Posterior teeth",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 1090,
+      "triangles": 2176
+    },
+    {
+      "node": "Upper first molar tooth.r",
+      "source_object": "Upper first molar tooth.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Posterior teeth",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 1090,
+      "triangles": 2176
+    },
+    {
+      "node": "Upper first premolar.l",
+      "source_object": "Upper first premolar.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Posterior teeth",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 844,
+      "triangles": 1684
+    },
+    {
+      "node": "Upper first premolar.r",
+      "source_object": "Upper first premolar.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Posterior teeth",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 844,
+      "triangles": 1684
+    },
+    {
+      "node": "Upper lateral incisor.l",
+      "source_object": "Upper lateral incisor.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 729,
+      "triangles": 1454
+    },
+    {
+      "node": "Upper lateral incisor.r",
+      "source_object": "Upper lateral incisor.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 729,
+      "triangles": 1454
+    },
+    {
+      "node": "Upper medial incisor.l",
+      "source_object": "Upper medial incisor.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 686,
+      "triangles": 1368
+    },
+    {
+      "node": "Upper medial incisor.r",
+      "source_object": "Upper medial incisor.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Anterior teeth",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 686,
+      "triangles": 1368
+    },
+    {
+      "node": "Upper second molar tooth.l",
+      "source_object": "Upper second molar tooth.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Posterior teeth",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 924,
+      "triangles": 1844
+    },
+    {
+      "node": "Upper second molar tooth.r",
+      "source_object": "Upper second molar tooth.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Posterior teeth",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 924,
+      "triangles": 1844
+    },
+    {
+      "node": "Upper second premolar.l",
+      "source_object": "Upper second premolar.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Posterior teeth",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "left",
+      "vertices": 779,
+      "triangles": 1554
+    },
+    {
+      "node": "Upper second premolar.r",
+      "source_object": "Upper second premolar.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Digestive system",
+        "Head",
+        "Posterior teeth",
+        "Right maxilla",
+        "Superior teeth",
+        "Teeth"
+      ],
+      "source_materials": [
+        "Teeth",
+        "Teeth-roots"
+      ],
+      "tissues": [
+        "Tooth"
+      ],
+      "laterality": "right",
+      "vertices": 779,
+      "triangles": 1554
+    },
+    {
+      "node": "Vomer",
+      "source_object": "Vomer",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-1"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 514,
+      "triangles": 1022
+    },
+    {
+      "node": "Zygomatic bone.l",
+      "source_object": "Zygomatic bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-8",
+        "Suture-1",
+        "Suture-3",
+        "Suture-4",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 666,
+      "triangles": 1328
+    },
+    {
+      "node": "Zygomatic bone.r",
+      "source_object": "Zygomatic bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-8",
+        "Suture-1",
+        "Suture-3",
+        "Suture-4",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 666,
+      "triangles": 1328
+    },
+    {
+      "node": "Maxillary sinus.r",
+      "source": "rl-mesh-maxillary-sinus",
+      "source_object": "Maxillary sinus.r",
+      "source_ids": [
+        "maxillary-sinus.r"
+      ],
+      "source_files": [
+        {
+          "file": "assets/derived-meshes/maxillary_sinus_r.obj",
+          "sha256": "0206b17f3fec75ac988ecfa5bb8cf1c301dc984a58d55d3c9dc0daca194fac6e"
+        }
+      ],
+      "made_by": "scripts/models/ct_maxillary_sinus.py (fit record assets/derived-meshes/maxillary_sinus_fit.json)",
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "air-sinus",
+      "system": "respiratory",
+      "tissues": [
+        "AirCell"
+      ],
+      "laterality": "right",
+      "vertices": 2698,
+      "triangles": 5392
+    },
+    {
+      "node": "Maxillary sinus.l",
+      "source": "rl-mesh-maxillary-sinus",
+      "source_object": "Maxillary sinus.l",
+      "source_ids": [
+        "maxillary-sinus.l"
+      ],
+      "source_files": [
+        {
+          "file": "assets/derived-meshes/maxillary_sinus_l.obj",
+          "sha256": "dc5ebc82371405ad3b2282b52d2600e52fe0b6165ea409717de72f8d5943bb6a"
+        }
+      ],
+      "made_by": "scripts/models/ct_maxillary_sinus.py (fit record assets/derived-meshes/maxillary_sinus_fit.json)",
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "air-sinus",
+      "system": "respiratory",
+      "tissues": [
+        "AirCell"
+      ],
+      "laterality": "left",
+      "vertices": 2698,
+      "triangles": 5392
+    }
+  ]
+}

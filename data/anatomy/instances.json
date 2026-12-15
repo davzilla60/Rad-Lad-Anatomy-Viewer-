@@ -642,11 +642,31 @@
       "triangles": 736
     },
     {
+      "id": "anterior-ethmoid-air-cells.left@za-adult-sinuses",
+      "concept": "anterior-ethmoid-air-cells",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Anterior cells of ethmoid bone.l",
+      "depth": 5,
+      "triangles": 736
+    },
+    {
       "id": "anterior-ethmoid-air-cells.right@za-adult",
       "concept": "anterior-ethmoid-air-cells",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Anterior cells of ethmoid bone.r",
+      "depth": 5,
+      "triangles": 736
+    },
+    {
+      "id": "anterior-ethmoid-air-cells.right@za-adult-sinuses",
+      "concept": "anterior-ethmoid-air-cells",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Anterior cells of ethmoid bone.r",
       "depth": 5,
       "triangles": 736
@@ -3092,11 +3112,31 @@
       "triangles": 2688
     },
     {
+      "id": "cornea.left@za-adult-sinuses",
+      "concept": "cornea",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Cornea.l",
+      "depth": 6,
+      "triangles": 2688
+    },
+    {
       "id": "cornea.right@za-adult",
       "concept": "cornea",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Cornea.r",
+      "depth": 6,
+      "triangles": 2688
+    },
+    {
+      "id": "cornea.right@za-adult-sinuses",
+      "concept": "cornea",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Cornea.r",
       "depth": 6,
       "triangles": 2688
@@ -4572,6 +4612,16 @@
       "triangles": 10130
     },
     {
+      "id": "ethmoid-bone.unsided@za-adult-sinuses",
+      "concept": "ethmoid-bone",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Ethmoid bone",
+      "depth": 6,
+      "triangles": 10130
+    },
+    {
       "id": "extensor-carpi-radialis-brevis.left@za-adult",
       "concept": "extensor-carpi-radialis-brevis",
       "laterality": "left",
@@ -5702,6 +5752,16 @@
       "triangles": 7776
     },
     {
+      "id": "frontal-bone.unsided@za-adult-sinuses",
+      "concept": "frontal-bone",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Frontal bone",
+      "depth": 6,
+      "triangles": 7776
+    },
+    {
       "id": "frontal-branches-of-callosomarginal-artery.left@za-adult",
       "concept": "frontal-branches-of-callosomarginal-artery",
       "laterality": "left",
@@ -5727,6 +5787,16 @@
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Sinus of frontal bone",
+      "depth": 5,
+      "triangles": 1504
+    },
+    {
+      "id": "frontal-sinus.unsided@za-adult-sinuses",
+      "concept": "frontal-sinus",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Sinus of frontal bone",
       "depth": 5,
       "triangles": 1504
@@ -7082,6 +7152,16 @@
       "triangles": 476
     },
     {
+      "id": "inferior-nasal-concha-bone.left@za-adult-sinuses",
+      "concept": "inferior-nasal-concha-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Inferior nasal concha bone.l",
+      "depth": 6,
+      "triangles": 476
+    },
+    {
       "id": "inferior-nasal-concha-bone.right@za-adult",
       "concept": "inferior-nasal-concha-bone",
       "laterality": "right",
@@ -7097,6 +7177,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Inferior nasal concha bone.r",
+      "depth": 6,
+      "triangles": 476
+    },
+    {
+      "id": "inferior-nasal-concha-bone.right@za-adult-sinuses",
+      "concept": "inferior-nasal-concha-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Inferior nasal concha bone.r",
       "depth": 6,
       "triangles": 476
@@ -8402,6 +8492,16 @@
       "triangles": 588
     },
     {
+      "id": "lacrimal-bone.left@za-adult-sinuses",
+      "concept": "lacrimal-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Lacrimal bone.l",
+      "depth": 6,
+      "triangles": 588
+    },
+    {
       "id": "lacrimal-bone.right@za-adult",
       "concept": "lacrimal-bone",
       "laterality": "right",
@@ -8417,6 +8517,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Lacrimal bone.r",
+      "depth": 6,
+      "triangles": 588
+    },
+    {
+      "id": "lacrimal-bone.right@za-adult-sinuses",
+      "concept": "lacrimal-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Lacrimal bone.r",
       "depth": 6,
       "triangles": 588
@@ -8850,6 +8960,26 @@
       "node": "Lateral plantar veins.l",
       "depth": 2,
       "triangles": 192
+    },
+    {
+      "id": "lateral-process-of-nasal-septal-cartilage.left@za-adult",
+      "concept": "lateral-process-of-nasal-septal-cartilage",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Lateral process of nasal septal cartilage.l",
+      "depth": 6,
+      "triangles": 347
+    },
+    {
+      "id": "lateral-process-of-nasal-septal-cartilage.right@za-adult",
+      "concept": "lateral-process-of-nasal-septal-cartilage",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Lateral process of nasal septal cartilage.r",
+      "depth": 6,
+      "triangles": 347
     },
     {
       "id": "lateral-region-of-neck.right@za-adult",
@@ -10482,6 +10612,16 @@
       "triangles": 4798
     },
     {
+      "id": "maxilla.left@za-adult-sinuses",
+      "concept": "maxilla",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Maxilla.l",
+      "depth": 6,
+      "triangles": 4798
+    },
+    {
       "id": "maxilla.right@za-adult",
       "concept": "maxilla",
       "laterality": "right",
@@ -10497,6 +10637,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Maxilla.r",
+      "depth": 6,
+      "triangles": 4798
+    },
+    {
+      "id": "maxilla.right@za-adult-sinuses",
+      "concept": "maxilla",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Maxilla.r",
       "depth": 6,
       "triangles": 4798
@@ -10560,6 +10710,26 @@
       "node": "Maxillary nerve.r",
       "depth": 4,
       "triangles": 1336
+    },
+    {
+      "id": "maxillary-sinus.left@za-adult",
+      "concept": "maxillary-sinus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Maxillary sinus.l",
+      "depth": 5,
+      "triangles": 5392
+    },
+    {
+      "id": "maxillary-sinus.right@za-adult",
+      "concept": "maxillary-sinus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Maxillary sinus.r",
+      "depth": 5,
+      "triangles": 5392
     },
     {
       "id": "maxillary-veins.left@za-adult",
@@ -11322,11 +11492,31 @@
       "triangles": 960
     },
     {
+      "id": "middle-ethmoid-air-cells.left@za-adult-sinuses",
+      "concept": "middle-ethmoid-air-cells",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Middle cells of ethmoid bone.l",
+      "depth": 5,
+      "triangles": 960
+    },
+    {
       "id": "middle-ethmoid-air-cells.right@za-adult",
       "concept": "middle-ethmoid-air-cells",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Middle cells of ethmoid bone.r",
+      "depth": 5,
+      "triangles": 960
+    },
+    {
+      "id": "middle-ethmoid-air-cells.right@za-adult-sinuses",
+      "concept": "middle-ethmoid-air-cells",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Middle cells of ethmoid bone.r",
       "depth": 5,
       "triangles": 960
@@ -11612,6 +11802,16 @@
       "triangles": 960
     },
     {
+      "id": "mucosa-of-nasal-cavity.unsided@za-adult",
+      "concept": "mucosa-of-nasal-cavity",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Mucosa of nasal cavity",
+      "depth": 5,
+      "triangles": 9808
+    },
+    {
       "id": "multifidus-colli-muscle.left@za-adult",
       "concept": "multifidus-colli-muscle",
       "laterality": "left",
@@ -11842,6 +12042,16 @@
       "triangles": 292
     },
     {
+      "id": "nasal-bone.left@za-adult-sinuses",
+      "concept": "nasal-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Nasal bone.l",
+      "depth": 6,
+      "triangles": 292
+    },
+    {
       "id": "nasal-bone.right@za-adult",
       "concept": "nasal-bone",
       "laterality": "right",
@@ -11862,11 +12072,31 @@
       "triangles": 292
     },
     {
+      "id": "nasal-bone.right@za-adult-sinuses",
+      "concept": "nasal-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Nasal bone.r",
+      "depth": 6,
+      "triangles": 292
+    },
+    {
       "id": "nasal-septal-cartilage.unsided@za-adult",
       "concept": "nasal-septal-cartilage",
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Nasal septal cartilage",
+      "depth": 6,
+      "triangles": 360
+    },
+    {
+      "id": "nasal-septal-cartilage.unsided@za-adult-sinuses",
+      "concept": "nasal-septal-cartilage",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Nasal septal cartilage",
       "depth": 6,
       "triangles": 360
@@ -12432,11 +12662,31 @@
       "triangles": 4600
     },
     {
+      "id": "olfactory-nerve-i.left@za-adult-sinuses",
+      "concept": "olfactory-nerve-i",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Olfactory nerve (I).l",
+      "depth": 4,
+      "triangles": 4600
+    },
+    {
       "id": "olfactory-nerve-i.right@za-adult",
       "concept": "olfactory-nerve-i",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Olfactory nerve (I).r",
+      "depth": 4,
+      "triangles": 4600
+    },
+    {
+      "id": "olfactory-nerve-i.right@za-adult-sinuses",
+      "concept": "olfactory-nerve-i",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Olfactory nerve (I).r",
       "depth": 4,
       "triangles": 4600
@@ -12632,11 +12882,31 @@
       "triangles": 296
     },
     {
+      "id": "optic-nerve-ii.left@za-adult-sinuses",
+      "concept": "optic-nerve-ii",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Optic nerve (II).l",
+      "depth": 4,
+      "triangles": 296
+    },
+    {
       "id": "optic-nerve-ii.right@za-adult",
       "concept": "optic-nerve-ii",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Optic nerve (II).r",
+      "depth": 4,
+      "triangles": 296
+    },
+    {
+      "id": "optic-nerve-ii.right@za-adult-sinuses",
+      "concept": "optic-nerve-ii",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Optic nerve (II).r",
       "depth": 4,
       "triangles": 296
@@ -12802,6 +13072,16 @@
       "triangles": 1460
     },
     {
+      "id": "palatine-bone.left@za-adult-sinuses",
+      "concept": "palatine-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Palatine bone.l",
+      "depth": 6,
+      "triangles": 1460
+    },
+    {
       "id": "palatine-bone.right@za-adult",
       "concept": "palatine-bone",
       "laterality": "right",
@@ -12817,6 +13097,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Palatine bone.r",
+      "depth": 6,
+      "triangles": 1460
+    },
+    {
+      "id": "palatine-bone.right@za-adult-sinuses",
+      "concept": "palatine-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Palatine bone.r",
       "depth": 6,
       "triangles": 1460
@@ -14342,11 +14632,31 @@
       "triangles": 1216
     },
     {
+      "id": "posterior-ethmoid-air-cells.left@za-adult-sinuses",
+      "concept": "posterior-ethmoid-air-cells",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Posterior cells of ethmoid bone.l",
+      "depth": 5,
+      "triangles": 1216
+    },
+    {
       "id": "posterior-ethmoid-air-cells.right@za-adult",
       "concept": "posterior-ethmoid-air-cells",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Posterior cells of ethmoid bone.r",
+      "depth": 5,
+      "triangles": 1216
+    },
+    {
+      "id": "posterior-ethmoid-air-cells.right@za-adult-sinuses",
+      "concept": "posterior-ethmoid-air-cells",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Posterior cells of ethmoid bone.r",
       "depth": 5,
       "triangles": 1216
@@ -16602,11 +16912,31 @@
       "triangles": 4544
     },
     {
+      "id": "sclera.left@za-adult-sinuses",
+      "concept": "sclera",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Sclera.l",
+      "depth": 6,
+      "triangles": 4544
+    },
+    {
       "id": "sclera.right@za-adult",
       "concept": "sclera",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Sclera.r",
+      "depth": 6,
+      "triangles": 4544
+    },
+    {
+      "id": "sclera.right@za-adult-sinuses",
+      "concept": "sclera",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Sclera.r",
       "depth": 6,
       "triangles": 4544
@@ -17122,11 +17452,31 @@
       "triangles": 7308
     },
     {
+      "id": "sphenoid-bone.unsided@za-adult-sinuses",
+      "concept": "sphenoid-bone",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Sphenoid bone",
+      "depth": 6,
+      "triangles": 7308
+    },
+    {
       "id": "sphenoid-sinus.unsided@za-adult",
       "concept": "sphenoid-sinus",
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Sinus of sphenoid bone",
+      "depth": 5,
+      "triangles": 384
+    },
+    {
+      "id": "sphenoid-sinus.unsided@za-adult-sinuses",
+      "concept": "sphenoid-sinus",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Sinus of sphenoid bone",
       "depth": 5,
       "triangles": 384
@@ -21012,6 +21362,16 @@
       "triangles": 1470
     },
     {
+      "id": "upper-canine.left@za-adult-sinuses",
+      "concept": "upper-canine",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Upper canine.l",
+      "depth": 5,
+      "triangles": 1470
+    },
+    {
       "id": "upper-canine.right@za-adult",
       "concept": "upper-canine",
       "laterality": "right",
@@ -21027,6 +21387,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Upper canine.r",
+      "depth": 5,
+      "triangles": 1470
+    },
+    {
+      "id": "upper-canine.right@za-adult-sinuses",
+      "concept": "upper-canine",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Upper canine.r",
       "depth": 5,
       "triangles": 1470
@@ -21052,6 +21422,16 @@
       "triangles": 2176
     },
     {
+      "id": "upper-first-molar-tooth.left@za-adult-sinuses",
+      "concept": "upper-first-molar-tooth",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Upper first molar tooth.l",
+      "depth": 5,
+      "triangles": 2176
+    },
+    {
       "id": "upper-first-molar-tooth.right@za-adult",
       "concept": "upper-first-molar-tooth",
       "laterality": "right",
@@ -21067,6 +21447,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Upper first molar tooth.r",
+      "depth": 5,
+      "triangles": 2176
+    },
+    {
+      "id": "upper-first-molar-tooth.right@za-adult-sinuses",
+      "concept": "upper-first-molar-tooth",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Upper first molar tooth.r",
       "depth": 5,
       "triangles": 2176
@@ -21092,6 +21482,16 @@
       "triangles": 1684
     },
     {
+      "id": "upper-first-premolar.left@za-adult-sinuses",
+      "concept": "upper-first-premolar",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Upper first premolar.l",
+      "depth": 5,
+      "triangles": 1684
+    },
+    {
       "id": "upper-first-premolar.right@za-adult",
       "concept": "upper-first-premolar",
       "laterality": "right",
@@ -21107,6 +21507,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Upper first premolar.r",
+      "depth": 5,
+      "triangles": 1684
+    },
+    {
+      "id": "upper-first-premolar.right@za-adult-sinuses",
+      "concept": "upper-first-premolar",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Upper first premolar.r",
       "depth": 5,
       "triangles": 1684
@@ -21132,6 +21542,16 @@
       "triangles": 1454
     },
     {
+      "id": "upper-lateral-incisor.left@za-adult-sinuses",
+      "concept": "upper-lateral-incisor",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Upper lateral incisor.l",
+      "depth": 5,
+      "triangles": 1454
+    },
+    {
       "id": "upper-lateral-incisor.right@za-adult",
       "concept": "upper-lateral-incisor",
       "laterality": "right",
@@ -21147,6 +21567,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Upper lateral incisor.r",
+      "depth": 5,
+      "triangles": 1454
+    },
+    {
+      "id": "upper-lateral-incisor.right@za-adult-sinuses",
+      "concept": "upper-lateral-incisor",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Upper lateral incisor.r",
       "depth": 5,
       "triangles": 1454
@@ -21172,6 +21602,16 @@
       "triangles": 1368
     },
     {
+      "id": "upper-medial-incisor.left@za-adult-sinuses",
+      "concept": "upper-medial-incisor",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Upper medial incisor.l",
+      "depth": 5,
+      "triangles": 1368
+    },
+    {
       "id": "upper-medial-incisor.right@za-adult",
       "concept": "upper-medial-incisor",
       "laterality": "right",
@@ -21187,6 +21627,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Upper medial incisor.r",
+      "depth": 5,
+      "triangles": 1368
+    },
+    {
+      "id": "upper-medial-incisor.right@za-adult-sinuses",
+      "concept": "upper-medial-incisor",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Upper medial incisor.r",
       "depth": 5,
       "triangles": 1368
@@ -21212,6 +21662,16 @@
       "triangles": 1844
     },
     {
+      "id": "upper-second-molar-tooth.left@za-adult-sinuses",
+      "concept": "upper-second-molar-tooth",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Upper second molar tooth.l",
+      "depth": 5,
+      "triangles": 1844
+    },
+    {
       "id": "upper-second-molar-tooth.right@za-adult",
       "concept": "upper-second-molar-tooth",
       "laterality": "right",
@@ -21227,6 +21687,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Upper second molar tooth.r",
+      "depth": 5,
+      "triangles": 1844
+    },
+    {
+      "id": "upper-second-molar-tooth.right@za-adult-sinuses",
+      "concept": "upper-second-molar-tooth",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Upper second molar tooth.r",
       "depth": 5,
       "triangles": 1844
@@ -21252,6 +21722,16 @@
       "triangles": 1554
     },
     {
+      "id": "upper-second-premolar.left@za-adult-sinuses",
+      "concept": "upper-second-premolar",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Upper second premolar.l",
+      "depth": 5,
+      "triangles": 1554
+    },
+    {
       "id": "upper-second-premolar.right@za-adult",
       "concept": "upper-second-premolar",
       "laterality": "right",
@@ -21267,6 +21747,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Upper second premolar.r",
+      "depth": 5,
+      "triangles": 1554
+    },
+    {
+      "id": "upper-second-premolar.right@za-adult-sinuses",
+      "concept": "upper-second-premolar",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Upper second premolar.r",
       "depth": 5,
       "triangles": 1554
@@ -21862,6 +22352,16 @@
       "triangles": 1022
     },
     {
+      "id": "vomer.unsided@za-adult-sinuses",
+      "concept": "vomer",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Vomer",
+      "depth": 6,
+      "triangles": 1022
+    },
+    {
       "id": "wing-of-central-lobule.left@za-adult",
       "concept": "wing-of-central-lobule",
       "laterality": "left",
@@ -21932,6 +22432,16 @@
       "triangles": 1328
     },
     {
+      "id": "zygomatic-bone.left@za-adult-sinuses",
+      "concept": "zygomatic-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
+      "node": "Zygomatic bone.l",
+      "depth": 6,
+      "triangles": 1328
+    },
+    {
       "id": "zygomatic-bone.right@za-adult",
       "concept": "zygomatic-bone",
       "laterality": "right",
@@ -21947,6 +22457,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-head",
+      "node": "Zygomatic bone.r",
+      "depth": 6,
+      "triangles": 1328
+    },
+    {
+      "id": "zygomatic-bone.right@za-adult-sinuses",
+      "concept": "zygomatic-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-sinuses",
       "node": "Zygomatic bone.r",
       "depth": 6,
       "triangles": 1328

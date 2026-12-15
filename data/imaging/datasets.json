@@ -6340,6 +6340,135 @@
         "A thin-slice T2 of the IAM would show the separate nerves; this study cannot.",
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
       ]
+    },
+    {
+      "id": "sinus-ct-ts-s1406",
+      "title": "Sinus (face bone) CT",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s1406",
+      "region": "sinuses",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The only face-bone CT ('ct gesichtshead') among the 79 head CTs on disk; looked at on coronal and sagittal slices (15 December 2026). All sinuses are clear and the septum is straight. 1.5 mm grid (resampled by the dataset), so the thin bony walls and the drainage channels are soft.",
+      "meta": {
+        "study_type": "ct gesichtshead",
+        "age": 47,
+        "sex": "m",
+        "manufacturer": "",
+        "scanner_model": "",
+        "kvp": null,
+        "pathology": "not given (dataset label empty)",
+        "split": "test"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 2 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "7a1a342a184c491fa4cad252930140cfa0b703a5a40c6dc1bd10894686e33239",
+          "bytes": 1307856,
+          "shape": [117, 115, 69],
+          "spacing_mm": [1.5, 1.5, 1.5],
+          "affine": [[1.4988, -0.0187, 0.0559, -91.9955], [0.019, 1.4999, 0.0, 135.4769], [-0.0559, 0.0007, 1.499, 74.0518], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, no scaling); no contrast",
+          "start_window": {
+            "width": 2500,
+            "centre": 300
+          },
+          "crop": {
+            "voxels": [[0, 117], [0, 115], [0, 69]],
+            "shape": [117, 115, 69],
+            "start_voxel": [60, 76, 24],
+            "start_note": "Opens through the maxillary sinuses and the nasal cavity; switch to the coronal plane for the usual sinus CT view.",
+            "note": "Whole scan: it already covers only the face. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "83c60cb5210dd343beeb93e2b69bc438af147d98e0bf8e1e2af34755f06b8294",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "Follows the NIfTI orientation; no side marker in the image.",
+        "contrast": "No contrast.",
+        "field_of_view": "The face from the hard palate to the top of the frontal sinuses; the face surface was blurred by the dataset for privacy.",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Pathology field is empty in the dataset; no disease was seen on review by Claude, which is not a radiologist read.",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "sinus-mri-ts-s0594",
+      "title": "3D T1 through the sinuses",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0594",
+      "region": "sinuses",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The 3D T1 head study (s0594, 31 M) also used in Skull and brain, cut to the face. No dedicated sinus MRI is in the datasets on disk; on T1 air is black and the sinus lining is grey.",
+      "meta": {
+        "study_type": "mri head ohne angio",
+        "age": 31,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra_fit",
+        "scanning_sequence": "GR, IR",
+        "repetition_time_ms": 2300,
+        "echo_time_ms": 1.96,
+        "sequence": "T1-weighted 3D gradient echo with inversion (MPRAGE type, from the header).",
+        "slice_thickness_mm": 1.0,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "test"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "start_layout": "three",
+          "orientation": "RAS, about 3 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "18f20a4424c08ab3f90fc8f4e3f623b91c2716074b375bfb93c3633c0be47c3e",
+          "bytes": 11228437,
+          "shape": [192, 240, 256],
+          "spacing_mm": [1.0, 1.0, 1.0],
+          "affine": [[0.9995, 0.0223, -0.0233, -93.6252], [-0.021, 0.9982, 0.0563, -128.4342], [0.0245, -0.0558, 0.9981, -122.1652], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[35, 165], [100, 215], [55, 170]],
+            "shape": [130, 115, 115],
+            "start_voxel": [65, 70, 43],
+            "start_note": "Opens on a coronal-style view through the eyes and maxillary sinuses (switch to coronal).",
+            "note": "Cut to the face and skull base. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "a6f9491e6011385816334bbe7eb0c1a49604aa848ff211de9d2fd327ac9a2572",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "field_of_view": "Cut to the face and skull base. The face surface was blurred by the dataset for privacy, which also blurs the front of the nose."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Bone and air are both dark on MRI, so thin sinus walls are not seen; CT is the test for sinus anatomy.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
     }
   ],
   "annotations": []

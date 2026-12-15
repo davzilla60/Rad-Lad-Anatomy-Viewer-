@@ -77,6 +77,10 @@ python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startu
 "/c/Program Files/Blender Foundation/Blender 5.3/blender.exe" -b --python scripts/blender/build_openear.py -- --source local/sources/openear-zeta --config scripts/blender/configs/petrous-temporal.json --repo .
 # head (skull and brain): needs the same BodyParts3D folder for the insula
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/head.json --bodyparts3d ../sources/bp3d/obj
+# sinuses: the maxillary sinuses come from a face CT (TotalSegmentator s1406), already made into assets/derived-meshes/;
+# to remake them: dump the atlas face bones with scripts/models/dump_atlas_parts.py (in Blender), then
+# python scripts/models/ct_maxillary_sinus.py <s1406 ct.nii.gz> <atlas parts .npz> <out folder>
+python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/sinuses.json
 # thorax and heart (heart.json): need the same BodyParts3D folder
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/thorax.json --bodyparts3d ../sources/bp3d/obj
 # or with an installed Blender: blender -b --factory-startup --python scripts/blender/extract_region.py -- --source ... --config ...

@@ -649,6 +649,17 @@ limited to what a named reviewer approved.
 - **Not done:** no X-ray (not used for this area in practice), no thin-slice IAM MRI, and no petrous bone of a living patient on CT.
 - All labels are AI drafts and have not been checked by a radiologist.
 
+## Step 33: paranasal sinuses (15 December 2026)
+
+- **3D:** `sinuses.glb` (52 objects, about 121,000 triangles, 2.8 MB) with 6 views: all sinuses, sinuses from the side, nasal cavity and septum, maxillary sinus and upper teeth, sinuses around the orbit, and a coronal cut like a sinus CT.
+- **Maxillary sinus:** Z-Anatomy has none (its maxilla is a shell, open towards the nose). Rad-Lad made one from the air of the left maxillary sinus on TotalSegmentator CT `s1406` (CC BY 4.0), fitted it into the atlas maxilla and mirrored it for the right (`scripts/models/ct_maxillary_sinus.py`; fit numbers in `assets/derived-meshes/maxillary_sinus_fit.json`). It is one person's sinus shape, fitted by Claude: an approximation. `extract_region.py` can now add ready-made meshes like this (`derived_meshes`).
+- **Also missing from the atlas:** separate middle and superior conchae (they are part of its ethmoid bone) and the drainage channels (ostiomeatal unit).
+- **CT:** `sinus-ct-ts-s1406`, the only face-bone CT in the datasets on disk (1.5 mm grid), opening on the coronal view used for sinus CT, with 12 draft labels.
+- **MRI:** `sinus-mri-ts-s0594`, the 3D T1 head study cut to the face, coronal through the eyes and maxillary sinuses, with 8 draft labels. There is no dedicated sinus MRI in the datasets.
+- **Labels, in every region:** names in the 3D, CT and MRI views no longer overlap (`src/ui/label-layout.ts`). A name that has to move away from its structure gets a line back to it. With a cutting plane on, 3D names sit on the cut, and structures that are cut away or hidden behind the cut are not named.
+- **X-ray:** the Waters (occipitomental) and side views from Skull and brain, labelled again for the sinuses (13 draft labels).
+- All labels are AI drafts and have not been checked by a radiologist.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

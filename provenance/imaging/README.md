@@ -695,3 +695,13 @@ Downloaded but not used: "Caldwell-view-angled-skull-pa-radiograph.jpg" turned o
 Only single files were taken out of `ZETA.zip` (3.87 GB) by HTTP range requests, with the owner's approval (15 December 2026): the 12 structure surfaces and the bone surface (`07_3D_Models`), the segmentation (`06_Segmentation/Segmentation.seg.nrrd`) and the registered cone-beam CT (`05_Registred_Slicer_Volumes/CBCT_Unembedded.nrrd`). They are in the git-ignored `local/sources/openear-zeta/`. `scripts/imaging/openear_to_nifti.py` (config `scripts/imaging/openear-zeta.json`) cuts the CT to the inner and middle ear, turns its axes to match the body (the specimen was scanned at an angle, so the planes are only roughly axial, coronal and sagittal) and puts the dataset's outlines on the CT grid as labels. The outlines were made by the dataset's authors; the label names and text are Rad-Lad's draft.
 
 The MRI is a routine 3 mm brain T2, not a thin-slice IAM study, so the nerves inside the IAM are not seen apart. Its labels are AI drafts marked "probable".
+
+## Paranasal sinus imaging
+
+| Case | Source | Study |
+| --- | --- | --- |
+| `sinus-ct-ts-s1406` | TotalSegmentator CT v2.0.1 (CC BY 4.0) | Face-bone CT without contrast, 47 M, 1.5 mm grid |
+| `sinus-mri-ts-s0594` | TotalSegmentator MRI v3.0.0 | The 3D T1 study also used in Skull and brain, cut to the face |
+| `sinus-xr-om-1`, `sinus-xr-lat-1` | Wikimedia Commons (CC BY-SA) | The same two X-rays as `head-xr-om-1` and `head-xr-lat-1`, labelled for the sinuses |
+
+s1406 was the only face-bone CT among the head CTs on disk; all its sinuses are clear. Its left maxillary sinus also gave the shape of the maxillary sinus in the 3D model (see `rl-mesh-maxillary-sinus` in the manifest). Its face was blurred by the dataset. The image files stay in the git-ignored `local/` folder.

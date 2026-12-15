@@ -468,6 +468,47 @@ def main():
             "triangles": sum(len(p.vertices) - 2 for p in mesh.polygons),
         })
 
+    # Meshes made by Rad-Lad outside Blender, already in the atlas's place and scale (OBJ, metres, Blender axes):
+    # the maxillary sinuses, which the atlas lacks (scripts/models/ct_maxillary_sinus.py).
+    for spec in cfg.get("derived_meshes", []):
+        path = repo / spec["file"]
+        raw = path.read_bytes()
+        verts, faces = [], []
+        for line in raw.decode("ascii").splitlines():
+            if line.startswith("v "):
+                verts.append(tuple(float(x) for x in line.split()[1:4]))
+            elif line.startswith("f "):
+                faces.append(tuple(int(x.split("/")[0]) - 1 for x in line.split()[1:]))
+        mesh = bpy.data.meshes.new(spec["name"])
+        mesh.from_pydata(verts, [], faces)
+        mesh.validate()
+        mesh.polygons.foreach_set("use_smooth", [True] * len(mesh.polygons))
+        mesh.materials.append(tissue_mat(spec["tissue"]))
+        new = bpy.data.objects.new(spec["name"], mesh)
+        export_col.objects.link(new)
+        assert new.name == spec["name"], new.name
+        side = SIDE_SUFFIX.search(spec["name"])
+        new["source_object"] = spec["name"]
+        new["laterality"] = {"l": "left", "r": "right"}.get(side.group(1)) if side else "midline_or_unsided"
+        new["tissue"] = spec["tissue"]
+        records.append({
+            "node": new.name,
+            "source": spec["source"],
+            "source_object": spec["name"],
+            "source_ids": [spec["source_id"]],
+            "source_files": [{"file": spec["file"], "sha256": hashlib.sha256(raw).hexdigest()}],
+            "made_by": spec["made_by"],
+            "source_type": "OBJ",
+            "source_collections": [],
+            "source_materials": [],
+            "kind": spec["kind"],
+            "system": spec["system"],
+            "tissues": [spec["tissue"]],
+            "laterality": new["laterality"],
+            "vertices": len(mesh.vertices),
+            "triangles": sum(len(p.vertices) - 2 for p in mesh.polygons),
+        })
+
     # Remove everything else from the scene so only the export collection remains.
     for o in list(bpy.context.scene.objects):
         o.select_set(o.users_collection[0] == export_col if o.users_collection else False)

@@ -1,0 +1,51 @@
+{
+  "id": "sinuses",
+  "description": "Paranasal sinuses and nose: frontal, ethmoid, sphenoid and maxillary sinuses, the nasal cavity lining, septum and conchae, the face bones around them and the upper teeth below the maxillary sinus floor.",
+  "side": "both",
+  "bbox_min": [
+    -0.2,
+    -0.25,
+    1.0
+  ],
+  "bbox_max": [
+    0.2,
+    0.2,
+    1.8
+  ],
+  "include_collections": [],
+  "include_name_regex": "^(Frontal\\ bone|Ethmoid\\ bone|Sphenoid\\ bone|Maxilla|Zygomatic\\ bone|Nasal\\ bone|Lacrimal\\ bone|Palatine\\ bone|Vomer|Inferior\\ nasal\\ concha\\ bone|Nasal\\ septal\\ cartilage|Lateral\\ process\\ of\\ nasal\\ septal\\ cartilage|Sinus\\ of\\ frontal\\ bone|Sinus\\ of\\ sphenoid\\ bone|Anterior\\ cells\\ of\\ ethmoid\\ bone|Middle\\ cells\\ of\\ ethmoid\\ bone|Posterior\\ cells\\ of\\ ethmoid\\ bone|Mucosa\\ of\\ nasal\\ cavity|Upper\\ first\\ premolar|Upper\\ second\\ premolar|Upper\\ first\\ molar\\ tooth|Upper\\ second\\ molar\\ tooth|Upper\\ canine|Upper\\ medial\\ incisor|Upper\\ lateral\\ incisor|Optic nerve \\(II\\)|Olfactory nerve \\(I\\)|Sclera|Cornea)(\\.[lr])?$",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea\\b|labyrinth|semicircular|^vestibul(e|ar)|kidney|renal|^white matter of telencephalon)",
+  "max_subsurf_level": 1,
+  "tissue_by_name": {
+    "Sinus of frontal bone": "AirCell",
+    "Sinus of sphenoid bone": "AirCell",
+    "Anterior cells of ethmoid bone": "AirCell",
+    "Middle cells of ethmoid bone": "AirCell",
+    "Posterior cells of ethmoid bone": "AirCell",
+    "Sclera": "Eye",
+    "Cornea": "Eye"
+  },
+  "output": "assets/models/regions/sinuses.glb",
+  "derived_meshes": [
+    {
+      "name": "Maxillary sinus.r",
+      "file": "assets/derived-meshes/maxillary_sinus_r.obj",
+      "tissue": "AirCell",
+      "kind": "air-sinus",
+      "system": "respiratory",
+      "source": "rl-mesh-maxillary-sinus",
+      "source_id": "maxillary-sinus.r",
+      "made_by": "scripts/models/ct_maxillary_sinus.py (fit record assets/derived-meshes/maxillary_sinus_fit.json)"
+    },
+    {
+      "name": "Maxillary sinus.l",
+      "file": "assets/derived-meshes/maxillary_sinus_l.obj",
+      "tissue": "AirCell",
+      "kind": "air-sinus",
+      "system": "respiratory",
+      "source": "rl-mesh-maxillary-sinus",
+      "source_id": "maxillary-sinus.l",
+      "made_by": "scripts/models/ct_maxillary_sinus.py (fit record assets/derived-meshes/maxillary_sinus_fit.json)"
+    }
+  ]
+}

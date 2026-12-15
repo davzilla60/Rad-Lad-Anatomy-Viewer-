@@ -92,8 +92,11 @@ main#app { flex: 1; display: grid; grid-template-columns: 290px 1fr 360px; min-h
 #stage { position: relative; min-height: 320px; background: radial-gradient(ellipse at 50% 40%, #f0f0ee 0%, #d9d9d9 75%); overflow: hidden; }
 #canvas-host { position: absolute; inset: 0; touch-action: none; }
 #canvas-host canvas { display: block; }
-.label-layer { position: absolute; inset: 0; pointer-events: none; }
-.anat-label { pointer-events: auto; font-size: 12px; padding: 2px 7px; min-height: 0; border-radius: 10px; background: #ffffffe0; border: 1px solid var(--olive); white-space: nowrap; }
+.label-layer { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.label-layer svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.label-layer line { stroke: var(--olive); stroke-width: 1.2; }
+.label-layer circle { fill: var(--olive); stroke: #fff; stroke-width: 1; }
+.anat-label { position: absolute; left: 0; top: 0; pointer-events: auto; font-size: 12px; padding: 2px 7px; min-height: 0; border-radius: 10px; background: #ffffffe0; border: 1px solid var(--olive); white-space: nowrap; }
 .view-bar { position: absolute; left: 50%; bottom: 12px; transform: translateX(-50%); display: flex; gap: 4px; background: #ffffffd0; padding: 4px; border-radius: 10px; box-shadow: 0 2px 8px #0002; }
 .view-bar button { min-width: 44px; }
 .mobile-bar { display: none; }

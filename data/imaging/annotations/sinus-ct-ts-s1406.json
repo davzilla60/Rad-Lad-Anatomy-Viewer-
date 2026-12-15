@@ -1,0 +1,528 @@
+{
+  "case": "sinus-ct-ts-s1406",
+  "grid": {
+    "shape": [
+      117,
+      115,
+      69
+    ],
+    "spacing_mm": [
+      1.5,
+      1.5,
+      1.5
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-4q6ttmdlky",
+      "case": "sinus-ct-ts-s1406",
+      "series": "ct",
+      "concept": "maxillary-sinus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 76,
+      "view": {
+        "normal": [
+          0.0125,
+          -0.9999,
+          0.0005
+        ],
+        "up": [
+          -0.0373,
+          0.0,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          -30.71,
+          -250.49,
+          102.5
+        ]
+      ],
+      "voxels": [
+        [
+          82.0,
+          76.0,
+          22.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-mrfr9gje4w",
+      "case": "sinus-ct-ts-s1406",
+      "series": "ct",
+      "concept": "maxillary-sinus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 76,
+      "view": {
+        "normal": [
+          0.0125,
+          -0.9999,
+          0.0005
+        ],
+        "up": [
+          -0.0373,
+          0.0,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          32.24,
+          -250.49,
+          104.85
+        ]
+      ],
+      "voxels": [
+        [
+          40.0,
+          76.0,
+          22.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-no653hmy0j",
+      "case": "sinus-ct-ts-s1406",
+      "series": "ct",
+      "concept": "anterior-ethmoid-air-cells",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 76,
+      "view": {
+        "normal": [
+          0.0125,
+          -0.9999,
+          0.0005
+        ],
+        "up": [
+          -0.0373,
+          0.0,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          -7.85,
+          -250.49,
+          133.37
+        ]
+      ],
+      "voxels": [
+        [
+          66.0,
+          76.0,
+          42.0
+        ]
+      ],
+      "text": "Ethmoid air cells",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-ur2bl867fb",
+      "case": "sinus-ct-ts-s1406",
+      "series": "ct",
+      "concept": "anterior-ethmoid-air-cells",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 76,
+      "view": {
+        "normal": [
+          0.0125,
+          -0.9999,
+          0.0005
+        ],
+        "up": [
+          -0.0373,
+          0.0,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          10.13,
+          -250.49,
+          134.04
+        ]
+      ],
+      "voxels": [
+        [
+          54.0,
+          76.0,
+          42.0
+        ]
+      ],
+      "text": "Ethmoid air cells",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-xyqdu48x7x",
+      "case": "sinus-ct-ts-s1406",
+      "series": "ct",
+      "concept": "inferior-nasal-concha-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 76,
+      "view": {
+        "normal": [
+          0.0125,
+          -0.9999,
+          0.0005
+        ],
+        "up": [
+          -0.0373,
+          0.0,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          -8.12,
+          -250.49,
+          100.34
+        ]
+      ],
+      "voxels": [
+        [
+          67.0,
+          76.0,
+          20.0
+        ]
+      ],
+      "text": "Inferior turbinate (concha)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-w5wc4g1w4a",
+      "case": "sinus-ct-ts-s1406",
+      "series": "ct",
+      "concept": "inferior-nasal-concha-bone",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 76,
+      "view": {
+        "normal": [
+          0.0125,
+          -0.9999,
+          0.0005
+        ],
+        "up": [
+          -0.0373,
+          0.0,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          12.86,
+          -250.49,
+          101.12
+        ]
+      ],
+      "voxels": [
+        [
+          53.0,
+          76.0,
+          20.0
+        ]
+      ],
+      "text": "Inferior turbinate (concha)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-98e6rzkm2l",
+      "case": "sinus-ct-ts-s1406",
+      "series": "ct",
+      "concept": "ethmoid-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 76,
+      "view": {
+        "normal": [
+          0.0125,
+          -0.9999,
+          0.0005
+        ],
+        "up": [
+          -0.0373,
+          0.0,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          -4.24,
+          -250.49,
+          117.0
+        ]
+      ],
+      "voxels": [
+        [
+          64.0,
+          76.0,
+          31.0
+        ]
+      ],
+      "text": "Middle turbinate (concha)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the middle concha is part of the ethmoid bone.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-ndd8syl7yv",
+      "case": "sinus-ct-ts-s1406",
+      "series": "ct",
+      "concept": "vomer",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 76,
+      "view": {
+        "normal": [
+          0.0125,
+          -0.9999,
+          0.0005
+        ],
+        "up": [
+          -0.0373,
+          0.0,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          2.09,
+          -250.49,
+          108.23
+        ]
+      ],
+      "voxels": [
+        [
+          60.0,
+          76.0,
+          25.0
+        ]
+      ],
+      "text": "Nasal septum",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-o0v486yh3x",
+      "case": "sinus-ct-ts-s1406",
+      "series": "ct",
+      "concept": "maxilla",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 76,
+      "view": {
+        "normal": [
+          0.0125,
+          -0.9999,
+          0.0005
+        ],
+        "up": [
+          -0.0373,
+          0.0,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          2.76,
+          -250.49,
+          90.24
+        ]
+      ],
+      "voxels": [
+        [
+          60.0,
+          76.0,
+          13.0
+        ]
+      ],
+      "text": "Hard palate",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-5b8plwcv79",
+      "case": "sinus-ct-ts-s1406",
+      "series": "ct",
+      "concept": "zygomatic-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 76,
+      "view": {
+        "normal": [
+          0.0125,
+          -0.9999,
+          0.0005
+        ],
+        "up": [
+          -0.0373,
+          0.0,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          -53.92,
+          -250.49,
+          121.15
+        ]
+      ],
+      "voxels": [
+        [
+          97.0,
+          76.0,
+          35.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-7eazz9jidl",
+      "case": "sinus-ct-ts-s1406",
+      "series": "ct",
+      "concept": "sphenoid-sinus",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 56,
+      "view": {
+        "normal": [
+          0.9992,
+          0.0127,
+          0.0373
+        ],
+        "up": [
+          -0.0373,
+          0.0,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          0.67,
+          -204.11,
+          130.69
+        ]
+      ],
+      "voxels": [
+        [
+          60.0,
+          45.0,
+          40.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-hvydpg25sl",
+      "case": "sinus-ct-ts-s1406",
+      "series": "ct",
+      "concept": "frontal-sinus",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 56,
+      "view": {
+        "normal": [
+          0.9992,
+          0.0127,
+          0.0373
+        ],
+        "up": [
+          -0.0373,
+          0.0,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          0.83,
+          -270.11,
+          148.71
+        ]
+      ],
+      "voxels": [
+        [
+          60.0,
+          89.0,
+          52.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    }
+  ]
+}

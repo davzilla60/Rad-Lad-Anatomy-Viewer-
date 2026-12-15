@@ -8445,6 +8445,219 @@
         "Named reviewer: label positions",
         "Named reviewer: confirm left and right; the marker is unclear"
       ]
+    },
+    {
+      "id": "sinus-xr-lat-1",
+      "region": "sinuses",
+      "side": "both",
+      "view": "Lateral: skull and sinuses",
+      "view_note": "Side view; the face points to the viewer's right. Air in the sinuses is dark. This is a photograph of the film, so it is tinted and slightly out of focus at the edges. The same image as head-xr-lat-1 in Skull and brain, labelled here for the sinuses.",
+      "side_basis": "No side marker is visible. Both sides overlap on a side view.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude at the project owner's request; the owner approved the download in the development chat on 15 December 2026.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC BY-SA 3.0 (also GFDL)",
+        "rights_status": "attribution and share-alike required (licence checked through the Commons API 15 December 2026)",
+        "basis": "Commons file page: released by its author, Mnolf.",
+        "note": "Downloaded 15 December 2026 from upload.wikimedia.org (SHA-1 8b2ccfecc0f8c395b0887050261f1bcc28bc8c38). The local copy is the original file, unchanged. A camera photograph of a film (Sony Cyber-shot, 2005). The film label at the bottom was pixelated by the source; no patient details are readable.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-Ray_Skull.jpg",
+        "author": "Mnolf",
+        "attribution": "Required. Credit: Mnolf, \"X-Ray Skull.jpg\", Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "65d58f27ab421cec43ff1453eb2a22176c9c717eb986448d6a6799aab876a46f",
+        "bytes": 1086715,
+        "width": 1293,
+        "height": 1887,
+        "colour_tinted": true
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 15 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "frontal-sinus",
+          "name": "Frontal sinus",
+          "concept": "frontal-sinus",
+          "point": [
+            965,
+            540
+          ],
+          "confidence": "probable",
+          "note": "Air spaces in the forehead bone, just above the nose."
+        },
+        {
+          "id": "ethmoid",
+          "name": "Ethmoid air cells",
+          "concept": "middle-ethmoid-air-cells",
+          "point": [
+            640,
+            800
+          ],
+          "confidence": "probable",
+          "note": "Small air cells between the eyes; on a side view they overlap."
+        },
+        {
+          "id": "sphenoid",
+          "name": "Sphenoid sinus",
+          "concept": "sphenoid-sinus",
+          "point": [
+            380,
+            790
+          ],
+          "confidence": "probable",
+          "note": "Behind the ethmoid cells, under the pituitary fossa. Hard to see on this film."
+        },
+        {
+          "id": "maxillary",
+          "name": "Maxillary sinus",
+          "concept": "maxillary-sinus",
+          "point": [
+            700,
+            1060
+          ],
+          "confidence": "clear",
+          "note": "The large air space in the cheek bone, above the upper teeth."
+        },
+        {
+          "id": "palate",
+          "name": "Hard palate",
+          "concept": "palatine-bone",
+          "point": [
+            720,
+            1300
+          ],
+          "confidence": "probable",
+          "note": "The bright line forming the floor of the nose and roof of the mouth."
+        },
+        {
+          "id": "nasopharynx",
+          "name": "Nasopharynx (air)",
+          "concept": "nasopharynx",
+          "point": [
+            220,
+            1190
+          ],
+          "confidence": "probable",
+          "note": "Air behind the nose, above the soft palate."
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions",
+        "A photograph of a film: check it is good enough to teach from"
+      ]
+    },
+    {
+      "id": "sinus-xr-om-1",
+      "region": "sinuses",
+      "side": "both",
+      "view": "Occipitomental (Waters): sinuses",
+      "view_note": "Taken from behind with the chin raised, so the dense petrous bones drop below the maxillary sinuses and the sinuses are seen clearly. Shown as if facing the patient: the patient's right is on the viewer's left. The same image as head-xr-om-1 in Skull and brain, labelled here for the sinuses.",
+      "side_basis": "The marker on the film is not a clear R or L; the usual display is assumed (patient's right on the viewer's left).",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude at the project owner's request; the owner approved the download in the development chat on 15 December 2026.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "rights_status": "attribution and share-alike required (licence checked through the Commons API 15 December 2026)",
+        "basis": "Commons file page: own work of the uploader, Ptrump16.",
+        "note": "Downloaded 15 December 2026 from upload.wikimedia.org (SHA-1 123c18a055df83e43115d543058835617d0c4b61). The local copy is the original file, unchanged. Commons description: occipitomental projection, 85 kV, 320 mA, GE Discovery XR656. No patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:Paranasal_sinuses_radiograph_occipitomental_projection.jpg",
+        "author": "Ptrump16",
+        "attribution": "Required. Credit: Ptrump16, \"Paranasal sinuses radiograph occipitomental projection.jpg\", Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "26bc2bbc7fe0c83bd2a3f8a912086744de0ef127757bcdea7d6d446243ae857a",
+        "bytes": 341564,
+        "width": 1096,
+        "height": 870,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 15 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "frontal-sinus",
+          "name": "Frontal sinus",
+          "concept": "frontal-sinus",
+          "point": [
+            505,
+            165
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "orbit-right",
+          "name": "Orbit (right)",
+          "concept": null,
+          "point": [
+            360,
+            270
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "orbit-left",
+          "name": "Orbit (left)",
+          "concept": null,
+          "point": [
+            640,
+            270
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "maxillary-right",
+          "name": "Maxillary sinus (right)",
+          "concept": "maxillary-sinus",
+          "point": [
+            390,
+            450
+          ],
+          "confidence": "clear",
+          "side": "right",
+          "note": "Clear and dark: full of air, as it should be."
+        },
+        {
+          "id": "maxillary-left",
+          "name": "Maxillary sinus (left)",
+          "concept": "maxillary-sinus",
+          "point": [
+            640,
+            450
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "septum",
+          "name": "Nasal septum",
+          "concept": null,
+          "point": [
+            497,
+            420
+          ],
+          "confidence": "probable",
+          "note": "The thin midline wall between the two sides of the nose."
+        },
+        {
+          "id": "zygoma-right",
+          "name": "Zygomatic bone (right)",
+          "concept": "zygomatic-bone",
+          "point": [
+            235,
+            430
+          ],
+          "confidence": "probable",
+          "side": "right"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions",
+        "Named reviewer: confirm left and right; the marker is unclear"
+      ]
     }
   ]
 }

@@ -923,6 +923,120 @@
       "publication_status": "not-publishable"
     },
     {
+      "id": "rl-mesh-maxillary-sinus",
+      "title": "Rad-Lad maxillary sinus surfaces, made from a face CT and fitted into the Z-Anatomy skull (OBJ)",
+      "type": "derived-3d-model",
+      "role": "derived",
+      "distributed": true,
+      "author": "Rad-Lad (from TotalSegmentator CT case s1406 and the Z-Anatomy maxilla)",
+      "copyright_holder": "TotalSegmentator authors (CT data); Z-Anatomy contributors (skull used for the fit); Rad-Lad",
+      "source_url": null,
+      "repository": "this repository",
+      "version": "0.1.0",
+      "doi": null,
+      "licence": "CC-BY-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "Made from TotalSegmentator CT (Wasserthal et al., CC BY 4.0), case s1406, and fitted onto Z-Anatomy (CC BY-SA 4.0). Distributed under CC BY-SA 4.0.",
+      "required_attribution": "Maxillary sinus shape from TotalSegmentator CT dataset (Wasserthal J. et al., Radiology: Artificial Intelligence 2023, doi:10.1148/ryai.230024; dataset doi:10.5281/zenodo.10047292, CC BY 4.0), case s1406; fitted onto Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0; made by Rad-Lad",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution",
+        "ShareAlike (fitted onto Z-Anatomy)",
+        "Indicate changes"
+      ],
+      "modifications": [
+        "The air of the left maxillary sinus taken from the CT (below -400 HU, cut from the nose by a one-voxel erosion), smoothed and turned into a surface",
+        "Fitted onto the Z-Anatomy face bones, then onto the inner wall of the atlas's left maxilla (rigid with one scale)",
+        "Mirrored to make the right sinus, since the atlas face is a mirror image and the right fit was poorer",
+        "Fit numbers in assets/derived-meshes/maxillary_sinus_fit.json"
+      ],
+      "evidence": [
+        "scripts/models/ct_maxillary_sinus.py",
+        "assets/derived-meshes/maxillary_sinus_fit.json"
+      ],
+      "files": [
+        {
+          "path": "assets/derived-meshes/maxillary_sinus_l.obj",
+          "sha256": "SEE provenance/derived/sinuses.json"
+        },
+        {
+          "path": "assets/derived-meshes/maxillary_sinus_r.obj",
+          "sha256": "SEE provenance/derived/sinuses.json"
+        }
+      ],
+      "derived_from": [
+        "p2-totalsegmentator-ct-v2.0.1",
+        "src-zanatomy-template"
+      ],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-15",
+        "reviewer": null,
+        "notes": "Z-Anatomy has no maxillary sinus (its maxilla is a shell with a hollow open towards the nose). One patient's sinus shape, fitted by Claude: an approximation. Inherits the open privacy sign-off of the TotalSegmentator dataset; a sinus outline does not identify a person."
+      },
+      "publication_status": "not-publishable"
+    },
+    {
+      "id": "rl-model-sinuses",
+      "title": "Rad-Lad paranasal sinus model: sinuses, nasal cavity, septum, conchae, face bones and upper teeth (GLB)",
+      "type": "derived-3d-model",
+      "role": "derived",
+      "distributed": true,
+      "author": "Rad-Lad (derived from Z-Anatomy / BodyParts3D)",
+      "copyright_holder": "Z-Anatomy contributors, DBCLS, Anderson Winkler and University of Dundee (CAHID); Rad-Lad modifications",
+      "source_url": null,
+      "repository": "this repository",
+      "version": "0.1.0",
+      "doi": null,
+      "licence": "CC-BY-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "Derived from Z-Anatomy (CC BY-SA 4.0) and BodyParts3D (DBCLS, CC BY-SA 2.1 JP); maxillary sinuses made from TotalSegmentator CT (CC BY 4.0). Modified by Rad-Lad. Distributed under CC BY-SA 4.0.",
+      "required_attribution": "Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0; BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan; maxillary sinuses from TotalSegmentator CT (Wasserthal et al., CC BY 4.0); modified by Rad-Lad",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution",
+        "ShareAlike (this file and any adaptation stay CC BY-SA 4.0)",
+        "Indicate changes"
+      ],
+      "modifications": [
+        "Selected structures from Z-Anatomy by name (scripts/blender/configs/sinuses.json): face bones, the frontal and sphenoid sinuses, ethmoid air cells, nasal cavity lining, septum, inferior conchae, upper teeth, eyes and the olfactory and optic nerves",
+        "Added the two maxillary sinuses made by Rad-Lad (rl-mesh-maxillary-sinus), which the atlas lacks",
+        "Modifiers evaluated (subdivision capped at level 1) and world transforms baked",
+        "Original materials replaced with simple tissue colours",
+        "Exported to GLB (Y-up); no other geometric editing"
+      ],
+      "evidence": [
+        "provenance/derived/sinuses.json",
+        "scripts/blender/extract_region.py"
+      ],
+      "files": [
+        {
+          "path": "assets/models/regions/sinuses.glb",
+          "sha256": "SEE_SIDECAR"
+        }
+      ],
+      "derived_from": [
+        "src-zanatomy-template",
+        "src-bodyparts3d",
+        "rl-mesh-maxillary-sinus"
+      ],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-15",
+        "reviewer": null,
+        "notes": "No restricted structures in selection. The atlas has no maxillary sinus and no separate middle or superior conchae (they are part of the ethmoid bone). Anatomy review pending."
+      },
+      "publication_status": "preview-only"
+    },
+    {
       "id": "rl-model-body-hub",
       "title": "Rad-Lad full-body navigation model (GLB, skin-region patches)",
       "type": "derived-3d-model",

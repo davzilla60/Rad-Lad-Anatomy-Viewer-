@@ -25,6 +25,7 @@ import {
   PlanarFreehandROITool,
   ProbeTool,
   annotation as csAnnotation,
+  drawing,
   Enums as ToolEnums,
   PanTool,
   StackScrollTool,
@@ -38,6 +39,8 @@ import {
   SynchronizerManager,
 } from "@cornerstonejs/tools";
 import { cornerstoneNiftiImageLoader, createNiftiImageIdsAndCacheMetadata } from "@cornerstonejs/nifti-volume-loader";
+
+import { placeLabels } from "../ui/label-layout";
 
 export type Plane = "axial" | "coronal" | "sagittal";
 export type Layout = "single" | "three";
@@ -150,6 +153,57 @@ class LinkedCrosshairsTool extends CrosshairsTool {
   }
 }
 
+/**
+ * Cornerstone's probe, with the names placed by the shared label layout: next to their points, not overlapping, and
+ * with a line when a name had to move away. (Cornerstone stacks overlapping names downwards with no line.)
+ */
+class NamedPointTool extends ProbeTool {
+  static toolName = ProbeTool.toolName;
+  constructor(toolProps = {}) {
+    super(toolProps);
+    const drawPoints = this.renderAnnotation;
+    this.renderAnnotation = (enabledElement, svg) => {
+      const drawn = drawPoints(enabledElement, svg);
+      if (!drawn) return drawn;
+      const { viewport } = enabledElement;
+      const { element } = viewport;
+      const all = csAnnotation.state.getAnnotations(this.getToolName(), element) ?? [];
+      const shown = (this.filterInteractableAnnotationsForElement(element, all) ?? [])
+        .filter((a) => csAnnotation.visibility.isAnnotationVisible(a.annotationUID!) && (a.data as { label?: string }).label)
+        .map((a) => {
+          const text = (a.data as { label: string }).label;
+          const [x, y] = viewport.worldToCanvas(a.data.handles!.points![0]);
+          return { a, text, x, y, w: textWidth(text), h: 18 };
+        })
+        .filter((s) => s.x >= 0 && s.y >= 0 && s.x <= element.clientWidth && s.y <= element.clientHeight);
+      // Keep clear of the orientation letters at the edges.
+      const bounds = { left: 20, top: 20, right: element.clientWidth - 20, bottom: element.clientHeight - 22 };
+      placeLabels(shown, bounds, { clear: 9 }).forEach((at, i) => {
+        if (!at) return;
+        const { a, text, x, y } = shown[i];
+        const uid = a.annotationUID!;
+        const styleSpecifier = { toolGroupId: this.toolGroupId, toolName: this.getToolName(), viewportId: viewport.id, annotationUID: uid };
+        const { color } = this.getAnnotationStyle({ annotation: a, styleSpecifier }) as { color: string };
+        if (at.line) {
+          const { x2, y2 } = at.line;
+          const d = Math.hypot(x2 - x, y2 - y), from = 7 / d; // start at the edge of the point's circle
+          drawing.drawLine(svg, uid, "name", [x + (x2 - x) * from, y + (y2 - y) * from], [x2, y2], { color, lineWidth: 1 });
+        }
+        drawing.drawTextBox(svg, uid, "name", [text], [at.x, at.y], { ...this.getLinkedTextBoxStyle(styleSpecifier, a), color, padding: 0, background: "rgba(0, 0, 0, 0.45)", textBoxBorderRadius: 3 });
+      });
+      return drawn;
+    };
+  }
+}
+
+let measure: CanvasRenderingContext2D | null = null;
+/** Width of a name as Cornerstone draws it (14px Helvetica/Arial). */
+function textWidth(text: string): number {
+  measure ??= document.createElement("canvas").getContext("2d")!;
+  measure.font = "14px Helvetica, Arial, sans-serif";
+  return Math.ceil(measure.measureText(text).width) + 4;
+}
+
 // Landmark = Cornerstone's probe (a point), arrow = arrow annotate, outline = planar freehand ROI. Each shows only its
 // label (the structure name), not intensity statistics.
 const ANNOTATION_TOOLS: Record<AnnotationTool, string> = {
@@ -160,7 +214,7 @@ const ANNOTATION_TOOLS: Record<AnnotationTool, string> = {
 const KIND_BY_TOOL = Object.fromEntries(Object.entries(ANNOTATION_TOOLS).map(([k, v]) => [v, k as AnnotationTool]));
 const MAX_OUTLINE_POINTS = 2000;
 
-const TOOLS = [WindowLevelTool, PanTool, ZoomTool, StackScrollTool, LinkedCrosshairsTool, ProbeTool, ArrowAnnotateTool, PlanarFreehandROITool];
+const TOOLS = [WindowLevelTool, PanTool, ZoomTool, StackScrollTool, LinkedCrosshairsTool, NamedPointTool, ArrowAnnotateTool, PlanarFreehandROITool];
 let initialised: Promise<void> | null = null;
 function initOnce(): Promise<void> {
   initialised ??= (async () => {
@@ -263,7 +317,7 @@ export class CtViewer {
       mobile: { enabled: false, opacity: 0.8, handleRadius: 9 },
     });
     const labelLines = (data: { label?: string; text?: string }) => [data.label || data.text || ""].filter(Boolean);
-    tg.addTool(ProbeTool.toolName, { getTextLines: labelLines });
+    tg.addTool(NamedPointTool.toolName, { getTextLines: () => undefined }); // it draws its names itself
     tg.addTool(ArrowAnnotateTool.toolName, {
       getTextCallback: (done: (t: string) => void) => done(this.newLabel),
       changeTextCallback: (_d: unknown, _e: unknown, done: (t: string) => void) => done(this.newLabel), // double-click: relabel with the current structure

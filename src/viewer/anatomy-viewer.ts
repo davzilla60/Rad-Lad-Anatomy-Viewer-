@@ -4,7 +4,7 @@ import * as THREE from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { turnOutwards } from "./winding";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
-import { CSS2DObject, CSS2DRenderer } from "three/examples/jsm/renderers/CSS2DRenderer.js";
+import { placeLabels } from "../ui/label-layout";
 import type { PlaneName, ViewName } from "../core/types";
 
 export const VIEW_DIRECTIONS: Record<ViewName, THREE.Vector3> = {
@@ -26,6 +26,15 @@ interface NodeEntry {
   visible: boolean;
 }
 
+const SVG = "http://www.w3.org/2000/svg";
+const VIEW_BAR_HEIGHT = 56; // the row of view buttons over the bottom of the model
+
+interface LabelRequest { node: string; text: string; onClick?: () => void }
+interface ViewLabel {
+  el: HTMLButtonElement; line: SVGLineElement; dot: SVGCircleElement;
+  anchor: THREE.Vector3; w: number; h: number; slot?: number;
+}
+
 export interface ClipSpec { plane: PlaneName; position: number; flip: boolean; tilt: number }
 
 export class AnatomyViewer {
@@ -33,10 +42,13 @@ export class AnatomyViewer {
   readonly scene = new THREE.Scene();
   readonly camera: THREE.PerspectiveCamera;
   readonly controls: OrbitControls;
-  private labelRenderer: CSS2DRenderer;
+  private labelLayer = document.createElement("div");
+  private labelLines = document.createElementNS(SVG, "svg");
   private model: THREE.Group | null = null;
   private nodes = new Map<string, NodeEntry>();
-  private labels: CSS2DObject[] = [];
+  private labelItems: LabelRequest[] = [];
+  private labels: ViewLabel[] = [];
+  private labelTimer = 0;
   private highlight = new Set<string>();
   private hover = new Set<string>();
   private clipPlane: THREE.Plane | null = null;
@@ -55,9 +67,10 @@ export class AnatomyViewer {
     this.renderer.domElement.setAttribute("aria-hidden", "true");
     container.appendChild(this.renderer.domElement);
 
-    this.labelRenderer = new CSS2DRenderer();
-    this.labelRenderer.domElement.className = "label-layer";
-    container.appendChild(this.labelRenderer.domElement);
+    this.labelLayer.className = "label-layer";
+    this.labelLines.setAttribute("aria-hidden", "true");
+    this.labelLayer.appendChild(this.labelLines);
+    container.appendChild(this.labelLayer);
 
     this.camera = new THREE.PerspectiveCamera(35, 1, 0.001, 50);
     this.controls = new OrbitControls(this.camera, this.renderer.domElement);
@@ -86,7 +99,7 @@ export class AnatomyViewer {
     if (moved || this.needsRender) {
       this.needsRender = false;
       this.renderer.render(this.scene, this.camera);
-      this.labelRenderer.render(this.scene, this.camera);
+      this.layoutLabels();
     }
   };
 
@@ -94,7 +107,6 @@ export class AnatomyViewer {
     const w = this.container.clientWidth || 1;
     const h = this.container.clientHeight || 1;
     this.renderer.setSize(w, h);
-    this.labelRenderer.setSize(w, h);
     this.camera.aspect = w / h;
     this.camera.updateProjectionMatrix();
     this.invalidate();
@@ -107,7 +119,8 @@ export class AnatomyViewer {
     this.controls.dispose();
     this.renderer.dispose();
     this.renderer.domElement.remove();
-    this.labelRenderer.domElement.remove();
+    clearTimeout(this.labelTimer);
+    this.labelLayer.remove();
   }
 
   clearModel() {
@@ -356,6 +369,9 @@ export class AnatomyViewer {
         c.visible = !!this.clipPlane && this.sectionFill;
       }
     }
+    // Label points depend on the cut; wait for a dragged slider to pause.
+    clearTimeout(this.labelTimer);
+    if (this.labelItems.length) this.labelTimer = window.setTimeout(() => this.buildLabels(), 80);
     this.invalidate();
   }
 
@@ -387,24 +403,103 @@ export class AnatomyViewer {
 
   // ---- Labels -----------------------------------------------------------------------------
 
-  setLabels(items: { node: string; text: string; onClick?: () => void }[]) {
-    for (const l of this.labels) { l.removeFromParent(); l.element.remove(); }
+  setLabels(items: LabelRequest[]) {
+    this.labelItems = items;
+    this.buildLabels();
+  }
+
+  private buildLabels() {
+    clearTimeout(this.labelTimer);
+    for (const l of this.labels) { l.el.remove(); l.line.remove(); l.dot.remove(); }
     this.labels = [];
-    for (const it of items) {
+    for (const it of this.labelItems) {
       const n = this.nodes.get(it.node);
       if (!n || !n.visible) continue;
+      const anchor = this.labelAnchor(it.node, n);
+      if (!anchor) continue;
       const el = document.createElement("button");
       el.type = "button";
       el.className = "anat-label";
       el.textContent = it.text;
       if (it.onClick) el.addEventListener("click", (e) => { e.stopPropagation(); it.onClick!(); });
-      const obj = new CSS2DObject(el);
-      const box = this.boxOf([it.node]);
-      obj.position.copy(box.getCenter(new THREE.Vector3()));
-      this.scene.add(obj);
-      this.labels.push(obj);
+      const line = document.createElementNS(SVG, "line"), dot = document.createElementNS(SVG, "circle");
+      dot.setAttribute("r", "3.5");
+      this.labelLines.append(line, dot);
+      this.labelLayer.appendChild(el);
+      this.labels.push({ el, line, dot, anchor, w: el.offsetWidth, h: el.offsetHeight });
     }
     this.invalidate();
+  }
+
+  /**
+   * Where a structure's label points: its centre or, when the cutting plane goes through it, the middle of its cut
+   * edge. Null when the cut removes the structure or leaves it hidden behind the cut surface.
+   */
+  private labelAnchor(name: string, n: NodeEntry): THREE.Vector3 | null {
+    const box = this.boxOf([name]);
+    const centre = box.getCenter(new THREE.Vector3());
+    const plane = this.clipPlane;
+    if (!plane) return centre;
+    const sum = new THREE.Vector3(), v = [new THREE.Vector3(), new THREE.Vector3(), new THREE.Vector3()], p = new THREE.Vector3();
+    let weight = 0, kept = false;
+    for (const m of n.meshes) {
+      const pos = m.geometry.getAttribute("position"), idx = m.geometry.getIndex();
+      const count = idx ? idx.count : pos.count;
+      if (!plane.intersectsBox(box)) { kept ||= plane.distanceToPoint(centre) > 0; continue; }
+      for (let t = 0; t + 2 < count; t += 3) {
+        const d = v.map((q, c) => plane.distanceToPoint(q.fromBufferAttribute(pos, idx ? idx.getX(t + c) : t + c).applyMatrix4(m.matrixWorld)));
+        if (d[0] > 0 || d[1] > 0 || d[2] > 0) kept = true;
+        const cut: THREE.Vector3[] = [];
+        for (let a = 0; a < 3; a++) {
+          const b = (a + 1) % 3;
+          if (d[a] > 0 !== d[b] > 0) cut.push(p.lerpVectors(v[a], v[b], d[a] / (d[a] - d[b])).clone());
+        }
+        if (cut.length !== 2) continue;
+        const len = cut[0].distanceTo(cut[1]);
+        sum.addScaledVector(cut[0], len / 2).addScaledVector(cut[1], len / 2);
+        weight += len;
+      }
+    }
+    if (weight > 0) return sum.divideScalar(weight);
+    if (!kept) return null;
+    // Whole, behind the cut: label it only if nothing solid lies between it and the cut surface.
+    const towardsCut = plane.normal.clone().negate();
+    const ray = new THREE.Raycaster(centre, towardsCut, 0, plane.distanceToPoint(centre));
+    const solid = [...this.nodes].filter(([k, o]) => k !== name && o.visible && o.opacity > 0.5).flatMap(([, o]) => o.meshes);
+    return ray.intersectObjects(solid, false).length ? null : centre;
+  }
+
+  /** Put every label next to its point without overlaps; a label that had to move away gets a line to its point. */
+  private layoutLabels() {
+    if (!this.labels.length) return;
+    const w = this.container.clientWidth, h = this.container.clientHeight;
+    const p = new THREE.Vector3();
+    const shown = this.labels.map((label) => {
+      p.copy(label.anchor).project(this.camera);
+      return { label, x: ((p.x + 1) / 2) * w, y: ((1 - p.y) / 2) * h, on: Math.abs(p.x) < 1 && Math.abs(p.y) < 1 && Math.abs(p.z) < 1 };
+    });
+    const on = shown.filter((s) => s.on);
+    const placed = placeLabels(
+      on.map((s) => ({ x: s.x, y: s.y, w: s.label.w, h: s.label.h, previous: s.label.slot })),
+      { left: 4, top: 4, right: w - 4, bottom: h - VIEW_BAR_HEIGHT }, { centred: true, lineFrom: 0, clear: 10 },
+    );
+    for (const s of shown) if (!s.on) this.showLabel(s.label, false, false);
+    on.forEach(({ label, x, y }, i) => {
+      const at = placed[i];
+      this.showLabel(label, !!at, !!at?.line);
+      if (!at) return;
+      label.slot = at.slot;
+      label.el.style.transform = `translate(${Math.round(at.x)}px, ${Math.round(at.y)}px)`;
+      if (!at.line) return;
+      for (const [k, value] of Object.entries(at.line)) label.line.setAttribute(k, value.toFixed(1));
+      label.dot.setAttribute("cx", x.toFixed(1));
+      label.dot.setAttribute("cy", y.toFixed(1));
+    });
+  }
+
+  private showLabel(l: ViewLabel, label: boolean, line: boolean) {
+    l.el.style.visibility = label ? "" : "hidden";
+    l.line.style.display = l.dot.style.display = line ? "" : "none";
   }
 
   screenshot(): string { this.renderer.render(this.scene, this.camera); return this.renderer.domElement.toDataURL("image/png"); }

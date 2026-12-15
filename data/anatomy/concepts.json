@@ -1377,7 +1377,8 @@
         "respiratory"
       ],
       "regions": [
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [],
@@ -6890,7 +6891,8 @@
         "sensory"
       ],
       "regions": [
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [],
@@ -10674,7 +10676,8 @@
       ],
       "regions": [
         "dental",
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [
@@ -12870,7 +12873,8 @@
       ],
       "regions": [
         "dental",
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [
@@ -12934,7 +12938,8 @@
         "respiratory"
       ],
       "regions": [
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [],
@@ -15671,7 +15676,8 @@
       ],
       "regions": [
         "dental",
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [
@@ -18422,7 +18428,8 @@
       ],
       "regions": [
         "dental",
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [
@@ -19509,6 +19516,32 @@
       "latin": {
         "value": "Venae plantares latérales",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lateral-process-of-nasal-septal-cartilage",
+      "name": "Lateral process of nasal septal cartilage",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral process of nasal septal cartilage"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "sinuses"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -22643,7 +22676,8 @@
       ],
       "regions": [
         "dental",
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [],
@@ -22736,6 +22770,39 @@
       "latin": {
         "value": "Nervus maxillaris",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "maxillary-sinus",
+      "name": "Maxillary sinus",
+      "source_ids": [
+        {
+          "source": "rl-mesh-maxillary-sinus",
+          "id": "maxillary-sinus.r"
+        },
+        {
+          "source": "rl-mesh-maxillary-sinus",
+          "id": "maxillary-sinus.l"
+        }
+      ],
+      "kind": "air-sinus",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "sinuses"
+      ],
+      "synonyms": [
+        "Antrum of Highmore",
+        "Maxillary antrum"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -24710,7 +24777,8 @@
         "respiratory"
       ],
       "regions": [
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [],
@@ -25394,6 +25462,34 @@
       }
     },
     {
+      "id": "mucosa-of-nasal-cavity",
+      "name": "Mucosa of nasal cavity",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Mucosa of nasal cavity"
+        }
+      ],
+      "kind": "mucosa",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "sinuses"
+      ],
+      "synonyms": [
+        "Nasal cavity lining"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "multifidus-colli-muscle",
       "name": "Multifidus colli muscle",
       "source_ids": [
@@ -25815,7 +25911,8 @@
       ],
       "regions": [
         "dental",
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [
@@ -25853,7 +25950,8 @@
         "skeletal"
       ],
       "regions": [
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [],
@@ -26858,7 +26956,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [],
@@ -27182,7 +27281,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [],
@@ -27414,7 +27514,8 @@
       ],
       "regions": [
         "dental",
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [
@@ -31095,7 +31196,8 @@
         "respiratory"
       ],
       "regions": [
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [],
@@ -36027,7 +36129,8 @@
         "sensory"
       ],
       "regions": [
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [],
@@ -37010,7 +37113,8 @@
       ],
       "regions": [
         "dental",
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [
@@ -37048,7 +37152,8 @@
         "respiratory"
       ],
       "regions": [
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [],
@@ -45424,7 +45529,8 @@
       ],
       "regions": [
         "dental",
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [
         "Tooth 13 (right)",
@@ -45465,7 +45571,8 @@
       ],
       "regions": [
         "dental",
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [
         "Tooth 16 (right)",
@@ -45508,7 +45615,8 @@
       ],
       "regions": [
         "dental",
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [
         "Tooth 14 (right)",
@@ -45549,7 +45657,8 @@
       ],
       "regions": [
         "dental",
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [
         "Tooth 12 (right)",
@@ -45590,7 +45699,8 @@
       ],
       "regions": [
         "dental",
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [
         "Tooth 11 (right)",
@@ -45632,7 +45742,8 @@
       ],
       "regions": [
         "dental",
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [
         "Tooth 17 (right)",
@@ -45675,7 +45786,8 @@
       ],
       "regions": [
         "dental",
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [
         "Tooth 15 (right)",
@@ -46976,7 +47088,8 @@
       ],
       "regions": [
         "dental",
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [],
@@ -47111,7 +47224,8 @@
       ],
       "regions": [
         "dental",
-        "head"
+        "head",
+        "sinuses"
       ],
       "synonyms": [],
       "aliases": [

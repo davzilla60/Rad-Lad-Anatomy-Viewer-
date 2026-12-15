@@ -73,6 +73,40 @@
       }
     },
     {
+      "id": "sinuses",
+      "name": "Paranasal sinuses",
+      "group": "head-neck",
+      "status": "planned",
+      "preview_status": "available",
+      "viewer": {
+        "asset": "rl-model-sinuses",
+        "sides": [
+          "right",
+          "left"
+        ],
+        "both_sides": true,
+        "focus": [
+          "maxillary-sinus",
+          "frontal-sinus",
+          "sphenoid-sinus",
+          "middle-ethmoid-air-cells"
+        ],
+        "view": "anterior",
+        "default_systems": [
+          "skeletal",
+          "respiratory",
+          "dental",
+          "sensory",
+          "nervous-peripheral",
+          "nervous-central"
+        ],
+        "default_hidden": [],
+        "presets_title": "Views",
+        "min_radius": 0.03,
+        "source_note": "The maxillary sinuses are not in the atlas: Rad-Lad made them from one patient's face CT and fitted them into the atlas maxilla."
+      }
+    },
+    {
       "id": "neck",
       "name": "Neck (soft tissue)",
       "group": "head-neck",

@@ -3599,6 +3599,319 @@
         "scala-vestibuli-vestibule-and-semicircular-canals"
       ],
       "review_status": "draft"
+    },
+    {
+      "id": "sinus-all",
+      "name": "All sinuses",
+      "region": "sinuses",
+      "description": "The four pairs of sinuses inside see-through face bones.",
+      "isolate": [
+        "maxillary-sinus",
+        "frontal-sinus",
+        "sphenoid-sinus",
+        "anterior-ethmoid-air-cells",
+        "middle-ethmoid-air-cells",
+        "posterior-ethmoid-air-cells",
+        "frontal-bone",
+        "ethmoid-bone",
+        "sphenoid-bone",
+        "maxilla",
+        "zygomatic-bone",
+        "nasal-bone",
+        "lacrimal-bone",
+        "palatine-bone",
+        "vomer",
+        "inferior-nasal-concha-bone",
+        "nasal-septal-cartilage",
+        "lateral-process-of-nasal-septal-cartilage"
+      ],
+      "hidden": [],
+      "opacity": {
+        "frontal-bone": 0.15,
+        "ethmoid-bone": 0.15,
+        "sphenoid-bone": 0.15,
+        "maxilla": 0.15,
+        "zygomatic-bone": 0.15,
+        "nasal-bone": 0.15,
+        "lacrimal-bone": 0.15,
+        "palatine-bone": 0.15,
+        "vomer": 0.15,
+        "inferior-nasal-concha-bone": 0.15,
+        "nasal-septal-cartilage": 0.15,
+        "lateral-process-of-nasal-septal-cartilage": 0.15
+      },
+      "label_structures": [
+        "maxillary-sinus",
+        "frontal-sinus",
+        "sphenoid-sinus",
+        "anterior-ethmoid-air-cells",
+        "middle-ethmoid-air-cells",
+        "posterior-ethmoid-air-cells"
+      ],
+      "labels": true,
+      "view": "anterior",
+      "focus": [
+        "maxillary-sinus",
+        "frontal-sinus",
+        "sphenoid-sinus",
+        "anterior-ethmoid-air-cells",
+        "middle-ethmoid-air-cells",
+        "posterior-ethmoid-air-cells"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "id": "sinus-side",
+      "name": "Sinuses from the side",
+      "region": "sinuses",
+      "description": "The frontal sinus at the front, the ethmoid cells between the eyes, the sphenoid sinus at the back and the maxillary sinus below the eye.",
+      "isolate": [
+        "maxillary-sinus",
+        "frontal-sinus",
+        "sphenoid-sinus",
+        "anterior-ethmoid-air-cells",
+        "middle-ethmoid-air-cells",
+        "posterior-ethmoid-air-cells",
+        "frontal-bone",
+        "ethmoid-bone",
+        "sphenoid-bone",
+        "maxilla",
+        "zygomatic-bone",
+        "nasal-bone",
+        "lacrimal-bone",
+        "palatine-bone",
+        "vomer",
+        "inferior-nasal-concha-bone",
+        "nasal-septal-cartilage",
+        "lateral-process-of-nasal-septal-cartilage"
+      ],
+      "hidden": [],
+      "opacity": {
+        "frontal-bone": 0.15,
+        "ethmoid-bone": 0.15,
+        "sphenoid-bone": 0.15,
+        "maxilla": 0.15,
+        "zygomatic-bone": 0.15,
+        "nasal-bone": 0.15,
+        "lacrimal-bone": 0.15,
+        "palatine-bone": 0.15,
+        "vomer": 0.15,
+        "inferior-nasal-concha-bone": 0.15,
+        "nasal-septal-cartilage": 0.15,
+        "lateral-process-of-nasal-septal-cartilage": 0.15
+      },
+      "label_structures": [
+        "maxillary-sinus",
+        "frontal-sinus",
+        "sphenoid-sinus",
+        "anterior-ethmoid-air-cells",
+        "middle-ethmoid-air-cells",
+        "posterior-ethmoid-air-cells"
+      ],
+      "labels": true,
+      "view": "right",
+      "focus": [
+        "maxillary-sinus",
+        "frontal-sinus",
+        "sphenoid-sinus",
+        "anterior-ethmoid-air-cells",
+        "middle-ethmoid-air-cells",
+        "posterior-ethmoid-air-cells"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "id": "sinus-nasal-cavity",
+      "name": "Nasal cavity and septum",
+      "region": "sinuses",
+      "description": "The lining of the nose, the septum (cartilage and vomer) and the inferior conchae, with the sinuses that drain into it.",
+      "isolate": [
+        "maxillary-sinus",
+        "frontal-sinus",
+        "sphenoid-sinus",
+        "anterior-ethmoid-air-cells",
+        "middle-ethmoid-air-cells",
+        "posterior-ethmoid-air-cells",
+        "mucosa-of-nasal-cavity",
+        "nasal-septal-cartilage",
+        "lateral-process-of-nasal-septal-cartilage",
+        "vomer",
+        "inferior-nasal-concha-bone",
+        "ethmoid-bone"
+      ],
+      "hidden": [],
+      "opacity": {
+        "mucosa-of-nasal-cavity": 0.4,
+        "ethmoid-bone": 0.4
+      },
+      "label_structures": [
+        "mucosa-of-nasal-cavity",
+        "nasal-septal-cartilage",
+        "vomer",
+        "inferior-nasal-concha-bone",
+        "ethmoid-bone",
+        "maxillary-sinus",
+        "frontal-sinus",
+        "sphenoid-sinus"
+      ],
+      "labels": true,
+      "view": "anterior",
+      "focus": [
+        "mucosa-of-nasal-cavity",
+        "maxillary-sinus",
+        "frontal-sinus",
+        "sphenoid-sinus",
+        "anterior-ethmoid-air-cells",
+        "middle-ethmoid-air-cells",
+        "posterior-ethmoid-air-cells"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "id": "sinus-maxillary-teeth",
+      "name": "Maxillary sinus and upper teeth",
+      "region": "sinuses",
+      "description": "The floor of the maxillary sinus lies just above the roots of the upper premolars and molars, so tooth infection can spread into the sinus.",
+      "isolate": [
+        "maxillary-sinus",
+        "maxilla",
+        "upper-canine",
+        "upper-first-premolar",
+        "upper-second-premolar",
+        "upper-first-molar-tooth",
+        "upper-second-molar-tooth"
+      ],
+      "hidden": [],
+      "opacity": {
+        "maxilla": 0.2
+      },
+      "label_structures": [
+        "maxillary-sinus",
+        "upper-canine",
+        "upper-first-premolar",
+        "upper-second-premolar",
+        "upper-first-molar-tooth",
+        "upper-second-molar-tooth"
+      ],
+      "labels": true,
+      "view": "right",
+      "focus": [
+        "maxillary-sinus",
+        "upper-first-molar-tooth"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "id": "sinus-orbit",
+      "name": "Sinuses around the orbit",
+      "region": "sinuses",
+      "description": "The orbit sits between the frontal sinus above, the ethmoid cells on the inner side and the maxillary sinus below; the optic nerve runs beside the sphenoid sinus.",
+      "isolate": [
+        "maxillary-sinus",
+        "frontal-sinus",
+        "sphenoid-sinus",
+        "anterior-ethmoid-air-cells",
+        "middle-ethmoid-air-cells",
+        "posterior-ethmoid-air-cells",
+        "sclera",
+        "cornea",
+        "optic-nerve-ii",
+        "olfactory-nerve-i",
+        "frontal-bone",
+        "ethmoid-bone",
+        "maxilla",
+        "sphenoid-bone"
+      ],
+      "hidden": [],
+      "opacity": {
+        "frontal-bone": 0.15,
+        "ethmoid-bone": 0.15,
+        "maxilla": 0.15,
+        "sphenoid-bone": 0.15
+      },
+      "label_structures": [
+        "sclera",
+        "maxillary-sinus",
+        "frontal-sinus",
+        "sphenoid-sinus",
+        "anterior-ethmoid-air-cells",
+        "middle-ethmoid-air-cells",
+        "posterior-ethmoid-air-cells",
+        "optic-nerve-ii",
+        "olfactory-nerve-i"
+      ],
+      "labels": true,
+      "view": "anterior",
+      "focus": [
+        "maxillary-sinus",
+        "frontal-sinus",
+        "sphenoid-sinus",
+        "anterior-ethmoid-air-cells",
+        "middle-ethmoid-air-cells",
+        "posterior-ethmoid-air-cells",
+        "sclera"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "id": "sinus-coronal",
+      "name": "Coronal cut (like a sinus CT)",
+      "region": "sinuses",
+      "description": "A front-to-back cut through the maxillary sinuses and ethmoid cells, the view used on sinus CT.",
+      "isolate": [
+        "maxillary-sinus",
+        "frontal-sinus",
+        "sphenoid-sinus",
+        "anterior-ethmoid-air-cells",
+        "middle-ethmoid-air-cells",
+        "posterior-ethmoid-air-cells",
+        "frontal-bone",
+        "ethmoid-bone",
+        "sphenoid-bone",
+        "maxilla",
+        "zygomatic-bone",
+        "nasal-bone",
+        "lacrimal-bone",
+        "palatine-bone",
+        "vomer",
+        "inferior-nasal-concha-bone",
+        "nasal-septal-cartilage",
+        "lateral-process-of-nasal-septal-cartilage",
+        "mucosa-of-nasal-cavity",
+        "upper-canine",
+        "upper-first-premolar",
+        "upper-second-premolar",
+        "upper-first-molar-tooth",
+        "upper-second-molar-tooth",
+        "sclera"
+      ],
+      "hidden": [],
+      "label_structures": [
+        "maxillary-sinus",
+        "frontal-sinus",
+        "sphenoid-sinus",
+        "anterior-ethmoid-air-cells",
+        "middle-ethmoid-air-cells",
+        "posterior-ethmoid-air-cells",
+        "mucosa-of-nasal-cavity",
+        "inferior-nasal-concha-bone",
+        "vomer"
+      ],
+      "labels": true,
+      "view": "anterior",
+      "focus": [
+        "maxillary-sinus",
+        "frontal-sinus",
+        "sphenoid-sinus",
+        "anterior-ethmoid-air-cells",
+        "middle-ethmoid-air-cells",
+        "posterior-ethmoid-air-cells"
+      ],
+      "review_status": "draft",
+      "clipping": {
+        "plane": "coronal",
+        "position": 0.53
+      }
     }
   ]
 }
