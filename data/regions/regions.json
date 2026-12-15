@@ -73,6 +73,36 @@
       }
     },
     {
+      "id": "cranial-nerves",
+      "name": "Cranial nerves",
+      "group": "head-neck",
+      "status": "planned",
+      "preview_status": "available",
+      "viewer": {
+        "asset": "rl-model-cranial-nerves",
+        "sides": [
+          "right",
+          "left"
+        ],
+        "both_sides": true,
+        "focus": [
+          "pons",
+          "olfactory-nerve-i",
+          "sclera",
+          "medulla-oblongata"
+        ],
+        "view": "inferior",
+        "default_systems": [
+          "nervous-peripheral",
+          "nervous-central",
+          "sensory"
+        ],
+        "default_hidden": [],
+        "presets_title": "Views",
+        "source_note": "Each nerve has its own colour; the three trigeminal divisions are shades of green."
+      }
+    },
+    {
       "id": "sinuses",
       "name": "Paranasal sinuses",
       "group": "head-neck",

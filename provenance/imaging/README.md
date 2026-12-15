@@ -705,3 +705,13 @@ The MRI is a routine 3 mm brain T2, not a thin-slice IAM study, so the nerves in
 | `sinus-xr-om-1`, `sinus-xr-lat-1` | Wikimedia Commons (CC BY-SA) | The same two X-rays as `head-xr-om-1` and `head-xr-lat-1`, labelled for the sinuses |
 
 s1406 was the only face-bone CT among the head CTs on disk; all its sinuses are clear. Its left maxillary sinus also gave the shape of the maxillary sinus in the 3D model (see `rl-mesh-maxillary-sinus` in the manifest). Its face was blurred by the dataset. The image files stay in the git-ignored `local/` folder.
+
+## Cranial nerve imaging
+
+| Case | Source | Study |
+| --- | --- | --- |
+| `cn-ct-ts-s1407` | TotalSegmentator CT v2.0.1 (CC BY 4.0) | Skull base CT without contrast, 30 M, 1.5 mm grid |
+| `cn-mri-ax-ts-s0508` | TotalSegmentator MRI v3.0.0 | Axial T2 head study, 3 T, 55 F |
+| `cn-mri-cor-ts-s0554` | TotalSegmentator MRI v3.0.0 | Coronal T2 head study through the optic chiasm and orbits, 3 T, 65 M |
+
+On s1407 the right maxillary sinus and part of the nose are filled; the cause is not given. On s0554 there are small bright spots in the white matter; the cause is not given. The front slices of s0554 are left out because the dataset blurred the face there. The image files stay in the git-ignored `local/` folder.

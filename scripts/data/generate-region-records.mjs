@@ -53,6 +53,7 @@ export function classify(node) {
     if (t.includes("Vein") || /vein|venous/.test(name)) return { kind: "vein", system: "cardiovascular-venous" };
     return { kind: "artery", system: "cardiovascular-arterial" };
   }
+  if (name === "lacrimal gland") return { kind: "organ", system: "sensory" };
   if (cols.includes("7: Nervous system")) return { kind: "nerve", system: "nervous-peripheral" };
   if (cols.includes("4: Muscular system")) {
     if (/fascia(?!e latae)|aponeurosis/.test(name)) return { kind: "fascia", system: "fascial" }; // not tensor fasciae latae, a muscle

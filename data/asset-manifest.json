@@ -1037,6 +1037,61 @@
       "publication_status": "preview-only"
     },
     {
+      "id": "rl-model-cranial-nerves",
+      "title": "Rad-Lad cranial nerve model: the twelve cranial nerves, their brainstem nuclei, the skull, and the eyes, muscles, glands and tongue they supply (GLB)",
+      "type": "derived-3d-model",
+      "role": "derived",
+      "distributed": true,
+      "author": "Rad-Lad (derived from Z-Anatomy / BodyParts3D)",
+      "copyright_holder": "Z-Anatomy contributors, DBCLS and University of Dundee (CAHID); Rad-Lad modifications",
+      "source_url": null,
+      "repository": "this repository",
+      "version": "0.1.0",
+      "doi": null,
+      "licence": "CC-BY-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "Derived from Z-Anatomy (CC BY-SA 4.0) and BodyParts3D (DBCLS, CC BY-SA 2.1 JP). Cranial nerves: University of Dundee, CAHID (CC BY 4.0). Modified by Rad-Lad. Distributed under CC BY-SA 4.0.",
+      "required_attribution": "Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0; BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan; Cranial Nerves and Foramina - University of Dundee, CAHID - CC BY 4.0; modified by Rad-Lad",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution",
+        "ShareAlike (this file and any adaptation stay CC BY-SA 4.0)",
+        "Indicate changes"
+      ],
+      "modifications": [
+        "Selected structures from Z-Anatomy by name (scripts/blender/configs/cranial-nerves.json)",
+        "Modifiers evaluated (subdivision capped at level 1) and world transforms baked",
+        "Original materials replaced with simple tissue colours, one colour per cranial nerve",
+        "Exported to GLB (Y-up); no other geometric editing"
+      ],
+      "evidence": [
+        "provenance/derived/cranial-nerves.json",
+        "scripts/blender/extract_region.py"
+      ],
+      "files": [
+        {
+          "path": "assets/models/regions/cranial-nerves.glb",
+          "sha256": "SEE_SIDECAR"
+        }
+      ],
+      "derived_from": [
+        "src-zanatomy-template",
+        "src-bodyparts3d",
+        "x-dundee-cranial-nerves"
+      ],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-16",
+        "reviewer": null,
+        "notes": "The vestibular and cochlear branches, the vestibular nuclei and the inner ear are left out: they may come from the non-commercial Dundee inner ear model. Anatomy review pending."
+      },
+      "publication_status": "preview-only"
+    },
+    {
       "id": "rl-model-body-hub",
       "title": "Rad-Lad full-body navigation model (GLB, skin-region patches)",
       "type": "derived-3d-model",

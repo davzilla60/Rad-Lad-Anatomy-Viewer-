@@ -16,6 +16,8 @@ The 3D models in `assets/models/` are **derived works**. They are distributed un
   Version 4.0, taken directly from the archive above for the kidneys, suprarenal glands, ureters, renal arteries,
   stomach, jejunum and ileum in the abdomen model, and two heart valve leaflets (anterior mitral and anterior
   tricuspid) in the thorax and heart models.
+- **Cranial Nerves and Foramina – University of Dundee, CAHID – CC BY 4.0**
+  Included in Z-Anatomy; used for the cranial nerves in the cranial nerve model and wherever they appear in other regions.
 - **TotalSegmentator CT dataset – CC BY 4.0**
   Wasserthal J. et al., *Radiology: Artificial Intelligence* 2023, doi:10.1148/ryai.230024; dataset
   doi:10.5281/zenodo.10047292. The maxillary sinuses in the sinus model were made from the air of one

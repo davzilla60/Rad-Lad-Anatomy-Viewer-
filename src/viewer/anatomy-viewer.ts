@@ -29,10 +29,11 @@ interface NodeEntry {
 const SVG = "http://www.w3.org/2000/svg";
 const VIEW_BAR_HEIGHT = 56; // the row of view buttons over the bottom of the model
 
-interface LabelRequest { node: string; text: string; onClick?: () => void }
+/** `along`: a long thin structure (a nerve), whose label should sit on the part of it that is in view. */
+interface LabelRequest { node: string; text: string; along?: boolean; onClick?: () => void }
 interface ViewLabel {
   el: HTMLButtonElement; line: SVGLineElement; dot: SVGCircleElement;
-  anchor: THREE.Vector3; w: number; h: number; slot?: number;
+  anchor: THREE.Vector3; along?: THREE.Vector3[]; w: number; h: number; slot?: number;
 }
 
 export interface ClipSpec { plane: PlaneName; position: number; flip: boolean; tilt: number }
@@ -49,6 +50,7 @@ export class AnatomyViewer {
   private labelItems: LabelRequest[] = [];
   private labels: ViewLabel[] = [];
   private labelTimer = 0;
+  private repickLabels = false;
   private highlight = new Set<string>();
   private hover = new Set<string>();
   private clipPlane: THREE.Plane | null = null;
@@ -282,6 +284,7 @@ export class AnatomyViewer {
       this.controls.target.copy(target);
       this.camera.position.copy(pos);
       this.controls.update();
+      this.repickLabels = true;
       this.invalidate();
       return;
     }
@@ -293,6 +296,7 @@ export class AnatomyViewer {
       const e = 1 - Math.pow(1 - k, 3);
       this.controls.target.lerpVectors(fromT, target, e);
       this.camera.position.lerpVectors(fromP, pos, e);
+      this.repickLabels = k === 1;
       this.invalidate();
       if (k < 1) requestAnimationFrame(step);
     };
@@ -303,6 +307,7 @@ export class AnatomyViewer {
     const dist = this.camera.position.distanceTo(this.controls.target);
     this.camera.position.copy(this.controls.target).addScaledVector(VIEW_DIRECTIONS[view].clone().normalize(), dist);
     this.controls.update();
+    this.repickLabels = true;
     this.invalidate();
   }
 
@@ -415,7 +420,8 @@ export class AnatomyViewer {
     for (const it of this.labelItems) {
       const n = this.nodes.get(it.node);
       if (!n || !n.visible) continue;
-      const anchor = this.labelAnchor(it.node, n);
+      const along = it.along ? this.pointsAlong(n) : undefined;
+      const anchor = along ? along[0]?.clone() : this.labelAnchor(it.node, n);
       if (!anchor) continue;
       const el = document.createElement("button");
       el.type = "button";
@@ -426,9 +432,35 @@ export class AnatomyViewer {
       dot.setAttribute("r", "3.5");
       this.labelLines.append(line, dot);
       this.labelLayer.appendChild(el);
-      this.labels.push({ el, line, dot, anchor, w: el.offsetWidth, h: el.offsetHeight });
+      this.labels.push({ el, line, dot, anchor, along, w: el.offsetWidth, h: el.offsetHeight });
     }
+    this.repickLabels = true;
     this.invalidate();
+  }
+
+  /** Up to about 300 points on a structure, leaving out what the cutting plane removes. */
+  private pointsAlong(n: NodeEntry): THREE.Vector3[] {
+    const out: THREE.Vector3[] = [];
+    const total = n.meshes.reduce((sum, m) => sum + m.geometry.getAttribute("position").count, 0);
+    const stride = Math.max(1, Math.floor(total / 300));
+    for (const m of n.meshes) {
+      const pos = m.geometry.getAttribute("position");
+      for (let i = 0; i < pos.count; i += stride) {
+        const v = new THREE.Vector3().fromBufferAttribute(pos, i).applyMatrix4(m.matrixWorld);
+        if (!this.clipPlane || this.clipPlane.distanceToPoint(v) > 0) out.push(v);
+      }
+    }
+    return out;
+  }
+
+  /** Move a long structure's label point to the middle of the part that is in view. */
+  private pickPointInView(l: ViewLabel) {
+    const seen = l.along!.map((v) => ({ v, p: v.clone().project(this.camera) }))
+      .filter(({ p }) => Math.abs(p.x) < 0.9 && p.y < 0.9 && p.y > -0.7 && Math.abs(p.z) < 1);
+    if (!seen.length) return;
+    const x = seen.reduce((sum, s) => sum + s.p.x, 0) / seen.length, y = seen.reduce((sum, s) => sum + s.p.y, 0) / seen.length;
+    const off = (s: (typeof seen)[number]) => Math.hypot(s.p.x - x, s.p.y - y);
+    l.anchor.copy(seen.reduce((a, b) => (off(b) < off(a) ? b : a)).v);
   }
 
   /**
@@ -476,8 +508,13 @@ export class AnatomyViewer {
     const p = new THREE.Vector3();
     const shown = this.labels.map((label) => {
       p.copy(label.anchor).project(this.camera);
+      if (label.along && (this.repickLabels || Math.abs(p.x) > 1 || Math.abs(p.y) > 1)) {
+        this.pickPointInView(label);
+        p.copy(label.anchor).project(this.camera);
+      }
       return { label, x: ((p.x + 1) / 2) * w, y: ((1 - p.y) / 2) * h, on: Math.abs(p.x) < 1 && Math.abs(p.y) < 1 && Math.abs(p.z) < 1 };
     });
+    this.repickLabels = false;
     const on = shown.filter((s) => s.on);
     const placed = placeLabels(
       on.map((s) => ({ x: s.x, y: s.y, w: s.label.w, h: s.label.h, previous: s.label.slot })),

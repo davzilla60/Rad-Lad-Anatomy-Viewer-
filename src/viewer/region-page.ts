@@ -173,7 +173,7 @@ export class RegionPage {
     else ids = vis.filter((i) => this.concept(i.id)?.kind === "bone").map((i) => i.id);
     if (this.selected && !ids.includes(this.selected)) ids.unshift(this.selected);
     ids = ids.filter((id) => vis.some((x) => x.id === id)).slice(0, 30);
-    v.setLabels(ids.map((id) => ({ node: this.byConcept.get(id)!.node, text: this.concept(id)?.name ?? id, onClick: () => this.select(id) })));
+    v.setLabels(ids.map((id) => ({ node: this.byConcept.get(id)!.node, text: this.concept(id)?.name ?? id, along: this.concept(id)?.kind === "nerve", onClick: () => this.select(id) })));
   }
 
   /** Every structure faded, until one is selected (which makes it solid) or the selection is cleared. */

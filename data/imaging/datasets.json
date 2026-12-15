@@ -6469,6 +6469,202 @@
         "Bone and air are both dark on MRI, so thin sinus walls are not seen; CT is the test for sinus anatomy.",
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
       ]
+    },
+    {
+      "id": "cn-ct-ts-s1407",
+      "title": "Skull base CT: nerve openings",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s1407",
+      "region": "cranial-nerves",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "Chosen because its header says it is a skull base and petrous bone CT ('ct headbasis-felsenleg'); looked at slice by slice in the axial and coronal planes (16 December 2026). CT does not show the nerves themselves here, so the labels mark the openings and name the nerves that pass through. The grid is 1.5 mm (resampled by the dataset), so the smallest openings are soft.",
+      "meta": {
+        "study_type": "ct headbasis-felsenleg",
+        "age": 30,
+        "sex": "m",
+        "manufacturer": "",
+        "scanner_model": "",
+        "kvp": null,
+        "pathology": "not given (dataset label empty)",
+        "split": "test"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 1 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "6c1e309e68c8fc88a874064e21e28ce5a99764db734ab84c53403ccf68c58ed8",
+          "bytes": 984390,
+          "shape": [111, 99, 111],
+          "spacing_mm": [1.5, 1.5, 1.5],
+          "affine": [[1.4996, 0.0325, 0.0, -87.2277], [-0.0331, 1.4996, 0.0, 135.82], [0.0, 0.0, 1.5, 30.6461], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, no scaling); no contrast",
+          "start_window": {
+            "width": 3000,
+            "centre": 500
+          },
+          "crop": {
+            "voxels": [[0, 111], [0, 99], [28, 91]],
+            "shape": [111, 99, 63],
+            "start_voxel": [56, 46, 29],
+            "start_note": "Opens on the internal auditory canals. Scroll down for the carotid canals and foramen magnum; switch to the coronal plane for the optic canal, superior orbital fissure and foramen rotundum, which all show on one slice.",
+            "note": "Empty slices above and below removed. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "5e66e82d10e05d4372b2f31dd70dd52d18127dbafa999f03a3018bf7202b035b",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "Follows the NIfTI orientation; no side marker in the image.",
+        "contrast": "No contrast.",
+        "field_of_view": "Skull base from the hard palate to the orbital roofs. The back of the head is cut off by the scan, and the head is slightly tilted, so the two sides do not match on every slice.",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The right maxillary sinus and part of the nose are filled with soft tissue or fluid; the cause is not given and no diagnosis is made here.",
+        "Foramen spinosum and the stylomastoid foramen (VII) are not labelled: they could not be picked out with confidence at 1.5 mm.",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "cn-mri-ax-ts-s0508",
+      "title": "Axial T2 through the nerves",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0508",
+      "region": "cranial-nerves",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "Best of the 'mri head' studies from University Hospital Basel ('usb') for the nerves behind the skull base (16 December 2026): thin axial T2 slices, where the nerves are dark lines in bright fluid.",
+      "meta": {
+        "study_type": "mri head",
+        "age": 55,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 3990,
+        "echo_time_ms": 75,
+        "sequence": "T2-weighted spin echo.",
+        "slice_thickness_mm": 2.5,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "RAS, about 9 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "1349236538e16099ddd2c375208de08f34877ac8e368f1030e38cec0d1031896",
+          "bytes": 2694568,
+          "shape": [320, 320, 21],
+          "spacing_mm": [0.5625, 0.5625, 3.0],
+          "affine": [[0.556, -0.0298, 0.4256, -85.2537], [0.0329, 0.5612, -0.1042, -99.965], [-0.0786, 0.024, 2.9678, -42.855], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[50, 270], [60, 300], [0, 21]],
+            "shape": [220, 240, 21],
+            "start_voxel": [105, 70, 6],
+            "start_note": "Opens at the internal auditory canals (VII and VIII). Scroll down for IX and X, and up for V, III and the eyes.",
+            "note": "Cut to the middle of the head. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "215e923f5acb09c60cb7dc526487c1cc3a3ef5b2ff9ac64e3be433eb4a9625e0",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "field_of_view": "Brainstem, inner ears, cavernous sinuses and orbits. Cut to the middle of the head."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "IV, VI, XI and XII are not labelled: they are very thin and could not be told apart from small vessels on 3 mm slices.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "cn-mri-cor-ts-s0554",
+      "title": "Coronal T2: smell and sight",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0554",
+      "region": "cranial-nerves",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "Best of the 'mri head' studies from University Hospital Basel ('usb') for I and II (16 December 2026): thin coronal T2 slices from the chiasm to the eyes, with the fat made dark.",
+      "meta": {
+        "study_type": "mri head",
+        "age": 65,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 6580,
+        "echo_time_ms": 99,
+        "sequence": "Fat-suppressed T2 spin echo (from the header and the dark orbital fat).",
+        "slice_thickness_mm": 2.0,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "coronal",
+          "orientation": "RAS, about 28 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "f20aa08fc81628a7c578fca104c6ba2ca6d6648095129a875bfe1554df89512e",
+          "bytes": 3917287,
+          "shape": [300, 34, 320],
+          "spacing_mm": [0.5625, 2.4, 0.5625],
+          "affine": [[0.5621, 0.0858, -0.0008, -76.8926], [-0.0182, 2.1274, -0.2598, 35.5105], [-0.0085, 1.1077, 0.4989, -87.7575], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[50, 250], [0, 26], [60, 240]],
+            "shape": [200, 26, 180],
+            "start_voxel": [97, 16, 70],
+            "start_note": "Opens behind the eyes: each optic nerve is a dark dot in a bright ring of fluid. Scroll back for the optic chiasm, and forward one slice for the olfactory bulbs.",
+            "note": "Cut to the skull base and orbits; the blurred front slices are left out. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "0ee9863547b83b4a7292a9753c65b883d4b47818c5f9dbf3b9b46547e5071833",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "field_of_view": "From the optic chiasm to the front of the eyes. The front slices are left out because the dataset blurred the face there for privacy."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The slices are tilted about 28 degrees from true coronal, as they were acquired.",
+        "Small bright spots are seen in the white matter of the brain; the cause is not given and no diagnosis is made here.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
     }
   ],
   "annotations": []

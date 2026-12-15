@@ -1,0 +1,783 @@
+{
+  "case": "cn-mri-ax-ts-s0508",
+  "grid": {
+    "shape": [
+      220,
+      240,
+      21
+    ],
+    "spacing_mm": [
+      0.5625,
+      0.5625,
+      3.0
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-hjaont8b1m",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "vestibulocochlear-nerve-viii",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 14,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          -22.49,
+          22.87,
+          -37.4
+        ]
+      ],
+      "voxels": [
+        [
+          146.0,
+          67.0,
+          6.0
+        ]
+      ],
+      "text": "VII and VIII",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Facial and vestibulocochlear nerves: they run side by side and are labelled together.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-msmsi8hwat",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "vestibulocochlear-nerve-viii",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 14,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          22.67,
+          23.29,
+          -30.94
+        ]
+      ],
+      "voxels": [
+        [
+          65.0,
+          71.0,
+          6.0
+        ]
+      ],
+      "text": "VII and VIII",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Facial and vestibulocochlear nerves: they run side by side and are labelled together.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-d8timoqnmq",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "glossopharyngeal-nerve-ix",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 16,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          -13.54,
+          27.64,
+          -42.35
+        ]
+      ],
+      "voxels": [
+        [
+          131.0,
+          59.0,
+          4.0
+        ]
+      ],
+      "text": "IX and X",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: glossopharyngeal and vagus nerves, labelled together; the line runs to the jugular foramen.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-u1kuqldj6s",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "glossopharyngeal-nerve-ix",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 16,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          20.59,
+          25.72,
+          -37.39
+        ]
+      ],
+      "voxels": [
+        [
+          70.0,
+          66.0,
+          4.0
+        ]
+      ],
+      "text": "IX and X",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: glossopharyngeal and vagus nerves, labelled together; the line runs to the jugular foramen.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-et1161nhve",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "trigeminal-nerve-v",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 11,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          16.74,
+          16.57,
+          -22.46
+        ]
+      ],
+      "voxels": [
+        [
+          74.0,
+          83.0,
+          9.0
+        ]
+      ],
+      "text": "Trigeminal nerve (V)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the root crossing the fluid beside the pons.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-kt1znhblvu",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "trigeminal-nerve-v",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 11,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          -17.57,
+          1.03,
+          -26.83
+        ]
+      ],
+      "voxels": [
+        [
+          137.0,
+          107.0,
+          9.0
+        ]
+      ],
+      "text": "Meckel's cave (V ganglion)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-e25bhfnuly",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "trigeminal-nerve-v",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 11,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          13.6,
+          2.31,
+          -22.41
+        ]
+      ],
+      "voxels": [
+        [
+          81.0,
+          108.0,
+          9.0
+        ]
+      ],
+      "text": "Meckel's cave (V ganglion)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-d8s5gckaod",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "oculomotor-nerve-iii",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 8,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          -13.17,
+          -0.57,
+          -17.05
+        ]
+      ],
+      "voxels": [
+        [
+          127.0,
+          111.0,
+          12.0
+        ]
+      ],
+      "text": "Oculomotor nerve (III)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: a grey dot in bright fluid where the nerve enters the cavernous sinus.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-ybi1fzka2l",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "medulla-oblongata",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 16,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          2.0,
+          29.13,
+          -40.17
+        ]
+      ],
+      "voxels": [
+        [
+          103.0,
+          58.0,
+          4.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-yd1iyedqfw",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "pons",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 11,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          -0.88,
+          22.85,
+          -25.2
+        ]
+      ],
+      "voxels": [
+        [
+          105.0,
+          70.0,
+          9.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-ncyvs849k2",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "basilar-artery",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 11,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          -4.93,
+          4.59,
+          -25.14
+        ]
+      ],
+      "voxels": [
+        [
+          114.0,
+          102.0,
+          9.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-mheqi0l1yz",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "vertebral-artery",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 17,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          9.08,
+          19.28,
+          -41.85
+        ]
+      ],
+      "voxels": [
+        [
+          92.0,
+          76.0,
+          3.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-36xc3cscbo",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "internal-carotid-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 8,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          -13.1,
+          -12.39,
+          -16.62
+        ]
+      ],
+      "voxels": [
+        [
+          128.0,
+          132.0,
+          12.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-c4bblkc2z3",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "internal-carotid-artery",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 8,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          4.26,
+          -13.62,
+          -14.09
+        ]
+      ],
+      "voxels": [
+        [
+          97.0,
+          136.0,
+          12.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-5f1erqmtrt",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "medial-rectus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 11,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          -20.16,
+          -44.72,
+          -25.6
+        ]
+      ],
+      "voxels": [
+        [
+          146.0,
+          188.0,
+          9.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-2ru92kta3s",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "lateral-rectus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 11,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          -35.97,
+          -41.15,
+          -27.99
+        ]
+      ],
+      "voxels": [
+        [
+          174.0,
+          180.0,
+          9.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-dju7kbxy0c",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "sclera",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 11,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          -32.29,
+          -57.83,
+          -26.88
+        ]
+      ],
+      "voxels": [
+        [
+          169.0,
+          210.0,
+          9.0
+        ]
+      ],
+      "text": "Eyeball",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-hnay2cnfcd",
+      "case": "cn-mri-ax-ts-s0508",
+      "series": "mri",
+      "concept": "sclera",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 11,
+      "view": {
+        "normal": [
+          0.1419,
+          -0.0347,
+          -0.9893
+        ],
+        "up": [
+          0.053,
+          -0.9977,
+          0.0426
+        ]
+      },
+      "points": [
+        [
+          27.41,
+          -58.23,
+          -18.3
+        ]
+      ],
+      "voxels": [
+        [
+          62.0,
+          217.0,
+          9.0
+        ]
+      ],
+      "text": "Eyeball",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    }
+  ]
+}

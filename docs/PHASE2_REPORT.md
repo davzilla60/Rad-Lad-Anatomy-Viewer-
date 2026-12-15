@@ -660,6 +660,17 @@ limited to what a named reviewer approved.
 - **X-ray:** the Waters (occipitomental) and side views from Skull and brain, labelled again for the sinuses (13 draft labels).
 - All labels are AI drafts and have not been checked by a radiologist.
 
+## Step 34: cranial nerves (16 December 2026)
+
+- **3D:** `cranial-nerves.glb` (223 objects, about 486,000 triangles, 10.3 MB) with 12 views: all twelve nerves, where they leave the brainstem, through the skull base, I and II, eye movement (III, IV, VI), V, VII, VII and VIII, IX and X, XI, XII, and the nuclei in the brainstem. Each nerve has its own colour.
+- **Missing:** the separate vestibular and cochlear branches, the vestibular nuclei and the inner ear, left out because they may come from the non-commercial Dundee inner ear model. The eye, jaw and face structures come from Z-Anatomy and BodyParts3D; the nerves are the CC BY Dundee set.
+- **Trapezius names:** the atlas has the upper and lower parts of the trapezius swapped. The records already correct this, so the model uses its "Ascending part" object, shown as the descending (upper) part.
+- **CT:** `cn-ct-ts-s1407`, a skull base CT (1.5 mm grid). CT does not show the nerves here, so 20 draft labels mark the openings and name the nerves passing through. Foramen spinosum and the stylomastoid foramen are not labelled.
+- **MRI:** `cn-mri-ax-ts-s0508` (axial T2; V, VII and VIII, IX and X, right III; 18 draft labels) and `cn-mri-cor-ts-s0554` (coronal T2; olfactory bulbs, optic nerves, chiasm, left V2; 15 draft labels). IV, VI, XI and XII are not labelled: too thin to tell from vessels on these scans.
+- **X-ray:** none, at the owner's choice.
+- **Nerve labels in 3D, in every region:** a nerve's name now sits on the part of the nerve that is in view (`src/viewer/anatomy-viewer.ts`). Before, it used the centre of the nerve's box, which for long nerves such as the vagus was out of view.
+- All labels are AI drafts and have not been checked by a radiologist.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

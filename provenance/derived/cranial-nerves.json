@@ -1,0 +1,5098 @@
+{
+  "asset_output": "assets/models/regions/cranial-nerves.glb",
+  "config_id": "cranial-nerves",
+  "config": {
+    "id": "cranial-nerves",
+    "description": "The twelve cranial nerves with the trigeminal divisions and branches, their nuclei in the brainstem, the skull they pass through, and the eyes, muscles, glands and tongue they supply. Each nerve has its own colour.",
+    "side": "both",
+    "bbox_min": [
+      -0.2,
+      -0.25,
+      1.0
+    ],
+    "bbox_max": [
+      0.2,
+      0.2,
+      1.8
+    ],
+    "include_collections": [],
+    "include_name_regex": "^(Olfactory nerve \\(I\\)|Optic nerve \\(II\\)|Optic chiasm|Optic tract|Oculomotor nerve \\(III\\)|Trochlear nerve \\(IV\\)|Trigeminal nerve \\(V\\)|Motor root of trigeminal nerve|Sensory root of trigeminal nerve|Ophthalmic nerve|Maxillary nerve|Meningeal branch of maxillary nerve|Anterior division of mandibular nerve|Posterior division of mandibular nerve|Buccal nerve|Lingual nerve|Inferior alveolar nerve|Mental nerve|Nerve to mylohyoid muscle|Abducens nerve \\(VI\\)|Facial nerve \\(VII\\)|Chorda tympani|Vestibulocochlear nerve \\(VIII\\)|Glossopharyngeal nerve \\(IX\\)|Vagus nerve \\(X\\)|Accessory nerve \\(XI\\)|Hypoglossal nerve \\(XII\\)|Nucleus of oculomotor nerve|Nucleus of trochlear nerve|Nucleus of abducens nerve|Motor nucleus of facial nerve|Nucleus ambiguus|Nucleus of accessory nerve|Nucleus of hypoglossal nerve|Accessory nucleus of oculomotor nerve|Superior salivatory nucleus|Inferior salivatory nucleus|Posterior nucleus of vagus nerve|Nucleus of solitary tract|Anterior cochlear nucleus|Posterior cochlear nucleus|Midbrain|Base of peduncle|Pons|Medulla oblongata|Olive|Pyramid of medulla oblongata|Superior colliculus|Inferior colliculus|Sclera|Cornea|Frontal bone|Ethmoid bone|Sphenoid bone|Temporal bone|Occipital bone|Parietal bone|Maxilla|Zygomatic bone|Mandible|Nasal bone|Lacrimal bone|Palatine bone|Vomer|Superior rectus muscle|Inferior rectus muscle|Medial rectus muscle|Lateral rectus muscle|Superior oblique muscle|Inferior oblique muscle|Levator palpebrae superioris|Trochlea of superior oblique muscle|Lacrimal gland|Superficial part of masseter|Deep part of masseter|Temporalis muscle|Medial pterygoid muscle|Inferior head of lateral pterygoid muscle|Superior head of lateral pterygoid muscle|Anterior belly of digastric muscle|Frontalis muscle|Orbital part of orbicularis oculi|Palpebral part of orbicularis oculi|Orbicularis oris muscle|Zygomaticus major muscle|Zygomaticus minor muscle|Bucinator|Corrugator supercilii|Procerus muscle|Nasalis muscle|Levator labii superioris|Levator nasolabialis|Levator anguli oris|Depressor anguli oris|Depressor labii inferioris|Mentalis muscle|Risorius muscle|Posterior belly of digastric muscle|Stylohyoid muscle|Parotid gland|Stylopharyngeus muscle|Superior pharyngeal constrictor|Middle pharyngeal constrictor|Inferior pharyngeal constrictor|Palatopharyngeus muscle|Soft palate|Sternocleidomastoid muscle|Ascending part of trapezius muscle|Tongue|Genioglossus muscle|Hyoglossus muscle|Submandibular gland|Sublingual gland|Internal carotid artery|Basilar artery|Vertebral artery)(\\.[lr])?$",
+    "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea\\b|labyrinth|semicircular|^vestibul(e|ar)|kidney|renal|^white matter of telencephalon)",
+    "max_subsurf_level": 1,
+    "tissue_by_name": {
+      "Olfactory nerve (I)": "NerveCN1",
+      "Optic nerve (II)": "NerveCN2",
+      "Optic chiasm": "NerveCN2",
+      "Optic tract": "NerveCN2",
+      "Oculomotor nerve (III)": "NerveCN3",
+      "Trochlear nerve (IV)": "NerveCN4",
+      "Trigeminal nerve (V)": "NerveCN5",
+      "Motor root of trigeminal nerve": "NerveCN5",
+      "Sensory root of trigeminal nerve": "NerveCN5",
+      "Ophthalmic nerve": "NerveCN5V1",
+      "Maxillary nerve": "NerveCN5V2",
+      "Meningeal branch of maxillary nerve": "NerveCN5V2",
+      "Anterior division of mandibular nerve": "NerveCN5V3",
+      "Posterior division of mandibular nerve": "NerveCN5V3",
+      "Buccal nerve": "NerveCN5V3",
+      "Lingual nerve": "NerveCN5V3",
+      "Inferior alveolar nerve": "NerveCN5V3",
+      "Mental nerve": "NerveCN5V3",
+      "Nerve to mylohyoid muscle": "NerveCN5V3",
+      "Abducens nerve (VI)": "NerveCN6",
+      "Facial nerve (VII)": "NerveCN7",
+      "Chorda tympani": "NerveCN7",
+      "Vestibulocochlear nerve (VIII)": "NerveCN8",
+      "Glossopharyngeal nerve (IX)": "NerveCN9",
+      "Vagus nerve (X)": "NerveCN10",
+      "Accessory nerve (XI)": "NerveCN11",
+      "Hypoglossal nerve (XII)": "NerveCN12",
+      "Nucleus of oculomotor nerve": "BrainNucleusMotor",
+      "Nucleus of trochlear nerve": "BrainNucleusMotor",
+      "Nucleus of abducens nerve": "BrainNucleusMotor",
+      "Motor nucleus of facial nerve": "BrainNucleusMotor",
+      "Nucleus ambiguus": "BrainNucleusMotor",
+      "Nucleus of accessory nerve": "BrainNucleusMotor",
+      "Nucleus of hypoglossal nerve": "BrainNucleusMotor",
+      "Accessory nucleus of oculomotor nerve": "BrainNucleusParasympathetic",
+      "Superior salivatory nucleus": "BrainNucleusParasympathetic",
+      "Inferior salivatory nucleus": "BrainNucleusParasympathetic",
+      "Posterior nucleus of vagus nerve": "BrainNucleusParasympathetic",
+      "Nucleus of solitary tract": "BrainNucleusSensory",
+      "Anterior cochlear nucleus": "BrainNucleusSensory",
+      "Posterior cochlear nucleus": "BrainNucleusSensory",
+      "Midbrain": "BrainStem",
+      "Base of peduncle": "BrainStem",
+      "Pons": "BrainStem",
+      "Medulla oblongata": "BrainStem",
+      "Olive": "BrainStem",
+      "Pyramid of medulla oblongata": "BrainStem",
+      "Superior colliculus": "BrainStem",
+      "Inferior colliculus": "BrainStem",
+      "Sclera": "Eye",
+      "Cornea": "Eye",
+      "Lacrimal gland": "SalivaryGland"
+    },
+    "output": "assets/models/regions/cranial-nerves.glb"
+  },
+  "source_file": "Startup.blend",
+  "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+  "blender_version": "5.3.0",
+  "output_sha256": "102ec9bcd54f262d1be7d32b448002060637fd612ffd61d02af6066c0b9d7b79",
+  "output_bytes": 10250252,
+  "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
+  "excluded_restricted_matches": [],
+  "node_count": 223,
+  "triangles_total": 486019,
+  "nodes": [
+    {
+      "node": "Abducens nerve (VI).l",
+      "source_object": "Abducens nerve (VI).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "NerveCN6"
+      ],
+      "laterality": "left",
+      "vertices": 444,
+      "triangles": 832
+    },
+    {
+      "node": "Abducens nerve (VI).r",
+      "source_object": "Abducens nerve (VI).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "NerveCN6"
+      ],
+      "laterality": "right",
+      "vertices": 444,
+      "triangles": 832
+    },
+    {
+      "node": "Accessory nerve (XI).l",
+      "source_object": "Accessory nerve (XI).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Accessory nerve (XI)",
+        "Cervical nerves",
+        "Cranial nerves",
+        "Head",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "NerveCN11"
+      ],
+      "laterality": "left",
+      "vertices": 1380,
+      "triangles": 2592
+    },
+    {
+      "node": "Accessory nerve (XI).r",
+      "source_object": "Accessory nerve (XI).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Accessory nerve (XI)",
+        "Cervical nerves",
+        "Cranial nerves",
+        "Head",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "NerveCN11"
+      ],
+      "laterality": "right",
+      "vertices": 1380,
+      "triangles": 2592
+    },
+    {
+      "node": "Accessory nucleus of oculomotor nerve.l",
+      "source_object": "Accessory nucleus of oculomotor nerve.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Oculomotor complex"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusParasympathetic"
+      ],
+      "laterality": "left",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Accessory nucleus of oculomotor nerve.r",
+      "source_object": "Accessory nucleus of oculomotor nerve.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Oculomotor complex"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusParasympathetic"
+      ],
+      "laterality": "right",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Anterior belly of digastric muscle.l",
+      "source_object": "Anterior belly of digastric muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trigeminal nerve (V)",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ingestion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 198,
+      "triangles": 392
+    },
+    {
+      "node": "Anterior belly of digastric muscle.r",
+      "source_object": "Anterior belly of digastric muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trigeminal nerve (V)",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ingestion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 198,
+      "triangles": 392
+    },
+    {
+      "node": "Anterior cochlear nucleus.l",
+      "source_object": "Anterior cochlear nucleus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Grey matter of medulla oblongata",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (afferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusSensory"
+      ],
+      "laterality": "left",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Anterior cochlear nucleus.r",
+      "source_object": "Anterior cochlear nucleus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (afferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusSensory"
+      ],
+      "laterality": "right",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Anterior division of mandibular nerve.l",
+      "source_object": "Anterior division of mandibular nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V3"
+      ],
+      "laterality": "left",
+      "vertices": 66,
+      "triangles": 104
+    },
+    {
+      "node": "Anterior division of mandibular nerve.r",
+      "source_object": "Anterior division of mandibular nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V3"
+      ],
+      "laterality": "right",
+      "vertices": 66,
+      "triangles": 104
+    },
+    {
+      "node": "Ascending part of trapezius muscle.l",
+      "source_object": "Ascending part of trapezius muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Accessory nerve (XI)",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Neck",
+        "Superficial muscles",
+        "Trapezius muscle",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2298,
+      "triangles": 4596
+    },
+    {
+      "node": "Ascending part of trapezius muscle.r",
+      "source_object": "Ascending part of trapezius muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Accessory nerve (XI)",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Neck",
+        "Superficial muscles",
+        "Trapezius muscle",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2298,
+      "triangles": 4596
+    },
+    {
+      "node": "Base of peduncle.l",
+      "source_object": "Base of peduncle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebellum",
+        "Head",
+        "Superior cerebellar peduncle"
+      ],
+      "source_materials": [
+        "Brain"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "left",
+      "vertices": 2531,
+      "triangles": 5046
+    },
+    {
+      "node": "Base of peduncle.r",
+      "source_object": "Base of peduncle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebellum",
+        "Head",
+        "Superior cerebellar peduncle"
+      ],
+      "source_materials": [
+        "Brain"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "right",
+      "vertices": 2531,
+      "triangles": 5046
+    },
+    {
+      "node": "Basilar artery",
+      "source_object": "Basilar artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic arteries",
+        "Vertebral artery'"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Buccal nerve.l",
+      "source_object": "Buccal nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V3"
+      ],
+      "laterality": "left",
+      "vertices": 252,
+      "triangles": 448
+    },
+    {
+      "node": "Buccal nerve.r",
+      "source_object": "Buccal nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V3"
+      ],
+      "laterality": "right",
+      "vertices": 252,
+      "triangles": 448
+    },
+    {
+      "node": "Bucinator.l",
+      "source_object": "Bucinator.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 444,
+      "triangles": 884
+    },
+    {
+      "node": "Bucinator.r",
+      "source_object": "Bucinator.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 444,
+      "triangles": 884
+    },
+    {
+      "node": "Chorda tympani.l",
+      "source_object": "Chorda tympani.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Chorda tympani",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "NerveCN7"
+      ],
+      "laterality": "left",
+      "vertices": 162,
+      "triangles": 296
+    },
+    {
+      "node": "Chorda tympani.r",
+      "source_object": "Chorda tympani.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Chorda tympani",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "NerveCN7"
+      ],
+      "laterality": "right",
+      "vertices": 162,
+      "triangles": 296
+    },
+    {
+      "node": "Cornea.l",
+      "source_object": "Cornea.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Cornea"
+      ],
+      "tissues": [
+        "Eye"
+      ],
+      "laterality": "left",
+      "vertices": 1346,
+      "triangles": 2688
+    },
+    {
+      "node": "Cornea.r",
+      "source_object": "Cornea.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Cornea"
+      ],
+      "tissues": [
+        "Eye"
+      ],
+      "laterality": "right",
+      "vertices": 1346,
+      "triangles": 2688
+    },
+    {
+      "node": "Corrugator supercilii.l",
+      "source_object": "Corrugator supercilii.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 141,
+      "triangles": 278
+    },
+    {
+      "node": "Corrugator supercilii.r",
+      "source_object": "Corrugator supercilii.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 141,
+      "triangles": 278
+    },
+    {
+      "node": "Deep part of masseter.l",
+      "source_object": "Deep part of masseter.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 497,
+      "triangles": 994
+    },
+    {
+      "node": "Deep part of masseter.r",
+      "source_object": "Deep part of masseter.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 497,
+      "triangles": 994
+    },
+    {
+      "node": "Depressor anguli oris.l",
+      "source_object": "Depressor anguli oris.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 299,
+      "triangles": 594
+    },
+    {
+      "node": "Depressor anguli oris.r",
+      "source_object": "Depressor anguli oris.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 299,
+      "triangles": 594
+    },
+    {
+      "node": "Depressor labii inferioris.l",
+      "source_object": "Depressor labii inferioris.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 418,
+      "triangles": 832
+    },
+    {
+      "node": "Depressor labii inferioris.r",
+      "source_object": "Depressor labii inferioris.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 418,
+      "triangles": 832
+    },
+    {
+      "node": "Ethmoid bone",
+      "source_object": "Ethmoid bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-7",
+        "Suture-3",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 5082,
+      "triangles": 10130
+    },
+    {
+      "node": "Facial nerve (VII).l",
+      "source_object": "Facial nerve (VII).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Facial nerve (VII)",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "NerveCN7"
+      ],
+      "laterality": "left",
+      "vertices": 2472,
+      "triangles": 4608
+    },
+    {
+      "node": "Facial nerve (VII).r",
+      "source_object": "Facial nerve (VII).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Facial nerve (VII)",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "NerveCN7"
+      ],
+      "laterality": "right",
+      "vertices": 2472,
+      "triangles": 4608
+    },
+    {
+      "node": "Frontal bone",
+      "source_object": "Frontal bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Suture-1",
+        "Suture-2",
+        "Suture-4",
+        "Suture-6",
+        "Suture-7",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3902,
+      "triangles": 7776
+    },
+    {
+      "node": "Frontalis muscle.l",
+      "source_object": "Frontalis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Superficial",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2933,
+      "triangles": 5874
+    },
+    {
+      "node": "Frontalis muscle.r",
+      "source_object": "Frontalis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Superficial",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2933,
+      "triangles": 5874
+    },
+    {
+      "node": "Genioglossus muscle.l",
+      "source_object": "Genioglossus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Hypoglossal nerve (XII)",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Ingestion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1875,
+      "triangles": 3746
+    },
+    {
+      "node": "Genioglossus muscle.r",
+      "source_object": "Genioglossus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Hypoglossal nerve (XII)",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Ingestion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1875,
+      "triangles": 3746
+    },
+    {
+      "node": "Glossopharyngeal nerve (IX).l",
+      "source_object": "Glossopharyngeal nerve (IX).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Glossopharyngeal nerve (IX)",
+        "Head",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "NerveCN9"
+      ],
+      "laterality": "left",
+      "vertices": 1230,
+      "triangles": 2264
+    },
+    {
+      "node": "Glossopharyngeal nerve (IX).r",
+      "source_object": "Glossopharyngeal nerve (IX).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Glossopharyngeal nerve (IX)",
+        "Head",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "NerveCN9"
+      ],
+      "laterality": "right",
+      "vertices": 1230,
+      "triangles": 2264
+    },
+    {
+      "node": "Hyoglossus muscle.l",
+      "source_object": "Hyoglossus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Hypoglossal nerve (XII)",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Ingestion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 714,
+      "triangles": 1424
+    },
+    {
+      "node": "Hyoglossus muscle.r",
+      "source_object": "Hyoglossus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Hypoglossal nerve (XII)",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Ingestion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 714,
+      "triangles": 1424
+    },
+    {
+      "node": "Hypoglossal nerve (XII).l",
+      "source_object": "Hypoglossal nerve (XII).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Hypoglossal nerve (XII)",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Bone-4"
+      ],
+      "tissues": [
+        "NerveCN12"
+      ],
+      "laterality": "left",
+      "vertices": 1488,
+      "triangles": 2752
+    },
+    {
+      "node": "Hypoglossal nerve (XII).r",
+      "source_object": "Hypoglossal nerve (XII).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Hypoglossal nerve (XII)",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Bone-4"
+      ],
+      "tissues": [
+        "NerveCN12"
+      ],
+      "laterality": "right",
+      "vertices": 1488,
+      "triangles": 2752
+    },
+    {
+      "node": "Inferior alveolar nerve.l",
+      "source_object": "Inferior alveolar nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V3"
+      ],
+      "laterality": "left",
+      "vertices": 1608,
+      "triangles": 2880
+    },
+    {
+      "node": "Inferior alveolar nerve.r",
+      "source_object": "Inferior alveolar nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V3"
+      ],
+      "laterality": "right",
+      "vertices": 1608,
+      "triangles": 2880
+    },
+    {
+      "node": "Inferior colliculus.l",
+      "source_object": "Inferior colliculus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Inferior colliculus"
+      ],
+      "source_materials": [
+        "Nucleus"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "left",
+      "vertices": 236,
+      "triangles": 464
+    },
+    {
+      "node": "Inferior colliculus.r",
+      "source_object": "Inferior colliculus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Inferior colliculus"
+      ],
+      "source_materials": [
+        "Nucleus"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "right",
+      "vertices": 236,
+      "triangles": 464
+    },
+    {
+      "node": "Inferior head of lateral pterygoid muscle.l",
+      "source_object": "Inferior head of lateral pterygoid muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 164,
+      "triangles": 326
+    },
+    {
+      "node": "Inferior head of lateral pterygoid muscle.r",
+      "source_object": "Inferior head of lateral pterygoid muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 164,
+      "triangles": 326
+    },
+    {
+      "node": "Inferior oblique muscle.l",
+      "source_object": "Inferior oblique muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 576,
+      "triangles": 1148
+    },
+    {
+      "node": "Inferior oblique muscle.r",
+      "source_object": "Inferior oblique muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 576,
+      "triangles": 1148
+    },
+    {
+      "node": "Inferior pharyngeal constrictor.l",
+      "source_object": "Inferior pharyngeal constrictor.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Pharyngeal muscles"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1850,
+      "triangles": 3696
+    },
+    {
+      "node": "Inferior pharyngeal constrictor.r",
+      "source_object": "Inferior pharyngeal constrictor.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Pharyngeal muscles"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1850,
+      "triangles": 3696
+    },
+    {
+      "node": "Inferior rectus muscle.l",
+      "source_object": "Inferior rectus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 870,
+      "triangles": 1736
+    },
+    {
+      "node": "Inferior rectus muscle.r",
+      "source_object": "Inferior rectus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 870,
+      "triangles": 1736
+    },
+    {
+      "node": "Inferior salivatory nucleus.l",
+      "source_object": "Inferior salivatory nucleus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusParasympathetic"
+      ],
+      "laterality": "left",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Inferior salivatory nucleus.r",
+      "source_object": "Inferior salivatory nucleus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusParasympathetic"
+      ],
+      "laterality": "right",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Internal carotid artery.l",
+      "source_object": "Internal carotid artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Neck",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 246,
+      "triangles": 480
+    },
+    {
+      "node": "Internal carotid artery.r",
+      "source_object": "Internal carotid artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Neck",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 246,
+      "triangles": 480
+    },
+    {
+      "node": "Lacrimal bone.l",
+      "source_object": "Lacrimal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Suture-1",
+        "Suture-3",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 296,
+      "triangles": 588
+    },
+    {
+      "node": "Lacrimal bone.r",
+      "source_object": "Lacrimal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Suture-1",
+        "Suture-3",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 296,
+      "triangles": 588
+    },
+    {
+      "node": "Lacrimal gland.l",
+      "source_object": "Lacrimal gland.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Eye*",
+        "Head",
+        "Lacrimal apparatus",
+        "Lacrimal gland",
+        "Sense organs"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "left",
+      "vertices": 907,
+      "triangles": 1810
+    },
+    {
+      "node": "Lacrimal gland.r",
+      "source_object": "Lacrimal gland.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Eye*",
+        "Head",
+        "Lacrimal apparatus",
+        "Lacrimal gland",
+        "Sense organs"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "right",
+      "vertices": 907,
+      "triangles": 1810
+    },
+    {
+      "node": "Lateral rectus muscle.l",
+      "source_object": "Lateral rectus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 802,
+      "triangles": 1600
+    },
+    {
+      "node": "Lateral rectus muscle.r",
+      "source_object": "Lateral rectus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 802,
+      "triangles": 1600
+    },
+    {
+      "node": "Levator anguli oris.l",
+      "source_object": "Levator anguli oris.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 165,
+      "triangles": 330
+    },
+    {
+      "node": "Levator anguli oris.r",
+      "source_object": "Levator anguli oris.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 165,
+      "triangles": 330
+    },
+    {
+      "node": "Levator labii superioris.l",
+      "source_object": "Levator labii superioris.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 272,
+      "triangles": 540
+    },
+    {
+      "node": "Levator labii superioris.r",
+      "source_object": "Levator labii superioris.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 272,
+      "triangles": 540
+    },
+    {
+      "node": "Levator nasolabialis.l",
+      "source_object": "Levator nasolabialis.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 88,
+      "triangles": 172
+    },
+    {
+      "node": "Levator nasolabialis.r",
+      "source_object": "Levator nasolabialis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 88,
+      "triangles": 172
+    },
+    {
+      "node": "Levator palpebrae superioris.l",
+      "source_object": "Levator palpebrae superioris.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1079,
+      "triangles": 2152
+    },
+    {
+      "node": "Levator palpebrae superioris.r",
+      "source_object": "Levator palpebrae superioris.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1079,
+      "triangles": 2152
+    },
+    {
+      "node": "Lingual nerve.l",
+      "source_object": "Lingual nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V3"
+      ],
+      "laterality": "left",
+      "vertices": 234,
+      "triangles": 440
+    },
+    {
+      "node": "Lingual nerve.r",
+      "source_object": "Lingual nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V3"
+      ],
+      "laterality": "right",
+      "vertices": 234,
+      "triangles": 440
+    },
+    {
+      "node": "Mandible",
+      "source_object": "Mandible",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Extracranial bones of head",
+        "Head",
+        "Mandible"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage",
+        "Suture-1"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 9388,
+      "triangles": 18838
+    },
+    {
+      "node": "Maxilla.l",
+      "source_object": "Maxilla.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head",
+        "Right maxilla"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Suture",
+        "Suture-5",
+        "Suture-3",
+        "Suture-4",
+        "Suture-6",
+        "Suture-7",
+        "Suture-2"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 2399,
+      "triangles": 4798
+    },
+    {
+      "node": "Maxilla.r",
+      "source_object": "Maxilla.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head",
+        "Right maxilla"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Suture",
+        "Suture-5",
+        "Suture-3",
+        "Suture-4",
+        "Suture-6",
+        "Suture-7",
+        "Suture-2"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 2399,
+      "triangles": 4798
+    },
+    {
+      "node": "Maxillary nerve.l",
+      "source_object": "Maxillary nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V2"
+      ],
+      "laterality": "left",
+      "vertices": 738,
+      "triangles": 1336
+    },
+    {
+      "node": "Maxillary nerve.r",
+      "source_object": "Maxillary nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V2"
+      ],
+      "laterality": "right",
+      "vertices": 738,
+      "triangles": 1336
+    },
+    {
+      "node": "Medial pterygoid muscle.l",
+      "source_object": "Medial pterygoid muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 249,
+      "triangles": 496
+    },
+    {
+      "node": "Medial pterygoid muscle.r",
+      "source_object": "Medial pterygoid muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 249,
+      "triangles": 496
+    },
+    {
+      "node": "Medial rectus muscle.l",
+      "source_object": "Medial rectus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 628,
+      "triangles": 1252
+    },
+    {
+      "node": "Medial rectus muscle.r",
+      "source_object": "Medial rectus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 628,
+      "triangles": 1252
+    },
+    {
+      "node": "Medulla oblongata.l",
+      "source_object": "Medulla oblongata.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Medulla oblongata"
+      ],
+      "source_materials": [
+        "Brain"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "left",
+      "vertices": 3042,
+      "triangles": 6080
+    },
+    {
+      "node": "Medulla oblongata.r",
+      "source_object": "Medulla oblongata.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Brain"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "right",
+      "vertices": 3042,
+      "triangles": 6080
+    },
+    {
+      "node": "Meningeal branch of maxillary nerve.l",
+      "source_object": "Meningeal branch of maxillary nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V2"
+      ],
+      "laterality": "left",
+      "vertices": 558,
+      "triangles": 1032
+    },
+    {
+      "node": "Meningeal branch of maxillary nerve.r",
+      "source_object": "Meningeal branch of maxillary nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V2"
+      ],
+      "laterality": "right",
+      "vertices": 558,
+      "triangles": 1032
+    },
+    {
+      "node": "Mental nerve.l",
+      "source_object": "Mental nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V3"
+      ],
+      "laterality": "left",
+      "vertices": 270,
+      "triangles": 456
+    },
+    {
+      "node": "Mental nerve.r",
+      "source_object": "Mental nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V3"
+      ],
+      "laterality": "right",
+      "vertices": 270,
+      "triangles": 456
+    },
+    {
+      "node": "Mentalis muscle.l",
+      "source_object": "Mentalis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 85,
+      "triangles": 166
+    },
+    {
+      "node": "Mentalis muscle.r",
+      "source_object": "Mentalis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 85,
+      "triangles": 166
+    },
+    {
+      "node": "Midbrain.l",
+      "source_object": "Midbrain.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Midbrain"
+      ],
+      "source_materials": [
+        "Frontal lobe"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "left",
+      "vertices": 3049,
+      "triangles": 6092
+    },
+    {
+      "node": "Midbrain.r",
+      "source_object": "Midbrain.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Midbrain"
+      ],
+      "source_materials": [
+        "Frontal lobe"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "right",
+      "vertices": 3049,
+      "triangles": 6092
+    },
+    {
+      "node": "Middle pharyngeal constrictor.l",
+      "source_object": "Middle pharyngeal constrictor.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Pharyngeal muscles"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1476,
+      "triangles": 2948
+    },
+    {
+      "node": "Middle pharyngeal constrictor.r",
+      "source_object": "Middle pharyngeal constrictor.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Pharyngeal muscles"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1476,
+      "triangles": 2948
+    },
+    {
+      "node": "Motor nucleus of facial nerve.l",
+      "source_object": "Motor nucleus of facial nerve.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Grey matter of pontine tegmentum",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusMotor"
+      ],
+      "laterality": "left",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Motor nucleus of facial nerve.r",
+      "source_object": "Motor nucleus of facial nerve.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Grey matter of pontine tegmentum",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusMotor"
+      ],
+      "laterality": "right",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Motor root of trigeminal nerve.l",
+      "source_object": "Motor root of trigeminal nerve.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5"
+      ],
+      "laterality": "left",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Motor root of trigeminal nerve.r",
+      "source_object": "Motor root of trigeminal nerve.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5"
+      ],
+      "laterality": "right",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nasal bone.l",
+      "source_object": "Nasal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Suture-4",
+        "Suture-3",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 148,
+      "triangles": 292
+    },
+    {
+      "node": "Nasal bone.r",
+      "source_object": "Nasal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Suture-4",
+        "Suture-3",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 148,
+      "triangles": 292
+    },
+    {
+      "node": "Nasalis muscle.l",
+      "source_object": "Nasalis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Superficial",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 352,
+      "triangles": 704
+    },
+    {
+      "node": "Nasalis muscle.r",
+      "source_object": "Nasalis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Superficial",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 352,
+      "triangles": 704
+    },
+    {
+      "node": "Nerve to mylohyoid muscle.l",
+      "source_object": "Nerve to mylohyoid muscle.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V3"
+      ],
+      "laterality": "left",
+      "vertices": 324,
+      "triangles": 592
+    },
+    {
+      "node": "Nerve to mylohyoid muscle.r",
+      "source_object": "Nerve to mylohyoid muscle.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V3"
+      ],
+      "laterality": "right",
+      "vertices": 324,
+      "triangles": 592
+    },
+    {
+      "node": "Nucleus ambiguus.l",
+      "source_object": "Nucleus ambiguus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusMotor"
+      ],
+      "laterality": "left",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Nucleus ambiguus.r",
+      "source_object": "Nucleus ambiguus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusMotor"
+      ],
+      "laterality": "right",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Nucleus of abducens nerve.l",
+      "source_object": "Nucleus of abducens nerve.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Grey matter of pontine tegmentum",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusMotor"
+      ],
+      "laterality": "left",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Nucleus of abducens nerve.r",
+      "source_object": "Nucleus of abducens nerve.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Grey matter of pontine tegmentum",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusMotor"
+      ],
+      "laterality": "right",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Nucleus of accessory nerve.l",
+      "source_object": "Nucleus of accessory nerve.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Anterior horn of spinal cord",
+        "Central nervous system",
+        "Head"
+      ],
+      "source_materials": [
+        "Brain-Inner"
+      ],
+      "tissues": [
+        "BrainNucleusMotor"
+      ],
+      "laterality": "left",
+      "vertices": 226,
+      "triangles": 448
+    },
+    {
+      "node": "Nucleus of accessory nerve.r",
+      "source_object": "Nucleus of accessory nerve.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Anterior horn of spinal cord",
+        "Central nervous system",
+        "Head"
+      ],
+      "source_materials": [
+        "Brain-Inner"
+      ],
+      "tissues": [
+        "BrainNucleusMotor"
+      ],
+      "laterality": "right",
+      "vertices": 226,
+      "triangles": 448
+    },
+    {
+      "node": "Nucleus of hypoglossal nerve.l",
+      "source_object": "Nucleus of hypoglossal nerve.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusMotor"
+      ],
+      "laterality": "left",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Nucleus of hypoglossal nerve.r",
+      "source_object": "Nucleus of hypoglossal nerve.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusMotor"
+      ],
+      "laterality": "right",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Nucleus of oculomotor nerve.l",
+      "source_object": "Nucleus of oculomotor nerve.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Oculomotor complex"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusMotor"
+      ],
+      "laterality": "left",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Nucleus of oculomotor nerve.r",
+      "source_object": "Nucleus of oculomotor nerve.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Oculomotor complex"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusMotor"
+      ],
+      "laterality": "right",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Nucleus of solitary tract.l",
+      "source_object": "Nucleus of solitary tract.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (afferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusSensory"
+      ],
+      "laterality": "left",
+      "vertices": 170,
+      "triangles": 336
+    },
+    {
+      "node": "Nucleus of solitary tract.r",
+      "source_object": "Nucleus of solitary tract.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (afferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusSensory"
+      ],
+      "laterality": "right",
+      "vertices": 170,
+      "triangles": 336
+    },
+    {
+      "node": "Nucleus of trochlear nerve.l",
+      "source_object": "Nucleus of trochlear nerve.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusMotor"
+      ],
+      "laterality": "left",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Nucleus of trochlear nerve.r",
+      "source_object": "Nucleus of trochlear nerve.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusMotor"
+      ],
+      "laterality": "right",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Occipital bone",
+      "source_object": "Occipital bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Suture-1",
+        "Suture-2",
+        "Suture-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3757,
+      "triangles": 7531
+    },
+    {
+      "node": "Oculomotor nerve (III).l",
+      "source_object": "Oculomotor nerve (III).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Oculomotor nerve (III)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "NerveCN3"
+      ],
+      "laterality": "left",
+      "vertices": 846,
+      "triangles": 1496
+    },
+    {
+      "node": "Oculomotor nerve (III).r",
+      "source_object": "Oculomotor nerve (III).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Oculomotor nerve (III)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "NerveCN3"
+      ],
+      "laterality": "right",
+      "vertices": 846,
+      "triangles": 1496
+    },
+    {
+      "node": "Olfactory nerve (I).l",
+      "source_object": "Olfactory nerve (I).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Olfactory nerve (I)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "NerveCN1"
+      ],
+      "laterality": "left",
+      "vertices": 2622,
+      "triangles": 4600
+    },
+    {
+      "node": "Olfactory nerve (I).r",
+      "source_object": "Olfactory nerve (I).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Olfactory nerve (I)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "NerveCN1"
+      ],
+      "laterality": "right",
+      "vertices": 2622,
+      "triangles": 4600
+    },
+    {
+      "node": "Olive.l",
+      "source_object": "Olive.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Medulla oblongata"
+      ],
+      "source_materials": [
+        "Nucleus"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "left",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Olive.r",
+      "source_object": "Olive.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Medulla oblongata"
+      ],
+      "source_materials": [
+        "Nucleus"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "right",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Ophthalmic nerve.l",
+      "source_object": "Ophthalmic nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V1"
+      ],
+      "laterality": "left",
+      "vertices": 642,
+      "triangles": 1144
+    },
+    {
+      "node": "Ophthalmic nerve.r",
+      "source_object": "Ophthalmic nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V1"
+      ],
+      "laterality": "right",
+      "vertices": 642,
+      "triangles": 1144
+    },
+    {
+      "node": "Optic chiasm.l",
+      "source_object": "Optic chiasm.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "left",
+      "vertices": 448,
+      "triangles": 890
+    },
+    {
+      "node": "Optic chiasm.r",
+      "source_object": "Optic chiasm.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "right",
+      "vertices": 448,
+      "triangles": 890
+    },
+    {
+      "node": "Optic nerve (II).l",
+      "source_object": "Optic nerve (II).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Optic nerve (II)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "left",
+      "vertices": 162,
+      "triangles": 296
+    },
+    {
+      "node": "Optic nerve (II).r",
+      "source_object": "Optic nerve (II).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Optic nerve (II)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "right",
+      "vertices": 162,
+      "triangles": 296
+    },
+    {
+      "node": "Optic tract.l",
+      "source_object": "Optic tract.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head",
+        "Optic tract"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "left",
+      "vertices": 1168,
+      "triangles": 2332
+    },
+    {
+      "node": "Optic tract.r",
+      "source_object": "Optic tract.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head",
+        "Optic tract"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "right",
+      "vertices": 1168,
+      "triangles": 2332
+    },
+    {
+      "node": "Orbicularis oris muscle.l",
+      "source_object": "Orbicularis oris muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 940,
+      "triangles": 1880
+    },
+    {
+      "node": "Orbicularis oris muscle.r",
+      "source_object": "Orbicularis oris muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 940,
+      "triangles": 1880
+    },
+    {
+      "node": "Orbital part of orbicularis oculi.l",
+      "source_object": "Orbital part of orbicularis oculi.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1195,
+      "triangles": 2390
+    },
+    {
+      "node": "Orbital part of orbicularis oculi.r",
+      "source_object": "Orbital part of orbicularis oculi.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1195,
+      "triangles": 2390
+    },
+    {
+      "node": "Palatine bone.l",
+      "source_object": "Palatine bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Suture-2",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 732,
+      "triangles": 1460
+    },
+    {
+      "node": "Palatine bone.r",
+      "source_object": "Palatine bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Suture-2",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 732,
+      "triangles": 1460
+    },
+    {
+      "node": "Palatopharyngeus muscle.l",
+      "source_object": "Palatopharyngeus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Pharyngeal muscles"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 7642,
+      "triangles": 15282
+    },
+    {
+      "node": "Palatopharyngeus muscle.r",
+      "source_object": "Palatopharyngeus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Pharyngeal muscles"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 7642,
+      "triangles": 15282
+    },
+    {
+      "node": "Palpebral part of orbicularis oculi.l",
+      "source_object": "Palpebral part of orbicularis oculi.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 415,
+      "triangles": 830
+    },
+    {
+      "node": "Palpebral part of orbicularis oculi.r",
+      "source_object": "Palpebral part of orbicularis oculi.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 415,
+      "triangles": 830
+    },
+    {
+      "node": "Parietal bone.l",
+      "source_object": "Parietal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Suture-1",
+        "Suture-2",
+        "Suture-3",
+        "Suture-6"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 3443,
+      "triangles": 6886
+    },
+    {
+      "node": "Parietal bone.r",
+      "source_object": "Parietal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Suture-1",
+        "Suture-2",
+        "Suture-3",
+        "Suture-4",
+        "Suture-6"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 3386,
+      "triangles": 6780
+    },
+    {
+      "node": "Parotid gland.l",
+      "source_object": "Parotid gland.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "left",
+      "vertices": 854,
+      "triangles": 1704
+    },
+    {
+      "node": "Parotid gland.r",
+      "source_object": "Parotid gland.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "right",
+      "vertices": 854,
+      "triangles": 1704
+    },
+    {
+      "node": "Pons.l",
+      "source_object": "Pons.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Pons"
+      ],
+      "source_materials": [
+        "Brain"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "left",
+      "vertices": 5088,
+      "triangles": 10171
+    },
+    {
+      "node": "Pons.r",
+      "source_object": "Pons.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Pons"
+      ],
+      "source_materials": [
+        "Brain"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "right",
+      "vertices": 5088,
+      "triangles": 10171
+    },
+    {
+      "node": "Posterior belly of digastric muscle.l",
+      "source_object": "Posterior belly of digastric muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial nerve (VII)",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ingestion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 638,
+      "triangles": 1276
+    },
+    {
+      "node": "Posterior belly of digastric muscle.r",
+      "source_object": "Posterior belly of digastric muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial nerve (VII)",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ingestion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 638,
+      "triangles": 1276
+    },
+    {
+      "node": "Posterior cochlear nucleus.l",
+      "source_object": "Posterior cochlear nucleus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (afferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusSensory"
+      ],
+      "laterality": "left",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Posterior cochlear nucleus.r",
+      "source_object": "Posterior cochlear nucleus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (afferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusSensory"
+      ],
+      "laterality": "right",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Posterior division of mandibular nerve.l",
+      "source_object": "Posterior division of mandibular nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V3"
+      ],
+      "laterality": "left",
+      "vertices": 90,
+      "triangles": 152
+    },
+    {
+      "node": "Posterior division of mandibular nerve.r",
+      "source_object": "Posterior division of mandibular nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V3"
+      ],
+      "laterality": "right",
+      "vertices": 90,
+      "triangles": 152
+    },
+    {
+      "node": "Posterior nucleus of vagus nerve.l",
+      "source_object": "Posterior nucleus of vagus nerve.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusParasympathetic"
+      ],
+      "laterality": "left",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Posterior nucleus of vagus nerve.r",
+      "source_object": "Posterior nucleus of vagus nerve.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusParasympathetic"
+      ],
+      "laterality": "right",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Procerus muscle.l",
+      "source_object": "Procerus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 273,
+      "triangles": 546
+    },
+    {
+      "node": "Procerus muscle.r",
+      "source_object": "Procerus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 273,
+      "triangles": 546
+    },
+    {
+      "node": "Pyramid of medulla oblongata.l",
+      "source_object": "Pyramid of medulla oblongata.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Medulla oblongata"
+      ],
+      "source_materials": [
+        "Nucleus"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "left",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Pyramid of medulla oblongata.r",
+      "source_object": "Pyramid of medulla oblongata.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Medulla oblongata"
+      ],
+      "source_materials": [
+        "Nucleus"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "right",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Risorius muscle.l",
+      "source_object": "Risorius muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 296,
+      "triangles": 592
+    },
+    {
+      "node": "Risorius muscle.r",
+      "source_object": "Risorius muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 296,
+      "triangles": 592
+    },
+    {
+      "node": "Sclera.l",
+      "source_object": "Sclera.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Eye"
+      ],
+      "tissues": [
+        "Eye"
+      ],
+      "laterality": "left",
+      "vertices": 2305,
+      "triangles": 4544
+    },
+    {
+      "node": "Sclera.r",
+      "source_object": "Sclera.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Eye"
+      ],
+      "tissues": [
+        "Eye"
+      ],
+      "laterality": "right",
+      "vertices": 2305,
+      "triangles": 4544
+    },
+    {
+      "node": "Sensory root of trigeminal nerve.l",
+      "source_object": "Sensory root of trigeminal nerve.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Peripheral nervous system",
+        "Sensory root of trigeminal nerve",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nucleus (afferent fibers)"
+      ],
+      "tissues": [
+        "NerveCN5"
+      ],
+      "laterality": "left",
+      "vertices": 1378,
+      "triangles": 2752
+    },
+    {
+      "node": "Sensory root of trigeminal nerve.r",
+      "source_object": "Sensory root of trigeminal nerve.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Peripheral nervous system",
+        "Sensory root of trigeminal nerve",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nucleus (afferent fibers)"
+      ],
+      "tissues": [
+        "NerveCN5"
+      ],
+      "laterality": "right",
+      "vertices": 1378,
+      "triangles": 2752
+    },
+    {
+      "node": "Soft palate",
+      "source_object": "Soft palate",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Mucosa"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1884,
+      "triangles": 3764
+    },
+    {
+      "node": "Sphenoid bone",
+      "source_object": "Sphenoid bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Suture-1",
+        "Suture-2",
+        "Suture-3",
+        "Suture-6",
+        "Suture-7",
+        "Suture-8"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3650,
+      "triangles": 7308
+    },
+    {
+      "node": "Sternocleidomastoid muscle.l",
+      "source_object": "Sternocleidomastoid muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Accessory nerve (XI)",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2472,
+      "triangles": 4952
+    },
+    {
+      "node": "Sternocleidomastoid muscle.r",
+      "source_object": "Sternocleidomastoid muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Accessory nerve (XI)",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2472,
+      "triangles": 4952
+    },
+    {
+      "node": "Stylohyoid muscle.l",
+      "source_object": "Stylohyoid muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial nerve (VII)",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 349,
+      "triangles": 694
+    },
+    {
+      "node": "Stylohyoid muscle.r",
+      "source_object": "Stylohyoid muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial nerve (VII)",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 349,
+      "triangles": 694
+    },
+    {
+      "node": "Stylopharyngeus muscle.l",
+      "source_object": "Stylopharyngeus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Pharyngeal muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 4740,
+      "triangles": 9478
+    },
+    {
+      "node": "Stylopharyngeus muscle.r",
+      "source_object": "Stylopharyngeus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Pharyngeal muscles"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 4740,
+      "triangles": 9478
+    },
+    {
+      "node": "Sublingual gland.l",
+      "source_object": "Sublingual gland.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "left",
+      "vertices": 164,
+      "triangles": 324
+    },
+    {
+      "node": "Sublingual gland.r",
+      "source_object": "Sublingual gland.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "right",
+      "vertices": 164,
+      "triangles": 324
+    },
+    {
+      "node": "Submandibular gland.l",
+      "source_object": "Submandibular gland.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "left",
+      "vertices": 198,
+      "triangles": 392
+    },
+    {
+      "node": "Submandibular gland.r",
+      "source_object": "Submandibular gland.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "right",
+      "vertices": 198,
+      "triangles": 392
+    },
+    {
+      "node": "Superficial part of masseter.l",
+      "source_object": "Superficial part of masseter.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 702,
+      "triangles": 1404
+    },
+    {
+      "node": "Superficial part of masseter.r",
+      "source_object": "Superficial part of masseter.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 702,
+      "triangles": 1404
+    },
+    {
+      "node": "Superior colliculus.l",
+      "source_object": "Superior colliculus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Superior colliculus"
+      ],
+      "source_materials": [
+        "Nucleus"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "left",
+      "vertices": 233,
+      "triangles": 458
+    },
+    {
+      "node": "Superior colliculus.r",
+      "source_object": "Superior colliculus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Superior colliculus"
+      ],
+      "source_materials": [
+        "Nucleus"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "right",
+      "vertices": 233,
+      "triangles": 458
+    },
+    {
+      "node": "Superior head of lateral pterygoid muscle.l",
+      "source_object": "Superior head of lateral pterygoid muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 115,
+      "triangles": 226
+    },
+    {
+      "node": "Superior head of lateral pterygoid muscle.r",
+      "source_object": "Superior head of lateral pterygoid muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 115,
+      "triangles": 226
+    },
+    {
+      "node": "Superior oblique muscle.l",
+      "source_object": "Superior oblique muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 877,
+      "triangles": 1750
+    },
+    {
+      "node": "Superior oblique muscle.r",
+      "source_object": "Superior oblique muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 877,
+      "triangles": 1750
+    },
+    {
+      "node": "Superior pharyngeal constrictor.l",
+      "source_object": "Superior pharyngeal constrictor.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Pharyngeal muscles"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2669,
+      "triangles": 5334
+    },
+    {
+      "node": "Superior pharyngeal constrictor.r",
+      "source_object": "Superior pharyngeal constrictor.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Pharyngeal muscles"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2669,
+      "triangles": 5334
+    },
+    {
+      "node": "Superior rectus muscle.l",
+      "source_object": "Superior rectus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 644,
+      "triangles": 1284
+    },
+    {
+      "node": "Superior rectus muscle.r",
+      "source_object": "Superior rectus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 644,
+      "triangles": 1284
+    },
+    {
+      "node": "Superior salivatory nucleus.l",
+      "source_object": "Superior salivatory nucleus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Grey matter of pontine tegmentum",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusParasympathetic"
+      ],
+      "laterality": "left",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Superior salivatory nucleus.r",
+      "source_object": "Superior salivatory nucleus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Grey matter of pontine tegmentum",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus (efferent fibers)"
+      ],
+      "tissues": [
+        "BrainNucleusParasympathetic"
+      ],
+      "laterality": "right",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Temporal bone.l",
+      "source_object": "Temporal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Suture-1",
+        "Suture-2",
+        "Suture-4",
+        "Suture-7",
+        "Cartilage",
+        "Suture-6"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 7051,
+      "triangles": 14094
+    },
+    {
+      "node": "Temporal bone.r",
+      "source_object": "Temporal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Suture-1",
+        "Suture-2",
+        "Suture-4",
+        "Suture-7",
+        "Cartilage",
+        "Suture-6"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 7051,
+      "triangles": 14094
+    },
+    {
+      "node": "Temporalis muscle.l",
+      "source_object": "Temporalis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 5126,
+      "triangles": 10260
+    },
+    {
+      "node": "Temporalis muscle.r",
+      "source_object": "Temporalis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 5126,
+      "triangles": 10260
+    },
+    {
+      "node": "Tongue",
+      "source_object": "Tongue",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Digestive system",
+        "Mouth"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Tongue"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 343,
+      "triangles": 682
+    },
+    {
+      "node": "Trigeminal nerve (V).l",
+      "source_object": "Trigeminal nerve (V).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5"
+      ],
+      "laterality": "left",
+      "vertices": 228,
+      "triangles": 400
+    },
+    {
+      "node": "Trigeminal nerve (V).r",
+      "source_object": "Trigeminal nerve (V).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5"
+      ],
+      "laterality": "right",
+      "vertices": 228,
+      "triangles": 400
+    },
+    {
+      "node": "Trochlea of superior oblique muscle.l",
+      "source_object": "Trochlea of superior oblique muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Tendon",
+        "Tendon"
+      ],
+      "tissues": [
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Trochlea of superior oblique muscle.r",
+      "source_object": "Trochlea of superior oblique muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Tendon",
+        "Tendon"
+      ],
+      "tissues": [
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Trochlear nerve (IV).l",
+      "source_object": "Trochlear nerve (IV).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "NerveCN4"
+      ],
+      "laterality": "left",
+      "vertices": 330,
+      "triangles": 632
+    },
+    {
+      "node": "Trochlear nerve (IV).r",
+      "source_object": "Trochlear nerve (IV).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "NerveCN4"
+      ],
+      "laterality": "right",
+      "vertices": 330,
+      "triangles": 632
+    },
+    {
+      "node": "Vagus nerve (X).l",
+      "source_object": "Vagus nerve (X).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk",
+        "Vagus nerve (X)"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "NerveCN10"
+      ],
+      "laterality": "left",
+      "vertices": 1326,
+      "triangles": 2456
+    },
+    {
+      "node": "Vagus nerve (X).r",
+      "source_object": "Vagus nerve (X).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk",
+        "Vagus nerve (X)"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "NerveCN10"
+      ],
+      "laterality": "right",
+      "vertices": 4170,
+      "triangles": 7752
+    },
+    {
+      "node": "Vertebral artery.l",
+      "source_object": "Vertebral artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Neck",
+        "Systemic arteries",
+        "Vertebral artery'"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 414,
+      "triangles": 816
+    },
+    {
+      "node": "Vertebral artery.r",
+      "source_object": "Vertebral artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Neck",
+        "Systemic arteries",
+        "Vertebral artery'"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 414,
+      "triangles": 816
+    },
+    {
+      "node": "Vestibulocochlear nerve (VIII).l",
+      "source_object": "Vestibulocochlear nerve (VIII).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Vestibulocochlear nerve (VIII)"
+      ],
+      "source_materials": [
+        "Nerve-8"
+      ],
+      "tissues": [
+        "NerveCN8"
+      ],
+      "laterality": "left",
+      "vertices": 180,
+      "triangles": 304
+    },
+    {
+      "node": "Vestibulocochlear nerve (VIII).r",
+      "source_object": "Vestibulocochlear nerve (VIII).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Vestibulocochlear nerve (VIII)"
+      ],
+      "source_materials": [
+        "Nerve-8"
+      ],
+      "tissues": [
+        "NerveCN8"
+      ],
+      "laterality": "right",
+      "vertices": 180,
+      "triangles": 304
+    },
+    {
+      "node": "Vomer",
+      "source_object": "Vomer",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-1"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 514,
+      "triangles": 1022
+    },
+    {
+      "node": "Zygomatic bone.l",
+      "source_object": "Zygomatic bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-8",
+        "Suture-1",
+        "Suture-3",
+        "Suture-4",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 666,
+      "triangles": 1328
+    },
+    {
+      "node": "Zygomatic bone.r",
+      "source_object": "Zygomatic bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-8",
+        "Suture-1",
+        "Suture-3",
+        "Suture-4",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 666,
+      "triangles": 1328
+    },
+    {
+      "node": "Zygomaticus major muscle.l",
+      "source_object": "Zygomaticus major muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 397,
+      "triangles": 798
+    },
+    {
+      "node": "Zygomaticus major muscle.r",
+      "source_object": "Zygomaticus major muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 397,
+      "triangles": 798
+    },
+    {
+      "node": "Zygomaticus minor muscle.l",
+      "source_object": "Zygomaticus minor muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 218,
+      "triangles": 432
+    },
+    {
+      "node": "Zygomaticus minor muscle.r",
+      "source_object": "Zygomaticus minor muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 218,
+      "triangles": 432
+    }
+  ]
+}
