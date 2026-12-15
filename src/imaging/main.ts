@@ -49,12 +49,15 @@ const heartWindows = (doc: VesselDoc) => [
 ];
 /** Dental cone-beam CT: enamel is far brighter than bone, and there is no lung or chest to look at. */
 const DENTAL_WINDOWS = [{ id: "teeth", name: "Teeth", width: 3400, centre: 1100 }, { id: "bone", name: "Bone", width: 2400, centre: 600 }, { id: "metal", name: "Fillings and crowns", width: 1600, centre: 2300 }, { id: "soft", name: "Soft tissue", width: 800, centre: 50 }];
+/** Head CT: the brain window shows grey and white matter, the wider one shows blood next to the skull, and the
+ *  bone window is wide enough for the thin bones of the skull base. */
+const HEAD_WINDOWS = [{ id: "brain", name: "Brain", width: 80, centre: 40 }, { id: "subdural", name: "Blood next to skull", width: 200, centre: 75 }, { id: "bone", name: "Bone", width: 2800, centre: 600 }, { id: "arteries", name: "Contrast arteries", width: 500, centre: 150 }, CT_WINDOWS[1]];
 /** CT has fixed Hounsfield windows. MR signal has no fixed scale: the export's window (1st to 99.5th percentile of
  *  the body) and a narrower one for soft tissue contrast; window/level drag does the rest. */
 function windowsFor(exp: CaseExport, vessels: VesselDoc | null, region: string) {
   if (region === "dental") return DENTAL_WINDOWS;
   if (vessels) return heartWindows(vessels);
-  if (!isMr(exp)) return CT_WINDOWS;
+  if (!isMr(exp)) return region === "head" ? HEAD_WINDOWS : CT_WINDOWS;
   const w = exp.image.window;
   return [
     { id: "auto", name: "Full range", width: w.width, centre: w.centre },
@@ -554,7 +557,7 @@ function renderInfo(rec: (typeof registry.cases)[number], ds: (typeof registry.d
       isMr(exp) ? h("li", {}, `${(rec.series.find((s) => s.modality !== "SEG") as { acquisition_plane?: Plane }).acquisition_plane
         ? "One MRI series, acquired as thick slices tilted to the anatomy. It is shown only in the plane it was acquired in: the other planes cannot be rebuilt from thick 2D slices."
         : "One 3D MRI series with thin slices, so all three planes can be shown."} ${exp.table.length
-        ? rec.region === "neck" ? "Only a few structures have masks: the rest are draft hand labels." : "Only the bones have masks: muscles, tendons and ligaments need hand annotations."
+        ? rec.region === "neck" || rec.region === "head" ? "Only a few structures have masks: the rest are draft hand labels." : "Only the bones have masks: muscles, tendons and ligaments need hand annotations."
         : "The MRI model has no masks for this region, so every structure needs a hand annotation."}`) : null,
       h("li", {}, "The 3D atlas model is a different (generic) body. Matching names link the two; the shapes and positions are not registered to this patient (spec 5.3)."),
     ),

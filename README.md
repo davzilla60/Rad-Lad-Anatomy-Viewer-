@@ -73,6 +73,10 @@ python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startu
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/abdomen.json --bodyparts3d ../sources/bp3d/obj
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/dental.json
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/neck.json
+# petrous temporal bone (OpenEar specimen ZETA, CC BY 4.0; PLY files taken from ZETA.zip into local/sources/openear-zeta)
+"/c/Program Files/Blender Foundation/Blender 5.3/blender.exe" -b --python scripts/blender/build_openear.py -- --source local/sources/openear-zeta --config scripts/blender/configs/petrous-temporal.json --repo .
+# head (skull and brain): needs the same BodyParts3D folder for the insula
+python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/head.json --bodyparts3d ../sources/bp3d/obj
 # thorax and heart (heart.json): need the same BodyParts3D folder
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/thorax.json --bodyparts3d ../sources/bp3d/obj
 # or with an installed Blender: blender -b --factory-startup --python scripts/blender/extract_region.py -- --source ... --config ...

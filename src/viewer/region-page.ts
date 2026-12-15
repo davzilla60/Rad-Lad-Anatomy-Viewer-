@@ -79,7 +79,7 @@ export class RegionPage {
           this.vis.commit(() => others.forEach((s) => this.vis.systemsOff.add(s)));
         } else toast(`System "${state.system}" has no structures in this region.`);
       } else this.applyDefaultSystems();
-      viewer.frame(this.bothNodes(region.viewer.focus), state.view ?? region.viewer.view ?? "anterior", false, 0.05);
+      viewer.frame(this.bothNodes(region.viewer.focus), state.view ?? region.viewer.view ?? "anterior", false, region.viewer.min_radius ?? 0.05);
     }
     if (state.labels !== undefined) this.labels = state.labels;
     if (state.clip) this.setClip(state.clip);
@@ -95,7 +95,7 @@ export class RegionPage {
         if (region.viewer.both_sides && !state.preset && !state.isolate) this.setFaded(true);
         this.select(requested.id, false);
         if (state.isolate) this.vis.isolate([requested.id]);
-        viewer.frame(this.focusNodes([requested.id]), state.view ?? undefined, false, 0.045);
+        viewer.frame(this.focusNodes([requested.id]), state.view ?? undefined, false, region.viewer.min_radius ?? 0.045);
       } else toast(`Structure "${state.structure}" is not available in this view.`);
     }
     this.renderSidebarState();
@@ -207,7 +207,7 @@ export class RegionPage {
   }
 
   focusSelected() {
-    if (this.selected) this.app.viewer.frame(this.focusNodes([this.selected]), undefined, true, 0.045);
+    if (this.selected) this.app.viewer.frame(this.focusNodes([this.selected]), undefined, true, this.region.viewer?.min_radius ?? 0.045);
   }
   isolateSelected() { if (this.selected) { this.vis.isolate([this.selected]); this.focusSelected(); this.app.replaceUrl(); } }
   hideSelected() { if (this.selected) { const id = this.selected; this.select(null); this.vis.hide([id]); } }
@@ -234,7 +234,7 @@ export class RegionPage {
     for (const [cid, op] of Object.entries(p.opacity ?? {})) for (const n of this.bothNodes([cid])) v.setOpacity(n, op);
     this.labels = p.labels ?? this.labels;
     this.setClip(p.clipping ? { plane: p.clipping.plane, position: p.clipping.position, flip: !!p.clipping.flip, tilt: p.clipping.tilt ?? 0 } : null);
-    v.frame(this.bothNodes(p.focus ?? p.isolate ?? []), p.view ?? "anterior", push, 0.05);
+    v.frame(this.bothNodes(p.focus ?? p.isolate ?? []), p.view ?? "anterior", push, this.region.viewer?.min_radius ?? 0.05);
     if (p.selected) this.select(p.selected, false); else this.select(null, false);
     this.applyVisibility();
     if (push) this.app.pushUrl();
@@ -320,7 +320,7 @@ export class RegionPage {
     const presetsTitle = this.region.viewer?.presets_title;
     const presetPanel = presets.length ? h("section", { class: "panel" }, h("h2", {}, presetsTitle ?? "Presets"),
       h("div", { class: "chip-row" },
-        presetsTitle ? h("button", { type: "button", class: "chip", "data-preset": "", onclick: () => this.resetAll() }, `Whole ${this.region.name.toLowerCase()}`) : "",
+        presetsTitle ? h("button", { type: "button", class: "chip", "data-preset": "", onclick: () => this.resetAll() }, `Whole ${this.region.name.split(" ").map((w) => (/^[A-Z]{2,}$/.test(w) ? w : w.toLowerCase())).join(" ")}`) : "",
         presets.map((p) => h("button", { type: "button", class: "chip", "data-preset": p.id, title: p.description ?? p.name, onclick: () => this.applyPreset(p.id) }, p.name)))) : null;
 
     this.els.dissection = h("section", { class: "panel", id: "dissection-panel" }, h("h2", {}, "Virtual dissection"),
@@ -379,7 +379,7 @@ export class RegionPage {
     this.applyDefaultSystems();
     this.setClip(null);
     this.select(null, false);
-    v.frame(this.bothNodes(this.region.viewer!.focus), this.region.viewer!.view ?? "anterior", true, 0.05);
+    v.frame(this.bothNodes(this.region.viewer!.focus), this.region.viewer!.view ?? "anterior", true, this.region.viewer!.min_radius ?? 0.05);
     this.app.pushUrl();
   }
 

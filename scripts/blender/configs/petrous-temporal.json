@@ -1,0 +1,38 @@
+{
+  "id": "petrous-temporal",
+  "description": "Petrous temporal bone and internal acoustic meatus: one right temporal bone from the OpenEar library (specimen ZETA), with the inner ear, the three ear bones, the eardrum, the ear canal, the facial, chorda tympani and cochleovestibular nerves, the internal carotid artery and the sigmoid sinus with nearby dura.",
+  "output": "assets/models/regions/petrous-temporal.glb",
+  "source": "src-openear",
+  "source_note": "OpenEar library, specimen ZETA (ZETA.zip, folder 07_3D_Models), Zenodo record 1473724",
+  "reference_body": "openear-zeta",
+  "laterality": "right",
+  "axes": {
+    "medial": [2, 1],
+    "anterior": [0, 1],
+    "superior": [1, -1]
+  },
+  "axes_note": "Worked out from the structures (15 December 2026): the ear canal lies at low z and the cochleovestibular nerve at high z (so +z is medial); the malleus handle and the descending facial nerve run along +y (inferior); the malleus and carotid lie at higher x than the incus and vestibule (so +x is anterior). The specimen was not scanned square to the skull, so the model is only roughly upright.",
+  "centre_mm": [21.0, 22.0, 37.0],
+  "extra_tissue_colours": {
+    "Labyrinth": [0.40, 0.72, 0.90, 1.0],
+    "Cochlea": [0.30, 0.55, 0.92, 1.0],
+    "Ossicle": [0.95, 0.86, 0.55, 1.0],
+    "EarCanal": [0.85, 0.66, 0.58, 1.0],
+    "Eardrum": [0.86, 0.80, 0.66, 1.0]
+  },
+  "structures": [
+    {"file": "07_3D_Models__01_Scala Tympani.ply", "source_id": "ZETA/07_3D_Models/01_Scala Tympani.ply", "name": "Scala tympani of cochlea", "tissue": "Cochlea", "kind": "inner-ear-part", "system": "sensory"},
+    {"file": "07_3D_Models__02_Scala Vestibuli.ply", "source_id": "ZETA/07_3D_Models/02_Scala Vestibuli.ply", "name": "Scala vestibuli, vestibule and semicircular canals", "tissue": "Labyrinth", "kind": "inner-ear-part", "system": "sensory"},
+    {"file": "07_3D_Models__03_Malleus.ply", "source_id": "ZETA/07_3D_Models/03_Malleus.ply", "name": "Malleus", "tissue": "Ossicle", "kind": "ossicle", "system": "sensory"},
+    {"file": "07_3D_Models__04_Incus.ply", "source_id": "ZETA/07_3D_Models/04_Incus.ply", "name": "Incus", "tissue": "Ossicle", "kind": "ossicle", "system": "sensory"},
+    {"file": "07_3D_Models__05_Stapes.ply", "source_id": "ZETA/07_3D_Models/05_Stapes.ply", "name": "Stapes", "tissue": "Ossicle", "kind": "ossicle", "system": "sensory"},
+    {"file": "07_3D_Models__09_Tympanic Membrane.ply", "source_id": "ZETA/07_3D_Models/09_Tympanic Membrane.ply", "name": "Tympanic membrane", "tissue": "Eardrum", "kind": "membrane", "system": "sensory"},
+    {"file": "07_3D_Models__10_External Auditory Canal.ply", "source_id": "ZETA/07_3D_Models/10_External Auditory Canal.ply", "name": "External acoustic meatus", "tissue": "EarCanal", "kind": "canal", "system": "sensory"},
+    {"file": "07_3D_Models__06_Facial Nerve.ply", "source_id": "ZETA/07_3D_Models/06_Facial Nerve.ply", "name": "Facial nerve in the temporal bone", "concept_id": "facial-nerve-vii", "tissue": "Nerve", "kind": "nerve", "system": "nervous-peripheral"},
+    {"file": "07_3D_Models__07_Chorda Tympani.ply", "source_id": "ZETA/07_3D_Models/07_Chorda Tympani.ply", "name": "Chorda tympani", "tissue": "Nerve", "kind": "nerve", "system": "nervous-peripheral"},
+    {"file": "07_3D_Models__08_Cochleovestibular Nerve.ply", "source_id": "ZETA/07_3D_Models/08_Cochleovestibular Nerve.ply", "name": "Cochleovestibular nerve in the internal acoustic meatus", "concept_id": "vestibulocochlear-nerve-viii", "tissue": "Nerve", "kind": "nerve", "system": "nervous-peripheral"},
+    {"file": "07_3D_Models__12_Carotis Interna.ply", "source_id": "ZETA/07_3D_Models/12_Carotis Interna.ply", "name": "Internal carotid artery in the carotid canal", "concept_id": "internal-carotid-artery", "tissue": "Artery", "kind": "artery", "system": "cardiovascular-arterial"},
+    {"file": "07_3D_Models__11_Sinus Dura.ply", "source_id": "ZETA/07_3D_Models/11_Sinus Dura.ply", "name": "Sigmoid sinus with the dura of the middle and posterior fossae", "tissue": "Vein", "kind": "vein", "system": "cardiovascular-venous", "max_triangles": 40000},
+    {"file": "07_3D_Models__Bone.ply", "source_id": "ZETA/07_3D_Models/Bone.ply", "name": "Temporal bone (petrous and mastoid parts)", "concept_id": "temporal-bone", "tissue": "Bone", "kind": "bone", "system": "skeletal", "max_triangles": 250000}
+  ]
+}

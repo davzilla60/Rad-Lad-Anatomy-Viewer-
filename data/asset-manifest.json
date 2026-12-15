@@ -59,6 +59,46 @@
       "publication_status": "not-publishable"
     },
     {
+      "id": "src-brain-for-blender",
+      "title": "Brain for Blender (brain surface meshes inside Z-Anatomy)",
+      "type": "source-3d-model",
+      "role": "upstream-source",
+      "distributed": false,
+      "author": "Anderson M. Winkler",
+      "copyright_holder": "Anderson M. Winkler",
+      "source_url": "https://brainder.org/research/brain-for-blender/",
+      "repository": null,
+      "version": "As incorporated in Z-Anatomy",
+      "doi": null,
+      "licence": "CC-BY-SA-3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "copyright_notice": "Brain for Blender, (c) Anderson Winkler, CC BY-SA 3.0 Unported",
+      "required_attribution": "Brain for Blender - Anderson Winkler, brainder.org - CC BY-SA 3.0",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution",
+        "ShareAlike (adaptations may use a later version of the licence)",
+        "Indicate changes"
+      ],
+      "additional_terms": "Z-Anatomy credits \"Brainder\" to the University of Washington and gives no licence; the author's own page states CC BY-SA 3.0.",
+      "evidence": [
+        "licenses/z-anatomy/License.txt"
+      ],
+      "files": [],
+      "derived_from": [],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-15",
+        "reviewer": null,
+        "notes": "Licence read on the author's page by Claude. The link to Z-Anatomy rests on the credit in License.txt and the Destrieux region names. Requires Rad-Lad reviewer sign-off."
+      },
+      "publication_status": "not-publishable"
+    },
+    {
       "id": "src-bodyparts3d-4.0",
       "title": "BodyParts3D 4.0 original meshes (kidneys, adrenals, ureters, renal arteries, stomach, jejunum, ileum, two heart valve leaflets)",
       "type": "source-3d-atlas",
@@ -81,6 +121,54 @@
       "files": [{ "path": "partof_BP3D_4.0_obj_99.zip", "sha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11" }],
       "derived_from": [],
       "verification": { "status": "Under review", "date": "2026-12-13", "reviewer": null, "notes": "Licence page read by Claude. Requires Rad-Lad reviewer sign-off." },
+      "publication_status": "not-publishable"
+    },
+    {
+      "id": "src-openear",
+      "title": "OpenEar library: 3D models, segmentation and cone-beam CT of human temporal bones (specimen ZETA used)",
+      "type": "source-3d-atlas",
+      "role": "source",
+      "distributed": false,
+      "author": "Daniel Manuel Sieber, Peter Erfurt, Samuel John, Gabriel Ribeiro dos Santos, Daniel Schurzig, Mads Sølvsten Sørensen, Thomas Lenarz",
+      "copyright_holder": "The dataset authors (MED-EL, Hannover Medical School, HörSys, Rigshospitalet)",
+      "source_url": "https://zenodo.org/records/1473724",
+      "repository": "Zenodo record 1473724 (version 2, published 8 January 2019); single files taken from ZETA.zip by HTTP range requests, the rest of the zip not downloaded",
+      "version": "v2",
+      "doi": "10.5281/zenodo.1473724",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_notice": null,
+      "required_attribution": "OpenEar library, Sieber D, Erfurt P, John S, Ribeiro dos Santos G, Schurzig D, Sørensen MS, Lenarz T. The OpenEar library of 3D models of the human temporal bone based on computed tomography and micro-slicing. Sci Data 6, 180297 (2019), doi:10.1038/sdata.2018.297. Dataset: Zenodo, doi:10.5281/zenodo.1473724 (CC BY 4.0).",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution and citation of the Scientific Data paper",
+        "Indicate changes",
+        "No additional restrictions on recipients"
+      ],
+      "additional_terms": "Licence read on the Zenodo record (15 December 2026), which names the Scientific Data paper as the dataset's description. No other terms are stated. The specimen is a donated human temporal bone; the paper describes it as anonymised body-donor material.",
+      "contents": "ZETA: a right temporal bone. Used: the 12 structure models and the bone surface (07_3D_Models, PLY, mm), the 13-structure segmentation (06_Segmentation/Segmentation.seg.nrrd, 0.125 mm) and the registered cone-beam CT (05_Registred_Slicer_Volumes/CBCT_Unembedded.nrrd).",
+      "evidence": [
+        "provenance/derived/petrous-temporal.json",
+        "provenance/imaging/README.md"
+      ],
+      "files": [
+        {
+          "path": "(local, git-ignored) local/sources/openear-zeta/ (single files from ZETA.zip, named <folder>__<file>)",
+          "sha256": "SEE provenance/derived/petrous-temporal.json and data/imaging/datasets.json",
+          "note": "Downloaded 15 December 2026 with the owner's approval."
+        }
+      ],
+      "derived_from": [],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-15",
+        "reviewer": null,
+        "notes": "Licence and citation read on the Zenodo record by Claude. Requires Rad-Lad reviewer sign-off."
+      },
       "publication_status": "not-publishable"
     },
     {
@@ -723,6 +811,118 @@
       "publication_status": "preview-only"
     },
     {
+      "id": "rl-model-head",
+      "title": "Rad-Lad head model: skull, brain, ventricles, cranial nerves, brain arteries and venous sinuses (GLB)",
+      "type": "derived-3d-model",
+      "role": "derived",
+      "distributed": true,
+      "author": "Rad-Lad (derived from Z-Anatomy / BodyParts3D)",
+      "copyright_holder": "Z-Anatomy contributors, DBCLS, Anderson Winkler and University of Dundee (CAHID); Rad-Lad modifications",
+      "source_url": null,
+      "repository": "this repository",
+      "version": "0.1.0",
+      "doi": null,
+      "licence": "CC-BY-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "Derived from Z-Anatomy (CC BY-SA 4.0), BodyParts3D (DBCLS, CC BY-SA 2.1 JP) and BodyParts3D 4.0 (DBCLS, CC BY 4.0). Brain surface: Brain for Blender, (c) Anderson Winkler (CC BY-SA 3.0). Cranial nerves: University of Dundee, CAHID (CC BY 4.0). Modified by Rad-Lad. Distributed under CC BY-SA 4.0.",
+      "required_attribution": "Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0; BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan; BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution 4.0 International; Brain for Blender - Anderson Winkler, brainder.org - CC BY-SA 3.0; Cranial Nerves and Foramina - University of Dundee, CAHID - CC BY 4.0; modified by Rad-Lad",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution",
+        "ShareAlike (this file and any adaptation stay CC BY-SA 4.0)",
+        "Indicate changes"
+      ],
+      "modifications": [
+        "Selected structures from Z-Anatomy by name (scripts/blender/configs/head.json): skull, air sinuses, brain surface, deep grey matter, ventricles, brainstem, cerebellum, dural folds, pituitary, cranial nerves, brain arteries and venous sinuses",
+        "Insula added from BodyParts3D 4.0 (moved and scaled onto the Z-Anatomy head), because the atlas lacks it",
+        "Structure names corrected or put into plain terms; the atlas names kept as source ids",
+        "Modifiers evaluated (subdivision capped at level 1; curve resolution reduced) and world transforms baked",
+        "Original materials replaced with simple tissue colours",
+        "Exported to GLB (Y-up); no other geometric editing"
+      ],
+      "evidence": [
+        "provenance/derived/head.json",
+        "scripts/blender/extract_region.py"
+      ],
+      "files": [
+        {
+          "path": "assets/models/regions/head.glb",
+          "sha256": "SEE_SIDECAR"
+        }
+      ],
+      "derived_from": [
+        "src-zanatomy-template",
+        "src-bodyparts3d",
+        "src-bodyparts3d-4.0",
+        "src-brain-for-blender",
+        "x-dundee-cranial-nerves"
+      ],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-15",
+        "reviewer": null,
+        "notes": "Origin of the brain parts checked on 15 December 2026 by comparing shapes with BodyParts3D 4.0: skull, pons, midbrain, medulla, ventricles, hippocampus, hypothalamus, pituitary and pineal match it (median under 0.7 mm). The brain surface is cut up and named by the Destrieux atlas, as in Brain for Blender; not compared file by file. The other deep parts (thalamus, caudate, putamen, globus pallidus, amygdala, corpus callosum, fornix, cerebellar lobules) have no separate credit in License.txt and are taken under its general CC BY-SA 4.0. Left out: the \"White matter of telencephalon\" mesh (University of Washington, licence unclear) and the Dundee inner ear. The left and right halves of the brain are mirror copies. The atlas has no anterior cingulate, subcallosal or polar temporal pieces, no subthalamic nucleus, substantia nigra, middle or inferior cerebellar peduncle, great cerebral vein or cortical veins; the M2 and M3 arteries exist on the left only."
+      },
+      "publication_status": "preview-only"
+    },
+    {
+      "id": "rl-model-petrous-temporal",
+      "title": "Rad-Lad petrous temporal bone model: inner ear, ear bones, eardrum, ear canal, facial and cochleovestibular nerves, carotid and sigmoid sinus (GLB)",
+      "type": "derived-3d-model",
+      "role": "derived",
+      "distributed": true,
+      "author": "Rad-Lad (derived from the OpenEar library, specimen ZETA)",
+      "copyright_holder": "The OpenEar authors; Rad-Lad modifications",
+      "source_url": null,
+      "repository": "this repository",
+      "version": "0.1.0",
+      "doi": null,
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_notice": "Derived from the OpenEar library (Sieber et al., CC BY 4.0). Modified by Rad-Lad. Distributed under CC BY 4.0.",
+      "required_attribution": "Derived from the OpenEar library, Sieber D, Erfurt P, John S, Ribeiro dos Santos G, Schurzig D, Sørensen MS, Lenarz T. The OpenEar library of 3D models of the human temporal bone based on computed tomography and micro-slicing. Sci Data 6, 180297 (2019), doi:10.1038/sdata.2018.297. Dataset: Zenodo, doi:10.5281/zenodo.1473724 (CC BY 4.0). Modified by Rad-Lad: turned to face the viewer, centred, the bone and dura surfaces thinned, tissue colours added.",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution and citation",
+        "Indicate changes"
+      ],
+      "modifications": [
+        "Took 13 surfaces of specimen ZETA (scripts/blender/configs/petrous-temporal.json)",
+        "Turned from the scanner frame to face like the rest of the app (a rotation by right angles, worked out from the structures) and centred near the cochlea; mm converted to metres",
+        "Bone surface thinned from 7.1 million to 250,000 triangles and the sinus and dura surface from 101,000 to 40,000 (Blender decimate); the other surfaces unchanged",
+        "Simple tissue colours; exported to GLB (Y-up)",
+        "The OpenEar 'Scala Vestibuli' surface also holds the vestibule and semicircular canals, and is named so"
+      ],
+      "evidence": [
+        "provenance/derived/petrous-temporal.json",
+        "scripts/blender/build_openear.py"
+      ],
+      "files": [
+        {
+          "path": "assets/models/regions/petrous-temporal.glb",
+          "sha256": "SEE_SIDECAR"
+        }
+      ],
+      "derived_from": [
+        "src-openear"
+      ],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-15",
+        "reviewer": null,
+        "notes": "Nothing from Z-Anatomy, so none of its restricted (Dundee inner ear) parts. Anatomy, side and naming review pending; the model is one specimen and only roughly upright."
+      },
+      "publication_status": "not-publishable"
+    },
+    {
       "id": "rl-model-body-hub",
       "title": "Rad-Lad full-body navigation model (GLB, skin-region patches)",
       "type": "derived-3d-model",
@@ -838,7 +1038,7 @@
     },
     {
       "id": "x-uw-brain",
-      "title": "'Brainder' and 'White matter' models - University of Washington (inside Z-Anatomy)",
+      "title": "'White matter' model - University of Washington (inside Z-Anatomy)",
       "type": "source-3d-model",
       "role": "excluded",
       "distributed": false,
@@ -848,7 +1048,7 @@
       "evidence": ["licenses/z-anatomy/License.txt"],
       "files": [],
       "derived_from": [],
-      "verification": { "status": "Unverified", "date": "2026-12-05", "reviewer": null, "notes": "Licence not stated in Z-Anatomy License.txt. Do not export brain structures until verified." },
+      "verification": { "status": "Unverified", "date": "2026-12-05", "reviewer": null, "notes": "Licence not stated in Z-Anatomy License.txt. The mesh \"White matter of telencephalon\" is left out of every model. The \"Brainder\" brain surface has its own entry (src-brain-for-blender)." },
       "publication_status": "not-publishable"
     },
     {
@@ -1100,6 +1300,55 @@
         "date": "2026-12-15",
         "reviewer": null,
         "notes": "Licence read from the Zenodo record. Outstanding: privacy sign-off, mirror against Zenodo, left and right, named reviewer."
+      },
+      "publication_status": "not-publishable"
+    },
+    {
+      "id": "p2-openear-zeta-cbct",
+      "title": "OpenEar specimen ZETA: cone-beam CT of a right temporal bone with its 13-structure segmentation",
+      "type": "imaging-dataset",
+      "role": "phase-2-quarantine",
+      "distributed": false,
+      "author": "Daniel Manuel Sieber, Peter Erfurt, Samuel John, Gabriel Ribeiro dos Santos, Daniel Schurzig, Mads Sølvsten Sørensen, Thomas Lenarz",
+      "copyright_holder": "The dataset authors (MED-EL, Hannover Medical School, HörSys, Rigshospitalet)",
+      "source_url": "https://zenodo.org/records/1473724",
+      "repository": "Zenodo record 1473724 (version 2, published 8 January 2019); single files taken from ZETA.zip by HTTP range requests, the rest of the zip not downloaded",
+      "version": "v2",
+      "doi": "10.5281/zenodo.1473724",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_notice": null,
+      "required_attribution": "OpenEar library, Sieber D, Erfurt P, John S, Ribeiro dos Santos G, Schurzig D, Sørensen MS, Lenarz T. The OpenEar library of 3D models of the human temporal bone based on computed tomography and micro-slicing. Sci Data 6, 180297 (2019), doi:10.1038/sdata.2018.297. Dataset: Zenodo, doi:10.5281/zenodo.1473724 (CC BY 4.0). Changes: turned to anatomical axes, cut to the inner ear, segmentation resampled to the CT grid.",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution and citation",
+        "Indicate changes",
+        "No additional restrictions on recipients"
+      ],
+      "additional_terms": "Licence read on the Zenodo record (15 December 2026), which names the Scientific Data paper as the dataset's description. No other terms are stated. The specimen is a donated human temporal bone; the paper describes it as anonymised body-donor material.",
+      "contents": "Cone-beam CT of the ZETA specimen registered to the segmentation (05_Registred_Slicer_Volumes/CBCT_Unembedded.nrrd) and the segmentation itself.",
+      "evidence": [
+        "provenance/imaging/README.md",
+        "data/imaging/datasets.json (case ptb-ct-openear-zeta)"
+      ],
+      "files": [
+        {
+          "path": "(local, git-ignored) local/sources/openear-zeta/",
+          "sha256": "SEE data/imaging/datasets.json"
+        }
+      ],
+      "derived_from": [
+        "src-openear"
+      ],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-15",
+        "reviewer": null,
+        "notes": "Licence read from the Zenodo record. Outstanding: named reviewer for the labels."
       },
       "publication_status": "not-publishable"
     },

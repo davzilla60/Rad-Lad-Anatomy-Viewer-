@@ -659,3 +659,39 @@ X-rays (records in `data/imaging/radiographs.json`):
 Downloaded but not used: ten more CSXA side views (nothing wrong with them; the two above show the airway best) and three more Commons films (side, lower side and open-mouth views, better suited to a cervical spine section).
 
 Left unlabelled for the reviewer: a small very bright spot in or next to the left vocal cord on s1220, and rounded bright areas in the lower right parotid gland on s0451.
+
+## Head imaging
+
+| Case | Source | Study |
+| --- | --- | --- |
+| `head-ct-ts-s0103` | TotalSegmentator CT v2.0.1 (CC BY 4.0) | Head CT without contrast, 41 M |
+| `head-cta-ts-s0289` | TotalSegmentator CT v2.0.1 (CC BY 4.0) | CT angiogram of the head, 55 F |
+| `head-mri-ts-s0594` | TotalSegmentator MRI v3.0.0 | 3D T1, 31 M |
+| `head-mri-ts-s0054` | TotalSegmentator MRI v3.0.0 | T2 axial, 50 M |
+| `head-mri-ts-s0537` | TotalSegmentator MRI v3.0.0 | 3D FLAIR, 43 M |
+
+The image files stay in the git-ignored `local/` folder. How each case was chosen, its crop and its open points are in `data/imaging/datasets.json`; the draft labels are in `data/imaging/annotations/`. The faces were blurred by the dataset.
+
+Left unlabelled for the reviewer, on s0103: the fluid spaces over the right side of the brain look slightly wider than on the left, and the right maxillary sinus is partly filled. Dental metal causes streaks low in the face. Calcified pineal gland and choroid plexus are labelled as common normal findings.
+
+X-rays (records in `data/imaging/radiographs.json`):
+
+| Case | Source | Licence |
+| --- | --- | --- |
+| `head-xr-lat-1` | Wikimedia Commons, "X-Ray Skull.jpg" (Mnolf; a photograph of a film) | CC BY-SA 3.0 |
+| `head-xr-om-1` | Wikimedia Commons, "Paranasal sinuses radiograph occipitomental projection.jpg" (Ptrump16) | CC BY-SA 4.0 |
+
+Downloaded but not used: "Caldwell-view-angled-skull-pa-radiograph.jpg" turned out to be a diagram, not an X-ray. No Towne view was found.
+
+## Petrous temporal bone and IAM imaging
+
+| Case | Source | Study |
+| --- | --- | --- |
+| `ptb-ct-openear-zeta` | OpenEar library, specimen ZETA (CC BY 4.0) | Cone-beam CT of one donated right temporal bone, with the dataset's own outlines of 12 structures |
+| `ptb-mri-ts-s0054` | TotalSegmentator MRI v3.0.0 | The T2 head study also used in Skull and brain, cut to the skull base at the level of both IAMs |
+
+**Citation (required by the CC BY 4.0 licence):** Sieber D, Erfurt P, John S, Ribeiro dos Santos G, Schurzig D, Sørensen MS, Lenarz T. The OpenEar library of 3D models of the human temporal bone based on computed tomography and micro-slicing. *Scientific Data* 6, 180297 (2019), [doi:10.1038/sdata.2018.297](https://doi.org/10.1038/sdata.2018.297). Dataset: [Zenodo record 1473724](https://zenodo.org/records/1473724), doi:10.5281/zenodo.1473724.
+
+Only single files were taken out of `ZETA.zip` (3.87 GB) by HTTP range requests, with the owner's approval (15 December 2026): the 12 structure surfaces and the bone surface (`07_3D_Models`), the segmentation (`06_Segmentation/Segmentation.seg.nrrd`) and the registered cone-beam CT (`05_Registred_Slicer_Volumes/CBCT_Unembedded.nrrd`). They are in the git-ignored `local/sources/openear-zeta/`. `scripts/imaging/openear_to_nifti.py` (config `scripts/imaging/openear-zeta.json`) cuts the CT to the inner and middle ear, turns its axes to match the body (the specimen was scanned at an angle, so the planes are only roughly axial, coronal and sagittal) and puts the dataset's outlines on the CT grid as labels. The outlines were made by the dataset's authors; the label names and text are Rad-Lad's draft.
+
+The MRI is a routine 3 mm brain T2, not a thin-slice IAM study, so the nerves inside the IAM are not seen apart. Its labels are AI drafts marked "probable".

@@ -629,6 +629,26 @@ limited to what a named reviewer approved.
 - **X-ray page (all regions):** name labels now sit in the empty space beside the film where there is room, and a stray "null" in the Labels panel is gone.
 - All labels on the scans and X-rays are AI drafts and have not been checked by a radiologist.
 
+## Step 31: skull and brain (15 December 2026)
+
+- **3D:** `head.glb` (414 objects, about 790,000 triangles) with 18 views: skull, skull base, sinuses, brain lobes, brain from above and below, midline, deep grey matter, ventricles, memory structures, brainstem, cranial nerves, circle of Willis, brain arteries, venous sinuses, dura, pituitary, and a bone view that matches a head CT.
+- **Licences:** the cortex in Z-Anatomy uses the Destrieux names of "Brain for Blender" (Anderson Winkler, CC BY-SA 3.0), now its own source record. The atlas's "White matter" mesh (University of Washington, licence not stated) is left out of every model. Inner-ear parts stay out; the vestibulocochlear nerve stays in.
+- **Fixes in the atlas:** its "Insula" object is really the subcentral gyrus, so it was renamed and the real insula added from BodyParts3D. The deep grey nuclei have their own colours.
+- **Missing from the atlas:** anterior cingulate, subcallosal and temporal pole pieces of the cortex, subthalamic nucleus, substantia nigra, middle and inferior cerebellar peduncles, great cerebral vein, cortical veins and the maxillary sinus. The M2 and M3 branches of the middle cerebral artery are on the left only.
+- **CT:** `head-ct-ts-s0103` (no contrast, 41 M, 29 draft labels) and `head-cta-ts-s0289` (angiogram, 55 F, 18 draft labels).
+- **MRI:** `head-mri-ts-s0594` (3D T1), `head-mri-ts-s0054` (T2) and `head-mri-ts-s0537` (3D FLAIR), 54 draft labels.
+- **X-ray:** a side view of the skull and sinuses and a sinus (Waters) view, both from Wikimedia Commons (CC BY-SA), 18 draft labels.
+- All labels on the scans are AI drafts and have not been checked by a radiologist.
+
+## Step 32: petrous temporal bone and IAM (15 December 2026)
+
+- **Source:** the [OpenEar library](https://zenodo.org/records/1473724) (Sieber et al., *Scientific Data* 6, 180297, 2019, [doi:10.1038/sdata.2018.297](https://doi.org/10.1038/sdata.2018.297); CC BY 4.0), specimen ZETA, a donated right temporal bone. Only the needed files were pulled out of `ZETA.zip`. Z-Anatomy's ear parts may come from the non-commercial Dundee model, so none are used here. The citation is in the in-app sources panel, `ATTRIBUTIONS.md`, the manifest and `provenance/imaging/README.md`.
+- **3D:** `petrous-temporal.glb` (13 structures, about 418,000 triangles, 9 MB, CC BY 4.0) with 5 views: whole specimen, inner ear and IAM, middle ear, facial nerve course, and carotid, sigmoid sinus and dura. It is its own reference body (`openear-zeta`), centred near the cochlea and only roughly upright. Regions can now set a smaller zoom limit (`min_radius`), and models from another body name it in their instance ids.
+- **CT:** `ptb-ct-openear-zeta`, the specimen's cone-beam CT at 0.125 mm, turned to anatomical axes, with the dataset's own outlines of 11 structures as masks and 11 draft labels.
+- **MRI:** `ptb-mri-ts-s0054`, the routine T2 brain study cut to the skull base, with draft labels on both IAMs, cochleae, vestibules and lateral semicircular canals (3 mm slices, so "probable").
+- **Not done:** no X-ray (not used for this area in practice), no thin-slice IAM MRI, and no petrous bone of a living patient on CT.
+- All labels are AI drafts and have not been checked by a radiologist.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

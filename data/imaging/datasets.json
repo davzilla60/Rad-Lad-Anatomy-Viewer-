@@ -1722,6 +1722,176 @@
           "Wisdom teeth (38, 48) and the maxillary sinuses have no structure in the 3D model."
         ]
       }
+    },
+    {
+      "id": "openear-zeta",
+      "title": "OpenEar library, specimen ZETA (Sieber et al., Zenodo 1473724): cone-beam CT of a right temporal bone",
+      "asset": "p2-openear-zeta-cbct",
+      "modality": "CT",
+      "format": "NRRD from the dataset, turned into one NIfTI CT and one multi-label NIfTI mask by scripts/imaging/openear_to_nifti.py",
+      "coordinate_space": "NIfTI world space (mm), turned from the specimen's scanner frame to anatomical axes; the mask shares the CT grid",
+      "label_origin": "the dataset's own segmentation (made by the OpenEar authors), put on the CT grid; names are Rad-Lad's",
+      "review_status": "draft",
+      "label_map": {
+        "note": "Values come from scripts/imaging/openear-zeta.json. The dataset's bone outline (the whole specimen) and its sinus-and-dura outline (a large sheet over the bone) are left out: they would cover the image.",
+        "source_labels": "OpenEar Segmentation.seg.nrrd: 13 binary layers, put into one volume as values 1-12 (bone left out)",
+        "labels": [
+          {
+            "label": "external_auditory_canal",
+            "name": "External acoustic meatus (ear canal)",
+            "source_value": 2,
+            "side": "right",
+            "targets": [
+              {
+                "concept": "external-acoustic-meatus",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "carotis_interna",
+            "name": "Internal carotid artery",
+            "source_value": 3,
+            "side": "right",
+            "targets": [
+              {
+                "concept": "internal-carotid-artery",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "tympanic_membrane",
+            "name": "Tympanic membrane (eardrum)",
+            "source_value": 4,
+            "side": "right",
+            "targets": [
+              {
+                "concept": "tympanic-membrane",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "facial_nerve",
+            "name": "Facial nerve (VII)",
+            "source_value": 5,
+            "side": "right",
+            "targets": [
+              {
+                "concept": "facial-nerve-vii",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "chorda_tympani",
+            "name": "Chorda tympani",
+            "source_value": 6,
+            "side": "right",
+            "targets": [
+              {
+                "concept": "chorda-tympani",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "cochleovestibular_nerve",
+            "name": "Cochleovestibular nerve in the IAM",
+            "source_value": 7,
+            "side": "right",
+            "targets": [
+              {
+                "concept": "vestibulocochlear-nerve-viii",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "scala_vestibuli",
+            "name": "Scala vestibuli, vestibule and semicircular canals",
+            "source_value": 8,
+            "side": "right",
+            "targets": [
+              {
+                "concept": "scala-vestibuli-vestibule-and-semicircular-canals",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "scala_tympani",
+            "name": "Scala tympani of cochlea",
+            "source_value": 9,
+            "side": "right",
+            "targets": [
+              {
+                "concept": "scala-tympani-of-cochlea",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "malleus",
+            "name": "Malleus",
+            "source_value": 10,
+            "side": "right",
+            "targets": [
+              {
+                "concept": "malleus",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "incus",
+            "name": "Incus",
+            "source_value": 11,
+            "side": "right",
+            "targets": [
+              {
+                "concept": "incus",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "stapes",
+            "name": "Stapes",
+            "source_value": 12,
+            "side": "right",
+            "targets": [
+              {
+                "concept": "stapes",
+                "concept_in_model": true,
+                "object_in_model": true
+              }
+            ],
+            "concept_status": "extracted"
+          }
+        ]
+      }
     }
   ],
   "cases": [
@@ -5708,6 +5878,466 @@
       },
       "outstanding": [
         "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "head-ct-ts-s0103",
+      "title": "Head CT without contrast",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s0103",
+      "region": "head",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the head CTs on disk without contrast, seven were compared on axial slices (15 December 2026). s0103 (41 M, trauma protocol, dataset label no_pathology) chosen: the sharpest grey-white contrast and the whole skull from the teeth to the top. Not used: s1408 and s0187 (very noisy), s1150 (large area of abnormal brain on the right), s1194 (18 M, softer), s1011 (head and neck with contrast), s0289 (used for the angiogram).",
+      "meta": {
+        "study_type": "ct polytrauma head",
+        "age": 41,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom definition as+",
+        "kvp": null,
+        "pathology": "no_pathology (dataset label, not a radiologist review)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "7902d36a3aa2becb6b016dc7fdd2120c5b34a67374dea1d5563ae082fc201fa7",
+          "bytes": 4330001,
+          "shape": [178, 178, 117],
+          "spacing_mm": [1.5, 1.5, 1.5],
+          "affine": [[1.5, 0.0, 0.0, -133.2393], [0.0, 1.5, 0.0, 23.7607], [0.0, 0.0, 1.5, -8.5], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, no scaling); no contrast",
+          "start_window": {
+            "width": 80,
+            "centre": 40
+          },
+          "crop": {
+            "voxels": [[25, 155], [15, 175], [0, 117]],
+            "shape": [130, 160, 117],
+            "start_voxel": [64, 72, 53],
+            "start_note": "Opens at the third ventricle, with the basal ganglia and thalami in view.",
+            "note": "Cut to the head: the empty space and the lower neck are left out. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "9a3b1776fff9b321791794b7a7a696e0034d6b119321b47164bde5a5ca71530c",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "Follows the NIfTI orientation; no side marker in the image.",
+        "contrast": "No contrast.",
+        "field_of_view": "Teeth to the top of the skull. Resampled to 1.5 mm by the dataset, so fine detail (small sulci, the optic nerves) is soft.",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The fluid spaces over the right side of the brain look slightly wider than on the left, and the right maxillary sinus is partly filled; neither has been labelled or explained. Dental metal causes streaks low in the face.",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "head-cta-ts-s0289",
+      "title": "CT angiogram of the brain arteries",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s0289",
+      "region": "head",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the 65 head CT angiograms on disk, the ones labelled no_pathology were looked at on axial slices (15 December 2026). s0289 (55 F) chosen: bright arteries, little noise, and it covers the whole head. 1.5 mm grid, so only the larger arteries are sharp.",
+      "meta": {
+        "study_type": "ct angiography head",
+        "age": 55,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom definition as+",
+        "kvp": null,
+        "pathology": "no_pathology (dataset label, not a radiologist review)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "36a4a527fe086355c9837d910015267f9d26bb611826d6cb2d44bba82794fd26",
+          "bytes": 6286390,
+          "shape": [145, 145, 233],
+          "spacing_mm": [1.5, 1.5, 1.5],
+          "affine": [[1.5, 0.0, 0.0, -108.7871], [0.0, 1.5, 0.0, 51.7129], [0.0, 0.0, 1.5, -181.1], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, no scaling); intravenous contrast, arterial phase",
+          "start_window": {
+            "width": 500,
+            "centre": 150
+          },
+          "crop": {
+            "voxels": [[15, 130], [10, 135], [118, 233]],
+            "shape": [115, 125, 115],
+            "start_voxel": [52, 63, 45],
+            "start_note": "Opens at the basilar artery, just below the circle of Willis.",
+            "note": "Cut to the head: the neck, chest and empty space are left out. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "a5cb78bde0c29721fbe155d6239a69fa6059d924a10ce7f1e594cf249e6517d0",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "Follows the NIfTI orientation; no side marker in the image.",
+        "contrast": "Arterial phase: arteries bright; the venous sinuses are partly bright too.",
+        "field_of_view": "The study runs from the chest to the top of the head; cut here to the head. Resampled to 1.5 mm by the dataset.",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Small branches past the first segments are not sharp enough on a 1.5 mm grid to label safely.",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "head-mri-ts-s0594",
+      "title": "3D T1 (grey and white matter)",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0594",
+      "region": "head",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the 'mri head' studies from University Hospital Basel ('usb'), fifteen were compared on axial, coronal and sagittal slices (15 December 2026). One chosen per type: s0594 3D T1 (31 M), s0054 T2 axial (50 M) and s0537 3D FLAIR (43 M). Not used: s0055, s0526, s0575, s0368, s0407 (enlarged ventricles), s0531 (3D T1s), s0410, s0070 (thick-slice FLAIR), s0595 (marked white matter disease), s0508, s0611, s0095 (T2).",
+      "meta": {
+        "study_type": "mri head ohne angio",
+        "age": 31,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra_fit",
+        "scanning_sequence": "GR, IR",
+        "repetition_time_ms": 2300,
+        "echo_time_ms": 1.96,
+        "sequence": "T1-weighted 3D gradient echo with inversion (MPRAGE type, from the header).",
+        "slice_thickness_mm": 1.0,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "test"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "start_layout": "three",
+          "orientation": "RAS, about 3 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "18f20a4424c08ab3f90fc8f4e3f623b91c2716074b375bfb93c3633c0be47c3e",
+          "bytes": 11228437,
+          "shape": [192, 240, 256],
+          "spacing_mm": [1.0, 1.0, 1.0],
+          "affine": [[0.9995, 0.0223, -0.0233, -93.6252], [-0.021, 0.9982, 0.0563, -128.4342], [0.0245, -0.0558, 0.9981, -122.1652], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[15, 185], [20, 235], [55, 256]],
+            "shape": [170, 215, 201],
+            "start_voxel": [85, 84, 85],
+            "start_note": "Opens at the thalami and the third ventricle.",
+            "note": "Cut to the head: the neck below the skull base is left out. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "a6f9491e6011385816334bbe7eb0c1a49604aa848ff211de9d2fd327ac9a2572",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "field_of_view": "Whole head. The face was blurred by the dataset for privacy."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "head-mri-ts-s0054",
+      "title": "T2 (fluid is bright)",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0054",
+      "region": "head",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "See head-mri-ts-s0594: one MRI chosen per type. s0054 is the T2 axial study, where fluid is bright.",
+      "meta": {
+        "study_type": "mri head",
+        "age": 50,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Verio",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 4170,
+        "echo_time_ms": 88,
+        "sequence": "T2-weighted (from TR/TE).",
+        "slice_thickness_mm": 3.0,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "RAS, about 13 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "9db3ec7081f1217cfc8c5378ef958b9d78a69b92d63f31187b086673f25b249c",
+          "bytes": 12484783,
+          "shape": [512, 512, 40],
+          "spacing_mm": [0.4492, 0.4492, 3.6],
+          "affine": [[0.4492, 0.0, 0.0119, -110.9812], [0.0003, 0.4374, -0.8218, -99.7041], [-0.0014, 0.1025, 3.5049, -55.7223], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[90, 430], [40, 470], [0, 40]],
+            "shape": [340, 430, 40],
+            "start_voxel": [168, 183, 20],
+            "start_note": "Opens at the basal ganglia and thalami.",
+            "note": "Cut to the head: the empty space around it is left out. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "d5f9f490767223a4ad63df7cd5dafce5ca3017f4e018a8022975b98fb0be32d3",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "field_of_view": "Skull base to the top of the head, slices tilted along the base of the brain."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "head-mri-ts-s0537",
+      "title": "3D FLAIR (fluid is dark)",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0537",
+      "region": "head",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "See head-mri-ts-s0594: one MRI chosen per type. s0537 is the 3D FLAIR study: like T2, but the fluid in the ventricles is made dark, so changes next to them stand out.",
+      "meta": {
+        "study_type": "mri head",
+        "age": 43,
+        "sex": "m",
+        "manufacturer": "ge",
+        "scanner_model": "SIGNA Pioneer",
+        "scanning_sequence": "SE, IR",
+        "repetition_time_ms": 6502,
+        "echo_time_ms": 146.7,
+        "sequence": "T2-weighted FLAIR, 3D (from TR/TE and inversion; fluid dark on the image).",
+        "slice_thickness_mm": 1.08,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "test"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "start_layout": "three",
+          "orientation": "RAS, about 4 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "3f83339857eff80c5155dea90960cfddaa5021078829eed4623bad0784e0ccfc",
+          "bytes": 50877335,
+          "shape": [568, 568, 155],
+          "spacing_mm": [0.3521, 0.3521, 1.0781],
+          "affine": [[0.3516, 0.0019, 0.0595, -98.5828], [-0.0013, 0.3519, -0.0346, -106.3313], [-0.0195, 0.0112, 1.0759, -53.7123], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[100, 470], [60, 540], [0, 155]],
+            "shape": [370, 480, 155],
+            "start_voxel": [155, 177, 75],
+            "start_note": "Opens at the basal ganglia and thalami.",
+            "note": "Cut to the head: the empty space around it is left out. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "a90517aaceb69418d45615614d0581f75d673b85bce7226788cca42f1a65ba32",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "field_of_view": "Whole brain. The face was blurred by the dataset for privacy."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "ptb-ct-openear-zeta",
+      "title": "Cone-beam CT of a right temporal bone (donated specimen)",
+      "dataset": "openear-zeta",
+      "source_case": "ZETA",
+      "region": "petrous-temporal",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "The smallest of the eight OpenEar specimens to download (ZETA.zip, 3.87 GB); only the CT and segmentation files were taken out of the zip (15 December 2026). It is the same specimen as the 3D model, so the CT outlines and the model match.",
+      "meta": {
+        "study_type": "cone-beam CT of a donated temporal bone (laboratory scan, not a patient study)",
+        "manufacturer": null,
+        "scanner_model": null,
+        "kvp": null,
+        "age": null,
+        "sex": null,
+        "pathology": "not given by the dataset"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "made_by": "scripts/imaging/openear_to_nifti.py",
+          "source_file": "ZETA.zip: 05_Registred_Slicer_Volumes/CBCT_Unembedded.nrrd",
+          "source_sha256": "fa41f82bcc5038a592bb7fc3bfd9d75de5f498ed912990c8021363c3bc419550",
+          "sha256": "3de54dda93001573368b35b36fa88c19eb981e762f77f94449211e7adf973ae7",
+          "bytes": 44030477,
+          "shape": [274, 290, 370],
+          "spacing_mm": [0.125, 0.125, 0.125],
+          "orientation": "AIL: the specimen's scanner axes turned by right angles to anatomical axes (the same turn as the 3D model); the specimen sat at an angle in the scanner, so the planes are only roughly axial, coronal and sagittal",
+          "affine": [[0.0, 0.0, -0.125, 27.1107], [0.125, 0.0, 0.0, -15.0569], [0.0, -0.125, 0.0, 16.1202], [0, 0, 0, 1]],
+          "values": "Grey values of the cone-beam CT (int16, -1712 to 3302). Not calibrated, so do not read them as Hounsfield units.",
+          "start_window": {
+            "width": 3400,
+            "centre": 900
+          },
+          "crop": {
+            "voxels": [[0, 274], [0, 290], [0, 370]],
+            "shape": [274, 290, 370],
+            "start_voxel": [127, 137, 233],
+            "start_note": "Opens at the cochlea.",
+            "note": "Already cut to the inner and middle ear by the conversion script (box in scripts/imaging/openear-zeta.json); the crop entry only sets where the viewer opens."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "openear_labels.nii.gz",
+          "made_by": "scripts/imaging/openear_to_nifti.py",
+          "sha256": "b61d2d2e44f965b74006219083a089fa983df2dcab3d335f18dce7b531903958",
+          "bytes": 604055,
+          "source_mask": {
+            "file": "ZETA.zip: 06_Segmentation/Segmentation.seg.nrrd",
+            "sha256": "623e4a93c002200a322ffe8550dd4e8d9d2c7830085642c8685426056167f48a"
+          },
+          "alignment": "Shape and affine identical to the CT. The segmentation grid is 0.125 mm like the CT and offset by whole voxels, so nearest neighbour copies it exactly.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "source_files": {
+        "root": "local/sources/openear-zeta/cases",
+        "from": "https://zenodo.org/records/1473724"
+      },
+      "checks": {
+        "side": "A right temporal bone (the dataset's DICOM folder is named 'rechts'; the ear canal lies lateral and the nerve medial on the turned axes).",
+        "contrast": "Cone-beam CT of a specimen: bone, air and the ear bones are sharp; there is no living soft tissue or blood.",
+        "field_of_view": "Cut to the inner ear, middle ear, ear canal and internal acoustic meatus.",
+        "citation": "Sieber D et al., Sci Data 6, 180297 (2019), doi:10.1038/sdata.2018.297; dataset doi:10.5281/zenodo.1473724 (CC BY 4.0)."
+      },
+      "outstanding": [
+        "Named reviewer: label names and the turn to anatomical axes",
+        "Rights sign-off for p2-openear-zeta-cbct (manifest)"
+      ]
+    },
+    {
+      "id": "ptb-mri-ts-s0054",
+      "title": "T2 through the internal acoustic meatus",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0054",
+      "region": "petrous-temporal",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The T2 axial head study (s0054, 50 M), also used in Skull and brain, cut to the skull base. Fluid is bright on T2, so the internal acoustic meatus, the cochlea and the semicircular canals show as bright channels and rings against dark bone. No thin-slice IAM study is in the datasets on disk.",
+      "meta": {
+        "study_type": "mri head",
+        "age": 50,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Verio",
+        "scanning_sequence": "SE",
+        "repetition_time_ms": 4170,
+        "echo_time_ms": 88,
+        "sequence": "T2-weighted (from TR/TE).",
+        "slice_thickness_mm": 3.0,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "RAS, about 13 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "9db3ec7081f1217cfc8c5378ef958b9d78a69b92d63f31187b086673f25b249c",
+          "bytes": 12484783,
+          "shape": [512, 512, 40],
+          "spacing_mm": [0.4492, 0.4492, 3.6],
+          "affine": [[0.4492, 0.0, 0.0119, -110.9812], [0.0003, 0.4374, -0.8218, -99.7041], [-0.0014, 0.1025, 3.5049, -55.7223], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[120, 400], [140, 290], [0, 22]],
+            "shape": [280, 150, 22],
+            "start_voxel": [198, 67, 8],
+            "start_note": "Opens at the level of both internal acoustic meatuses.",
+            "note": "Cut to the skull base and both temporal bones. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "d5f9f490767223a4ad63df7cd5dafce5ca3017f4e018a8022975b98fb0be32d3",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "field_of_view": "Cut to the skull base. A routine brain study: 3 mm slices tilted along the base of the brain, so the inner ear is only seen in outline. A dedicated IAM scan uses slices under 1 mm."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "A thin-slice T2 of the IAM would show the separate nerves; this study cannot.",
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
       ]
     }

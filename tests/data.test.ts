@@ -46,7 +46,8 @@ describe("central data model", () => {
   });
 
   it("excludes licence-restricted structures from derived assets", () => {
-    const restricted = /inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal/i;
+    // Same rule as the extraction configs: the vestibulocochlear nerve (a cranial nerve) is allowed, the inner ear is not.
+    const restricted = /inner ear|cochlea\b|labyrinth|semicircular|^vestibul(e|ar)|kidney|renal|^white matter of telencephalon/i;
     // Z-Anatomy's kidney may be the non-commercial one, so any kidney or renal structure must come from BodyParts3D 4.0.
     const fromZAnatomy = (i: { concept: string }) => concepts.find((c) => c.id === i.concept)!.source_ids.some((s) => s.source === "z-anatomy");
     expect(instances.filter((i) => restricted.test(i.node) && fromZAnatomy(i))).toEqual([]);

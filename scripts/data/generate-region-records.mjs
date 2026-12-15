@@ -27,6 +27,15 @@ export function classify(node) {
   const cols = node.source_collections.join("|");
   const name = baseName(node.source_object).toLowerCase();
   const t = node.tissues;
+  // Brain, eye and air sinuses: by the tissue the config gives them (the atlas files the right half of the brain incompletely).
+  if (t.includes("AirCell")) return { kind: "air-sinus", system: "respiratory" };
+  if (t.includes("Eye")) return { kind: "eye-part", system: "sensory" };
+  if (t.includes("Ventricle")) return { kind: "ventricle", system: "nervous-central" };
+  if (t.includes("Dura")) return { kind: "membrane", system: "nervous-central" };
+  if (t.some((x) => /^(Brain|Cerebellum$|ChoroidPlexus$)/.test(x))) {
+    const kind = t.includes("Cerebellum") ? "brain-part" : /sulc/.test((node.concept_name ?? name).toLowerCase()) ? "brain-sulcus" : /gyr|lobul|insula|planum|pole/.test((node.concept_name ?? name).toLowerCase()) ? "brain-gyrus" : "brain-part";
+    return { kind, system: "nervous-central" };
+  }
   if (cols.includes("9: Regions of human body")) return { kind: "surface-region", system: "integumentary" };
   if (node.source_collections.includes("Teeth")) return { kind: "tooth", system: "dental" };
   if (name === "gingiva") return { kind: "gum", system: "dental" };
@@ -122,6 +131,7 @@ function main() {
       const ids = direct ? n.source_ids.map((id) => ({ source: n.source, id })) : [{ source: "z-anatomy", id: sourceName }];
       let concept = direct
         ? byFma.get(`${ids[0].source}:${ids[0].id}`) ?? conceptsDoc.concepts.find((c) => c.name === name && c.source_ids.some((s) => s.source === n.source))
+          ?? (n.concept_id ? conceptsDoc.concepts.find((c) => c.id === n.concept_id) : undefined) // the same structure already in the atlas
         : bySource.get(sourceName);
       const { kind, system } = classify(n);
       if (!concept) {
@@ -149,17 +159,19 @@ function main() {
       // One instance per concept, side and model. The plain id stays with the model that first had it; a structure
       // that is also in another regional model (e.g. psoas major in both the lumbar spine and hip models) gets a
       // second instance whose id names that model, so neither model loses it.
-      let instId = `${concept.id}.${side}@za-adult`;
+      // A model from another body (the OpenEar temporal bone) names that body; the rest are the Z-Anatomy adult.
+      const body = sidecar.reference_body ?? "za-adult";
+      let instId = `${concept.id}.${side}@${body}`;
       let prev = instById.get(instId);
       if (prev && prev.asset !== asset.id) {
-        instId = `${concept.id}.${side}@za-adult-${asset.id.replace(/^rl-model-/, "")}`;
+        instId = `${concept.id}.${side}@${body}-${asset.id.replace(/^rl-model-/, "")}`;
         prev = instById.get(instId);
       }
       const inst = {
         id: instId,
         concept: concept.id,
         laterality: side,
-        reference_body: "za-adult",
+        reference_body: body,
         asset: asset.id,
         node: n.node,
         depth: systems[concept.systems[0]]?.depth ?? 6,

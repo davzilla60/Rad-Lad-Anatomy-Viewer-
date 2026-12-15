@@ -1,0 +1,524 @@
+{
+  "case": "head-mri-ts-s0537",
+  "grid": {
+    "shape": [
+      370,
+      480,
+      155
+    ],
+    "spacing_mm": [
+      0.3521,
+      0.3521,
+      1.0781
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-3bg0gnn98k",
+      "case": "head-mri-ts-s0537",
+      "series": "mri",
+      "concept": "lateral-ventricle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          0.0552,
+          -0.0321,
+          -0.998
+        ],
+        "up": [
+          -0.0054,
+          -0.9995,
+          0.0318
+        ]
+      },
+      "points": [
+        [
+          -1.12,
+          -15.32,
+          25.7
+        ]
+      ],
+      "voxels": [
+        [
+          169.0,
+          294.0,
+          75.0
+        ]
+      ],
+      "text": "Frontal horn",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-9xiexdp8dh",
+      "case": "head-mri-ts-s0537",
+      "series": "mri",
+      "concept": "caudate-nucleus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          0.0552,
+          -0.0321,
+          -0.998
+        ],
+        "up": [
+          -0.0054,
+          -0.9995,
+          0.0318
+        ]
+      },
+      "points": [
+        [
+          -9.17,
+          -8.6,
+          25.04
+        ]
+      ],
+      "voxels": [
+        [
+          192.0,
+          275.0,
+          75.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-5aabu7ptka",
+      "case": "head-mri-ts-s0537",
+      "series": "mri",
+      "concept": "third-ventricle",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          0.0552,
+          -0.0321,
+          -0.998
+        ],
+        "up": [
+          -0.0054,
+          -0.9995,
+          0.0318
+        ]
+      },
+      "points": [
+        [
+          4.02,
+          25.84,
+          24.67
+        ]
+      ],
+      "voxels": [
+        [
+          155.0,
+          177.0,
+          75.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-mupkbq8nak",
+      "case": "head-mri-ts-s0537",
+      "series": "mri",
+      "concept": "putamen",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          0.0552,
+          -0.0321,
+          -0.998
+        ],
+        "up": [
+          -0.0054,
+          -0.9995,
+          0.0318
+        ]
+      },
+      "points": [
+        [
+          -21.74,
+          7.63,
+          23.83
+        ]
+      ],
+      "voxels": [
+        [
+          228.0,
+          229.0,
+          75.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-wkbsiicrm7",
+      "case": "head-mri-ts-s0537",
+      "series": "mri",
+      "concept": "thalamus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          0.0552,
+          -0.0321,
+          -0.998
+        ],
+        "up": [
+          -0.0054,
+          -0.9995,
+          0.0318
+        ]
+      },
+      "points": [
+        [
+          -4.48,
+          14.26,
+          24.57
+        ]
+      ],
+      "voxels": [
+        [
+          179.0,
+          210.0,
+          75.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-15kbvtzpv5",
+      "case": "head-mri-ts-s0537",
+      "series": "mri",
+      "concept": "thalamus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          0.0552,
+          -0.0321,
+          -0.998
+        ],
+        "up": [
+          -0.0054,
+          -0.9995,
+          0.0318
+        ]
+      },
+      "points": [
+        [
+          12.75,
+          14.19,
+          25.52
+        ]
+      ],
+      "voxels": [
+        [
+          130.0,
+          210.0,
+          75.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-t9loo7iz4y",
+      "case": "head-mri-ts-s0537",
+      "series": "mri",
+      "concept": "lateral-ventricle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          0.0552,
+          -0.0321,
+          -0.998
+        ],
+        "up": [
+          -0.0054,
+          -0.9995,
+          0.0318
+        ]
+      },
+      "points": [
+        [
+          19.56,
+          38.1,
+          25.13
+        ]
+      ],
+      "voxels": [
+        [
+          111.0,
+          142.0,
+          75.0
+        ]
+      ],
+      "text": "Atrium (trigone)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-x2ncr2y9ia",
+      "case": "head-mri-ts-s0537",
+      "series": "mri",
+      "concept": "insula",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          0.0552,
+          -0.0321,
+          -0.998
+        ],
+        "up": [
+          -0.0054,
+          -0.9995,
+          0.0318
+        ]
+      },
+      "points": [
+        [
+          -34.04,
+          7.67,
+          23.15
+        ]
+      ],
+      "voxels": [
+        [
+          263.0,
+          229.0,
+          75.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-7cr559sbbx",
+      "case": "head-mri-ts-s0537",
+      "series": "mri",
+      "concept": "pons",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 109,
+      "view": {
+        "normal": [
+          0.0552,
+          -0.0321,
+          -0.998
+        ],
+        "up": [
+          -0.0054,
+          -0.9995,
+          0.0318
+        ]
+      },
+      "points": [
+        [
+          5.41,
+          15.65,
+          -7.34
+        ]
+      ],
+      "voxels": [
+        [
+          156.0,
+          203.0,
+          45.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-wtkz2wdfh1",
+      "case": "head-mri-ts-s0537",
+      "series": "mri",
+      "concept": "fourth-ventricle",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 109,
+      "view": {
+        "normal": [
+          0.0552,
+          -0.0321,
+          -0.998
+        ],
+        "up": [
+          -0.0054,
+          -0.9995,
+          0.0318
+        ]
+      },
+      "points": [
+        [
+          5.49,
+          31.49,
+          -7.84
+        ]
+      ],
+      "voxels": [
+        [
+          156.0,
+          158.0,
+          45.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-ylb2k69ymp",
+      "case": "head-mri-ts-s0537",
+      "series": "mri",
+      "concept": "hippocampus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 109,
+      "view": {
+        "normal": [
+          0.0552,
+          -0.0321,
+          -0.998
+        ],
+        "up": [
+          -0.0054,
+          -0.9995,
+          0.0318
+        ]
+      },
+      "points": [
+        [
+          -24.14,
+          13.3,
+          -8.9
+        ]
+      ],
+      "voxels": [
+        [
+          240.0,
+          210.0,
+          45.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-c0a8aud0og",
+      "case": "head-mri-ts-s0537",
+      "series": "mri",
+      "concept": "inferior-semilunar-lobule",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 109,
+      "view": {
+        "normal": [
+          0.0552,
+          -0.0321,
+          -0.998
+        ],
+        "up": [
+          -0.0054,
+          -0.9995,
+          0.0318
+        ]
+      },
+      "points": [
+        [
+          -11.3,
+          47.74,
+          -9.29
+        ]
+      ],
+      "voxels": [
+        [
+          204.0,
+          112.0,
+          45.0
+        ]
+      ],
+      "text": "Cerebellar hemisphere",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    }
+  ]
+}

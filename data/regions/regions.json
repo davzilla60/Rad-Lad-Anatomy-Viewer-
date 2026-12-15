@@ -1,7 +1,77 @@
 {
   "$schema": "../schemas/regions.schema.json",
   "regions": [
-    { "id": "head", "name": "Head", "group": "head-neck", "status": "planned", "hub_collections": ["Head", "Auricular region"] },
+    {
+      "id": "head",
+      "name": "Skull and brain",
+      "group": "head-neck",
+      "status": "planned",
+      "preview_status": "available",
+      "hub_collections": [
+        "Head",
+        "Auricular region"
+      ],
+      "viewer": {
+        "asset": "rl-model-head",
+        "sides": [
+          "right",
+          "left"
+        ],
+        "both_sides": true,
+        "focus": [
+          "frontal-bone",
+          "occipital-bone",
+          "mandible"
+        ],
+        "view": "right",
+        "default_systems": [
+          "skeletal",
+          "articular",
+          "respiratory",
+          "endocrine",
+          "nervous-central",
+          "nervous-peripheral",
+          "sensory",
+          "dental",
+          "cardiovascular-arterial",
+          "cardiovascular-venous"
+        ],
+        "default_hidden": [],
+        "presets_title": "Views"
+      }
+    },
+    {
+      "id": "petrous-temporal",
+      "name": "Petrous temporal bone and IAM",
+      "group": "head-neck",
+      "status": "planned",
+      "preview_status": "available",
+      "viewer": {
+        "asset": "rl-model-petrous-temporal",
+        "sides": [
+          "right"
+        ],
+        "both_sides": false,
+        "focus": [
+          "scala-tympani-of-cochlea",
+          "scala-vestibuli-vestibule-and-semicircular-canals",
+          "malleus",
+          "incus"
+        ],
+        "view": "right",
+        "default_systems": [
+          "skeletal",
+          "sensory",
+          "nervous-peripheral",
+          "cardiovascular-arterial",
+          "cardiovascular-venous"
+        ],
+        "default_hidden": [],
+        "presets_title": "Views",
+        "min_radius": 0.006,
+        "source_note": "One right temporal bone from the OpenEar library (Sieber et al., Sci Data 2019, CC BY 4.0), not the atlas body: sizes and shapes are this one specimen's."
+      }
+    },
     {
       "id": "neck",
       "name": "Neck (soft tissue)",

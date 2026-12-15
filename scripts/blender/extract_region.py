@@ -104,6 +104,31 @@ TISSUE_COLOURS = {
     "Tongue": (0.78, 0.40, 0.42, 1.0),
     "SalivaryGland": (0.90, 0.72, 0.42, 1.0),
     "Mucosa": (0.84, 0.56, 0.56, 1.0),
+    # Head: given by name in the config (key "tissue_by_name"), since the atlas's own materials are mixed up there.
+    "BrainFrontal": (0.46, 0.62, 0.80, 1.0),
+    "BrainParietal": (0.90, 0.76, 0.42, 1.0),
+    "BrainTemporal": (0.52, 0.72, 0.50, 1.0),
+    "BrainOccipital": (0.84, 0.50, 0.48, 1.0),
+    "BrainLimbic": (0.72, 0.56, 0.78, 1.0),
+    "BrainInsula": (0.88, 0.58, 0.34, 1.0),
+    "BrainSulcus": (0.62, 0.56, 0.54, 1.0),
+    "BrainDeepGrey": (0.66, 0.46, 0.50, 1.0),
+    "BrainThalamus": (0.86, 0.42, 0.40, 1.0),
+    "BrainCaudate": (0.36, 0.58, 0.80, 1.0),
+    "BrainPutamen": (0.42, 0.68, 0.46, 1.0),
+    "BrainPallidum": (0.92, 0.76, 0.32, 1.0),
+    "BrainHippocampus": (0.68, 0.48, 0.76, 1.0),
+    "BrainAmygdala": (0.92, 0.58, 0.28, 1.0),
+    "BrainWhite": (0.94, 0.91, 0.84, 1.0),
+    "BrainStem": (0.86, 0.74, 0.62, 1.0),
+    "Cerebellum": (0.74, 0.58, 0.48, 1.0),
+    "Ventricle": (0.34, 0.68, 0.82, 1.0),
+    "ChoroidPlexus": (0.78, 0.24, 0.36, 1.0),
+    "Dura": (0.80, 0.76, 0.70, 1.0),
+    "Pituitary": (0.80, 0.44, 0.62, 1.0),
+    "Pineal": (0.60, 0.40, 0.66, 1.0),
+    "Eye": (0.93, 0.93, 0.93, 1.0),
+    "AirCell": (0.62, 0.82, 0.80, 1.0),
 }
 
 ORGAN_RULES = [
@@ -349,7 +374,7 @@ def main():
         mesh.materials.clear()
         tissues = []
         for name in src_mats:
-            t = tissue_for(name, cols, src_name)
+            t = cfg.get("tissue_by_name", {}).get(SIDE_SUFFIX.sub("", src_name)) or tissue_for(name, cols, src_name)
             tissues.append(t)
             mesh.materials.append(tissue_mat(t))
         obj.name = src_name + ".__source"  # free the name so the export node keeps it exactly

@@ -65,6 +65,32 @@
       }
     },
     {
+      "id": "abducens-nerve-vi",
+      "name": "Abducens nerve (VI)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Abducens nerve (VI)"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "abductor-digiti-minimi-of-foot",
       "name": "Abductor digiti minimi of foot",
       "source_ids": [
@@ -299,7 +325,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "neck"
+        "neck",
+        "head"
       ],
       "synonyms": [],
       "aliases": [],
@@ -510,6 +537,32 @@
       }
     },
     {
+      "id": "amygdala",
+      "name": "Amygdala",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Amygdaloid body"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "anconeus-muscle",
       "name": "Anconeus muscle",
       "source_ids": [
@@ -545,6 +598,32 @@
       "latin": {
         "value": "Musculus anconeus",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "angular-gyrus",
+      "name": "Angular gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Angular gyrus"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -882,6 +961,32 @@
       }
     },
     {
+      "id": "anterior-cerebral-artery",
+      "name": "Anterior cerebral artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior cerebral artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "anterior-circumflex-humeral-artery",
       "name": "Anterior circumflex humeral artery",
       "source_ids": [
@@ -951,6 +1056,58 @@
       "latin": {
         "value": "Vena circumflexa anterior humeri",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-commissure",
+      "name": "Anterior commissure",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior commissure"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "anterior-communicating-artery",
+      "name": "Anterior communicating artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior communicating artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -1075,7 +1232,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [],
       "aliases": [],
@@ -1206,6 +1364,58 @@
       }
     },
     {
+      "id": "anterior-ethmoid-air-cells",
+      "name": "Anterior ethmoid air cells",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior cells of ethmoid bone"
+        }
+      ],
+      "kind": "air-sinus",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "anterior-inferior-cerebellar-artery",
+      "name": "Anterior inferior cerebellar artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior inferior cerebellar artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "anterior-inferior-jugular-nodes",
       "name": "Anterior inferior jugular nodes",
       "source_ids": [
@@ -1239,6 +1449,32 @@
       "latin": {
         "value": "Nodi jugulares inferiores anteriores",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-intercavernous-sinus",
+      "name": "Anterior intercavernous sinus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior intercavernous sinus"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -1563,6 +1799,32 @@
       }
     },
     {
+      "id": "anterior-occipital-sulcus",
+      "name": "Anterior occipital sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior occipital sulcus*"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "anterior-papillary-muscle-of-right-ventricle",
       "name": "Anterior papillary muscle of right ventricle",
       "source_ids": [
@@ -1597,6 +1859,58 @@
       "latin": {
         "value": "Musculus papillaris anterior ventriculi dextri",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "anterior-pituitary",
+      "name": "Anterior pituitary",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Adenohypophysis"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "endocrine"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "anterior-quadrangular-lobule",
+      "name": "Anterior quadrangular lobule",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior quadrangular lobule"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -2142,6 +2456,32 @@
       }
     },
     {
+      "id": "anterior-temporal-branch",
+      "name": "Anterior temporal branch",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior temporal branch"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "anterior-tibiofibular-ligament",
       "name": "Anterior tibiofibular ligament",
       "source_ids": [
@@ -2635,6 +2975,58 @@
       "latin": {
         "value": "Ligamentum popliteum arcuatum",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "artery-of-central-sulcus",
+      "name": "Artery of central sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Artery of central sulcus"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "artery-of-precentral-sulcus",
+      "name": "Artery of precentral sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Artery of precentral sulcus"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -3605,7 +3997,8 @@
       ],
       "regions": [
         "dental",
-        "neck"
+        "neck",
+        "head"
       ],
       "synonyms": [],
       "aliases": [],
@@ -3740,7 +4133,8 @@
       ],
       "regions": [
         "dental",
-        "neck"
+        "neck",
+        "head"
       ],
       "synonyms": [],
       "aliases": [],
@@ -3786,6 +4180,58 @@
       "latin": {
         "value": "Vena azyga",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "basilar-artery",
+      "name": "Basilar artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Basilar artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "basilar-venous-plexus",
+      "name": "Basilar venous plexus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Basilar venous plexus"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -3933,6 +4379,32 @@
       "latin": {
         "value": "Ductus biliaris",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "biventral-lobule",
+      "name": "Biventral lobule",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Biventral lobule"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -4158,6 +4630,32 @@
       "latin": {
         "value": "Musculus brachioradialis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "branch-to-angular-gyrus",
+      "name": "Branch to angular gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Branch to angular gyrus"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -4566,6 +5064,58 @@
       }
     },
     {
+      "id": "calcarine-sulcus",
+      "name": "Calcarine sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Calcarine sulcus"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "callosomarginal-artery",
+      "name": "Callosomarginal artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Callosomarginal artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "capitate-bone",
       "name": "Capitate bone",
       "source_ids": [
@@ -4678,6 +5228,110 @@
       }
     },
     {
+      "id": "caudate-nucleus",
+      "name": "Caudate nucleus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Caudate nucleus"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "cavernous-sinus",
+      "name": "Cavernous sinus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Cavernous sinus"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "central-lobule",
+      "name": "Central lobule",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Central lobule"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "central-sulcus",
+      "name": "Central sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Central sulcus"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "cephalic-vein",
       "name": "Cephalic vein",
       "source_ids": [
@@ -4713,6 +5367,292 @@
       "latin": {
         "value": "Vena cephalica",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "cerebellar-tonsil",
+      "name": "Cerebellar tonsil",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Tonsil of cerebellum"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "cerebral-aqueduct",
+      "name": "Cerebral aqueduct",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Aqueduct of midbrain"
+        }
+      ],
+      "kind": "ventricle",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "cerebral-peduncle-base",
+      "name": "Cerebral peduncle (base)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Base of peduncle"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "chorda-tympani",
+      "name": "Chorda tympani",
+      "source_ids": [
+        {
+          "source": "src-openear",
+          "id": "ZETA/07_3D_Models/07_Chorda Tympani.ply"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "petrous-temporal"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "choroid-plexus",
+      "name": "Choroid plexus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Choroid plexus"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "cingulate-gyrus-isthmus",
+      "name": "Cingulate gyrus (isthmus)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Cingulate gyrus (Posteroventral part*)"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "cingulate-gyrus-middle-anterior-part",
+      "name": "Cingulate gyrus (middle anterior part)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Cingulate gyrus and sulcus (Middle anterior part)"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "cingulate-gyrus-middle-posterior-part",
+      "name": "Cingulate gyrus (middle posterior part)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Cingulate gyrus and sulcus (Middle posterior part)"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "cingulate-gyrus-posterior-dorsal-part",
+      "name": "Cingulate gyrus (posterior dorsal part)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Cingulate gyrus and sulcus (Posterior dorsal part)"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "cingulate-sulcus-marginal-part",
+      "name": "Cingulate sulcus (marginal part)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Cingulate sulcus (Marginal part*)"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "circular-sulcus-of-insula",
+      "name": "Circular sulcus of insula",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Circular sulcus of insula"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -5195,6 +6135,32 @@
       "latin": {
         "value": "Ligamenta metatarsophalangea collateralia",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "collateral-sulcus",
+      "name": "Collateral sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Collateral sulcus"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -5911,6 +6877,32 @@
       }
     },
     {
+      "id": "cornea",
+      "name": "Cornea",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Cornea"
+        }
+      ],
+      "kind": "eye-part",
+      "systems": [
+        "sensory"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "corniculate-cartilage",
       "name": "Corniculate cartilage",
       "source_ids": [
@@ -5981,6 +6973,32 @@
       "latin": {
         "value": "Sinus coronarius",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "corpus-callosum",
+      "name": "Corpus callosum",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Corpus callosum"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -6596,6 +7614,32 @@
       }
     },
     {
+      "id": "culmen",
+      "name": "Culmen",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Culmen"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "cuneocuboid-interosseous-ligament",
       "name": "Cuneocuboid interosseous ligament",
       "source_ids": [
@@ -6667,6 +7711,58 @@
       "latin": {
         "value": "Ligamenta cuneometatarsea interossea",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "cuneus",
+      "name": "Cuneus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Cuneus"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "declive",
+      "name": "Declive",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Declive"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -9577,7 +10673,8 @@
         "skeletal"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [],
       "aliases": [
@@ -10088,6 +11185,32 @@
       }
     },
     {
+      "id": "external-acoustic-meatus",
+      "name": "External acoustic meatus",
+      "source_ids": [
+        {
+          "source": "src-openear",
+          "id": "ZETA/07_3D_Models/10_External Auditory Canal.ply"
+        }
+      ],
+      "kind": "canal",
+      "systems": [
+        "sensory"
+      ],
+      "regions": [
+        "petrous-temporal"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "external-carotid-artery",
       "name": "External carotid artery",
       "source_ids": [
@@ -10350,6 +11473,10 @@
         {
           "source": "z-anatomy",
           "id": "Facial nerve (VII)"
+        },
+        {
+          "source": "src-openear",
+          "id": "ZETA/07_3D_Models/06_Facial Nerve.ply"
         }
       ],
       "kind": "nerve",
@@ -10357,7 +11484,9 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head",
+        "petrous-temporal"
       ],
       "synonyms": [],
       "aliases": [],
@@ -10404,6 +11533,32 @@
       "latin": {
         "value": "Vena facialis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "falx-cerebri",
+      "name": "Falx cerebri",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Falx cerebri"
+        }
+      ],
+      "kind": "membrane",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -11456,6 +12611,84 @@
       }
     },
     {
+      "id": "flocculus",
+      "name": "Flocculus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Flocculus"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "folium-of-vermis",
+      "name": "Folium of vermis",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Folium of vermis"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "fornix",
+      "name": "Fornix",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Fornix"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "fourth-metacarpal-bone",
       "name": "Fourth metacarpal bone",
       "source_ids": [
@@ -11571,6 +12804,32 @@
       }
     },
     {
+      "id": "fourth-ventricle",
+      "name": "Fourth ventricle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Fourth ventricle"
+        }
+      ],
+      "kind": "ventricle",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "frenula-capsulae",
       "name": "Frenula capsulae",
       "source_ids": [
@@ -11610,7 +12869,8 @@
         "skeletal"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [],
       "aliases": [
@@ -11632,6 +12892,110 @@
       "latin": {
         "value": "Os frontale",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "frontal-branches-of-callosomarginal-artery",
+      "name": "Frontal branches of callosomarginal artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Frontal branches of callosomarginal artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "frontal-sinus",
+      "name": "Frontal sinus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sinus of frontal bone"
+        }
+      ],
+      "kind": "air-sinus",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "frontomarginal-gyrus",
+      "name": "Frontomarginal gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Orbital gyri (Frontomarginal gyrus and sulcus*)"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "fusiform-gyrus",
+      "name": "Fusiform gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral occipitotemporal gyrus"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -11929,6 +13293,32 @@
       }
     },
     {
+      "id": "globus-pallidus",
+      "name": "Globus pallidus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Globus pallidus"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "glossopharyngeal-nerve-ix",
       "name": "Glossopharyngeal nerve (IX)",
       "source_ids": [
@@ -11942,7 +13332,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "neck"
+        "neck",
+        "head"
       ],
       "synonyms": [],
       "aliases": [],
@@ -12066,6 +13457,32 @@
       "latin": {
         "value": "Musculus gluteus minimus",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "gracile-lobule",
+      "name": "Gracile lobule",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Gracile lobule"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -12285,6 +13702,32 @@
       "latin": {
         "value": "Fossa supraclavicularis major",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "habenula",
+      "name": "Habenula",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Habenula"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -12548,6 +13991,58 @@
       }
     },
     {
+      "id": "hippocampal-commissure",
+      "name": "Hippocampal commissure",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Hippocampal commissure"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "hippocampus",
+      "name": "Hippocampus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Hippocampus"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "humeral-head-of-extensor-carpi-ulnaris",
       "name": "Humeral head of extensor carpi ulnaris",
       "source_ids": [
@@ -12791,7 +14286,34 @@
       ],
       "regions": [
         "dental",
-        "neck"
+        "neck",
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "hypothalamus",
+      "name": "Hypothalamus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Hypothalamus"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
       ],
       "synonyms": [],
       "aliases": [],
@@ -13200,6 +14722,32 @@
       }
     },
     {
+      "id": "incus",
+      "name": "Incus",
+      "source_ids": [
+        {
+          "source": "src-openear",
+          "id": "ZETA/07_3D_Models/04_Incus.ply"
+        }
+      ],
+      "kind": "ossicle",
+      "systems": [
+        "sensory"
+      ],
+      "regions": [
+        "petrous-temporal"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "inferior-alveolar-artery",
       "name": "Inferior alveolar artery",
       "source_ids": [
@@ -13344,6 +14892,32 @@
       }
     },
     {
+      "id": "inferior-colliculus",
+      "name": "Inferior colliculus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior colliculus"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "inferior-deep-lateral-cervical-nodes",
       "name": "Inferior deep lateral cervical nodes",
       "source_ids": [
@@ -13451,6 +15025,32 @@
       "latin": {
         "value": "Retinaculum fibulare inferius",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-frontal-sulcus",
+      "name": "Inferior frontal sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior frontal sulcus"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -14070,7 +15670,8 @@
         "skeletal"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [],
       "aliases": [
@@ -14092,6 +15693,32 @@
       "latin": {
         "value": "Concha nasalis inferior",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-occipital-gyrus",
+      "name": "Inferior occipital gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior occipital gyrus and sulcus*"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -14205,6 +15832,32 @@
       }
     },
     {
+      "id": "inferior-petrosal-sinus",
+      "name": "Inferior petrosal sinus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior petrosal sinus"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "inferior-pharyngeal-constrictor",
       "name": "Inferior pharyngeal constrictor",
       "source_ids": [
@@ -14238,6 +15891,58 @@
       "latin": {
         "value": "Constrictor inferior pharyngis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-sagittal-sinus",
+      "name": "Inferior sagittal sinus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior sagittal sinus"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "inferior-semilunar-lobule",
+      "name": "Inferior semilunar lobule",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior semilunar lobule"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -14312,6 +16017,58 @@
       "latin": {
         "value": "Bursa subtendinea inferior musculi bicipitis femoris",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-temporal-gyrus",
+      "name": "Inferior temporal gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior temporal gyrus"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "inferior-temporal-sulcus",
+      "name": "Inferior temporal sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior temporal sulcus"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -14809,6 +16566,36 @@
       }
     },
     {
+      "id": "insula",
+      "name": "Insula",
+      "source_ids": [
+        {
+          "source": "src-bodyparts3d-4.0",
+          "id": "FMA72978"
+        },
+        {
+          "source": "src-bodyparts3d-4.0",
+          "id": "FMA72977"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "intercapitular-veins-of-foot",
       "name": "Intercapitular veins of foot",
       "source_ids": [
@@ -15105,6 +16892,32 @@
       }
     },
     {
+      "id": "intermediate-sulcus-of-jensen",
+      "name": "Intermediate sulcus of Jensen",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sulcus interm_prim-Jensen"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "intermediate-tendon-of-digastric-muscle",
       "name": "Intermediate tendon of digastric muscle",
       "source_ids": [
@@ -15224,6 +17037,10 @@
         {
           "source": "z-anatomy",
           "id": "Internal carotid artery"
+        },
+        {
+          "source": "src-openear",
+          "id": "ZETA/07_3D_Models/12_Carotis Interna.ply"
         }
       ],
       "kind": "artery",
@@ -15231,7 +17048,9 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "neck"
+        "neck",
+        "head",
+        "petrous-temporal"
       ],
       "synonyms": [],
       "aliases": [],
@@ -15412,7 +17231,8 @@
       ],
       "regions": [
         "shoulder",
-        "neck"
+        "neck",
+        "head"
       ],
       "synonyms": [],
       "aliases": [],
@@ -16340,6 +18160,32 @@
       }
     },
     {
+      "id": "intraparietal-sulcus",
+      "name": "Intraparietal sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intraparietal sulcus"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "intrapulmonary-nodes",
       "name": "Intrapulmonary nodes",
       "source_ids": [
@@ -16575,7 +18421,8 @@
         "skeletal"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [],
       "aliases": [
@@ -17071,6 +18918,58 @@
       }
     },
     {
+      "id": "lateral-frontobasal-artery",
+      "name": "Lateral frontobasal artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral frontobasal artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "lateral-geniculate-body",
+      "name": "Lateral geniculate body",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral geniculate body"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "lateral-head-of-flexor-hallucis-brevis",
       "name": "Lateral head of flexor hallucis brevis",
       "source_ids": [
@@ -17180,6 +19079,58 @@
       }
     },
     {
+      "id": "lateral-lenticulostriate-arteries-distal",
+      "name": "Lateral lenticulostriate arteries (distal)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Distal lateral striate branches"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "lateral-lenticulostriate-arteries-proximal",
+      "name": "Lateral lenticulostriate arteries (proximal)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Proximal lateral striate branches"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "lateral-malleolus",
       "name": "Lateral malleolus",
       "source_ids": [
@@ -17250,6 +19201,58 @@
       "latin": {
         "value": "Meniscus lateralis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lateral-occipital-artery",
+      "name": "Lateral occipital artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral occipital artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "lateral-orbital-sulcus",
+      "name": "Lateral orbital sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Orbital sulci (Lateral Orbital sulcus*)"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -17780,6 +19783,84 @@
       }
     },
     {
+      "id": "lateral-sulcus-anterior-ramus",
+      "name": "Lateral sulcus (anterior ramus)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lat_Fis-ant-Horizont"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "lateral-sulcus-ascending-ramus",
+      "name": "Lateral sulcus (ascending ramus)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lat_Fis-ant-Vertical"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "lateral-sulcus-posterior-ramus",
+      "name": "Lateral sulcus (posterior ramus)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lat_Fis-post"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "lateral-superior-jugular-node",
       "name": "Lateral superior jugular node",
       "source_ids": [
@@ -18031,6 +20112,32 @@
       "latin": {
         "value": "Vena lateralis pulmonis dextri",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lateral-ventricle",
+      "name": "Lateral ventricle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral ventricle"
+        }
+      ],
+      "kind": "ventricle",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -19139,6 +21246,32 @@
       }
     },
     {
+      "id": "lingual-gyrus",
+      "name": "Lingual gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lingual gyrus"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "lingual-nerve",
       "name": "Lingual nerve",
       "source_ids": [
@@ -19208,6 +21341,32 @@
       "latin": {
         "value": "Vena lingualis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lingula-of-cerebellum",
+      "name": "Lingula of cerebellum",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lingula of cerebellum"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -19635,7 +21794,8 @@
         "dental"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [
         "Tooth 43 (right)",
@@ -19675,7 +21835,8 @@
         "dental"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [
         "Tooth 46 (right)",
@@ -19717,7 +21878,8 @@
         "dental"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [
         "Tooth 44 (right)",
@@ -19757,7 +21919,8 @@
         "dental"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [
         "Tooth 42 (right)",
@@ -19797,7 +21960,8 @@
         "dental"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [
         "Tooth 41 (right)",
@@ -19838,7 +22002,8 @@
         "dental"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [
         "Tooth 47 (right)",
@@ -19880,7 +22045,8 @@
         "dental"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [
         "Tooth 45 (right)",
@@ -20128,6 +22294,32 @@
       }
     },
     {
+      "id": "lunate-sulcus",
+      "name": "Lunate sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lunate sulcus"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "lunotriquetral-interosseous-ligament",
       "name": "Lunotriquetral interosseous ligament",
       "source_ids": [
@@ -20162,6 +22354,32 @@
       "latin": {
         "value": "Ligamentum lunotriquetrum interosseum",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "malleus",
+      "name": "Malleus",
+      "source_ids": [
+        {
+          "source": "src-openear",
+          "id": "ZETA/07_3D_Models/03_Malleus.ply"
+        }
+      ],
+      "kind": "ossicle",
+      "systems": [
+        "sensory"
+      ],
+      "regions": [
+        "petrous-temporal"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -20201,6 +22419,32 @@
       }
     },
     {
+      "id": "mammillary-body",
+      "name": "Mammillary body",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Mamillary body"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "mandible",
       "name": "Mandible",
       "source_ids": [
@@ -20215,7 +22459,8 @@
       ],
       "regions": [
         "dental",
-        "neck"
+        "neck",
+        "head"
       ],
       "synonyms": [],
       "aliases": [],
@@ -20397,7 +22642,8 @@
         "skeletal"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [],
       "aliases": [],
@@ -20469,7 +22715,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [],
       "aliases": [],
@@ -20972,6 +23219,32 @@
       }
     },
     {
+      "id": "medial-geniculate-body",
+      "name": "Medial geniculate body",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial geniculate body"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "medial-head-of-flexor-hallucis-brevis",
       "name": "Medial head of flexor hallucis brevis",
       "source_ids": [
@@ -21151,6 +23424,32 @@
       "latin": {
         "value": "Meniscus medialis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "medial-occipital-artery",
+      "name": "Medial occipital artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial occipital artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -21867,6 +24166,32 @@
       }
     },
     {
+      "id": "medulla-oblongata",
+      "name": "Medulla oblongata",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medulla oblongata"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "meniscopatellar-ligament",
       "name": "Meniscopatellar ligament",
       "source_ids": [
@@ -22159,6 +24484,32 @@
       }
     },
     {
+      "id": "midbrain",
+      "name": "Midbrain",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Midbrain"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "middle-cardiac-vein",
       "name": "Middle cardiac vein",
       "source_ids": [
@@ -22193,6 +24544,84 @@
       "latin": {
         "value": "Vena media cordis interventricularis inferior",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "middle-cerebral-artery-m1",
+      "name": "Middle cerebral artery (M1)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Middle cerebral artery (M1-segment)"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "middle-cerebral-artery-m2",
+      "name": "Middle cerebral artery (M2)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Insular branches of middle cerebral artery (M2-segment)"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "middle-cerebral-artery-m3",
+      "name": "Middle cerebral artery (M3)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Middle cerebral artery (M3 segment)"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -22265,6 +24694,58 @@
       "latin": {
         "value": "Arteria collateralis media",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "middle-ethmoid-air-cells",
+      "name": "Middle ethmoid air cells",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Middle cells of ethmoid bone"
+        }
+      ],
+      "kind": "air-sinus",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "middle-frontal-gyrus",
+      "name": "Middle frontal gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Middle frontal gyrus"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -22437,6 +24918,58 @@
       "latin": {
         "value": "Lobus medius pulmonis dextri",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "middle-meningeal-artery",
+      "name": "Middle meningeal artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Middle meningeal artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "middle-occipital-gyrus",
+      "name": "Middle occipital gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral occipital gyrus (Middle occipital gyrus*)"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -22772,6 +25305,32 @@
       }
     },
     {
+      "id": "middle-temporal-gyrus",
+      "name": "Middle temporal gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Middle temporal gyrus"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "middle-trunk-of-brachial-plexus",
       "name": "Middle trunk of brachial plexus",
       "source_ids": [
@@ -22806,6 +25365,32 @@
       "latin": {
         "value": "Truncus medius plexus brachialis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "motor-root-of-trigeminal-nerve",
+      "name": "Motor root of trigeminal nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Motor root of trigeminal nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -23229,7 +25814,8 @@
         "skeletal"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [],
       "aliases": [
@@ -23251,6 +25837,32 @@
       "latin": {
         "value": "Os nasale",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "nasal-septal-cartilage",
+      "name": "Nasal septal cartilage",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nasal septal cartilage"
+        }
+      ],
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -23495,6 +26107,32 @@
       ],
       "regions": [
         "thorax"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "nodule-of-vermis",
+      "name": "Nodule of vermis",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nodule of vermis"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
       ],
       "synonyms": [],
       "aliases": [],
@@ -24037,7 +26675,8 @@
       ],
       "regions": [
         "dental",
-        "neck"
+        "neck",
+        "head"
       ],
       "synonyms": [],
       "aliases": [
@@ -24059,6 +26698,110 @@
       "latin": {
         "value": "Os occipitale",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "occipital-pole",
+      "name": "Occipital pole",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Occipital pole"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "occipital-sinus",
+      "name": "Occipital sinus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Occipital sinus"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "occipitotemporal-sulcus",
+      "name": "Occipitotemporal sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Occipitotemporal sulcus (Lateral part*)"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "oculomotor-nerve-iii",
+      "name": "Oculomotor nerve (III)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Oculomotor nerve (III)"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -24102,6 +26845,84 @@
       }
     },
     {
+      "id": "olfactory-nerve-i",
+      "name": "Olfactory nerve (I)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Olfactory nerve (I)"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "olfactory-sulcus",
+      "name": "Olfactory sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Olfactory sulcus"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Olive"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "omohyoid-muscle",
       "name": "Omohyoid muscle",
       "source_ids": [
@@ -24138,6 +26959,84 @@
       "latin": {
         "value": "Musculus omohyoideus",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "opercular-part-of-inferior-frontal-gyrus",
+      "name": "Opercular part of inferior frontal gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Opercular part of inferior frontal gyrus"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "ophthalmic-artery",
+      "name": "Ophthalmic artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Ophthalmic artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "ophthalmic-nerve",
+      "name": "Ophthalmic nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Ophthalmic nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -24244,6 +27143,84 @@
       }
     },
     {
+      "id": "optic-chiasm",
+      "name": "Optic chiasm",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Optic chiasm"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "optic-nerve-ii",
+      "name": "Optic nerve (II)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Optic nerve (II)"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "optic-tract",
+      "name": "Optic tract",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Optic tract"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "orbicularis-oris-muscle",
       "name": "Orbicularis oris muscle",
       "source_ids": [
@@ -24279,6 +27256,110 @@
       "latin": {
         "value": "Musculus orbicularis oris",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "orbital-gyri",
+      "name": "Orbital gyri",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Orbital gyri"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "orbital-part-of-inferior-frontal-gyrus",
+      "name": "Orbital part of inferior frontal gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Orbital part of  inferior frontal gyrus"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "orbital-sulci-h-shaped",
+      "name": "Orbital sulci (H-shaped)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Orbital sulci (H-shaped orbital sulci*)"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "orbitofrontal-branches-of-anterior-cerebral-artery",
+      "name": "Orbitofrontal branches of anterior cerebral artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Orbitofrontal branches of anterior cerebral artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -24332,7 +27413,8 @@
         "skeletal"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [],
       "aliases": [
@@ -25173,6 +28255,84 @@
       }
     },
     {
+      "id": "paracentral-lobule",
+      "name": "Paracentral lobule",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Paracentral gyrus and sulcus*"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "paracentral-sulcus",
+      "name": "Paracentral sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Paracentral sulcus"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "parahippocampal-gyrus",
+      "name": "Parahippocampal gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial occipitotemporal gyrus (Parahippocampal*)"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "parasternal-nodes",
       "name": "Parasternal nodes",
       "source_ids": [
@@ -25294,7 +28454,8 @@
         "skeletal"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [],
       "aliases": [
@@ -25316,6 +28477,84 @@
       "latin": {
         "value": "Os parietale",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "parietal-branches-of-middle-cerebral-artery",
+      "name": "Parietal branches of middle cerebral artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Parietal branches of middle cerebral artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "parieto-occipital-artery",
+      "name": "Parieto-occipital artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Parieto-occipital artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "parieto-occipital-sulcus",
+      "name": "Parieto-occipital sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Parieto-occipital sulcus"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -25649,6 +28888,32 @@
       }
     },
     {
+      "id": "peduncle-of-flocculus",
+      "name": "Peduncle of flocculus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Peduncle of flocculus"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "perforating-branches-of-plantar-metatarsal-arteries",
       "name": "Perforating branches of plantar metatarsal arteries",
       "source_ids": [
@@ -25683,6 +28948,58 @@
       "latin": {
         "value": "Rami perforantes arteriarum metatarsearum plantarium",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "pericallosal-artery",
+      "name": "Pericallosal artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Pericallosal artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "pineal-gland",
+      "name": "Pineal gland",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Pineal gland"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "endocrine"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -26579,6 +29896,32 @@
       }
     },
     {
+      "id": "planum-temporale",
+      "name": "Planum temporale",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Temporal plane"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "platysma",
       "name": "Platysma",
       "source_ids": [
@@ -26649,6 +29992,32 @@
       "latin": {
         "value": "Pleura",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "pons",
+      "name": "Pons",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Pons"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -26831,6 +30200,84 @@
       "latin": {
         "value": "Musculus popliteus",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "postcentral-arterial-branch",
+      "name": "Postcentral arterial branch",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Postcentral arterial branch"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "postcentral-gyrus",
+      "name": "Postcentral gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Postcentral gyrus"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "postcentral-sulcus",
+      "name": "Postcentral sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Postcentral sulcus"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -27158,6 +30605,32 @@
       }
     },
     {
+      "id": "posterior-cerebral-artery",
+      "name": "Posterior cerebral artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior cerebral artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "posterior-circumflex-humeral-artery",
       "name": "Posterior circumflex humeral artery",
       "source_ids": [
@@ -27227,6 +30700,58 @@
       "latin": {
         "value": "Vena circumflexa posterior humeri",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-commissure",
+      "name": "Posterior commissure",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior commissure"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "posterior-communicating-artery",
+      "name": "Posterior communicating artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior communicating artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -27425,7 +30950,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [],
       "aliases": [],
@@ -27556,6 +31082,32 @@
       }
     },
     {
+      "id": "posterior-ethmoid-air-cells",
+      "name": "Posterior ethmoid air cells",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior cells of ethmoid bone"
+        }
+      ],
+      "kind": "air-sinus",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "posterior-femoral-cutaneous-nerve",
       "name": "Posterior femoral cutaneous nerve",
       "source_ids": [
@@ -27589,6 +31141,58 @@
       "latin": {
         "value": "Nervus cutaneus posterior femoris",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "posterior-inferior-cerebellar-artery",
+      "name": "Posterior inferior cerebellar artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior inferior cerebellar artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "posterior-intercavernous-sinus",
+      "name": "Posterior intercavernous sinus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior intercavernous sinus"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -27832,6 +31436,84 @@
       ],
       "regions": [
         "knee"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "posterior-parietal-artery",
+      "name": "Posterior parietal artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior parietal artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "posterior-pituitary",
+      "name": "Posterior pituitary",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Neurohypophysis"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "endocrine"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "posterior-quadrangular-lobule",
+      "name": "Posterior quadrangular lobule",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior quadrangular lobule"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
       ],
       "synonyms": [],
       "aliases": [],
@@ -28394,6 +32076,32 @@
       }
     },
     {
+      "id": "posterior-temporal-branch",
+      "name": "Posterior temporal branch",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior temporal branch"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "posterior-tibiofibular-ligament",
       "name": "Posterior tibiofibular ligament",
       "source_ids": [
@@ -28468,6 +32176,32 @@
       }
     },
     {
+      "id": "posterior-transverse-collateral-sulcus",
+      "name": "Posterior transverse collateral sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": " Posterior transverse collateral sulcus"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "posterior-vein-of-right-lung",
       "name": "Posterior vein of right lung",
       "source_ids": [
@@ -28501,6 +32235,136 @@
       "latin": {
         "value": "Vena posterior pulmonis dextri",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "precentral-gyrus",
+      "name": "Precentral gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Precentral gyrus"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "precentral-sulcus-inferior-part",
+      "name": "Precentral sulcus (inferior part)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Precentral sulcus (inferior part)*"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "precentral-sulcus-superior-part",
+      "name": "Precentral sulcus (superior part)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Precentral sulcus (Superior part)*"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "precuneus",
+      "name": "Precuneus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Precuneus"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "prefrontal-artery",
+      "name": "Prefrontal artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Prefrontal artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -29458,6 +33322,84 @@
       "latin": {
         "value": "Truncus pulmonalis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "putamen",
+      "name": "Putamen",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Putamen"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "pyramid-of-medulla-oblongata",
+      "name": "Pyramid of medulla oblongata",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Pyramid of medulla oblongata"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "pyramis-of-vermis",
+      "name": "Pyramis of vermis",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Pyramis of vermis"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -30425,6 +34367,32 @@
       "latin": {
         "value": "Arteria interossea recurrens",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "red-nucleus",
+      "name": "Red nucleus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Red nucleus"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -31506,6 +35474,58 @@
       }
     },
     {
+      "id": "scala-tympani-of-cochlea",
+      "name": "Scala tympani of cochlea",
+      "source_ids": [
+        {
+          "source": "src-openear",
+          "id": "ZETA/07_3D_Models/01_Scala Tympani.ply"
+        }
+      ],
+      "kind": "inner-ear-part",
+      "systems": [
+        "sensory"
+      ],
+      "regions": [
+        "petrous-temporal"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "scala-vestibuli-vestibule-and-semicircular-canals",
+      "name": "Scala vestibuli, vestibule and semicircular canals",
+      "source_ids": [
+        {
+          "source": "src-openear",
+          "id": "ZETA/07_3D_Models/02_Scala Vestibuli.ply"
+        }
+      ],
+      "kind": "inner-ear-part",
+      "systems": [
+        "sensory"
+      ],
+      "regions": [
+        "petrous-temporal"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "scalenus-anterior-muscle",
       "name": "Scalenus anterior muscle",
       "source_ids": [
@@ -31994,6 +36014,32 @@
       }
     },
     {
+      "id": "sclera",
+      "name": "Sclera",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sclera"
+        }
+      ],
+      "kind": "eye-part",
+      "systems": [
+        "sensory"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "second-metacarpal-bone",
       "name": "Second metacarpal bone",
       "source_ids": [
@@ -32335,6 +36381,32 @@
       }
     },
     {
+      "id": "sensory-root-of-trigeminal-nerve",
+      "name": "Sensory root of trigeminal nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sensory root of trigeminal nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "septal-branches-of-anterior-interventricular-artery",
       "name": "Septal branches of anterior interventricular artery",
       "source_ids": [
@@ -32411,6 +36483,32 @@
       }
     },
     {
+      "id": "septal-nuclei",
+      "name": "Septal nuclei",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Septal nuclei"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "septal-papillary-muscle-of-right-ventricle",
       "name": "Septal papillary muscle of right ventricle",
       "source_ids": [
@@ -32445,6 +36543,32 @@
       "latin": {
         "value": "Musculus papillaris septalis ventriculi dextri",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "septum-pellucidum",
+      "name": "Septum pellucidum",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Septum pellucidum"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -32709,6 +36833,58 @@
       }
     },
     {
+      "id": "sigmoid-sinus",
+      "name": "Sigmoid sinus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sigmoid sinus"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "sigmoid-sinus-with-the-dura-of-the-middle-and-posterior-fossae",
+      "name": "Sigmoid sinus with the dura of the middle and posterior fossae",
+      "source_ids": [
+        {
+          "source": "src-openear",
+          "id": "ZETA/07_3D_Models/11_Sinus Dura.ply"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "petrous-temporal"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "sixth-rib",
       "name": "Sixth rib",
       "source_ids": [
@@ -32833,7 +37009,8 @@
         "skeletal"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [],
       "aliases": [
@@ -32855,6 +37032,32 @@
       "latin": {
         "value": "Os sphenoideum",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "sphenoid-sinus",
+      "name": "Sphenoid sinus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sinus of sphenoid bone"
+        }
+      ],
+      "kind": "air-sinus",
+      "systems": [
+        "respiratory"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -33190,6 +37393,32 @@
       }
     },
     {
+      "id": "stapes",
+      "name": "Stapes",
+      "source_ids": [
+        {
+          "source": "src-openear",
+          "id": "ZETA/07_3D_Models/05_Stapes.ply"
+        }
+      ],
+      "kind": "ossicle",
+      "systems": [
+        "sensory"
+      ],
+      "regions": [
+        "petrous-temporal"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "sternocleidomastoid-muscle",
       "name": "Sternocleidomastoid muscle",
       "source_ids": [
@@ -33418,6 +37647,32 @@
       }
     },
     {
+      "id": "straight-gyrus-gyrus-rectus",
+      "name": "Straight gyrus (gyrus rectus)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Straight gyrus (Gyrus rectus)"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "straight-part-of-cricothyroid-muscle",
       "name": "Straight part of cricothyroid muscle",
       "source_ids": [
@@ -33453,6 +37708,84 @@
       "latin": {
         "value": "Pars recta musculi cricothyreoidei",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "straight-sinus",
+      "name": "Straight sinus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Straight sinus"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "stria-medullaris-thalami",
+      "name": "Stria medullaris thalami",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Stria medullaris thalami"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "stria-terminalis",
+      "name": "Stria terminalis",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Stria terminalis"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -33602,6 +37935,32 @@
       "latin": {
         "value": "Bursa subacromialis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "subcentral-gyrus",
+      "name": "Subcentral gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Insula (Subcentral gyrus and ant. and post. sulci*)"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -34274,6 +38633,32 @@
       "latin": {
         "value": "Vena submentalis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "subparietal-sulcus",
+      "name": "Subparietal sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Subparietal sulcus"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -35408,6 +39793,84 @@
       }
     },
     {
+      "id": "superior-cerebellar-artery",
+      "name": "Superior cerebellar artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior cerebellar artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "superior-cerebellar-peduncle",
+      "name": "Superior cerebellar peduncle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior cerebellar peduncle"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "superior-colliculus",
+      "name": "Superior colliculus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior colliculus"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "superior-diaphragmatic-nodes",
       "name": "Superior diaphragmatic nodes",
       "source_ids": [
@@ -35515,6 +39978,58 @@
       "latin": {
         "value": "Retinaculum fibulare superius",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-frontal-gyrus",
+      "name": "Superior frontal gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior frontal gyrus"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "superior-frontal-sulcus",
+      "name": "Superior frontal sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior frontal sulcus"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -36155,6 +40670,32 @@
       }
     },
     {
+      "id": "superior-occipital-gyri",
+      "name": "Superior occipital gyri",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior occipital gyri"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "superior-parathyroid-gland",
       "name": "Superior parathyroid gland",
       "source_ids": [
@@ -36191,6 +40732,58 @@
       }
     },
     {
+      "id": "superior-parietal-lobule",
+      "name": "Superior parietal lobule",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior parietal lobule"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "superior-petrosal-sinus",
+      "name": "Superior petrosal sinus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior petrosal sinus"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "superior-pharyngeal-constrictor",
       "name": "Superior pharyngeal constrictor",
       "source_ids": [
@@ -36224,6 +40817,32 @@
       "latin": {
         "value": "Constrictor superior pharyngis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-sagittal-sinus",
+      "name": "Superior sagittal sinus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior sagittal sinus"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -36403,6 +41022,32 @@
       }
     },
     {
+      "id": "superior-semilunar-lobule",
+      "name": "Superior semilunar lobule",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior semilunar lobule"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "superior-subscapular-nerve",
       "name": "Superior subscapular nerve",
       "source_ids": [
@@ -36436,6 +41081,58 @@
       "latin": {
         "value": "Nervus subscapularis superior",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-temporal-gyrus",
+      "name": "Superior temporal gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior temporal gyrus (Lateral part)"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "superior-temporal-sulcus",
+      "name": "Superior temporal sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior temporal sulcus"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -36799,6 +41496,32 @@
       "latin": {
         "value": "Nodi supraclaviculares",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "supramarginal-gyrus",
+      "name": "Supramarginal gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Supramarginal gyrus"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -37328,6 +42051,10 @@
         {
           "source": "z-anatomy",
           "id": "Temporal bone"
+        },
+        {
+          "source": "src-openear",
+          "id": "ZETA/07_3D_Models/Bone.ply"
         }
       ],
       "kind": "bone",
@@ -37336,7 +42063,9 @@
       ],
       "regions": [
         "dental",
-        "neck"
+        "neck",
+        "head",
+        "petrous-temporal"
       ],
       "synonyms": [],
       "aliases": [
@@ -37358,6 +42087,58 @@
       "latin": {
         "value": "Os temporale",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "temporal-branches-of-middle-cerebral-artery",
+      "name": "Temporal branches of middle cerebral artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Temporal branches of middle cerebral artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "temporal-pole",
+      "name": "Temporal pole",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Temporal pole"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -37396,6 +42177,32 @@
       "latin": {
         "value": "Musculus temporalis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "temporo-occipital-branch",
+      "name": "Temporo-occipital branch",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Temporo-occipital branch"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -37999,6 +42806,32 @@
       }
     },
     {
+      "id": "tentorium-cerebelli",
+      "name": "Tentorium cerebelli",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Tentorium cerebelli"
+        }
+      ],
+      "kind": "membrane",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "teres-major-muscle",
       "name": "Teres major muscle",
       "source_ids": [
@@ -38072,6 +42905,32 @@
       "latin": {
         "value": "Musculus teres minor",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "thalamus",
+      "name": "Thalamus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Thalamus"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -38187,6 +43046,32 @@
       "latin": {
         "value": "Tertia costa",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "third-ventricle",
+      "name": "Third ventricle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Third ventricle"
+        }
+      ],
+      "kind": "ventricle",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -39041,6 +43926,32 @@
       }
     },
     {
+      "id": "transverse-frontopolar-gyrus",
+      "name": "Transverse frontopolar gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Transverse frontopolar gyrus and sulcus*"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "transverse-head-of-adductor-hallucis",
       "name": "Transverse head of adductor hallucis",
       "source_ids": [
@@ -39187,6 +44098,32 @@
       }
     },
     {
+      "id": "transverse-occipital-sulcus",
+      "name": "Transverse occipital sulcus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Transverse occipital sulcus"
+        }
+      ],
+      "kind": "brain-sulcus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "transverse-part-of-iliofemoral-ligament",
       "name": "Transverse part of iliofemoral ligament",
       "source_ids": [
@@ -39258,6 +44195,58 @@
       "latin": {
         "value": "Pars transversa musculi trapezii",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "transverse-sinus",
+      "name": "Transverse sinus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Transverse sinus"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "transverse-temporal-gyri-heschl",
+      "name": "Transverse temporal gyri (Heschl)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Transverse temporal gyri"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -39599,6 +44588,32 @@
       }
     },
     {
+      "id": "triangular-part-of-inferior-frontal-gyrus",
+      "name": "Triangular part of inferior frontal gyrus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Triangular part of inferior frontal gyrus"
+        }
+      ],
+      "kind": "brain-gyrus",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "trigeminal-nerve-v",
       "name": "Trigeminal nerve (V)",
       "source_ids": [
@@ -39612,7 +44627,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [],
       "aliases": [],
@@ -39842,6 +44858,58 @@
       }
     },
     {
+      "id": "trochlear-nerve-iv",
+      "name": "Trochlear nerve (IV)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Trochlear nerve (IV)"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "tuber-of-vermis",
+      "name": "Tuber of vermis",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Tuber of vermis"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "twelfth-rib",
       "name": "Twelfth rib",
       "source_ids": [
@@ -39876,6 +44944,32 @@
       "latin": {
         "value": "Duodecima costa",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "tympanic-membrane",
+      "name": "Tympanic membrane",
+      "source_ids": [
+        {
+          "source": "src-openear",
+          "id": "ZETA/07_3D_Models/09_Tympanic Membrane.ply"
+        }
+      ],
+      "kind": "membrane",
+      "systems": [
+        "sensory"
+      ],
+      "regions": [
+        "petrous-temporal"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -40329,7 +45423,8 @@
         "dental"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [
         "Tooth 13 (right)",
@@ -40369,7 +45464,8 @@
         "dental"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [
         "Tooth 16 (right)",
@@ -40411,7 +45507,8 @@
         "dental"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [
         "Tooth 14 (right)",
@@ -40451,7 +45548,8 @@
         "dental"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [
         "Tooth 12 (right)",
@@ -40491,7 +45589,8 @@
         "dental"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [
         "Tooth 11 (right)",
@@ -40532,7 +45631,8 @@
         "dental"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [
         "Tooth 17 (right)",
@@ -40574,7 +45674,8 @@
         "dental"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [
         "Tooth 15 (right)",
@@ -40716,6 +45817,32 @@
       }
     },
     {
+      "id": "uvula-of-vermis",
+      "name": "Uvula of vermis",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Uvula of vermis"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "vagus-nerve-x",
       "name": "Vagus nerve (X)",
       "source_ids": [
@@ -40729,7 +45856,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "neck"
+        "neck",
+        "head"
       ],
       "synonyms": [],
       "aliases": [],
@@ -41742,7 +46870,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "neck"
+        "neck",
+        "head"
       ],
       "synonyms": [],
       "aliases": [],
@@ -41802,6 +46931,37 @@
       }
     },
     {
+      "id": "vestibulocochlear-nerve-viii",
+      "name": "Vestibulocochlear nerve (VIII)",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Vestibulocochlear nerve (VIII)"
+        },
+        {
+          "source": "src-openear",
+          "id": "ZETA/07_3D_Models/08_Cochleovestibular Nerve.ply"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "head",
+        "petrous-temporal"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "vomer",
       "name": "Vomer",
       "source_ids": [
@@ -41815,7 +46975,8 @@
         "skeletal"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [],
       "aliases": [],
@@ -41835,6 +46996,32 @@
       "latin": {
         "value": "Vomer",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "wing-of-central-lobule",
+      "name": "Wing of central lobule",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Wing of central lobule"
+        }
+      ],
+      "kind": "brain-part",
+      "systems": [
+        "nervous-central"
+      ],
+      "regions": [
+        "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -41923,7 +47110,8 @@
         "skeletal"
       ],
       "regions": [
-        "dental"
+        "dental",
+        "head"
       ],
       "synonyms": [],
       "aliases": [

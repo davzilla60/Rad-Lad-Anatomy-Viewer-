@@ -1,0 +1,22 @@
+{
+  "note": "OpenEar specimen ZETA (right temporal bone). The turn and centre are the same as the 3D model's (scripts/blender/configs/petrous-temporal.json): specimen +z = medial (patient's left), +x = anterior, -y = superior. The box (specimen frame, mm) holds the inner ear, middle ear, ear canal and the internal acoustic meatus. Labels: later ones win where outlines overlap; the bone outline is left out (the CT shows the bone itself).",
+  "ct_file": "05_Registred_Slicer_Volumes__CBCT_Unembedded.nrrd",
+  "seg_file": "06_Segmentation__Segmentation.seg.nrrd",
+  "specimen_to_ras": [[0, 0, -1], [1, 0, 0], [0, -1, 0]],
+  "centre_mm": [21.0, 22.0, 37.0],
+  "box_mm": [[6.0, 6.0, 10.0], [40.0, 42.0, 56.0]],
+  "labels": [
+    {"segment": "Sinus Dura", "value": 1},
+    {"segment": "External Auditory Canal", "value": 2},
+    {"segment": "Carotis Interna", "value": 3},
+    {"segment": "Tympanic Membrane", "value": 4},
+    {"segment": "Facial Nerve", "value": 5},
+    {"segment": "Chorda Tympani", "value": 6},
+    {"segment": "Cochleovestibular nerve", "value": 7},
+    {"segment": "Scala Vestibuli", "value": 8},
+    {"segment": "Scala Tympani", "value": 9},
+    {"segment": "Malleus", "value": 10},
+    {"segment": "Incus", "value": 11},
+    {"segment": "Stapes", "value": 12}
+  ]
+}

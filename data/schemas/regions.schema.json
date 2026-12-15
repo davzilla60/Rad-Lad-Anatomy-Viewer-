@@ -99,6 +99,14 @@
               "presets_title": {
                 "description": "Heading for the region's preset buttons (default: Presets). With a title the panel comes first in the sidebar.",
                 "type": "string"
+              },
+              "min_radius": {
+                "description": "Smallest radius (metres) the camera frames around a view or structure (default 0.05). Smaller for tiny models such as the inner ear.",
+                "type": "number"
+              },
+              "source_note": {
+                "description": "Where the model comes from, when it is not the Z-Anatomy reference body.",
+                "type": "string"
               }
             }
           }

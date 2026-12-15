@@ -33,7 +33,7 @@ export function creditsPage(data: DataStore): HTMLElement {
   const excluded = all.filter((a) => a.role === "excluded");
   return h("article", { class: "credits" },
     h("h1", {}, "Credits, sources and licences"),
-    h("p", {}, "The Rad-Lad Anatomy Engine incorporates third-party anatomical models and software. Each item is listed with its author, licence and the changes Rad-Lad made. Derived 3D models remain under CC BY-SA 4.0. Rad-Lad's own code is licensed separately (see LICENSE)."),
+    h("p", {}, "The Rad-Lad Anatomy Engine incorporates third-party anatomical models and software. Each item is listed with its author, licence and the changes Rad-Lad made. 3D models derived from Z-Anatomy remain under CC BY-SA 4.0; the petrous temporal bone model, derived from the OpenEar library, is under CC BY 4.0. Rad-Lad's own code is licensed separately (see LICENSE)."),
     h("h2", {}, "Incorporated and upstream sources"),
     h("ul", {}, used.map(assetBlock)),
     h("h2", {}, "Original Z-Anatomy contributors"),

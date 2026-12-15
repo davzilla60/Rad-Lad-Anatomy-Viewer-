@@ -1,0 +1,487 @@
+{
+  "case": "ptb-ct-openear-zeta",
+  "grid": {
+    "shape": [
+      274,
+      290,
+      370
+    ],
+    "spacing_mm": [
+      0.125,
+      0.125,
+      0.125
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-tx58ax9g5u",
+      "case": "ptb-ct-openear-zeta",
+      "series": "ct",
+      "concept": "scala-tympani-of-cochlea",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 146,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          1.14,
+          -0.07,
+          -2.13
+        ]
+      ],
+      "voxels": [
+        [
+          121.0,
+          146.0,
+          226.0
+        ]
+      ],
+      "text": "Cochlea",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) inside the dataset authors' outline of this structure; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-5q92loytwt",
+      "case": "ptb-ct-openear-zeta",
+      "series": "ct",
+      "concept": "scala-vestibuli-vestibule-and-semicircular-canals",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 120,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -1.24,
+          1.43,
+          1.12
+        ]
+      ],
+      "voxels": [
+        [
+          109.0,
+          120.0,
+          207.0
+        ]
+      ],
+      "text": "Vestibule",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) inside the dataset authors' outline of this structure; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-h51dt6tst4",
+      "case": "ptb-ct-openear-zeta",
+      "series": "ct",
+      "concept": "vestibulocochlear-nerve-viii",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 121,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          6.89,
+          4.43,
+          1.0
+        ]
+      ],
+      "voxels": [
+        [
+          85.0,
+          121.0,
+          272.0
+        ]
+      ],
+      "text": "Internal acoustic meatus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) inside the dataset authors' outline of this structure; not checked by a radiologist. Approve or correct before teaching use. The cochleovestibular nerve in the canal; the facial nerve runs beside it.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-e6b4j9pqmm",
+      "case": "ptb-ct-openear-zeta",
+      "series": "ct",
+      "concept": "facial-nerve-vii",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 137,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -9.11,
+          2.31,
+          -1.0
+        ]
+      ],
+      "voxels": [
+        [
+          102.0,
+          137.0,
+          144.0
+        ]
+      ],
+      "text": "Facial nerve canal",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) inside the dataset authors' outline of this structure; not checked by a radiologist. Approve or correct before teaching use. Tympanic part of the facial nerve, beside the vestibule.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-mzyd7ak5n9",
+      "case": "ptb-ct-openear-zeta",
+      "series": "ct",
+      "concept": "stapes",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 130,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -4.24,
+          -1.19,
+          -0.13
+        ]
+      ],
+      "voxels": [
+        [
+          130.0,
+          130.0,
+          183.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) inside the dataset authors' outline of this structure; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-6hi2l2k6q9",
+      "case": "ptb-ct-openear-zeta",
+      "series": "ct",
+      "concept": "malleus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 98,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -5.61,
+          -5.82,
+          3.87
+        ]
+      ],
+      "voxels": [
+        [
+          167.0,
+          98.0,
+          172.0
+        ]
+      ],
+      "text": "Malleus (head)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) inside the dataset authors' outline of this structure; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-qm1l1emoo2",
+      "case": "ptb-ct-openear-zeta",
+      "series": "ct",
+      "concept": "incus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 102,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -7.36,
+          -3.94,
+          3.37
+        ]
+      ],
+      "voxels": [
+        [
+          152.0,
+          102.0,
+          158.0
+        ]
+      ],
+      "text": "Incus (body)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) inside the dataset authors' outline of this structure; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-vcl41p5tow",
+      "case": "ptb-ct-openear-zeta",
+      "series": "ct",
+      "concept": "tympanic-membrane",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 145,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -5.61,
+          -4.82,
+          -2.0
+        ]
+      ],
+      "voxels": [
+        [
+          159.0,
+          145.0,
+          172.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) inside the dataset authors' outline of this structure; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-byl416u5cd",
+      "case": "ptb-ct-openear-zeta",
+      "series": "ct",
+      "concept": "external-acoustic-meatus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 153,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -12.74,
+          -7.19,
+          -3.0
+        ]
+      ],
+      "voxels": [
+        [
+          178.0,
+          153.0,
+          115.0
+        ]
+      ],
+      "text": "External acoustic meatus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) inside the dataset authors' outline of this structure; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-j2hl1zsc7h",
+      "case": "ptb-ct-openear-zeta",
+      "series": "ct",
+      "concept": "chorda-tympani",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 124,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -4.74,
+          -5.19,
+          0.62
+        ]
+      ],
+      "voxels": [
+        [
+          162.0,
+          124.0,
+          179.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) inside the dataset authors' outline of this structure; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-pedr5bo2bk",
+      "case": "ptb-ct-openear-zeta",
+      "series": "ct",
+      "concept": "internal-carotid-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 203,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          10.01,
+          -4.19,
+          -9.25
+        ]
+      ],
+      "voxels": [
+        [
+          154.0,
+          203.0,
+          297.0
+        ]
+      ],
+      "text": "Carotid canal",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) inside the dataset authors' outline of this structure; not checked by a radiologist. Approve or correct before teaching use. The internal carotid artery in its canal, in front of the cochlea.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "case": "ptb-mri-ts-s0054",
+  "grid": {
+    "shape": [
+      280,
+      150,
+      22
+    ],
+    "spacing_mm": [
+      0.4492,
+      0.4492,
+      3.6
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-3sl9nscqk3",
+      "case": "ptb-mri-ts-s0054",
+      "series": "mri",
+      "concept": "vestibulocochlear-nerve-viii",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0033,
+          -0.2283,
+          -0.9736
+        ],
+        "up": [
+          0.0,
+          -0.9736,
+          0.2283
+        ]
+      },
+      "points": [
+        [
+          -33.76,
+          16.51,
+          -7.13
+        ]
+      ],
+      "voxels": [
+        [
+          202.0,
+          65.0,
+          8.0
+        ]
+      ],
+      "text": "Internal acoustic meatus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the bright fluid-filled canal with the facial and vestibulocochlear nerves inside; at 3 mm the nerves are not seen apart.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-ro78zzb6zo",
+      "case": "ptb-mri-ts-s0054",
+      "series": "mri",
+      "concept": "vestibulocochlear-nerve-viii",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0033,
+          -0.2283,
+          -0.9736
+        ],
+        "up": [
+          0.0,
+          -0.9736,
+          0.2283
+        ]
+      },
+      "points": [
+        [
+          25.53,
+          20.05,
+          -7.76
+        ]
+      ],
+      "voxels": [
+        [
+          70.0,
+          57.0,
+          8.0
+        ]
+      ],
+      "text": "Internal acoustic meatus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the bright fluid-filled canal with the facial and vestibulocochlear nerves inside; at 3 mm the nerves are not seen apart.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-fjtwldkt7i",
+      "case": "ptb-mri-ts-s0054",
+      "series": "mri",
+      "concept": "scala-tympani-of-cochlea",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0033,
+          -0.2283,
+          -0.9736
+        ],
+        "up": [
+          0.0,
+          -0.9736,
+          0.2283
+        ]
+      },
+      "points": [
+        [
+          -40.5,
+          12.13,
+          -6.12
+        ]
+      ],
+      "voxels": [
+        [
+          217.0,
+          75.0,
+          8.0
+        ]
+      ],
+      "text": "Cochlea",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-wrnqeo68h4",
+      "case": "ptb-mri-ts-s0054",
+      "series": "mri",
+      "concept": "scala-tympani-of-cochlea",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0033,
+          -0.2283,
+          -0.9736
+        ],
+        "up": [
+          0.0,
+          -0.9736,
+          0.2283
+        ]
+      },
+      "points": [
+        [
+          30.93,
+          16.56,
+          -6.92
+        ]
+      ],
+      "voxels": [
+        [
+          58.0,
+          65.0,
+          8.0
+        ]
+      ],
+      "text": "Cochlea",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-pgcytmkrhq",
+      "case": "ptb-mri-ts-s0054",
+      "series": "mri",
+      "concept": "scala-vestibuli-vestibule-and-semicircular-canals",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0033,
+          -0.2283,
+          -0.9736
+        ],
+        "up": [
+          0.0,
+          -0.9736,
+          0.2283
+        ]
+      },
+      "points": [
+        [
+          -45.44,
+          16.5,
+          -7.17
+        ]
+      ],
+      "voxels": [
+        [
+          228.0,
+          65.0,
+          8.0
+        ]
+      ],
+      "text": "Vestibule",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-m49p3engg2",
+      "case": "ptb-mri-ts-s0054",
+      "series": "mri",
+      "concept": "scala-vestibuli-vestibule-and-semicircular-canals",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0033,
+          -0.2283,
+          -0.9736
+        ],
+        "up": [
+          0.0,
+          -0.9736,
+          0.2283
+        ]
+      },
+      "points": [
+        [
+          35.87,
+          20.94,
+          -7.93
+        ]
+      ],
+      "voxels": [
+        [
+          47.0,
+          55.0,
+          8.0
+        ]
+      ],
+      "text": "Vestibule",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-tvjp0e2atn",
+      "case": "ptb-mri-ts-s0054",
+      "series": "mri",
+      "concept": "scala-vestibuli-vestibule-and-semicircular-canals",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0033,
+          -0.2283,
+          -0.9736
+        ],
+        "up": [
+          0.0,
+          -0.9736,
+          0.2283
+        ]
+      },
+      "points": [
+        [
+          -50.83,
+          16.93,
+          -7.29
+        ]
+      ],
+      "voxels": [
+        [
+          240.0,
+          64.0,
+          8.0
+        ]
+      ],
+      "text": "Lateral semicircular canal",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the bright ring behind the vestibule.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-t8ln7l41o4",
+      "case": "ptb-mri-ts-s0054",
+      "series": "mri",
+      "concept": "scala-vestibuli-vestibule-and-semicircular-canals",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0033,
+          -0.2283,
+          -0.9736
+        ],
+        "up": [
+          0.0,
+          -0.9736,
+          0.2283
+        ]
+      },
+      "points": [
+        [
+          41.71,
+          23.13,
+          -8.42
+        ]
+      ],
+      "voxels": [
+        [
+          34.0,
+          50.0,
+          8.0
+        ]
+      ],
+      "text": "Lateral semicircular canal",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the bright ring behind the vestibule.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-zytnl062kf",
+      "case": "ptb-mri-ts-s0054",
+      "series": "mri",
+      "concept": "pons",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0033,
+          -0.2283,
+          -0.9736
+        ],
+        "up": [
+          0.0,
+          -0.9736,
+          0.2283
+        ]
+      },
+      "points": [
+        [
+          -5.01,
+          17.41,
+          -7.24
+        ]
+      ],
+      "voxels": [
+        [
+          138.0,
+          63.0,
+          8.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    },
+    {
+      "id": "a-u3ibialhfn",
+      "case": "ptb-mri-ts-s0054",
+      "series": "mri",
+      "concept": "fourth-ventricle",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0033,
+          -0.2283,
+          -0.9736
+        ],
+        "up": [
+          0.0,
+          -0.9736,
+          0.2283
+        ]
+      },
+      "points": [
+        [
+          -5.01,
+          40.15,
+          -12.57
+        ]
+      ],
+      "voxels": [
+        [
+          138.0,
+          11.0,
+          8.0
+        ]
+      ],
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-15T12:00:00Z",
+      "modified": "2026-12-15T12:00:00Z"
+    }
+  ]
+}
