@@ -1,0 +1,40 @@
+{
+  "id": "upper-arm",
+  "description": "Upper arm (humerus) regional asset, both sides. Everything is taken by name: the humerus with the bones it meets, the deltoid, rotator cuff and arm muscles and the chest and back muscles that insert on the humerus, the shoulder and elbow ligaments and bursae, the two intermuscular septa, and the arm's arteries, veins and nerves.",
+  "side": "both",
+  "bbox_min": [
+    -0.35,
+    -0.1,
+    1.0
+  ],
+  "bbox_max": [
+    0.35,
+    0.15,
+    1.5
+  ],
+  "center_min": [
+    9,
+    9,
+    9
+  ],
+  "center_max": [
+    9.1,
+    9.1,
+    9.1
+  ],
+  "include_collections": [
+    "1: Skeletal system",
+    "3: Joints",
+    "4: Muscular system",
+    "5: Cardiovascular system",
+    "7: Nervous system & Sense organs"
+  ],
+  "include_name_regex": "^(Humerus|Scapula|Clavicle|Radius|Ulna|(Acromial|Clavicular|Scapular spinal) part of deltoid muscle|(Short|Long) head of biceps brachii|(Long|Lateral|Medial) head of triceps brachii|(Coracobrachialis|Brachialis|Brachioradialis|Anconeus|Supraspinatus|Infraspinatus|Teres minor|Teres major|Subscapularis|Latissimus dorsi) muscle|(Clavicular|Sternocostal) head of pectoralis major muscle|\\(Abdominal part of pectoralis major muscle\\)|Extensor carpi radialis longus|Superficial head of pronator teres|(Lateral|Medial) intermuscular septum of arm|Articular capsule of (glenohumeral|elbow) joint|Glenoid labrum|(Superior|Middle|Inferior) glenohumeral ligament|(Coracohumeral|Transverse humeral|Coraco-acromial) ligament|(Radial|Ulnar) collateral ligament|Annular ligament of radius|Intertubercular tendon sheath|(Subacromial|Subdeltoid) bursa|Subtendinous bursa of triceps brachii muscle|(Axillary|Brachial|Deep brachial|Middle collateral|Radial collateral|Superior ulnar collateral|Inferior ulnar collateral|Radial|Ulnar) artery|(Anterior|Posterior) circumflex humeral (artery|vein)|(Axillary|Cephalic|Basilic|Median cubital) vein|Brachial veins|(Axillary|Musculocutaneous|Median|Ulnar|Radial) nerve|Muscular branches of (axillary|radial) nerve|(Superior|Inferior) lateral brachial cutaneous nerve|Medial (brachial|antebrachial) cutaneous nerve|Posterior (brachial|antebrachial) cutaneous nerve)\\.[lr]$",
+  "exclude_collections_any": [
+    "Lower limb"
+  ],
+  "exclude_name_regex": "(?i)(hairs|nail plate)",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "max_subsurf_level": 1,
+  "output": "assets/models/regions/upper-arm.glb"
+}

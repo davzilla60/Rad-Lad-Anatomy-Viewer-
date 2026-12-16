@@ -82,6 +82,7 @@ python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startu
 # python scripts/models/ct_maxillary_sinus.py <s1406 ct.nii.gz> <atlas parts .npz> <out folder>
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/sinuses.json
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/cranial-nerves.json
+python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/upper-arm.json
 # thorax and heart (heart.json): need the same BodyParts3D folder
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/thorax.json --bodyparts3d ../sources/bp3d/obj
 # or with an installed Blender: blender -b --factory-startup --python scripts/blender/extract_region.py -- --source ... --config ...

@@ -6665,6 +6665,194 @@
         "Small bright spots are seen in the white matter of the brain; the cause is not given and no diagnosis is made here.",
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
       ]
+    },
+    {
+      "id": "ua-ct-ts-s1045",
+      "title": "Humerus CT: whole left arm",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s1045",
+      "region": "upper-arm",
+      "side": "left",
+      "review_status": "draft",
+      "selection": "Chosen by measuring the humerus mask in every CT of the dataset: one of the few scans holding a whole humerus, with no fracture, no metalwork in the arm and the dataset label \"no pathology\". Looked at slice by slice (16 December 2026). It is a whole-body trauma scan, so the arm lies beside the chest with the elbow bent across the body and the humerus turned inwards: the lesser tubercle points towards the chest and the lateral epicondyle points forwards.",
+      "meta": {
+        "study_type": "ct polytrauma",
+        "age": 62,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom force",
+        "kvp": null,
+        "pathology": "no_pathology",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 3 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "f9727bc02cc7e9925cb75c369fa23f783659ad691051ee8148e95ea647707b6a",
+          "bytes": 42725373,
+          "shape": [299, 205, 645],
+          "spacing_mm": [1.5, 1.5, 1.5],
+          "affine": [[1.4984, -0.0696, 0.0, -223.0091], [0.0696, 1.4984, 0.0, 23.5174], [0.0, 0.0, 1.5, -510.3201], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, no scaling); contrast given",
+          "start_window": {
+            "width": 700,
+            "centre": 150
+          },
+          "crop": {
+            "voxels": [[0, 112], [50, 150], [215, 490]],
+            "shape": [112, 100, 275],
+            "start_voxel": [38, 49, 135],
+            "start_note": "Opens on the middle of the shaft, where the vessels that run with the radial nerve lie against the back and outer side of the bone. Scroll up for the shoulder end and down for the elbow end; the coronal plane shows the length of the bone.",
+            "note": "Cropped to the left arm. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "baa2f39e5636f2ce598ea2f1186f07dfcaeedd27b0f7d4eec27635023565bc0d",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "Follows the NIfTI orientation; no side marker in the image.",
+        "contrast": "Contrast given into a vein of this arm: the arm veins are the brightest vessels and the arteries are less bright.",
+        "field_of_view": "From above the shoulder to just below the elbow. Cropped to the left arm; ribs, lung and abdominal organs of the same side are partly included.",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The grid is 1.5 mm (resampled by the dataset), so nerves are not visible; their course is described from the vessels beside them.",
+        "Streaks across the muscles come from the dense bone and contrast.",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "ua-mri-ts-s0072",
+      "title": "Upper arm MRI: shaft and elbow end",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0072",
+      "region": "upper-arm",
+      "side": "left",
+      "review_status": "draft",
+      "selection": "The only scan in the MRI dataset labelled as an upper arm ('mri upper arm'). Looked at slice by slice (16 December 2026). Detailed within each slice (0.33 mm), but the slices are about 4 mm apart and the top of the humerus is outside the picture.",
+      "meta": {
+        "study_type": "mri upper arm",
+        "age": 46,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Espree",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "coronal",
+          "orientation": "RAS, about 16 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "e83aec095e2c2cbef0a7339799e0fe9e0c504b62a3677e6352d0db5090eec651",
+          "bytes": 10332293,
+          "shape": [648, 23, 768],
+          "spacing_mm": [0.3255, 3.96, 0.3255],
+          "affine": [[0.3174, -0.7725, -0.0343, 18.2476], [0.0546, 3.8015, -0.073, 63.7804], [0.0471, 0.796, 0.3154, -144.7598], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[60, 480], [0, 23], [0, 768]],
+            "shape": [420, 23, 768],
+            "start_voxel": [240, 11, 500],
+            "start_note": "Opens on the slice with the most of the shaft. Scroll one way for the outer side (capitulum and radius), the other way for the inner side (trochlea, brachial vessels).",
+            "note": " Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "d0b3479e905401b351471528bc4b15029ab8ba834f06497232b8fda10db9eeb1",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "Not stated. Fat is bright and muscle dark, a T1-type picture.",
+        "field_of_view": "Lower two-thirds of the left upper arm, the elbow and the upper forearm. The arm was turned outwards, so these slices, coronal to the body, show the arm from the side: the front of the arm is on the right of the picture."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Nerves are not labelled singly: median nerve and brachial vessels lie together at this slice thickness.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "ua-mri-ax-ts-s1107",
+      "title": "Upper arm MRI: cross-sections, whole humerus",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s1107",
+      "region": "upper-arm",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "Chosen from the scans holding a whole humerus because the muscles and the vessels between them are clearly separated (looked at 16 December 2026; s1051, s1142 and the left arm of the same scan were also tried). A whole-body scan: the outer edge of the arm is outside the picture from the mid-arm down.",
+      "meta": {
+        "study_type": "mri whole body",
+        "age": 67,
+        "sex": "m",
+        "manufacturer": "unkown",
+        "scanner_model": "unkown",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "start_layout": "three",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "225a150bfa5a0b87699e43f9077923afbd3ac94368190d70c70665e3aa0b2345",
+          "bytes": 36972386,
+          "shape": [384, 312, 467],
+          "spacing_mm": [1.1719, 1.1719, 2.5],
+          "affine": [[1.1719, 0.0, 0.0, -223.8327], [0.0, 1.1719, 0.0, -181.6449], [0.0, 0.0, 2.5, -938.75], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[314, 384], [85, 185], [205, 362]],
+            "shape": [70, 100, 157],
+            "start_voxel": [47, 45, 65],
+            "start_note": "Opens across the middle of the arm. Scroll up for the head and tubercles; the sagittal plane shows the length of the bone.",
+            "note": " Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "7946427577d7bb52c6f631830a42e21d5050eee91932e05218e4e3a1345be3a2",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "Bright vessels suggest contrast was given; the dataset does not say.",
+        "field_of_view": "Right arm from the top of the humerus to the elbow, cropped from a whole-body scan. The outer edge of the lower arm is cut off.",
+        "signal": "Fat and marrow are dark and muscle is bright, so the humerus looks black: a fat-suppressed picture."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The scan was joined from blocks; a faint step in brightness shows at the joins.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
     }
   ],
   "annotations": []

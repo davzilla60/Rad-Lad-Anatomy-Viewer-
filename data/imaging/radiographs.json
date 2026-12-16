@@ -8658,6 +8658,354 @@
         "Named reviewer: label positions",
         "Named reviewer: confirm left and right; the marker is unclear"
       ]
+    },
+    {
+      "id": "ua-xr-upper-r1",
+      "region": "upper-arm",
+      "side": "right",
+      "view": "AP: upper half",
+      "view_note": "Front view of the right humerus from the head to the middle of the shaft. The same image as shoulder-xr-grashey-r1 in Shoulder, labelled here for the humerus.",
+      "side_basis": "The Commons description says right shoulder.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Supplied by the Rad-Lad project owner in the development chat on 7 December 2026.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 Universal Public Domain Dedication",
+        "rights_status": "cleared (CC0, checked on the file page 7 December 2026)",
+        "basis": "The owner said some images came from Shutterstock and the rest from Wikimedia public domain. The owner confirmed on 7 December 2026 that this image is from Wikimedia.",
+        "note": "File page read on 7 December 2026: CC0, own work, category 'X-rays of normal shoulders'. Original 1193 x 1800 px. The local copy is the same size as the original. The page describes the right shoulder of a 31-year-old man with recurrent dislocation; no abnormality is shown on this image.",
+        "url": "https://commons.wikimedia.org/wiki/File:Anteroposterior_glenoid_(Grashey_view)_X-ray_of_a_normal_shoulder.jpg",
+        "author": "Mikael Häggström (own work, 27 August 2017)",
+        "attribution": "Not required. Crediting the author is good practice."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "fe359b54a0b0ef39fac5bc3c0404d35d55497db702d560838a0c6f724af5cbdf",
+        "bytes": 321700,
+        "width": 1193,
+        "height": 1800,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 16 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "humeral-head",
+          "name": "Humeral head",
+          "concept": "humerus",
+          "point": [
+            620,
+            520
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "greater-tuberosity",
+          "name": "Greater tuberosity",
+          "concept": "humerus",
+          "point": [
+            365,
+            560
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "anatomical-neck",
+          "name": "Anatomical neck",
+          "concept": "humerus",
+          "point": [
+            757,
+            712
+          ],
+          "confidence": "probable",
+          "note": "The edge of the joint surface; its inner end is marked."
+        },
+        {
+          "id": "surgical-neck",
+          "name": "Surgical neck",
+          "concept": "humerus",
+          "point": [
+            560,
+            800
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "cortex-of-the-shaft",
+          "name": "Cortex of the shaft",
+          "concept": "humerus",
+          "point": [
+            402,
+            1142
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "marrow-cavity",
+          "name": "Marrow cavity",
+          "concept": "humerus",
+          "point": [
+            500,
+            1320
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "glenoid",
+          "name": "Glenoid",
+          "concept": "scapula",
+          "point": [
+            855,
+            560
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "acromion",
+          "name": "Acromion",
+          "concept": "scapula",
+          "point": [
+            600,
+            225
+          ],
+          "confidence": "clear"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions",
+        "A single X-ray showing the whole humerus has not been found with an open licence"
+      ]
+    },
+    {
+      "id": "ua-xr-lower-ap-l1",
+      "region": "upper-arm",
+      "side": "left",
+      "view": "AP: lower end",
+      "view_note": "Front view of the lower end of the left humerus, elbow straight. The outer side (radius) is on the viewer's right. The same image as elbow-xr-ap-l1 in Elbow, labelled here for the humerus.",
+      "side_basis": "Left elbow: the author's description and the 'Sin' (left) marker. The marker is back to front on the films, so the image was mirrored for display or the marker lay face down; the radius is on the viewer's right, as expected for a left elbow seen from the front.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 13 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 (public domain dedication)",
+        "rights_status": "cleared (CC0, checked on the file page 13 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, M.D., CC0 1.0, uploaded 29 October 2017. Taken at Uddevalla Hospital.",
+        "note": "Downloaded 13 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: the left side of a 31-year-old man, normal anatomy and no injuries (an AP projection). Part of his normal X-ray series (knee and foot also used here). No patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_anteroposterior_projection.jpg",
+        "author": "Mikael Häggström, M.D. (Wikimedia Commons user, own work)",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"X-ray of normal elbow by anteroposterior projection.jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "89cd1ca067ecfc2bf52f7b015b563043938b7801194df6cb993279ffae9dee38",
+        "bytes": 100160,
+        "width": 849,
+        "height": 1138,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 16 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "humeral-shaft",
+          "name": "Humerus (distal shaft)",
+          "concept": "humerus",
+          "point": [
+            510,
+            90
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "medial-supracondylar-ridge",
+          "name": "Medial supracondylar ridge",
+          "concept": "humerus",
+          "point": [
+            338,
+            168
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lateral-supracondylar-ridge",
+          "name": "Lateral supracondylar ridge",
+          "concept": "humerus",
+          "point": [
+            570,
+            255
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "medial-epicondyle",
+          "name": "Medial epicondyle",
+          "concept": "humerus",
+          "point": [
+            160,
+            330
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lateral-epicondyle",
+          "name": "Lateral epicondyle",
+          "concept": "humerus",
+          "point": [
+            578,
+            440
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "olecranon-fossa",
+          "name": "Olecranon fossa",
+          "concept": "humerus",
+          "point": [
+            385,
+            325
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "trochlea",
+          "name": "Trochlea",
+          "concept": "humerus",
+          "point": [
+            265,
+            470
+          ],
+          "confidence": "probable",
+          "note": "Overlapped by the olecranon."
+        },
+        {
+          "id": "capitellum",
+          "name": "Capitellum",
+          "concept": "humerus",
+          "point": [
+            510,
+            490
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "radial-head",
+          "name": "Head of radius",
+          "concept": "radius",
+          "point": [
+            475,
+            605
+          ],
+          "confidence": "clear"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions",
+        "A single X-ray showing the whole humerus has not been found with an open licence"
+      ]
+    },
+    {
+      "id": "ua-xr-lower-lat-l1",
+      "region": "upper-arm",
+      "side": "left",
+      "view": "Lateral: lower half",
+      "view_note": "Side view of the lower half of the left humerus, elbow bent; the front is on the viewer's left. The same image as elbow-xr-lateral-l1 in Elbow, labelled here for the humerus.",
+      "side_basis": "Left elbow by the author's description. No side marker on this view.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 13 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 (public domain dedication)",
+        "rights_status": "cleared (CC0, checked on the file page 13 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, M.D., CC0 1.0, uploaded 29 October 2017. Taken at Uddevalla Hospital.",
+        "note": "Downloaded 13 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: the left side of a 31-year-old man, normal anatomy and no injuries (a lateral projection). Part of his normal X-ray series (knee and foot also used here). No patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_lateral_projection.jpg",
+        "author": "Mikael Häggström, M.D. (Wikimedia Commons user, own work)",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"X-ray of normal elbow by lateral projection.jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "00f9e12ee716e59c709bd6beaf1a91ba52c6ea315394256979b65e40e7b35b63",
+        "bytes": 117916,
+        "width": 1086,
+        "height": 1103,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 16 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "marrow-cavity",
+          "name": "Marrow cavity",
+          "concept": "humerus",
+          "point": [
+            815,
+            200
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "front-cortex",
+          "name": "Front cortex",
+          "concept": "humerus",
+          "point": [
+            755,
+            333
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "back-cortex",
+          "name": "Back cortex",
+          "concept": "humerus",
+          "point": [
+            878,
+            333
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "olecranon-and-coronoid-fossae",
+          "name": "Olecranon and coronoid fossae",
+          "concept": "humerus",
+          "point": [
+            783,
+            675
+          ],
+          "confidence": "probable",
+          "note": "The bone is very thin between the two fossae."
+        },
+        {
+          "id": "condyles",
+          "name": "Capitellum and trochlea (overlapping)",
+          "concept": "humerus",
+          "point": [
+            750,
+            820
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "olecranon",
+          "name": "Olecranon",
+          "concept": "ulna",
+          "point": [
+            765,
+            975
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "radial-head",
+          "name": "Head of radius",
+          "concept": "radius",
+          "point": [
+            608,
+            765
+          ],
+          "confidence": "clear"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions",
+        "A single X-ray showing the whole humerus has not been found with an open licence"
+      ]
     }
   ]
 }

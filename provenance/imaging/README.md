@@ -715,3 +715,15 @@ s1406 was the only face-bone CT among the head CTs on disk; all its sinuses are 
 | `cn-mri-cor-ts-s0554` | TotalSegmentator MRI v3.0.0 | Coronal T2 head study through the optic chiasm and orbits, 3 T, 65 M |
 
 On s1407 the right maxillary sinus and part of the nose are filled; the cause is not given. On s0554 there are small bright spots in the white matter; the cause is not given. The front slices of s0554 are left out because the dataset blurred the face there. The image files stay in the git-ignored `local/` folder.
+
+## Humerus and upper arm imaging
+
+| Case | Source | Study |
+| --- | --- | --- |
+| `ua-ct-ts-s1045` | TotalSegmentator CT v2.0.1 (CC BY 4.0) | Whole-body trauma CT with contrast, 62 M, "no pathology", 1.5 mm grid, cut to the left arm |
+| `ua-mri-ts-s0072` | TotalSegmentator MRI v3.0.0 | Left upper arm study, 1.5 T, 46 M |
+| `ua-mri-ax-ts-s1107` | TotalSegmentator MRI v3.0.0 | Whole-body study, 1.5 T, 67 M, cut to the right arm |
+| `ua-xr-upper-r1` | Wikimedia Commons (CC0) | The same X-ray as `shoulder-xr-grashey-r1`, labelled for the humerus |
+| `ua-xr-lower-ap-l1`, `ua-xr-lower-lat-l1` | Wikimedia Commons (CC0) | The same X-rays as `elbow-xr-ap-l1` and `elbow-xr-lateral-l1`, labelled for the humerus |
+
+The image files stay in the git-ignored `local/` folder.

@@ -60,6 +60,8 @@ export interface Preset {
   opacity?: Record<string, number>;
   labels?: boolean;
   label_structures?: string[];
+  /** Named points on a structure (e.g. bony landmarks), on the subject's right side, in model metres. */
+  landmarks?: { name: string; structure: string; point: [number, number, number] }[];
   selected?: string;
   view?: ViewName;
   focus?: string[];

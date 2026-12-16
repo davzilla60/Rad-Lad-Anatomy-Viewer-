@@ -60,7 +60,7 @@ for (const r of all.regions) if (r.viewer && !assetIds.has(r.viewer.asset)) erro
 for (const r of all.regions) for (const f of r.viewer?.focus || []) needConcept(f, `region ${r.id} focus`);
 for (const p of all.presets) {
   if (!regionIds.has(p.region)) errors.push(`preset ${p.id}: unknown region`);
-  for (const id of [...(p.isolate || []), ...(p.hidden || []), ...(p.focus || []), ...(p.label_structures || []), ...Object.keys(p.opacity || {}), ...(p.selected ? [p.selected] : [])]) needConcept(id, `preset ${p.id}`);
+  for (const id of [...(p.isolate || []), ...(p.hidden || []), ...(p.focus || []), ...(p.label_structures || []), ...(p.landmarks || []).map((m) => m.structure), ...Object.keys(p.opacity || {}), ...(p.selected ? [p.selected] : [])]) needConcept(id, `preset ${p.id}`);
   (p.visible_systems || []).forEach((s) => systemIds.has(s) || errors.push(`preset ${p.id}: unknown system ${s}`));
 }
 const relTypes = new Set(all.relationships.types);

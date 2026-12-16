@@ -168,12 +168,17 @@ export class RegionPage {
     const vis = this.vis.visibleItems();
     const p = this.preset ? this.app.data.presets.get(this.preset) : undefined;
     let ids: string[];
-    if (p?.label_structures?.length || p?.focus?.length) ids = p.label_structures ?? p.focus!;
+    if (p?.landmarks?.length || p?.label_structures?.length || p?.focus?.length) ids = p.label_structures ?? (p.landmarks?.length ? [] : p.focus ?? []);
     else if (this.vis.isolated) ids = vis.map((i) => i.id);
     else ids = vis.filter((i) => this.concept(i.id)?.kind === "bone").map((i) => i.id);
     if (this.selected && !ids.includes(this.selected)) ids.unshift(this.selected);
     ids = ids.filter((id) => vis.some((x) => x.id === id)).slice(0, 30);
-    v.setLabels(ids.map((id) => ({ node: this.byConcept.get(id)!.node, text: this.concept(id)?.name ?? id, along: this.concept(id)?.kind === "nerve", onClick: () => this.select(id) })));
+    // Landmarks are given on the right-hand bone; the models are symmetrical, so the left is the mirror image.
+    const marks = (p?.landmarks ?? []).filter((m) => vis.some((x) => x.id === m.structure)).map((m) => ({
+      node: this.byConcept.get(m.structure)!.node, text: m.name, onClick: () => this.select(m.structure),
+      at: [this.side === "left" ? -m.point[0] : m.point[0], m.point[1], m.point[2]] as [number, number, number],
+    }));
+    v.setLabels([...marks, ...ids.map((id) => ({ node: this.byConcept.get(id)!.node, text: this.concept(id)?.name ?? id, along: this.concept(id)?.kind === "nerve", onClick: () => this.select(id) }))]);
   }
 
   /** Every structure faded, until one is selected (which makes it solid) or the selection is cleared. */

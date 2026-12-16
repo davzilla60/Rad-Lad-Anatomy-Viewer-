@@ -131,6 +131,36 @@
               "type": "string",
               "pattern": "^[a-z0-9][a-z0-9-]*$"
             }
+          },
+          "landmarks": {
+            "type": "array",
+            "description": "Named points on a structure (e.g. bony landmarks), on the subject's right side, in model metres. Mirrored for the left.",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name",
+                "structure",
+                "point"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "structure": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9-]*$"
+                },
+                "point": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 3,
+                  "maxItems": 3
+                }
+              }
+            }
           }
         }
       }

@@ -289,7 +289,15 @@
     { "id": "abdomen", "name": "Abdomen", "group": "abdomen-pelvis", "status": "planned", "preview_status": "available", "hub_collections": ["Regions of abdomen", "Epigastric region", "Umbilical region"],
       "viewer": {"asset": "rl-model-abdomen", "sides": ["right", "left"], "both_sides": true, "focus": ["liver", "stomach", "transverse-colon", "urinary-bladder"], "view": "anterior", "default_systems": ["digestive", "lymphatic", "urinary", "endocrine"], "default_hidden": ["posterior-segment-of-liver-i", "left-posterior-lateral-segment-of-liver-ii", "left-anterior-lateral-segment-of-liver-iii", "left-medial-segment-of-liver-iv", "anterior-medial-segment-of-liver-v", "anterior-lateral-segment-of-liver-vi", "posterior-lateral-segment-of-liver-vii", "posterior-medial-segment-of-liver-viii", "greater-omentum", "lesser-omentum", "mesocolon", "meso-appendix"], "presets_title": "Organs"} },
     { "id": "pelvis", "name": "Pelvis and perineum", "group": "abdomen-pelvis", "status": "planned", "hub_collections": ["Regions of perineum", "Anal region"], "hub_node_regex": "^(Sacral region|Pubic)" },
-    { "id": "upper-arm", "name": "Upper arm", "group": "upper-limb", "status": "planned", "hub_collections": ["Anterior region of arm", "Brachial region"] },
+    {
+      "id": "upper-arm",
+      "name": "Humerus and upper arm",
+      "group": "upper-limb",
+      "status": "planned",
+      "hub_collections": ["Anterior region of arm", "Brachial region"],
+      "preview_status": "available",
+      "viewer": {"asset": "rl-model-upper-arm", "sides": ["right", "left"], "focus": ["humerus"], "view": "anterior", "default_systems": ["skeletal"], "presets_title": "Views", "min_radius": 0.05}
+    },
     { "id": "elbow", "name": "Elbow", "group": "upper-limb", "status": "planned", "preview_status": "available", "hub_collections": ["Anterior region of elbow", "Cubital region"],
       "viewer": { "asset": "rl-model-elbow", "sides": ["right", "left"], "focus": ["articular-capsule-of-elbow-joint", "supinator"], "view": "anterior", "default_systems": ["skeletal"] } },
     { "id": "forearm", "name": "Forearm", "group": "upper-limb", "status": "planned", "hub_collections": ["Antebrachial region"] },

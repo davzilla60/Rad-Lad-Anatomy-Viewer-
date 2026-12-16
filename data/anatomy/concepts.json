@@ -52,7 +52,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -480,7 +481,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [
@@ -606,7 +608,8 @@
         "muscular"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [
@@ -670,7 +673,8 @@
         "articular"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -1031,7 +1035,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -1067,7 +1072,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -3140,7 +3146,8 @@
         "articular"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -3176,7 +3183,8 @@
         "articular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -4086,7 +4094,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -4122,7 +4131,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -4158,7 +4168,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -4313,7 +4324,8 @@
       "regions": [
         "wrist",
         "hand",
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -4521,7 +4533,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -4544,6 +4557,32 @@
       }
     },
     {
+      "id": "brachial-veins",
+      "name": "Brachial veins",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Brachial veins"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "upper-arm"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "brachialis-muscle",
       "name": "Brachialis muscle",
       "source_ids": [
@@ -4557,7 +4596,8 @@
         "muscular"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [
@@ -4671,7 +4711,8 @@
       "regions": [
         "wrist",
         "hand",
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [
@@ -5414,7 +5455,8 @@
       "regions": [
         "wrist",
         "hand",
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -5876,7 +5918,8 @@
       "regions": [
         "shoulder",
         "thorax",
-        "neck"
+        "neck",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -5913,7 +5956,8 @@
       ],
       "regions": [
         "shoulder",
-        "thorax"
+        "thorax",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [
@@ -5951,7 +5995,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [
@@ -6848,7 +6893,8 @@
         "articular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -6910,7 +6956,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [
@@ -6948,7 +6995,8 @@
         "articular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -7876,6 +7924,32 @@
       ],
       "regions": [
         "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "deep-brachial-artery",
+      "name": "Deep brachial artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Deep brachial artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -10879,7 +10953,8 @@
       "regions": [
         "wrist",
         "hand",
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -13430,7 +13505,8 @@
         "articular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -14332,7 +14408,8 @@
       ],
       "regions": [
         "shoulder",
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -15270,7 +15347,8 @@
         "articular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -15401,6 +15479,32 @@
       "latin": {
         "value": "Caput inferius musculi pterygoidei lateralis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-lateral-brachial-cutaneous-nerve",
+      "name": "Inferior lateral brachial cutaneous nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior lateral brachial cutaneous nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "upper-arm"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -16483,7 +16587,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -16791,7 +16896,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [
@@ -17884,7 +17990,8 @@
         "fascial"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -19335,7 +19442,8 @@
         "muscular"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -19355,6 +19463,32 @@
       "latin": {
         "value": "Caput laterale musculi tricipitis brachii",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "lateral-intermuscular-septum-of-arm",
+      "name": "Lateral intermuscular septum of arm",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral intermuscular septum of arm"
+        }
+      ],
+      "kind": "fascia",
+      "systems": [
+        "fascial"
+      ],
+      "regions": [
+        "upper-arm"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -20487,7 +20621,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [
@@ -21844,7 +21979,8 @@
       ],
       "regions": [
         "shoulder",
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -21917,7 +22053,8 @@
       ],
       "regions": [
         "shoulder",
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -23216,7 +23353,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -23476,7 +23614,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -23759,7 +23898,8 @@
         "muscular"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -23779,6 +23919,32 @@
       "latin": {
         "value": "Caput mediale musculi tricipitis caput brachii",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "medial-intermuscular-septum-of-arm",
+      "name": "Medial intermuscular septum of arm",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial intermuscular septum of arm"
+        }
+      ],
+      "kind": "fascia",
+      "systems": [
+        "fascial"
+      ],
+      "regions": [
+        "upper-arm"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -24526,7 +24692,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -24564,7 +24731,8 @@
       "regions": [
         "wrist",
         "hand",
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -25161,7 +25329,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -25276,7 +25445,8 @@
         "articular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -26066,7 +26236,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -26175,7 +26346,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -26267,6 +26439,32 @@
       "latin": {
         "value": "Trigonum musculare",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "musculocutaneous-nerve",
+      "name": "Musculocutaneous nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Musculocutaneous nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "upper-arm"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -31127,7 +31325,8 @@
       ],
       "regions": [
         "wrist",
-        "hand"
+        "hand",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -31477,7 +31676,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -31513,7 +31713,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -34526,7 +34727,8 @@
       "regions": [
         "wrist",
         "hand",
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -34562,7 +34764,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -34598,7 +34801,8 @@
         "articular"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -34745,7 +34949,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -34967,7 +35172,8 @@
       "regions": [
         "wrist",
         "hand",
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -36755,7 +36961,8 @@
       ],
       "regions": [
         "shoulder",
-        "thorax"
+        "thorax",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -36827,7 +37034,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [
@@ -37689,7 +37897,8 @@
       ],
       "regions": [
         "shoulder",
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -38464,7 +38673,8 @@
       ],
       "regions": [
         "shoulder",
-        "thorax"
+        "thorax",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [
@@ -38873,7 +39083,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -39290,7 +39501,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -39707,7 +39919,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [
@@ -40008,7 +40221,8 @@
         "muscular"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [
@@ -40330,7 +40544,8 @@
         "muscular"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -41046,7 +41261,8 @@
         "articular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -41229,7 +41445,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -42341,7 +42558,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -42772,7 +42990,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [
@@ -43893,7 +44112,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [
@@ -43931,7 +44151,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [
@@ -45088,7 +45309,8 @@
         "articular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -46067,7 +46289,8 @@
       "regions": [
         "wrist",
         "hand",
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -46105,7 +46328,8 @@
       "regions": [
         "wrist",
         "hand",
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -46141,7 +46365,8 @@
         "articular"
       ],
       "regions": [
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],
@@ -46292,7 +46517,8 @@
       "regions": [
         "wrist",
         "hand",
-        "elbow"
+        "elbow",
+        "upper-arm"
       ],
       "synonyms": [],
       "aliases": [],

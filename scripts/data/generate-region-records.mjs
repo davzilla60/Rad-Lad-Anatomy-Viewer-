@@ -57,6 +57,7 @@ export function classify(node) {
   if (cols.includes("7: Nervous system")) return { kind: "nerve", system: "nervous-peripheral" };
   if (cols.includes("4: Muscular system")) {
     if (/fascia(?!e latae)|aponeurosis/.test(name)) return { kind: "fascia", system: "fascial" }; // not tensor fasciae latae, a muscle
+    if (/intermuscular septum/.test(name)) return { kind: "fascia", system: "fascial" };
     if (/retinaculum/.test(name)) return { kind: "retinaculum", system: "fascial" };
     if (/sheath/.test(name)) return { kind: "tendon-sheath", system: "fascial" };
     if (/ligament/.test(name)) return { kind: "ligament", system: "fascial" };

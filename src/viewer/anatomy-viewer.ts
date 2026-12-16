@@ -29,8 +29,11 @@ interface NodeEntry {
 const SVG = "http://www.w3.org/2000/svg";
 const VIEW_BAR_HEIGHT = 56; // the row of view buttons over the bottom of the model
 
-/** `along`: a long thin structure (a nerve), whose label should sit on the part of it that is in view. */
-interface LabelRequest { node: string; text: string; along?: boolean; onClick?: () => void }
+/**
+ * `along`: a long thin structure (a nerve), whose label should sit on the part of it that is in view.
+ * `at`: a fixed point on the structure (a bony landmark), in model coordinates.
+ */
+interface LabelRequest { node: string; text: string; along?: boolean; at?: [number, number, number]; onClick?: () => void }
 interface ViewLabel {
   el: HTMLButtonElement; line: SVGLineElement; dot: SVGCircleElement;
   anchor: THREE.Vector3; along?: THREE.Vector3[]; w: number; h: number; slot?: number;
@@ -421,8 +424,8 @@ export class AnatomyViewer {
       const n = this.nodes.get(it.node);
       if (!n || !n.visible) continue;
       const along = it.along ? this.pointsAlong(n) : undefined;
-      const anchor = along ? along[0]?.clone() : this.labelAnchor(it.node, n);
-      if (!anchor) continue;
+      const anchor = it.at ? new THREE.Vector3(...it.at) : along ? along[0]?.clone() : this.labelAnchor(it.node, n);
+      if (!anchor || (it.at && this.clipPlane && this.clipPlane.distanceToPoint(anchor) <= 0)) continue;
       const el = document.createElement("button");
       el.type = "button";
       el.className = "anat-label";

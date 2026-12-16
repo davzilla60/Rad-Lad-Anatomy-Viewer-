@@ -1,0 +1,705 @@
+{
+  "case": "ua-mri-ts-s0072",
+  "grid": {
+    "shape": [
+      420,
+      23,
+      768
+    ],
+    "spacing_mm": [
+      0.3255,
+      3.96,
+      0.3255
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-na2fw0dai1",
+      "case": "ua-mri-ts-s0072",
+      "series": "mri",
+      "concept": "cephalic-vein",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.1951,
+          -0.96,
+          0.201
+        ],
+        "up": [
+          0.1053,
+          0.2243,
+          0.9688
+        ]
+      },
+      "points": [
+        [
+          -49.76,
+          -57.16,
+          55.37
+        ]
+      ],
+      "voxels": [
+        [
+          120.0,
+          7.0,
+          590.0
+        ]
+      ],
+      "text": "Cephalic vein",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: a dark line in the bright fat under the skin.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-yntfpynw35",
+      "case": "ua-mri-ts-s0072",
+      "series": "mri",
+      "concept": "brachioradialis-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.1951,
+          -0.96,
+          0.201
+        ],
+        "up": [
+          0.1053,
+          0.2243,
+          0.9688
+        ]
+      },
+      "points": [
+        [
+          -89.6,
+          -76.76,
+          0.39
+        ]
+      ],
+      "voxels": [
+        [
+          225.0,
+          7.0,
+          400.0
+        ]
+      ],
+      "text": "Brachioradialis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: with extensor carpi radialis longus.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-qa9ealtpfp",
+      "case": "ua-mri-ts-s0072",
+      "series": "mri",
+      "concept": "humerus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.1951,
+          -0.96,
+          0.201
+        ],
+        "up": [
+          0.1053,
+          0.2243,
+          0.9688
+        ]
+      },
+      "points": [
+        [
+          -109.23,
+          -94.05,
+          -23.71
+        ]
+      ],
+      "voxels": [
+        [
+          282.0,
+          9.0,
+          310.0
+        ]
+      ],
+      "text": "Capitulum",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-3u2ffbqxq6",
+      "case": "ua-mri-ts-s0072",
+      "series": "mri",
+      "concept": "radius",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.1951,
+          -0.96,
+          0.201
+        ],
+        "up": [
+          0.1053,
+          0.2243,
+          0.9688
+        ]
+      },
+      "points": [
+        [
+          -103.67,
+          -97.12,
+          -43.76
+        ]
+      ],
+      "voxels": [
+        [
+          258.0,
+          9.0,
+          250.0
+        ]
+      ],
+      "text": "Head of radius",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-mrnbty3ts1",
+      "case": "ua-mri-ts-s0072",
+      "series": "mri",
+      "concept": "humerus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          0.1951,
+          -0.96,
+          0.201
+        ],
+        "up": [
+          0.1053,
+          0.2243,
+          0.9688
+        ]
+      },
+      "points": [
+        [
+          -84.54,
+          -77.2,
+          72.19
+        ]
+      ],
+      "voxels": [
+        [
+          242.0,
+          11.0,
+          615.0
+        ]
+      ],
+      "text": "Shaft (marrow)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-9zfjfarq6e",
+      "case": "ua-mri-ts-s0072",
+      "series": "mri",
+      "concept": "lateral-head-of-triceps-brachii",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          0.1951,
+          -0.96,
+          0.201
+        ],
+        "up": [
+          0.1053,
+          0.2243,
+          0.9688
+        ]
+      },
+      "points": [
+        [
+          -111.87,
+          -86.94,
+          52.21
+        ]
+      ],
+      "voxels": [
+        [
+          320.0,
+          11.0,
+          540.0
+        ]
+      ],
+      "text": "Triceps",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-5key0iobs5",
+      "case": "ua-mri-ts-s0072",
+      "series": "mri",
+      "concept": "long-head-of-biceps-brachii",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          0.1951,
+          -0.96,
+          0.201
+        ],
+        "up": [
+          0.1053,
+          0.2243,
+          0.9688
+        ]
+      },
+      "points": [
+        [
+          -47.57,
+          -71.18,
+          65.09
+        ]
+      ],
+      "voxels": [
+        [
+          125.0,
+          11.0,
+          610.0
+        ]
+      ],
+      "text": "Biceps",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-xzwxjpurvg",
+      "case": "ua-mri-ts-s0072",
+      "series": "mri",
+      "concept": "brachialis-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          0.1951,
+          -0.96,
+          0.201
+        ],
+        "up": [
+          0.1053,
+          0.2243,
+          0.9688
+        ]
+      },
+      "points": [
+        [
+          -81.55,
+          -85.75,
+          28.48
+        ]
+      ],
+      "voxels": [
+        [
+          218.0,
+          11.0,
+          480.0
+        ]
+      ],
+      "text": "Brachialis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-jifweak14o",
+      "case": "ua-mri-ts-s0072",
+      "series": "mri",
+      "concept": "humerus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 15,
+      "view": {
+        "normal": [
+          0.1951,
+          -0.96,
+          0.201
+        ],
+        "up": [
+          0.1053,
+          0.2243,
+          0.9688
+        ]
+      },
+      "points": [
+        [
+          -108.26,
+          -117.83,
+          -19.99
+        ]
+      ],
+      "voxels": [
+        [
+          293.0,
+          15.0,
+          305.0
+        ]
+      ],
+      "text": "Trochlea",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-otu8zhkaph",
+      "case": "ua-mri-ts-s0072",
+      "series": "mri",
+      "concept": "ulna",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 15,
+      "view": {
+        "normal": [
+          0.1951,
+          -0.96,
+          0.201
+        ],
+        "up": [
+          0.1053,
+          0.2243,
+          0.9688
+        ]
+      },
+      "points": [
+        [
+          -124.21,
+          -122.58,
+          -27.24
+        ]
+      ],
+      "voxels": [
+        [
+          340.0,
+          15.0,
+          275.0
+        ]
+      ],
+      "text": "Olecranon",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-ge66bjk5o4",
+      "case": "ua-mri-ts-s0072",
+      "series": "mri",
+      "concept": "humerus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 15,
+      "view": {
+        "normal": [
+          0.1951,
+          -0.96,
+          0.201
+        ],
+        "up": [
+          0.1053,
+          0.2243,
+          0.9688
+        ]
+      },
+      "points": [
+        [
+          -114.58,
+          -115.76,
+          -3.99
+        ]
+      ],
+      "voxels": [
+        [
+          318.0,
+          15.0,
+          352.0
+        ]
+      ],
+      "text": "Olecranon fossa",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Filled by a pad of fat.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-hxh9vnc3qa",
+      "case": "ua-mri-ts-s0072",
+      "series": "mri",
+      "concept": "humerus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 15,
+      "view": {
+        "normal": [
+          0.1951,
+          -0.96,
+          0.201
+        ],
+        "up": [
+          0.1053,
+          0.2243,
+          0.9688
+        ]
+      },
+      "points": [
+        [
+          -99.39,
+          -112.61,
+          -3.68
+        ]
+      ],
+      "voxels": [
+        [
+          271.0,
+          15.0,
+          360.0
+        ]
+      ],
+      "text": "Coronoid fossa",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Filled by a pad of fat.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-xe5quegdqu",
+      "case": "ua-mri-ts-s0072",
+      "series": "mri",
+      "concept": "brachial-artery",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 18,
+      "view": {
+        "normal": [
+          0.1951,
+          -0.96,
+          0.201
+        ],
+        "up": [
+          0.1053,
+          0.2243,
+          0.9688
+        ]
+      },
+      "points": [
+        [
+          -70.71,
+          -102.03,
+          78.11
+        ]
+      ],
+      "voxels": [
+        [
+          216.0,
+          18.0,
+          620.0
+        ]
+      ],
+      "text": "Brachial vessels and median nerve",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. The exact vessel or nerve is not picked out with confidence at this resolution.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-0nsvj50qi1",
+      "case": "ua-mri-ts-s0072",
+      "series": "mri",
+      "concept": "long-head-of-triceps-brachii",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 18,
+      "view": {
+        "normal": [
+          0.1951,
+          -0.96,
+          0.201
+        ],
+        "up": [
+          0.1053,
+          0.2243,
+          0.9688
+        ]
+      },
+      "points": [
+        [
+          -98.52,
+          -112.18,
+          56.6
+        ]
+      ],
+      "voxels": [
+        [
+          295.0,
+          18.0,
+          540.0
+        ]
+      ],
+      "text": "Triceps",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-t7izmeoxhu",
+      "case": "ua-mri-ts-s0072",
+      "series": "mri",
+      "concept": "long-head-of-biceps-brachii",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 18,
+      "view": {
+        "normal": [
+          0.1951,
+          -0.96,
+          0.201
+        ],
+        "up": [
+          0.1053,
+          0.2243,
+          0.9688
+        ]
+      },
+      "points": [
+        [
+          -50.01,
+          -105.18,
+          42.99
+        ]
+      ],
+      "voxels": [
+        [
+          140.0,
+          18.0,
+          520.0
+        ]
+      ],
+      "text": "Biceps",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "a-1cfz4nu8s2",
+      "case": "ua-mri-ts-s0072",
+      "series": "mri",
+      "concept": "humerus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 20,
+      "view": {
+        "normal": [
+          0.1951,
+          -0.96,
+          0.201
+        ],
+        "up": [
+          0.1053,
+          0.2243,
+          0.9688
+        ]
+      },
+      "points": [
+        [
+          -104.81,
+          -135.23,
+          -7.94
+        ]
+      ],
+      "voxels": [
+        [
+          297.0,
+          20.0,
+          330.0
+        ]
+      ],
+      "text": "Medial epicondyle",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-16T12:00:00Z",
+      "modified": "2026-12-16T12:00:00Z"
+    }
+  ]
+}

@@ -671,6 +671,15 @@ limited to what a named reviewer approved.
 - **Nerve labels in 3D, in every region:** a nerve's name now sits on the part of the nerve that is in view (`src/viewer/anatomy-viewer.ts`). Before, it used the centre of the nerve's box, which for long nerves such as the vagus was out of view.
 - All labels are AI drafts and have not been checked by a radiologist.
 
+## Step 35: humerus and upper arm (16 December 2026)
+
+- **3D:** `upper-arm.glb` (152 objects, 76 on each side, about 281,000 triangles, 5.4 MB) with 15 views: the humerus from the front and back, its upper and lower ends, front, deep and back muscles, rotator cuff, deltoid with the chest and back muscles, the radial nerve on the shaft, nerves, arteries, veins, and a cut through the mid-arm.
+- **Bony landmarks:** the atlas has the humerus as one piece, so its tubercles, necks, grooves, fossae and epicondyles had no labels. Views can now name points on a structure (`landmarks` in `data/presets/presets.json`). Points are given on the right side and mirrored for the left. They were placed by Claude on the model surface and compared with where the muscles and nerves meet the bone.
+- **CT:** `ua-ct-ts-s1045`, a whole left humerus (1.5 mm grid, contrast, 37 draft labels). The vessels that run with the radial nerve can be followed round the back of the shaft; the nerve itself is not visible.
+- **MRI:** `ua-mri-ts-s0072`, the dataset's only dedicated upper arm study (shaft and elbow end, 16 draft labels), and `ua-mri-ax-ts-s1107`, a right arm cut from a whole-body scan, which holds the whole humerus (24 draft labels). Nerves are not labelled singly.
+- **X-ray:** `ua-xr-upper-r1`, `ua-xr-lower-ap-l1` and `ua-xr-lower-lat-l1` reuse the CC0 shoulder and elbow X-rays, labelled for the humerus. No openly licensed X-ray of a whole normal humerus was found: Wikimedia Commons has only fractures.
+- All labels are AI drafts and have not been checked by a radiologist.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,
