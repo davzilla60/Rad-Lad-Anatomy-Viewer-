@@ -680,6 +680,16 @@ limited to what a named reviewer approved.
 - **X-ray:** `ua-xr-upper-r1`, `ua-xr-lower-ap-l1` and `ua-xr-lower-lat-l1` reuse the CC0 shoulder and elbow X-rays, labelled for the humerus. No openly licensed X-ray of a whole normal humerus was found: Wikimedia Commons has only fractures.
 - All labels are AI drafts and have not been checked by a radiologist.
 
+## Step 36: forearm (17 December 2026)
+
+- **3D:** `forearm.glb` (174 objects, 87 on each side, about 236,000 triangles, 4.6 MB) with 16 views: the radius and ulna from the front and back, the elbow and wrist ends, the interosseous membrane, the front muscles in three layers, the back muscles in two, the muscles that turn the forearm, nerves, the pin (posterior interosseous) nerve, arteries, veins, and a cut through the upper forearm. The atlas has no anterior interosseous artery.
+- **Labels on the model:** bony points are placed on the bone surface. Labels for long muscles are pinned to the widest visible part of each muscle, so they no longer float off into space.
+- **CT:** `fa-ct-hv-normal-right-arm`, a whole right forearm from elbow to wrist (1 mm slices every 0.7 mm, 0.47 mm pixels, 27 draft bony labels). It was supplied by the project owner from a Harvard Dataverse dataset released under CC0 (Cabibihan et al., doi:10.7910/DVN/TJTSCM). It is much sharper than any forearm in TotalSegmentator, where the arms are at the edge of whole-body scans on a 1.5 mm grid. The DICOM headers are not de-identified, so none of their text is copied into the project.
+- **MRI:** `fa-mri-ts-s0140`, a right forearm (1.5 T Skyra, 52 draft labels on 5 slices). The dataset has no forearm masks, so every label is a hand-placed point. The median nerve is not labelled.
+- **X-ray:** `fa-xr-r1`, AP and lateral views of a right forearm on one film (Nevit Dilmen, Wikimedia Commons, CC BY-SA 3.0; 19 draft labels).
+- A data test that depended on the order of the scaphoid records was made independent of the order.
+- All labels are AI drafts and have not been checked by a radiologist.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

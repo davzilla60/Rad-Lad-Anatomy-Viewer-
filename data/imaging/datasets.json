@@ -1892,6 +1892,15 @@
           }
         ]
       }
+    },
+    {
+      "id": "harvard-dataverse-tjtscm-arm-ct",
+      "title": "CT Data for Upper Limb Prostheses and Lifelike Robotic Arms (Cabibihan et al., Harvard Dataverse 2018)",
+      "asset": "p2-harvard-dataverse-tjtscm-arm-ct",
+      "modality": "CT",
+      "format": "DICOM (three studies: the uninjured right arm, the amputated left arm and the prosthesis); converted locally to NIfTI with scripts/imaging/dicom_to_nifti.py",
+      "coordinate_space": "DICOM patient space converted to NIfTI world space (mm); no masks",
+      "review_status": "draft"
     }
   ],
   "cases": [
@@ -6852,6 +6861,136 @@
         "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
         "The scan was joined from blocks; a faint step in brightness shows at the joins.",
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "fa-mri-ts-s0140",
+      "title": "Forearm MRI: cross-sections, mid-forearm to wrist",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0140",
+      "region": "forearm",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "One of two scans in the MRI dataset labelled as a forearm ('mri forearm'); the other is of a 7-year-old. Looked at slice by slice (16 December 2026). Sharp within each slice (0.47 mm), slices 4.8 mm apart.",
+      "meta": {
+        "study_type": "mri forearm",
+        "age": 46,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "RAS, about 6 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "93b05dc7204eafa41bf5b7d523447eda2be3d9fb281253b00c97fd9c69c18578",
+          "bytes": 3166615,
+          "shape": [320, 320, 36],
+          "spacing_mm": [0.4688, 0.4688, 4.8],
+          "affine": [[0.4669, -0.0409, 0.0483, -204.052], [0.0411, 0.4658, -0.331, -12.0779], [-0.0019, 0.0326, 4.7883, -94.2224], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[45, 290], [85, 235], [0, 36]],
+            "shape": [245, 150, 36],
+            "start_voxel": [101, 75, 14],
+            "start_note": "Opens across the middle of the forearm. Scroll up for the wrist end and down towards the elbow.",
+            "note": " Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "49ac872219cadcc65213162c4a42b72be773eb0dd617c3de8dc4ad2a83f05da7",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Right, worked out from the anatomy together with the NIfTI orientation: the palm side, the thumb side and the wrist end only fit a right arm. No side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "Bright vessels suggest contrast was given; the dataset does not say.",
+        "field_of_view": "From below the elbow to the wrist. The elbow end, with supinator and the division of the vessels, is outside the picture.",
+        "position": "The arm was raised above the head, so the wrist is at the top of the stack and the palm side is at the bottom of each picture. The A, P, S and I letters describe the body, not the forearm.",
+        "signal": "Fat and marrow are dark and muscle is grey: a fat-suppressed picture. Tendons and the hard outer bone are black."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The median nerve is not labelled: it could not be told apart from the tendons and muscle around it with confidence.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "fa-ct-hv-normal-right-arm",
+      "title": "Forearm CT: whole right forearm",
+      "dataset": "harvard-dataverse-tjtscm-arm-ct",
+      "source_case": "normal-right-arm",
+      "region": "forearm",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "Supplied by the project owner (17 December 2026) from the Harvard Dataverse dataset 'CT Data for Upper Limb Prostheses and Lifelike Robotic Arms' (Cabibihan et al., CC0). The uninjured right arm of a woman whose left arm was amputated; scanned for designing her prosthesis. Series 3 is used: 1 mm slices every 0.7 mm, 0.47 mm pixels, sharp bone kernel B60s. Looked at slice by slice (17 December 2026).",
+      "meta": {
+        "study_type": "CT, right arm (prosthesis design study)",
+        "age": 26,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "SOMATOM Perspective",
+        "kvp": 130,
+        "kernel": "B60s",
+        "patient_position": "head first, prone, arm above the head",
+        "pathology": "none stated for this arm (described by the dataset as uninjured)"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii",
+          "orientation": "RAS voxel axes after conversion, not oblique (DICOM axial, head first prone)",
+          "sha256": "11d4724dc3c3da7bbb762c10caf9b3e367fb12be953f305ebe3c8787dfe5ce01",
+          "bytes": 497549664,
+          "shape": [512, 512, 949],
+          "spacing_mm": [0.4727, 0.4727, 0.7],
+          "affine": [[0.4727, 0.0, -0.0, -110.7637], [0.0, 0.4727, -0.0, -206.7637], [0.0, 0.0, 0.7, -130.5], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, rescale slope 1, intercept -1024 applied)",
+          "start_window": {
+            "width": 2000,
+            "centre": 400
+          },
+          "crop": {
+            "voxels": [[80, 360], [140, 335], [200, 720]],
+            "shape": [280, 195, 520],
+            "start_voxel": [156, 132, 300],
+            "start_note": "Opens across the middle of the forearm. The coronal plane shows both bones from the elbow to the wrist.",
+            "note": "Cropped to the elbow, forearm and wrist. Same voxel values and spacing; nothing is resampled."
+          },
+          "dicom_series": {
+            "number": 3,
+            "files": 949,
+            "series_sha256": "ff1e24c5c37e1b6661aab2c16210293f54764f5679aa3270428f88416b795c97",
+            "path": "(local external drive, outside repo) CT/Forearm/Patient 1 (the zip from Dataverse, extracted)",
+            "image_type": "ORIGINAL\\PRIMARY\\AXIAL"
+          }
+        }
+      ],
+      "checks": {
+        "side": "Right. The dataset calls this the uninjured right arm, and the anatomy agrees: with the fingers up and the palm facing back, the thumb is on the patient's right. The patient name field in the DICOM header says \"Normal Left Arm\"; that is taken to be a slip.",
+        "contrast": "None.",
+        "field_of_view": "From the lower humerus through the elbow, forearm, wrist and hand to the fingertips, cropped here to elbow and wrist. The board and pads the arm lay on are in the picture.",
+        "position": "The arm lay straight above the head with the back of the hand on the table, so the wrist is at the top of the stack, the back of the forearm is at the top of each axial picture and the palm side at the bottom. The elbow is turned about a quarter turn against the wrist, as the forearm rotates.",
+        "header_text": "The DICOM headers carry a birth date, the hospital and the radiographer's name. None of this is copied into the project: the NIfTI has no header text, and the folder name, which holds a date, is replaced by normal-right-arm.",
+        "image_checksum": "The zip matches the MD5 published on Dataverse (671c704e0464d440a25454f802245c33). Series SHA-256 over the 949 DICOM files: ff1e24c5c37e1b6661aab2c16210293f54764f5679aa3270428f88416b795c97."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks and any findings on the images",
+        "No masks: every structure is a hand-placed point",
+        "The DICOM headers are not de-identified (birth date, hospital, radiographer). Only the converted image is used locally; decide before any publication whether the dataset's own release is enough.",
+        "Rights/privacy sign-off for p2-harvard-dataverse-tjtscm-arm-ct (manifest)"
       ]
     }
   ],

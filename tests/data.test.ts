@@ -18,8 +18,10 @@ describe("central data model", () => {
   });
 
   it("keeps laterality on instances, not concepts", () => {
-    const inst = instances.find((i) => i.concept === "scaphoid-bone")!;
-    expect(inst).toMatchObject({ laterality: "right", node: "Scaphoid bone.r", reference_body: "za-adult" });
+    const scaphoids = instances.filter((i) => i.concept === "scaphoid-bone");
+    expect(new Set(scaphoids.map((i) => i.laterality))).toEqual(new Set(["left", "right"]));
+    for (const inst of scaphoids)
+      expect(inst).toMatchObject({ node: `Scaphoid bone.${inst.laterality === "left" ? "l" : "r"}`, reference_body: "za-adult" });
     expect(concepts.every((c) => !/\.(l|r)$/.test(c.name))).toBe(true);
   });
 

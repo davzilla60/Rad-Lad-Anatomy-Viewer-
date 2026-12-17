@@ -132,11 +132,31 @@
       "triangles": 624
     },
     {
+      "id": "abductor-pollicis-longus.left@za-adult",
+      "concept": "abductor-pollicis-longus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Abductor pollicis longus.l",
+      "depth": 3,
+      "triangles": 2462
+    },
+    {
       "id": "abductor-pollicis-longus.right@za-adult",
       "concept": "abductor-pollicis-longus",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Abductor pollicis longus.r",
+      "depth": 3,
+      "triangles": 2462
+    },
+    {
+      "id": "abductor-pollicis-longus.right@za-adult-forearm",
+      "concept": "abductor-pollicis-longus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Abductor pollicis longus.r",
       "depth": 3,
       "triangles": 2462
@@ -372,6 +392,16 @@
       "triangles": 1442
     },
     {
+      "id": "anconeus-muscle.left@za-adult-forearm",
+      "concept": "anconeus-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Anconeus muscle.l",
+      "depth": 3,
+      "triangles": 1442
+    },
+    {
       "id": "anconeus-muscle.left@za-adult-upper-arm",
       "concept": "anconeus-muscle",
       "laterality": "left",
@@ -387,6 +417,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Anconeus muscle.r",
+      "depth": 3,
+      "triangles": 1442
+    },
+    {
+      "id": "anconeus-muscle.right@za-adult-forearm",
+      "concept": "anconeus-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Anconeus muscle.r",
       "depth": 3,
       "triangles": 1442
@@ -432,6 +472,16 @@
       "triangles": 376
     },
     {
+      "id": "annular-ligament-of-radius.left@za-adult-forearm",
+      "concept": "annular-ligament-of-radius",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Annular ligament of radius.l",
+      "depth": 5,
+      "triangles": 376
+    },
+    {
       "id": "annular-ligament-of-radius.left@za-adult-upper-arm",
       "concept": "annular-ligament-of-radius",
       "laterality": "left",
@@ -447,6 +497,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Annular ligament of radius.r",
+      "depth": 5,
+      "triangles": 376
+    },
+    {
+      "id": "annular-ligament-of-radius.right@za-adult-forearm",
+      "concept": "annular-ligament-of-radius",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Annular ligament of radius.r",
       "depth": 5,
       "triangles": 376
@@ -602,11 +662,31 @@
       "triangles": 240
     },
     {
+      "id": "anterior-branch-of-medial-antebrachial-cutaneous-nerve.left@za-adult-forearm",
+      "concept": "anterior-branch-of-medial-antebrachial-cutaneous-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Anterior branch of medial antebrachial cutaneous nerve.l",
+      "depth": 4,
+      "triangles": 240
+    },
+    {
       "id": "anterior-branch-of-medial-antebrachial-cutaneous-nerve.right@za-adult",
       "concept": "anterior-branch-of-medial-antebrachial-cutaneous-nerve",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Anterior branch of medial antebrachial cutaneous nerve.r",
+      "depth": 4,
+      "triangles": 240
+    },
+    {
+      "id": "anterior-branch-of-medial-antebrachial-cutaneous-nerve.right@za-adult-forearm",
+      "concept": "anterior-branch-of-medial-antebrachial-cutaneous-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Anterior branch of medial antebrachial cutaneous nerve.r",
       "depth": 4,
       "triangles": 240
@@ -962,11 +1042,31 @@
       "triangles": 96
     },
     {
+      "id": "anterior-interosseous-nerve-of-forearm.left@za-adult",
+      "concept": "anterior-interosseous-nerve-of-forearm",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Anterior interosseous nerve of forearm.l",
+      "depth": 4,
+      "triangles": 240
+    },
+    {
       "id": "anterior-interosseous-nerve-of-forearm.right@za-adult",
       "concept": "anterior-interosseous-nerve-of-forearm",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Anterior interosseous nerve of forearm.r",
+      "depth": 4,
+      "triangles": 240
+    },
+    {
+      "id": "anterior-interosseous-nerve-of-forearm.right@za-adult-forearm",
+      "concept": "anterior-interosseous-nerve-of-forearm",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Anterior interosseous nerve of forearm.r",
       "depth": 4,
       "triangles": 240
@@ -1612,6 +1712,16 @@
       "triangles": 1728
     },
     {
+      "id": "articular-capsule-of-elbow-joint.left@za-adult-forearm",
+      "concept": "articular-capsule-of-elbow-joint",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Articular capsule of elbow joint.l",
+      "depth": 5,
+      "triangles": 1728
+    },
+    {
       "id": "articular-capsule-of-elbow-joint.left@za-adult-upper-arm",
       "concept": "articular-capsule-of-elbow-joint",
       "laterality": "left",
@@ -1627,6 +1737,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Articular capsule of elbow joint.r",
+      "depth": 5,
+      "triangles": 1728
+    },
+    {
+      "id": "articular-capsule-of-elbow-joint.right@za-adult-forearm",
+      "concept": "articular-capsule-of-elbow-joint",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Articular capsule of elbow joint.r",
       "depth": 5,
       "triangles": 1728
@@ -1832,11 +1952,31 @@
       "triangles": 56
     },
     {
+      "id": "articular-disc-of-distal-radio-ulnar-joint.left@za-adult",
+      "concept": "articular-disc-of-distal-radio-ulnar-joint",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Articular disc of distal radio-ulnar joint.l",
+      "depth": 5,
+      "triangles": 28
+    },
+    {
       "id": "articular-disc-of-distal-radio-ulnar-joint.right@za-adult",
       "concept": "articular-disc-of-distal-radio-ulnar-joint",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Articular disc of distal radio-ulnar joint.r",
+      "depth": 5,
+      "triangles": 28
+    },
+    {
+      "id": "articular-disc-of-distal-radio-ulnar-joint.right@za-adult-forearm",
+      "concept": "articular-disc-of-distal-radio-ulnar-joint",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Articular disc of distal radio-ulnar joint.r",
       "depth": 5,
       "triangles": 28
@@ -2212,6 +2352,16 @@
       "triangles": 720
     },
     {
+      "id": "basilic-vein.left@za-adult-forearm",
+      "concept": "basilic-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Basilic vein.l",
+      "depth": 2,
+      "triangles": 720
+    },
+    {
       "id": "basilic-vein.left@za-adult-upper-arm",
       "concept": "basilic-vein",
       "laterality": "left",
@@ -2242,6 +2392,16 @@
       "triangles": 720
     },
     {
+      "id": "basilic-vein.right@za-adult-forearm",
+      "concept": "basilic-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Basilic vein.r",
+      "depth": 2,
+      "triangles": 720
+    },
+    {
       "id": "basilic-vein.right@za-adult-upper-arm",
       "concept": "basilic-vein",
       "laterality": "right",
@@ -2262,11 +2422,31 @@
       "triangles": 1472
     },
     {
+      "id": "bicipitoradial-bursa.left@za-adult-forearm",
+      "concept": "bicipitoradial-bursa",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Bicipitoradial bursa.l",
+      "depth": 3,
+      "triangles": 1472
+    },
+    {
       "id": "bicipitoradial-bursa.right@za-adult",
       "concept": "bicipitoradial-bursa",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Bicipitoradial bursa.r",
+      "depth": 3,
+      "triangles": 1472
+    },
+    {
+      "id": "bicipitoradial-bursa.right@za-adult-forearm",
+      "concept": "bicipitoradial-bursa",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Bicipitoradial bursa.r",
       "depth": 3,
       "triangles": 1472
@@ -2352,6 +2532,16 @@
       "triangles": 480
     },
     {
+      "id": "brachial-artery.left@za-adult-forearm",
+      "concept": "brachial-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Brachial artery.l",
+      "depth": 4,
+      "triangles": 480
+    },
+    {
       "id": "brachial-artery.left@za-adult-upper-arm",
       "concept": "brachial-artery",
       "laterality": "left",
@@ -2367,6 +2557,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Brachial artery.r",
+      "depth": 4,
+      "triangles": 480
+    },
+    {
+      "id": "brachial-artery.right@za-adult-forearm",
+      "concept": "brachial-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Brachial artery.r",
       "depth": 4,
       "triangles": 480
@@ -2412,6 +2612,16 @@
       "triangles": 3478
     },
     {
+      "id": "brachialis-muscle.left@za-adult-forearm",
+      "concept": "brachialis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Brachialis muscle.l",
+      "depth": 3,
+      "triangles": 3478
+    },
+    {
       "id": "brachialis-muscle.left@za-adult-upper-arm",
       "concept": "brachialis-muscle",
       "laterality": "left",
@@ -2427,6 +2637,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Brachialis muscle.r",
+      "depth": 3,
+      "triangles": 3478
+    },
+    {
+      "id": "brachialis-muscle.right@za-adult-forearm",
+      "concept": "brachialis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Brachialis muscle.r",
       "depth": 3,
       "triangles": 3478
@@ -2492,6 +2712,16 @@
       "triangles": 7312
     },
     {
+      "id": "brachioradialis-muscle.left@za-adult-forearm",
+      "concept": "brachioradialis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Brachioradialis muscle.l",
+      "depth": 3,
+      "triangles": 7312
+    },
+    {
       "id": "brachioradialis-muscle.left@za-adult-upper-arm",
       "concept": "brachioradialis-muscle",
       "laterality": "left",
@@ -2517,6 +2747,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Brachioradialis muscle.r",
+      "depth": 3,
+      "triangles": 7312
+    },
+    {
+      "id": "brachioradialis-muscle.right@za-adult-forearm",
+      "concept": "brachioradialis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Brachioradialis muscle.r",
       "depth": 3,
       "triangles": 7312
@@ -2782,11 +3022,31 @@
       "triangles": 2496
     },
     {
+      "id": "capitate-bone.left@za-adult",
+      "concept": "capitate-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Capitate bone.l",
+      "depth": 6,
+      "triangles": 472
+    },
+    {
       "id": "capitate-bone.right@za-adult",
       "concept": "capitate-bone",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Capitate bone.r",
+      "depth": 6,
+      "triangles": 472
+    },
+    {
+      "id": "capitate-bone.right@za-adult-forearm",
+      "concept": "capitate-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Capitate bone.r",
       "depth": 6,
       "triangles": 472
@@ -2892,6 +3152,16 @@
       "triangles": 1152
     },
     {
+      "id": "cephalic-vein.left@za-adult-forearm",
+      "concept": "cephalic-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Cephalic vein.l",
+      "depth": 2,
+      "triangles": 1152
+    },
+    {
       "id": "cephalic-vein.left@za-adult-upper-arm",
       "concept": "cephalic-vein",
       "laterality": "left",
@@ -2917,6 +3187,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Cephalic vein.r",
+      "depth": 2,
+      "triangles": 1152
+    },
+    {
+      "id": "cephalic-vein.right@za-adult-forearm",
+      "concept": "cephalic-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Cephalic vein.r",
       "depth": 2,
       "triangles": 1152
@@ -3592,11 +3872,31 @@
       "triangles": 48
     },
     {
+      "id": "common-interosseous-artery.left@za-adult-forearm",
+      "concept": "common-interosseous-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Common interosseous artery.l",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
       "id": "common-interosseous-artery.right@za-adult",
       "concept": "common-interosseous-artery",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Common interosseous artery.r",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
+      "id": "common-interosseous-artery.right@za-adult-forearm",
+      "concept": "common-interosseous-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Common interosseous artery.r",
       "depth": 4,
       "triangles": 48
@@ -4362,6 +4662,16 @@
       "triangles": 336
     },
     {
+      "id": "deep-branch-of-radial-nerve.left@za-adult-forearm",
+      "concept": "deep-branch-of-radial-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Deep branch of radial nerve.l",
+      "depth": 4,
+      "triangles": 336
+    },
+    {
       "id": "deep-branch-of-radial-nerve.right@za-adult",
       "concept": "deep-branch-of-radial-nerve",
       "laterality": "right",
@@ -4382,6 +4692,16 @@
       "triangles": 336
     },
     {
+      "id": "deep-branch-of-radial-nerve.right@za-adult-forearm",
+      "concept": "deep-branch-of-radial-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Deep branch of radial nerve.r",
+      "depth": 4,
+      "triangles": 336
+    },
+    {
       "id": "deep-branch-of-transverse-cervical-artery.right@za-adult",
       "concept": "deep-branch-of-transverse-cervical-artery",
       "laterality": "right",
@@ -4392,11 +4712,31 @@
       "triangles": 1440
     },
     {
+      "id": "deep-branch-of-ulnar-nerve.left@za-adult",
+      "concept": "deep-branch-of-ulnar-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Deep branch of ulnar nerve.l",
+      "depth": 4,
+      "triangles": 240
+    },
+    {
       "id": "deep-branch-of-ulnar-nerve.right@za-adult",
       "concept": "deep-branch-of-ulnar-nerve",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Deep branch of ulnar nerve.r",
+      "depth": 4,
+      "triangles": 240
+    },
+    {
+      "id": "deep-branch-of-ulnar-nerve.right@za-adult-forearm",
+      "concept": "deep-branch-of-ulnar-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Deep branch of ulnar nerve.r",
       "depth": 4,
       "triangles": 240
@@ -4452,11 +4792,31 @@
       "triangles": 1114
     },
     {
+      "id": "deep-head-of-pronator-teres.left@za-adult-forearm",
+      "concept": "deep-head-of-pronator-teres",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Deep head of pronator teres.l",
+      "depth": 3,
+      "triangles": 1114
+    },
+    {
       "id": "deep-head-of-pronator-teres.right@za-adult",
       "concept": "deep-head-of-pronator-teres",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Deep head of pronator teres.r",
+      "depth": 3,
+      "triangles": 1114
+    },
+    {
+      "id": "deep-head-of-pronator-teres.right@za-adult-forearm",
+      "concept": "deep-head-of-pronator-teres",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Deep head of pronator teres.r",
       "depth": 3,
       "triangles": 1114
@@ -4872,11 +5232,31 @@
       "triangles": 80
     },
     {
+      "id": "dorsal-branch-of-ulnar-nerve.left@za-adult",
+      "concept": "dorsal-branch-of-ulnar-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Dorsal branch of ulnar nerve.l",
+      "depth": 4,
+      "triangles": 240
+    },
+    {
       "id": "dorsal-branch-of-ulnar-nerve.right@za-adult",
       "concept": "dorsal-branch-of-ulnar-nerve",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Dorsal branch of ulnar nerve.r",
+      "depth": 4,
+      "triangles": 240
+    },
+    {
+      "id": "dorsal-branch-of-ulnar-nerve.right@za-adult-forearm",
+      "concept": "dorsal-branch-of-ulnar-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Dorsal branch of ulnar nerve.r",
       "depth": 4,
       "triangles": 240
@@ -4902,11 +5282,31 @@
       "triangles": 96
     },
     {
+      "id": "dorsal-carpal-branch-of-ulnar-artery.left@za-adult",
+      "concept": "dorsal-carpal-branch-of-ulnar-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Dorsal carpal branch of ulnar artery.l",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
       "id": "dorsal-carpal-branch-of-ulnar-artery.right@za-adult",
       "concept": "dorsal-carpal-branch-of-ulnar-artery",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Dorsal carpal branch of ulnar artery.r",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
+      "id": "dorsal-carpal-branch-of-ulnar-artery.right@za-adult-forearm",
+      "concept": "dorsal-carpal-branch-of-ulnar-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Dorsal carpal branch of ulnar artery.r",
       "depth": 4,
       "triangles": 288
@@ -5152,11 +5552,31 @@
       "triangles": 720
     },
     {
+      "id": "dorsal-radio-ulnar-ligament.left@za-adult",
+      "concept": "dorsal-radio-ulnar-ligament",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Dorsal radio-ulnar ligament.l",
+      "depth": 5,
+      "triangles": 12
+    },
+    {
       "id": "dorsal-radio-ulnar-ligament.right@za-adult",
       "concept": "dorsal-radio-ulnar-ligament",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Dorsal radio-ulnar ligament.r",
+      "depth": 5,
+      "triangles": 12
+    },
+    {
+      "id": "dorsal-radio-ulnar-ligament.right@za-adult-forearm",
+      "concept": "dorsal-radio-ulnar-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Dorsal radio-ulnar ligament.r",
       "depth": 5,
       "triangles": 12
@@ -5452,6 +5872,16 @@
       "triangles": 3142
     },
     {
+      "id": "extensor-carpi-radialis-brevis.left@za-adult-forearm",
+      "concept": "extensor-carpi-radialis-brevis",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Extensor carpi radialis brevis.l",
+      "depth": 3,
+      "triangles": 3142
+    },
+    {
       "id": "extensor-carpi-radialis-brevis.right@za-adult",
       "concept": "extensor-carpi-radialis-brevis",
       "laterality": "right",
@@ -5472,11 +5902,31 @@
       "triangles": 3142
     },
     {
+      "id": "extensor-carpi-radialis-brevis.right@za-adult-forearm",
+      "concept": "extensor-carpi-radialis-brevis",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Extensor carpi radialis brevis.r",
+      "depth": 3,
+      "triangles": 3142
+    },
+    {
       "id": "extensor-carpi-radialis-longus.left@za-adult",
       "concept": "extensor-carpi-radialis-longus",
       "laterality": "left",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Extensor carpi radialis longus.l",
+      "depth": 3,
+      "triangles": 3706
+    },
+    {
+      "id": "extensor-carpi-radialis-longus.left@za-adult-forearm",
+      "concept": "extensor-carpi-radialis-longus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Extensor carpi radialis longus.l",
       "depth": 3,
       "triangles": 3706
@@ -5512,6 +5962,16 @@
       "triangles": 3706
     },
     {
+      "id": "extensor-carpi-radialis-longus.right@za-adult-forearm",
+      "concept": "extensor-carpi-radialis-longus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Extensor carpi radialis longus.r",
+      "depth": 3,
+      "triangles": 3706
+    },
+    {
       "id": "extensor-carpi-radialis-longus.right@za-adult-upper-arm",
       "concept": "extensor-carpi-radialis-longus",
       "laterality": "right",
@@ -5532,6 +5992,16 @@
       "triangles": 2152
     },
     {
+      "id": "extensor-digiti-minimi.left@za-adult-forearm",
+      "concept": "extensor-digiti-minimi",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Extensor digiti minimi.l",
+      "depth": 3,
+      "triangles": 2152
+    },
+    {
       "id": "extensor-digiti-minimi.right@za-adult",
       "concept": "extensor-digiti-minimi",
       "laterality": "right",
@@ -5547,6 +6017,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Extensor digiti minimi.r",
+      "depth": 3,
+      "triangles": 2152
+    },
+    {
+      "id": "extensor-digiti-minimi.right@za-adult-forearm",
+      "concept": "extensor-digiti-minimi",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Extensor digiti minimi.r",
       "depth": 3,
       "triangles": 2152
@@ -5582,6 +6062,16 @@
       "triangles": 6410
     },
     {
+      "id": "extensor-digitorum.left@za-adult-forearm",
+      "concept": "extensor-digitorum",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Extensor digitorum.l",
+      "depth": 3,
+      "triangles": 6410
+    },
+    {
       "id": "extensor-digitorum.right@za-adult",
       "concept": "extensor-digitorum",
       "laterality": "right",
@@ -5597,6 +6087,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Extensor digitorum.r",
+      "depth": 3,
+      "triangles": 6410
+    },
+    {
+      "id": "extensor-digitorum.right@za-adult-forearm",
+      "concept": "extensor-digitorum",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Extensor digitorum.r",
       "depth": 3,
       "triangles": 6410
@@ -5622,6 +6122,16 @@
       "triangles": 2362
     },
     {
+      "id": "extensor-indicis.left@za-adult",
+      "concept": "extensor-indicis",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Extensor indicis.l",
+      "depth": 3,
+      "triangles": 1142
+    },
+    {
       "id": "extensor-indicis.right@za-adult",
       "concept": "extensor-indicis",
       "laterality": "right",
@@ -5630,6 +6140,26 @@
       "node": "Extensor indicis.r",
       "depth": 3,
       "triangles": 1142
+    },
+    {
+      "id": "extensor-indicis.right@za-adult-forearm",
+      "concept": "extensor-indicis",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Extensor indicis.r",
+      "depth": 3,
+      "triangles": 1142
+    },
+    {
+      "id": "extensor-pollicis-brevis.left@za-adult",
+      "concept": "extensor-pollicis-brevis",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Extensor pollicis brevis.l",
+      "depth": 3,
+      "triangles": 1176
     },
     {
       "id": "extensor-pollicis-brevis.right@za-adult",
@@ -5642,6 +6172,26 @@
       "triangles": 1176
     },
     {
+      "id": "extensor-pollicis-brevis.right@za-adult-forearm",
+      "concept": "extensor-pollicis-brevis",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Extensor pollicis brevis.r",
+      "depth": 3,
+      "triangles": 1176
+    },
+    {
+      "id": "extensor-pollicis-longus.left@za-adult",
+      "concept": "extensor-pollicis-longus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Extensor pollicis longus.l",
+      "depth": 3,
+      "triangles": 1602
+    },
+    {
       "id": "extensor-pollicis-longus.right@za-adult",
       "concept": "extensor-pollicis-longus",
       "laterality": "right",
@@ -5652,11 +6202,41 @@
       "triangles": 1602
     },
     {
+      "id": "extensor-pollicis-longus.right@za-adult-forearm",
+      "concept": "extensor-pollicis-longus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Extensor pollicis longus.r",
+      "depth": 3,
+      "triangles": 1602
+    },
+    {
+      "id": "extensor-retinaculum-of-wrist.left@za-adult",
+      "concept": "extensor-retinaculum-of-wrist",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Extensor retinaculum of wrist.l",
+      "depth": 1,
+      "triangles": 368
+    },
+    {
       "id": "extensor-retinaculum-of-wrist.right@za-adult",
       "concept": "extensor-retinaculum-of-wrist",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Extensor retinaculum of wrist.r",
+      "depth": 1,
+      "triangles": 368
+    },
+    {
+      "id": "extensor-retinaculum-of-wrist.right@za-adult-forearm",
+      "concept": "extensor-retinaculum-of-wrist",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Extensor retinaculum of wrist.r",
       "depth": 1,
       "triangles": 368
@@ -6172,11 +6752,31 @@
       "triangles": 586
     },
     {
+      "id": "fifth-metacarpal-bone.left@za-adult",
+      "concept": "fifth-metacarpal-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Fifth metacarpal bone.l",
+      "depth": 6,
+      "triangles": 512
+    },
+    {
       "id": "fifth-metacarpal-bone.right@za-adult",
       "concept": "fifth-metacarpal-bone",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Fifth metacarpal bone.r",
+      "depth": 6,
+      "triangles": 512
+    },
+    {
+      "id": "fifth-metacarpal-bone.right@za-adult-forearm",
+      "concept": "fifth-metacarpal-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Fifth metacarpal bone.r",
       "depth": 6,
       "triangles": 512
@@ -6222,11 +6822,31 @@
       "triangles": 9376
     },
     {
+      "id": "first-metacarpal-bone.left@za-adult",
+      "concept": "first-metacarpal-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "First metacarpal bone.l",
+      "depth": 6,
+      "triangles": 682
+    },
+    {
       "id": "first-metacarpal-bone.right@za-adult",
       "concept": "first-metacarpal-bone",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "First metacarpal bone.r",
+      "depth": 6,
+      "triangles": 682
+    },
+    {
+      "id": "first-metacarpal-bone.right@za-adult-forearm",
+      "concept": "first-metacarpal-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "First metacarpal bone.r",
       "depth": 6,
       "triangles": 682
@@ -6332,6 +6952,16 @@
       "triangles": 1666
     },
     {
+      "id": "flexor-carpi-radialis.left@za-adult-forearm",
+      "concept": "flexor-carpi-radialis",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Flexor carpi radialis.l",
+      "depth": 3,
+      "triangles": 1666
+    },
+    {
       "id": "flexor-carpi-radialis.right@za-adult",
       "concept": "flexor-carpi-radialis",
       "laterality": "right",
@@ -6347,6 +6977,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Flexor carpi radialis.r",
+      "depth": 3,
+      "triangles": 1666
+    },
+    {
+      "id": "flexor-carpi-radialis.right@za-adult-forearm",
+      "concept": "flexor-carpi-radialis",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Flexor carpi radialis.r",
       "depth": 3,
       "triangles": 1666
@@ -6402,6 +7042,16 @@
       "triangles": 7110
     },
     {
+      "id": "flexor-digitorum-profundus.left@za-adult-forearm",
+      "concept": "flexor-digitorum-profundus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Flexor digitorum profundus.l",
+      "depth": 3,
+      "triangles": 7110
+    },
+    {
       "id": "flexor-digitorum-profundus.right@za-adult",
       "concept": "flexor-digitorum-profundus",
       "laterality": "right",
@@ -6422,6 +7072,16 @@
       "triangles": 7110
     },
     {
+      "id": "flexor-digitorum-profundus.right@za-adult-forearm",
+      "concept": "flexor-digitorum-profundus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Flexor digitorum profundus.r",
+      "depth": 3,
+      "triangles": 7110
+    },
+    {
       "id": "flexor-hallucis-longus.left@za-adult",
       "concept": "flexor-hallucis-longus",
       "laterality": "left",
@@ -6432,11 +7092,31 @@
       "triangles": 5878
     },
     {
+      "id": "flexor-pollicis-longus.left@za-adult",
+      "concept": "flexor-pollicis-longus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Flexor pollicis longus.l",
+      "depth": 3,
+      "triangles": 1666
+    },
+    {
       "id": "flexor-pollicis-longus.right@za-adult",
       "concept": "flexor-pollicis-longus",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Flexor pollicis longus.r",
+      "depth": 3,
+      "triangles": 1666
+    },
+    {
+      "id": "flexor-pollicis-longus.right@za-adult-forearm",
+      "concept": "flexor-pollicis-longus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Flexor pollicis longus.r",
       "depth": 3,
       "triangles": 1666
@@ -6452,11 +7132,31 @@
       "triangles": 696
     },
     {
+      "id": "flexor-retinaculum-of-wrist.left@za-adult",
+      "concept": "flexor-retinaculum-of-wrist",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Flexor retinaculum of wrist.l",
+      "depth": 1,
+      "triangles": 524
+    },
+    {
       "id": "flexor-retinaculum-of-wrist.right@za-adult",
       "concept": "flexor-retinaculum-of-wrist",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Flexor retinaculum of wrist.r",
+      "depth": 1,
+      "triangles": 524
+    },
+    {
+      "id": "flexor-retinaculum-of-wrist.right@za-adult-forearm",
+      "concept": "flexor-retinaculum-of-wrist",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Flexor retinaculum of wrist.r",
       "depth": 1,
       "triangles": 524
@@ -6512,11 +7212,31 @@
       "triangles": 2158
     },
     {
+      "id": "fourth-metacarpal-bone.left@za-adult",
+      "concept": "fourth-metacarpal-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Fourth metacarpal bone.l",
+      "depth": 6,
+      "triangles": 642
+    },
+    {
       "id": "fourth-metacarpal-bone.right@za-adult",
       "concept": "fourth-metacarpal-bone",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Fourth metacarpal bone.r",
+      "depth": 6,
+      "triangles": 642
+    },
+    {
+      "id": "fourth-metacarpal-bone.right@za-adult-forearm",
+      "concept": "fourth-metacarpal-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Fourth metacarpal bone.r",
       "depth": 6,
       "triangles": 642
@@ -7172,11 +7892,31 @@
       "triangles": 260
     },
     {
+      "id": "hamate-bone.left@za-adult",
+      "concept": "hamate-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Hamate bone.l",
+      "depth": 6,
+      "triangles": 536
+    },
+    {
       "id": "hamate-bone.right@za-adult",
       "concept": "hamate-bone",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Hamate bone.r",
+      "depth": 6,
+      "triangles": 536
+    },
+    {
+      "id": "hamate-bone.right@za-adult-forearm",
+      "concept": "hamate-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Hamate bone.r",
       "depth": 6,
       "triangles": 536
@@ -7302,6 +8042,16 @@
       "triangles": 830
     },
     {
+      "id": "humeral-head-of-extensor-carpi-ulnaris.left@za-adult-forearm",
+      "concept": "humeral-head-of-extensor-carpi-ulnaris",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Humeral head of extensor carpi ulnaris.l",
+      "depth": 3,
+      "triangles": 830
+    },
+    {
       "id": "humeral-head-of-extensor-carpi-ulnaris.right@za-adult",
       "concept": "humeral-head-of-extensor-carpi-ulnaris",
       "laterality": "right",
@@ -7322,11 +8072,31 @@
       "triangles": 830
     },
     {
+      "id": "humeral-head-of-extensor-carpi-ulnaris.right@za-adult-forearm",
+      "concept": "humeral-head-of-extensor-carpi-ulnaris",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Humeral head of extensor carpi ulnaris.r",
+      "depth": 3,
+      "triangles": 830
+    },
+    {
       "id": "humeral-head-of-flexor-carpi-ulnaris.left@za-adult",
       "concept": "humeral-head-of-flexor-carpi-ulnaris",
       "laterality": "left",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Humeral head of flexor carpi ulnaris.l",
+      "depth": 3,
+      "triangles": 3912
+    },
+    {
+      "id": "humeral-head-of-flexor-carpi-ulnaris.left@za-adult-forearm",
+      "concept": "humeral-head-of-flexor-carpi-ulnaris",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Humeral head of flexor carpi ulnaris.l",
       "depth": 3,
       "triangles": 3912
@@ -7352,11 +8122,31 @@
       "triangles": 3912
     },
     {
+      "id": "humeral-head-of-flexor-carpi-ulnaris.right@za-adult-forearm",
+      "concept": "humeral-head-of-flexor-carpi-ulnaris",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Humeral head of flexor carpi ulnaris.r",
+      "depth": 3,
+      "triangles": 3912
+    },
+    {
       "id": "humero-ulnar-head-of-flexor-digitorum-superficialis.left@za-adult",
       "concept": "humero-ulnar-head-of-flexor-digitorum-superficialis",
       "laterality": "left",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Humero-ulnar head of flexor digitorum superficialis.l",
+      "depth": 3,
+      "triangles": 12798
+    },
+    {
+      "id": "humero-ulnar-head-of-flexor-digitorum-superficialis.left@za-adult-forearm",
+      "concept": "humero-ulnar-head-of-flexor-digitorum-superficialis",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Humero-ulnar head of flexor digitorum superficialis.l",
       "depth": 3,
       "triangles": 12798
@@ -7382,11 +8172,31 @@
       "triangles": 12798
     },
     {
+      "id": "humero-ulnar-head-of-flexor-digitorum-superficialis.right@za-adult-forearm",
+      "concept": "humero-ulnar-head-of-flexor-digitorum-superficialis",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Humero-ulnar head of flexor digitorum superficialis.r",
+      "depth": 3,
+      "triangles": 12798
+    },
+    {
       "id": "humerus.left@za-adult",
       "concept": "humerus",
       "laterality": "left",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Humerus.l",
+      "depth": 6,
+      "triangles": 4280
+    },
+    {
+      "id": "humerus.left@za-adult-forearm",
+      "concept": "humerus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Humerus.l",
       "depth": 6,
       "triangles": 4280
@@ -7417,6 +8227,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Humerus.r",
+      "depth": 6,
+      "triangles": 4280
+    },
+    {
+      "id": "humerus.right@za-adult-forearm",
+      "concept": "humerus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Humerus.r",
       "depth": 6,
       "triangles": 4280
@@ -9352,11 +10172,31 @@
       "triangles": 576
     },
     {
+      "id": "interosseous-membrane-of-forearm.left@za-adult",
+      "concept": "interosseous-membrane-of-forearm",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Interosseous membrane of forearm.l",
+      "depth": 5,
+      "triangles": 2766
+    },
+    {
       "id": "interosseous-membrane-of-forearm.right@za-adult",
       "concept": "interosseous-membrane-of-forearm",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Interosseous membrane of forearm.r",
+      "depth": 5,
+      "triangles": 2766
+    },
+    {
+      "id": "interosseous-membrane-of-forearm.right@za-adult-forearm",
+      "concept": "interosseous-membrane-of-forearm",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Interosseous membrane of forearm.r",
       "depth": 5,
       "triangles": 2766
@@ -9850,6 +10690,26 @@
       "node": "Laryngopharynx",
       "depth": 5,
       "triangles": 2476
+    },
+    {
+      "id": "lateral-antebrachial-cutaneous-nerve.left@za-adult",
+      "concept": "lateral-antebrachial-cutaneous-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Lateral antebrachial cutaneous nerve.l",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
+      "id": "lateral-antebrachial-cutaneous-nerve.right@za-adult",
+      "concept": "lateral-antebrachial-cutaneous-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Lateral antebrachial cutaneous nerve.r",
+      "depth": 4,
+      "triangles": 288
     },
     {
       "id": "lateral-basal-segment-of-left-lung-six.unsided@za-adult",
@@ -11322,6 +12182,16 @@
       "triangles": 3218
     },
     {
+      "id": "long-head-of-biceps-brachii.left@za-adult-forearm",
+      "concept": "long-head-of-biceps-brachii",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Long head of biceps brachii.l",
+      "depth": 3,
+      "triangles": 3218
+    },
+    {
       "id": "long-head-of-biceps-brachii.left@za-adult-upper-arm",
       "concept": "long-head-of-biceps-brachii",
       "laterality": "left",
@@ -11347,6 +12217,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Long head of biceps brachii.r",
+      "depth": 3,
+      "triangles": 3218
+    },
+    {
+      "id": "long-head-of-biceps-brachii.right@za-adult-forearm",
+      "concept": "long-head-of-biceps-brachii",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Long head of biceps brachii.r",
       "depth": 3,
       "triangles": 3218
@@ -11932,11 +12812,31 @@
       "triangles": 1368
     },
     {
+      "id": "lunate-bone.left@za-adult",
+      "concept": "lunate-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Lunate bone.l",
+      "depth": 6,
+      "triangles": 2088
+    },
+    {
       "id": "lunate-bone.right@za-adult",
       "concept": "lunate-bone",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Lunate bone.r",
+      "depth": 6,
+      "triangles": 2088
+    },
+    {
+      "id": "lunate-bone.right@za-adult-forearm",
+      "concept": "lunate-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Lunate bone.r",
       "depth": 6,
       "triangles": 2088
@@ -12342,11 +13242,31 @@
       "triangles": 288
     },
     {
+      "id": "medial-antebrachial-cutaneous-nerve.left@za-adult-forearm",
+      "concept": "medial-antebrachial-cutaneous-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Medial antebrachial cutaneous nerve.l",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
       "id": "medial-antebrachial-cutaneous-nerve.right@za-adult",
       "concept": "medial-antebrachial-cutaneous-nerve",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-shoulder-right",
+      "node": "Medial antebrachial cutaneous nerve.r",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
+      "id": "medial-antebrachial-cutaneous-nerve.right@za-adult-forearm",
+      "concept": "medial-antebrachial-cutaneous-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Medial antebrachial cutaneous nerve.r",
       "depth": 4,
       "triangles": 288
@@ -12862,11 +13782,31 @@
       "triangles": 528
     },
     {
+      "id": "median-antebrachial-vein.left@za-adult",
+      "concept": "median-antebrachial-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Median antebrachial vein.l",
+      "depth": 2,
+      "triangles": 864
+    },
+    {
       "id": "median-antebrachial-vein.right@za-adult",
       "concept": "median-antebrachial-vein",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Median antebrachial vein.r",
+      "depth": 2,
+      "triangles": 864
+    },
+    {
+      "id": "median-antebrachial-vein.right@za-adult-forearm",
+      "concept": "median-antebrachial-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Median antebrachial vein.r",
       "depth": 2,
       "triangles": 864
@@ -12892,6 +13832,16 @@
       "triangles": 288
     },
     {
+      "id": "median-cubital-vein.left@za-adult-forearm",
+      "concept": "median-cubital-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Median cubital vein.l",
+      "depth": 2,
+      "triangles": 288
+    },
+    {
       "id": "median-cubital-vein.left@za-adult-upper-arm",
       "concept": "median-cubital-vein",
       "laterality": "left",
@@ -12912,6 +13862,16 @@
       "triangles": 288
     },
     {
+      "id": "median-cubital-vein.right@za-adult-forearm",
+      "concept": "median-cubital-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Median cubital vein.r",
+      "depth": 2,
+      "triangles": 288
+    },
+    {
       "id": "median-cubital-vein.right@za-adult-upper-arm",
       "concept": "median-cubital-vein",
       "laterality": "right",
@@ -12927,6 +13887,16 @@
       "laterality": "left",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Median nerve.l",
+      "depth": 4,
+      "triangles": 864
+    },
+    {
+      "id": "median-nerve.left@za-adult-forearm",
+      "concept": "median-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Median nerve.l",
       "depth": 4,
       "triangles": 864
@@ -12957,6 +13927,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Median nerve.r",
+      "depth": 4,
+      "triangles": 864
+    },
+    {
+      "id": "median-nerve.right@za-adult-forearm",
+      "concept": "median-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Median nerve.r",
       "depth": 4,
       "triangles": 864
@@ -14482,11 +15462,31 @@
       "triangles": 12
     },
     {
+      "id": "oblique-cord.left@za-adult-forearm",
+      "concept": "oblique-cord",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Oblique cord.l",
+      "depth": 5,
+      "triangles": 12
+    },
+    {
       "id": "oblique-cord.right@za-adult",
       "concept": "oblique-cord",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Oblique cord.r",
+      "depth": 5,
+      "triangles": 12
+    },
+    {
+      "id": "oblique-cord.right@za-adult-forearm",
+      "concept": "oblique-cord",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Oblique cord.r",
       "depth": 5,
       "triangles": 12
@@ -15622,6 +16622,16 @@
       "triangles": 1284
     },
     {
+      "id": "palmar-branch-of-median-nerve.left@za-adult",
+      "concept": "palmar-branch-of-median-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Palmar branch of median nerve.l",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
       "id": "palmar-branch-of-median-nerve.right@za-adult",
       "concept": "palmar-branch-of-median-nerve",
       "laterality": "right",
@@ -15632,11 +16642,41 @@
       "triangles": 192
     },
     {
+      "id": "palmar-branch-of-median-nerve.right@za-adult-forearm",
+      "concept": "palmar-branch-of-median-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Palmar branch of median nerve.r",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
+      "id": "palmar-branch-of-ulnar-nerve.left@za-adult",
+      "concept": "palmar-branch-of-ulnar-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Palmar branch of ulnar nerve.l",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
       "id": "palmar-branch-of-ulnar-nerve.right@za-adult",
       "concept": "palmar-branch-of-ulnar-nerve",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Palmar branch of ulnar nerve.r",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
+      "id": "palmar-branch-of-ulnar-nerve.right@za-adult-forearm",
+      "concept": "palmar-branch-of-ulnar-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Palmar branch of ulnar nerve.r",
       "depth": 4,
       "triangles": 192
@@ -15652,11 +16692,31 @@
       "triangles": 12
     },
     {
+      "id": "palmar-carpal-branch-of-radial-artery.left@za-adult",
+      "concept": "palmar-carpal-branch-of-radial-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Palmar carpal branch of radial artery.l",
+      "depth": 4,
+      "triangles": 96
+    },
+    {
       "id": "palmar-carpal-branch-of-radial-artery.right@za-adult",
       "concept": "palmar-carpal-branch-of-radial-artery",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Palmar carpal branch of radial artery.r",
+      "depth": 4,
+      "triangles": 96
+    },
+    {
+      "id": "palmar-carpal-branch-of-radial-artery.right@za-adult-forearm",
+      "concept": "palmar-carpal-branch-of-radial-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Palmar carpal branch of radial artery.r",
       "depth": 4,
       "triangles": 96
@@ -15732,11 +16792,31 @@
       "triangles": 48
     },
     {
+      "id": "palmar-radio-ulnar-ligament.left@za-adult",
+      "concept": "palmar-radio-ulnar-ligament",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Palmar radio-ulnar ligament.l",
+      "depth": 5,
+      "triangles": 80
+    },
+    {
       "id": "palmar-radio-ulnar-ligament.right@za-adult",
       "concept": "palmar-radio-ulnar-ligament",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Palmar radio-ulnar ligament.r",
+      "depth": 5,
+      "triangles": 80
+    },
+    {
+      "id": "palmar-radio-ulnar-ligament.right@za-adult-forearm",
+      "concept": "palmar-radio-ulnar-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Palmar radio-ulnar ligament.r",
       "depth": 5,
       "triangles": 80
@@ -15782,6 +16862,16 @@
       "triangles": 4374
     },
     {
+      "id": "palmaris-longus-muscle.left@za-adult-forearm",
+      "concept": "palmaris-longus-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Palmaris longus muscle.l",
+      "depth": 3,
+      "triangles": 4374
+    },
+    {
       "id": "palmaris-longus-muscle.right@za-adult",
       "concept": "palmaris-longus-muscle",
       "laterality": "right",
@@ -15797,6 +16887,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Palmaris longus muscle.r",
+      "depth": 3,
+      "triangles": 4374
+    },
+    {
+      "id": "palmaris-longus-muscle.right@za-adult-forearm",
+      "concept": "palmaris-longus-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Palmaris longus muscle.r",
       "depth": 3,
       "triangles": 4374
@@ -16322,11 +17422,31 @@
       "triangles": 1500
     },
     {
+      "id": "pisiform-bone.left@za-adult",
+      "concept": "pisiform-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Pisiform bone.l",
+      "depth": 6,
+      "triangles": 1668
+    },
+    {
       "id": "pisiform-bone.right@za-adult",
       "concept": "pisiform-bone",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Pisiform bone.r",
+      "depth": 6,
+      "triangles": 1668
+    },
+    {
+      "id": "pisiform-bone.right@za-adult-forearm",
+      "concept": "pisiform-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Pisiform bone.r",
       "depth": 6,
       "triangles": 1668
@@ -16772,11 +17892,31 @@
       "triangles": 432
     },
     {
+      "id": "posterior-antebrachial-cutaneous-nerve.left@za-adult-forearm",
+      "concept": "posterior-antebrachial-cutaneous-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Posterior antebrachial cutaneous nerve.l",
+      "depth": 4,
+      "triangles": 432
+    },
+    {
       "id": "posterior-antebrachial-cutaneous-nerve.right@za-adult",
       "concept": "posterior-antebrachial-cutaneous-nerve",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Posterior antebrachial cutaneous nerve.r",
+      "depth": 4,
+      "triangles": 432
+    },
+    {
+      "id": "posterior-antebrachial-cutaneous-nerve.right@za-adult-forearm",
+      "concept": "posterior-antebrachial-cutaneous-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Posterior antebrachial cutaneous nerve.r",
       "depth": 4,
       "triangles": 432
@@ -16922,11 +18062,31 @@
       "triangles": 384
     },
     {
+      "id": "posterior-branch-of-medial-antebrachial-cutaneous-nerve.left@za-adult-forearm",
+      "concept": "posterior-branch-of-medial-antebrachial-cutaneous-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Posterior branch of medial antebrachial cutaneous nerve.l",
+      "depth": 4,
+      "triangles": 384
+    },
+    {
       "id": "posterior-branch-of-medial-antebrachial-cutaneous-nerve.right@za-adult",
       "concept": "posterior-branch-of-medial-antebrachial-cutaneous-nerve",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Posterior branch of medial antebrachial cutaneous nerve.r",
+      "depth": 4,
+      "triangles": 384
+    },
+    {
+      "id": "posterior-branch-of-medial-antebrachial-cutaneous-nerve.right@za-adult-forearm",
+      "concept": "posterior-branch-of-medial-antebrachial-cutaneous-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Posterior branch of medial antebrachial cutaneous nerve.r",
       "depth": 4,
       "triangles": 384
@@ -17362,11 +18522,51 @@
       "triangles": 8304
     },
     {
+      "id": "posterior-interosseous-artery.left@za-adult",
+      "concept": "posterior-interosseous-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Posterior interosseous artery.l",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
+      "id": "posterior-interosseous-artery.right@za-adult",
+      "concept": "posterior-interosseous-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Posterior interosseous artery.r",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
+      "id": "posterior-interosseous-nerve-of-forearm.left@za-adult",
+      "concept": "posterior-interosseous-nerve-of-forearm",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Posterior interosseous nerve of forearm.l",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
       "id": "posterior-interosseous-nerve-of-forearm.right@za-adult",
       "concept": "posterior-interosseous-nerve-of-forearm",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Posterior interosseous nerve of forearm.r",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
+      "id": "posterior-interosseous-nerve-of-forearm.right@za-adult-forearm",
+      "concept": "posterior-interosseous-nerve-of-forearm",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Posterior interosseous nerve of forearm.r",
       "depth": 4,
       "triangles": 288
@@ -17932,11 +19132,31 @@
       "triangles": 546
     },
     {
+      "id": "pronator-quadratus.left@za-adult",
+      "concept": "pronator-quadratus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Pronator quadratus.l",
+      "depth": 3,
+      "triangles": 1020
+    },
+    {
       "id": "pronator-quadratus.right@za-adult",
       "concept": "pronator-quadratus",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Pronator quadratus.r",
+      "depth": 3,
+      "triangles": 1020
+    },
+    {
+      "id": "pronator-quadratus.right@za-adult-forearm",
+      "concept": "pronator-quadratus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Pronator quadratus.r",
       "depth": 3,
       "triangles": 1020
@@ -18332,11 +19552,31 @@
       "triangles": 12
     },
     {
+      "id": "quadrate-ligament.left@za-adult-forearm",
+      "concept": "quadrate-ligament",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Quadrate ligament.l",
+      "depth": 5,
+      "triangles": 12
+    },
+    {
       "id": "quadrate-ligament.right@za-adult",
       "concept": "quadrate-ligament",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Quadrate ligament.r",
+      "depth": 5,
+      "triangles": 12
+    },
+    {
+      "id": "quadrate-ligament.right@za-adult-forearm",
+      "concept": "quadrate-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Quadrate ligament.r",
       "depth": 5,
       "triangles": 12
@@ -18422,6 +19662,16 @@
       "triangles": 528
     },
     {
+      "id": "radial-artery.left@za-adult-forearm",
+      "concept": "radial-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Radial artery.l",
+      "depth": 4,
+      "triangles": 528
+    },
+    {
       "id": "radial-artery.left@za-adult-upper-arm",
       "concept": "radial-artery",
       "laterality": "left",
@@ -18447,6 +19697,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Radial artery.r",
+      "depth": 4,
+      "triangles": 528
+    },
+    {
+      "id": "radial-artery.right@za-adult-forearm",
+      "concept": "radial-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Radial artery.r",
       "depth": 4,
       "triangles": 528
@@ -18522,6 +19782,16 @@
       "triangles": 96
     },
     {
+      "id": "radial-collateral-ligament.left@za-adult-forearm",
+      "concept": "radial-collateral-ligament",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Radial collateral ligament.l",
+      "depth": 5,
+      "triangles": 96
+    },
+    {
       "id": "radial-collateral-ligament.left@za-adult-upper-arm",
       "concept": "radial-collateral-ligament",
       "laterality": "left",
@@ -18537,6 +19807,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Radial collateral ligament.r",
+      "depth": 5,
+      "triangles": 96
+    },
+    {
+      "id": "radial-collateral-ligament.right@za-adult-forearm",
+      "concept": "radial-collateral-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Radial collateral ligament.r",
       "depth": 5,
       "triangles": 96
@@ -18562,6 +19842,16 @@
       "triangles": 56
     },
     {
+      "id": "radial-head-of-flexor-digitorum-superficialis.left@za-adult",
+      "concept": "radial-head-of-flexor-digitorum-superficialis",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Radial head of flexor digitorum superficialis.l",
+      "depth": 3,
+      "triangles": 1276
+    },
+    {
       "id": "radial-head-of-flexor-digitorum-superficialis.right@za-adult",
       "concept": "radial-head-of-flexor-digitorum-superficialis",
       "laterality": "right",
@@ -18572,11 +19862,31 @@
       "triangles": 1276
     },
     {
+      "id": "radial-head-of-flexor-digitorum-superficialis.right@za-adult-forearm",
+      "concept": "radial-head-of-flexor-digitorum-superficialis",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Radial head of flexor digitorum superficialis.r",
+      "depth": 3,
+      "triangles": 1276
+    },
+    {
       "id": "radial-nerve.left@za-adult",
       "concept": "radial-nerve",
       "laterality": "left",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Radial nerve.l",
+      "depth": 4,
+      "triangles": 384
+    },
+    {
+      "id": "radial-nerve.left@za-adult-forearm",
+      "concept": "radial-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Radial nerve.l",
       "depth": 4,
       "triangles": 384
@@ -18602,6 +19912,16 @@
       "triangles": 384
     },
     {
+      "id": "radial-nerve.right@za-adult-forearm",
+      "concept": "radial-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Radial nerve.r",
+      "depth": 4,
+      "triangles": 384
+    },
+    {
       "id": "radial-nerve.right@za-adult-upper-arm",
       "concept": "radial-nerve",
       "laterality": "right",
@@ -18612,11 +19932,31 @@
       "triangles": 384
     },
     {
+      "id": "radial-veins.left@za-adult",
+      "concept": "radial-veins",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Radial veins.l",
+      "depth": 2,
+      "triangles": 384
+    },
+    {
       "id": "radial-veins.right@za-adult",
       "concept": "radial-veins",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Radial veins.r",
+      "depth": 2,
+      "triangles": 384
+    },
+    {
+      "id": "radial-veins.right@za-adult-forearm",
+      "concept": "radial-veins",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Radial veins.r",
       "depth": 2,
       "triangles": 384
@@ -18672,6 +20012,16 @@
       "triangles": 784
     },
     {
+      "id": "radius.left@za-adult-forearm",
+      "concept": "radius",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Radius.l",
+      "depth": 6,
+      "triangles": 784
+    },
+    {
       "id": "radius.left@za-adult-upper-arm",
       "concept": "radius",
       "laterality": "left",
@@ -18697,6 +20047,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Radius.r",
+      "depth": 6,
+      "triangles": 784
+    },
+    {
+      "id": "radius.right@za-adult-forearm",
+      "concept": "radius",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Radius.r",
       "depth": 6,
       "triangles": 784
@@ -18842,11 +20202,31 @@
       "triangles": 288
     },
     {
+      "id": "recurrent-interosseous-artery.left@za-adult-forearm",
+      "concept": "recurrent-interosseous-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Recurrent interosseous artery.l",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
       "id": "recurrent-interosseous-artery.right@za-adult",
       "concept": "recurrent-interosseous-artery",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Recurrent interosseous artery.r",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
+      "id": "recurrent-interosseous-artery.right@za-adult-forearm",
+      "concept": "recurrent-interosseous-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Recurrent interosseous artery.r",
       "depth": 4,
       "triangles": 288
@@ -19572,11 +20952,31 @@
       "triangles": 12
     },
     {
+      "id": "scaphoid-bone.left@za-adult",
+      "concept": "scaphoid-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Scaphoid bone.l",
+      "depth": 6,
+      "triangles": 390
+    },
+    {
       "id": "scaphoid-bone.right@za-adult",
       "concept": "scaphoid-bone",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Scaphoid bone.r",
+      "depth": 6,
+      "triangles": 390
+    },
+    {
+      "id": "scaphoid-bone.right@za-adult-forearm",
+      "concept": "scaphoid-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Scaphoid bone.r",
       "depth": 6,
       "triangles": 390
@@ -19812,11 +21212,31 @@
       "triangles": 4544
     },
     {
+      "id": "second-metacarpal-bone.left@za-adult",
+      "concept": "second-metacarpal-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Second metacarpal bone.l",
+      "depth": 6,
+      "triangles": 764
+    },
+    {
       "id": "second-metacarpal-bone.right@za-adult",
       "concept": "second-metacarpal-bone",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Second metacarpal bone.r",
+      "depth": 6,
+      "triangles": 764
+    },
+    {
+      "id": "second-metacarpal-bone.right@za-adult-forearm",
+      "concept": "second-metacarpal-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Second metacarpal bone.r",
       "depth": 6,
       "triangles": 764
@@ -20192,6 +21612,16 @@
       "triangles": 2696
     },
     {
+      "id": "short-head-of-biceps-brachii.left@za-adult-forearm",
+      "concept": "short-head-of-biceps-brachii",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Short head of biceps brachii.l",
+      "depth": 3,
+      "triangles": 2696
+    },
+    {
       "id": "short-head-of-biceps-brachii.left@za-adult-upper-arm",
       "concept": "short-head-of-biceps-brachii",
       "laterality": "left",
@@ -20217,6 +21647,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Short head of biceps brachii.r",
+      "depth": 3,
+      "triangles": 2696
+    },
+    {
+      "id": "short-head-of-biceps-brachii.right@za-adult-forearm",
+      "concept": "short-head-of-biceps-brachii",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Short head of biceps brachii.r",
       "depth": 3,
       "triangles": 2696
@@ -21652,6 +23092,16 @@
       "triangles": 720
     },
     {
+      "id": "superficial-branch-of-radial-nerve.left@za-adult-forearm",
+      "concept": "superficial-branch-of-radial-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Superficial branch of radial nerve.l",
+      "depth": 4,
+      "triangles": 720
+    },
+    {
       "id": "superficial-branch-of-radial-nerve.right@za-adult",
       "concept": "superficial-branch-of-radial-nerve",
       "laterality": "right",
@@ -21672,6 +23122,16 @@
       "triangles": 720
     },
     {
+      "id": "superficial-branch-of-radial-nerve.right@za-adult-forearm",
+      "concept": "superficial-branch-of-radial-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Superficial branch of radial nerve.r",
+      "depth": 4,
+      "triangles": 720
+    },
+    {
       "id": "superficial-branch-of-transverse-cervical-artery.right@za-adult",
       "concept": "superficial-branch-of-transverse-cervical-artery",
       "laterality": "right",
@@ -21682,11 +23142,31 @@
       "triangles": 528
     },
     {
+      "id": "superficial-branch-of-ulnar-nerve.left@za-adult",
+      "concept": "superficial-branch-of-ulnar-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Superficial branch of ulnar nerve.l",
+      "depth": 4,
+      "triangles": 144
+    },
+    {
       "id": "superficial-branch-of-ulnar-nerve.right@za-adult",
       "concept": "superficial-branch-of-ulnar-nerve",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Superficial branch of ulnar nerve.r",
+      "depth": 4,
+      "triangles": 144
+    },
+    {
+      "id": "superficial-branch-of-ulnar-nerve.right@za-adult-forearm",
+      "concept": "superficial-branch-of-ulnar-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Superficial branch of ulnar nerve.r",
       "depth": 4,
       "triangles": 144
@@ -21712,6 +23192,16 @@
       "triangles": 2546
     },
     {
+      "id": "superficial-head-of-pronator-teres.left@za-adult-forearm",
+      "concept": "superficial-head-of-pronator-teres",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Superficial head of pronator teres.l",
+      "depth": 3,
+      "triangles": 2546
+    },
+    {
       "id": "superficial-head-of-pronator-teres.left@za-adult-upper-arm",
       "concept": "superficial-head-of-pronator-teres",
       "laterality": "left",
@@ -21727,6 +23217,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Superficial head of pronator teres.r",
+      "depth": 3,
+      "triangles": 2546
+    },
+    {
+      "id": "superficial-head-of-pronator-teres.right@za-adult-forearm",
+      "concept": "superficial-head-of-pronator-teres",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Superficial head of pronator teres.r",
       "depth": 3,
       "triangles": 2546
@@ -22842,11 +24342,31 @@
       "triangles": 2754
     },
     {
+      "id": "supinator.left@za-adult-forearm",
+      "concept": "supinator",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Supinator.l",
+      "depth": 3,
+      "triangles": 2754
+    },
+    {
       "id": "supinator.right@za-adult",
       "concept": "supinator",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Supinator.r",
+      "depth": 3,
+      "triangles": 2754
+    },
+    {
+      "id": "supinator.right@za-adult-forearm",
+      "concept": "supinator",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Supinator.r",
       "depth": 3,
       "triangles": 2754
@@ -23642,11 +25162,31 @@
       "triangles": 758
     },
     {
+      "id": "third-metacarpal-bone.left@za-adult",
+      "concept": "third-metacarpal-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Third metacarpal bone.l",
+      "depth": 6,
+      "triangles": 708
+    },
+    {
       "id": "third-metacarpal-bone.right@za-adult",
       "concept": "third-metacarpal-bone",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Third metacarpal bone.r",
+      "depth": 6,
+      "triangles": 708
+    },
+    {
+      "id": "third-metacarpal-bone.right@za-adult-forearm",
+      "concept": "third-metacarpal-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Third metacarpal bone.r",
       "depth": 6,
       "triangles": 708
@@ -24302,6 +25842,16 @@
       "triangles": 12
     },
     {
+      "id": "trapezium-bone.left@za-adult",
+      "concept": "trapezium-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Trapezium bone.l",
+      "depth": 6,
+      "triangles": 500
+    },
+    {
       "id": "trapezium-bone.right@za-adult",
       "concept": "trapezium-bone",
       "laterality": "right",
@@ -24312,11 +25862,41 @@
       "triangles": 500
     },
     {
+      "id": "trapezium-bone.right@za-adult-forearm",
+      "concept": "trapezium-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Trapezium bone.r",
+      "depth": 6,
+      "triangles": 500
+    },
+    {
+      "id": "trapezoid-bone.left@za-adult",
+      "concept": "trapezoid-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Trapezoid bone.l",
+      "depth": 6,
+      "triangles": 364
+    },
+    {
       "id": "trapezoid-bone.right@za-adult",
       "concept": "trapezoid-bone",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Trapezoid bone.r",
+      "depth": 6,
+      "triangles": 364
+    },
+    {
+      "id": "trapezoid-bone.right@za-adult-forearm",
+      "concept": "trapezoid-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Trapezoid bone.r",
       "depth": 6,
       "triangles": 364
@@ -24452,11 +26032,31 @@
       "triangles": 12
     },
     {
+      "id": "triquetrum-bone.left@za-adult",
+      "concept": "triquetrum-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Triquetrum bone.l",
+      "depth": 6,
+      "triangles": 176
+    },
+    {
       "id": "triquetrum-bone.right@za-adult",
       "concept": "triquetrum-bone",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Triquetrum bone.r",
+      "depth": 6,
+      "triangles": 176
+    },
+    {
+      "id": "triquetrum-bone.right@za-adult-forearm",
+      "concept": "triquetrum-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Triquetrum bone.r",
       "depth": 6,
       "triangles": 176
@@ -24652,6 +26252,16 @@
       "triangles": 904
     },
     {
+      "id": "ulna.left@za-adult-forearm",
+      "concept": "ulna",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Ulna.l",
+      "depth": 6,
+      "triangles": 904
+    },
+    {
       "id": "ulna.left@za-adult-upper-arm",
       "concept": "ulna",
       "laterality": "left",
@@ -24682,6 +26292,16 @@
       "triangles": 904
     },
     {
+      "id": "ulna.right@za-adult-forearm",
+      "concept": "ulna",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Ulna.r",
+      "depth": 6,
+      "triangles": 904
+    },
+    {
       "id": "ulna.right@za-adult-upper-arm",
       "concept": "ulna",
       "laterality": "right",
@@ -24697,6 +26317,16 @@
       "laterality": "left",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Ulnar artery.l",
+      "depth": 4,
+      "triangles": 336
+    },
+    {
+      "id": "ulnar-artery.left@za-adult-forearm",
+      "concept": "ulnar-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Ulnar artery.l",
       "depth": 4,
       "triangles": 336
@@ -24732,6 +26362,16 @@
       "triangles": 336
     },
     {
+      "id": "ulnar-artery.right@za-adult-forearm",
+      "concept": "ulnar-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Ulnar artery.r",
+      "depth": 4,
+      "triangles": 336
+    },
+    {
       "id": "ulnar-artery.right@za-adult-upper-arm",
       "concept": "ulnar-artery",
       "laterality": "right",
@@ -24762,6 +26402,16 @@
       "triangles": 152
     },
     {
+      "id": "ulnar-collateral-ligament.left@za-adult-forearm",
+      "concept": "ulnar-collateral-ligament",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Ulnar collateral ligament.l",
+      "depth": 5,
+      "triangles": 152
+    },
+    {
       "id": "ulnar-collateral-ligament.left@za-adult-upper-arm",
       "concept": "ulnar-collateral-ligament",
       "laterality": "left",
@@ -24777,6 +26427,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Ulnar collateral ligament.r",
+      "depth": 5,
+      "triangles": 152
+    },
+    {
+      "id": "ulnar-collateral-ligament.right@za-adult-forearm",
+      "concept": "ulnar-collateral-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Ulnar collateral ligament.r",
       "depth": 5,
       "triangles": 152
@@ -24802,6 +26462,16 @@
       "triangles": 582
     },
     {
+      "id": "ulnar-head-of-extensor-carpi-ulnaris.left@za-adult-forearm",
+      "concept": "ulnar-head-of-extensor-carpi-ulnaris",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Ulnar head of extensor carpi ulnaris.l",
+      "depth": 3,
+      "triangles": 582
+    },
+    {
       "id": "ulnar-head-of-extensor-carpi-ulnaris.right@za-adult",
       "concept": "ulnar-head-of-extensor-carpi-ulnaris",
       "laterality": "right",
@@ -24822,11 +26492,31 @@
       "triangles": 582
     },
     {
+      "id": "ulnar-head-of-extensor-carpi-ulnaris.right@za-adult-forearm",
+      "concept": "ulnar-head-of-extensor-carpi-ulnaris",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Ulnar head of extensor carpi ulnaris.r",
+      "depth": 3,
+      "triangles": 582
+    },
+    {
       "id": "ulnar-head-of-flexor-carpi-ulnaris.left@za-adult",
       "concept": "ulnar-head-of-flexor-carpi-ulnaris",
       "laterality": "left",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Ulnar head of flexor carpi ulnaris.l",
+      "depth": 3,
+      "triangles": 1466
+    },
+    {
+      "id": "ulnar-head-of-flexor-carpi-ulnaris.left@za-adult-forearm",
+      "concept": "ulnar-head-of-flexor-carpi-ulnaris",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Ulnar head of flexor carpi ulnaris.l",
       "depth": 3,
       "triangles": 1466
@@ -24852,11 +26542,31 @@
       "triangles": 1466
     },
     {
+      "id": "ulnar-head-of-flexor-carpi-ulnaris.right@za-adult-forearm",
+      "concept": "ulnar-head-of-flexor-carpi-ulnaris",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Ulnar head of flexor carpi ulnaris.r",
+      "depth": 3,
+      "triangles": 1466
+    },
+    {
       "id": "ulnar-nerve.left@za-adult",
       "concept": "ulnar-nerve",
       "laterality": "left",
       "reference_body": "za-adult",
       "asset": "rl-model-elbow",
+      "node": "Ulnar nerve.l",
+      "depth": 4,
+      "triangles": 528
+    },
+    {
+      "id": "ulnar-nerve.left@za-adult-forearm",
+      "concept": "ulnar-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Ulnar nerve.l",
       "depth": 4,
       "triangles": 528
@@ -24892,6 +26602,16 @@
       "triangles": 528
     },
     {
+      "id": "ulnar-nerve.right@za-adult-forearm",
+      "concept": "ulnar-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Ulnar nerve.r",
+      "depth": 4,
+      "triangles": 528
+    },
+    {
       "id": "ulnar-nerve.right@za-adult-upper-arm",
       "concept": "ulnar-nerve",
       "laterality": "right",
@@ -24922,11 +26642,31 @@
       "triangles": 96
     },
     {
+      "id": "ulnar-veins.left@za-adult",
+      "concept": "ulnar-veins",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
+      "node": "Ulnar veins.l",
+      "depth": 2,
+      "triangles": 432
+    },
+    {
       "id": "ulnar-veins.right@za-adult",
       "concept": "ulnar-veins",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-wrist-hand-right",
+      "node": "Ulnar veins.r",
+      "depth": 2,
+      "triangles": 432
+    },
+    {
+      "id": "ulnar-veins.right@za-adult-forearm",
+      "concept": "ulnar-veins",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-forearm",
       "node": "Ulnar veins.r",
       "depth": 2,
       "triangles": 432

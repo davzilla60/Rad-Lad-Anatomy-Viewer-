@@ -716,6 +716,28 @@ s1406 was the only face-bone CT among the head CTs on disk; all its sinuses are 
 
 On s1407 the right maxillary sinus and part of the nose are filled; the cause is not given. On s0554 there are small bright spots in the white matter; the cause is not given. The front slices of s0554 are left out because the dataset blurred the face there. The image files stay in the git-ignored `local/` folder.
 
+## Forearm imaging
+
+| Case | Source | Study |
+| --- | --- | --- |
+| `fa-ct-hv-normal-right-arm` | Harvard Dataverse, doi:[10.7910/DVN/TJTSCM](https://doi.org/10.7910/DVN/TJTSCM) (CC0 1.0) | CT of the uninjured right arm of a 26-year-old woman, scanned to design a prosthesis for her other arm. Series 3: 1 mm slices every 0.7 mm, 0.47 mm pixels, kernel B60s, 130 kV |
+| `fa-mri-ts-s0140` | TotalSegmentator MRI v3.0.0 | Right forearm, 1.5 T Skyra, 46 M, arm above the head |
+| `fa-xr-r1` | Wikimedia Commons, [Medical X-Ray imaging PTT06 nevit.jpg](https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_PTT06_nevit.jpg), Nevit Dilmen (CC BY-SA 3.0) | AP and lateral views of a right forearm on one film |
+
+- **Forearm CT source and citation:** Cabibihan J-J. *CT Data for Upper Limb Prostheses and Lifelike Robotic Arms* [Data set].
+  Harvard Dataverse; 2018. doi:[10.7910/DVN/TJTSCM](https://doi.org/10.7910/DVN/TJTSCM). Paper: Cabibihan J-J, Abubasha MK, Thakor N.
+  A Method for 3D Printing Patient-Specific Prosthetic Arms with High Accuracy Shape and Size. *IEEE Access* 6:25029-25039 (2018).
+  CC0 needs no attribution; it is cited as good practice. Manifest asset `p2-harvard-dataverse-tjtscm-arm-ct`.
+- **Checks:** the project owner's zip matches the MD5 published on Dataverse. Series 3 was converted with
+  `scripts/imaging/dicom_to_nifti.py` into `local/sources/harvard-tjtscm/normal-right-arm/ct.nii`. The source folder name holds a
+  date, so it is not used.
+- **Side:** right. The dataset says so, and the anatomy agrees. The patient-name field in the DICOM headers says "Normal Left Arm";
+  this is taken to be a slip.
+- **Privacy:** the DICOM headers keep a birth date, the hospital and the radiographer's name. None of this is copied into the
+  project; the NIfTI file holds no header text. A privacy sign-off is still needed before any publication.
+
+The image files stay in the git-ignored `local/` folder.
+
 ## Humerus and upper arm imaging
 
 | Case | Source | Study |

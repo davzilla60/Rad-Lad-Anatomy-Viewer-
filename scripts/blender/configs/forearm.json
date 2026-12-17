@@ -1,0 +1,40 @@
+{
+  "id": "forearm",
+  "description": "Forearm regional asset, both sides. Everything is taken by name: the radius and ulna with the bones they meet, every forearm muscle, the interosseous membrane and the ligaments of the proximal and distal radio-ulnar joints, the retinacula, and the forearm's arteries, veins and nerves.",
+  "side": "both",
+  "bbox_min": [
+    -0.45,
+    -0.2,
+    0.6
+  ],
+  "bbox_max": [
+    0.45,
+    0.15,
+    1.25
+  ],
+  "center_min": [
+    9,
+    9,
+    9
+  ],
+  "center_max": [
+    9.1,
+    9.1,
+    9.1
+  ],
+  "include_collections": [
+    "1: Skeletal system",
+    "3: Joints",
+    "4: Muscular system",
+    "5: Cardiovascular system",
+    "7: Nervous system & Sense organs"
+  ],
+  "include_name_regex": "^(Humerus|Radius|Ulna|(Scaphoid|Lunate|Triquetrum|Pisiform|Trapezium|Trapezoid|Capitate|Hamate) bone|(First|Second|Third|Fourth|Fifth) metacarpal bone|(Anconeus|Brachioradialis|Palmaris longus) muscle|Supinator|Abductor pollicis longus|Extensor (carpi radialis (longus|brevis)|digiti minimi|digitorum|indicis|pollicis (longus|brevis))|Flexor (carpi radialis|digitorum profundus|pollicis longus)|Pronator quadratus|(Humeral|Ulnar) head of (extensor|flexor) carpi ulnaris|(Humero-ulnar|Radial) head of flexor digitorum superficialis|(Deep|Superficial) head of pronator teres|Brachialis muscle|(Short|Long) head of biceps brachii|Interosseous membrane of forearm|Oblique cord|Quadrate ligament|Annular ligament of radius|(Radial|Ulnar) collateral ligament|Articular capsule of elbow joint|Bicipitoradial bursa|Articular disc of distal radio-ulnar joint|(Dorsal|Palmar) radio-ulnar ligament|(Extensor|Flexor) retinaculum of wrist|(Brachial|Radial|Ulnar|Radial recurrent|Ulnar recurrent|Common interosseous|Anterior interosseous|Posterior interosseous|Recurrent interosseous) artery|Palmar carpal branch of radial artery|Dorsal carpal branch of ulnar artery|(Cephalic|Basilic|Median cubital|Median antebrachial) vein|(Radial|Ulnar) veins|(Median|Ulnar|Radial) nerve|(Deep|Superficial) branch of (radial|ulnar) nerve|Dorsal branch of ulnar nerve|Palmar branch of (median|ulnar) nerve|(Anterior|Posterior) interosseous nerve of forearm|(Lateral|Posterior|Medial) antebrachial cutaneous nerve|(Anterior|Posterior) branch of medial antebrachial cutaneous nerve)\\.[lr]$",
+  "exclude_collections_any": [
+    "Lower limb"
+  ],
+  "exclude_name_regex": "(?i)(hairs|nail plate)",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "max_subsurf_level": 1,
+  "output": "assets/models/regions/forearm.glb"
+}

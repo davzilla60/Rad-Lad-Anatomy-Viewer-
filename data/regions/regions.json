@@ -300,7 +300,15 @@
     },
     { "id": "elbow", "name": "Elbow", "group": "upper-limb", "status": "planned", "preview_status": "available", "hub_collections": ["Anterior region of elbow", "Cubital region"],
       "viewer": { "asset": "rl-model-elbow", "sides": ["right", "left"], "focus": ["articular-capsule-of-elbow-joint", "supinator"], "view": "anterior", "default_systems": ["skeletal"] } },
-    { "id": "forearm", "name": "Forearm", "group": "upper-limb", "status": "planned", "hub_collections": ["Antebrachial region"] },
+    {
+      "id": "forearm",
+      "name": "Forearm",
+      "group": "upper-limb",
+      "status": "planned",
+      "hub_collections": ["Antebrachial region"],
+      "preview_status": "available",
+      "viewer": {"asset": "rl-model-forearm", "sides": ["right", "left"], "focus": ["radius", "ulna"], "view": "anterior", "default_systems": ["skeletal"], "presets_title": "Views", "min_radius": 0.05}
+    },
     {
       "id": "wrist", "name": "Wrist", "group": "upper-limb", "status": "available",
       "hub_collections": ["Carpal region"],

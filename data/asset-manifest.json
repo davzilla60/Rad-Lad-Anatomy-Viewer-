@@ -1092,6 +1092,60 @@
       "publication_status": "preview-only"
     },
     {
+      "id": "rl-model-forearm",
+      "title": "Rad-Lad forearm model (GLB)",
+      "type": "derived-3d-model",
+      "role": "derived",
+      "distributed": true,
+      "author": "Rad-Lad (derived from Z-Anatomy / BodyParts3D)",
+      "copyright_holder": "Z-Anatomy contributors and DBCLS; Rad-Lad modifications",
+      "source_url": null,
+      "repository": "this repository",
+      "version": "0.1.0",
+      "doi": null,
+      "licence": "CC-BY-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "Derived from Z-Anatomy (CC BY-SA 4.0) and BodyParts3D (DBCLS, CC BY-SA 2.1 JP). Modified by Rad-Lad. Distributed under CC BY-SA 4.0.",
+      "required_attribution": "Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0; BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan; modified by Rad-Lad",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution",
+        "ShareAlike (this file and any adaptation stay CC BY-SA 4.0)",
+        "Indicate changes"
+      ],
+      "modifications": [
+        "Selected 174 structures by name, 87 on each side (scripts/blender/configs/forearm.json): the radius and ulna with the humerus, carpal and metacarpal bones; all the forearm muscles and their tendons; the interosseous membrane and the radio-ulnar ligaments; the wrist retinacula; and the arteries, veins and nerves of the forearm",
+        "Modifiers evaluated (subdivision capped at level 1; curve resolution reduced) and world transforms baked",
+        "Original materials replaced with simple tissue colours",
+        "Exported to GLB (Y-up); no geometric editing"
+      ],
+      "evidence": [
+        "provenance/derived/forearm.json",
+        "scripts/blender/extract_region.py"
+      ],
+      "files": [
+        {
+          "path": "assets/models/regions/forearm.glb",
+          "sha256": "SEE_SIDECAR"
+        }
+      ],
+      "derived_from": [
+        "src-zanatomy-template",
+        "src-bodyparts3d"
+      ],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-16",
+        "reviewer": null,
+        "notes": "No restricted (Dundee inner ear / Cowley kidney) structures in selection. Anatomy, laterality and naming review pending. The bony landmarks in the views are points placed by Claude (AI) on the model surface, not checked by a radiologist."
+      },
+      "publication_status": "preview-only"
+    },
+    {
       "id": "rl-model-upper-arm",
       "title": "Rad-Lad humerus and upper arm model (GLB)",
       "type": "derived-3d-model",
@@ -1334,6 +1388,57 @@
       ],
       "derived_from": [],
       "verification": { "status": "Under review", "date": "2026-12-05", "reviewer": null, "notes": "Release identified and archive checksum matches Zenodo. Licence read from the Zenodo record. Outstanding: privacy/de-identification check, case selection, mask review, named reviewer." },
+      "publication_status": "not-publishable"
+    },
+    {
+      "id": "p2-harvard-dataverse-tjtscm-arm-ct",
+      "title": "CT Data for Upper Limb Prostheses and Lifelike Robotic Arms - CT of one woman's uninjured right arm, amputated left arm and prosthesis",
+      "type": "imaging-dataset",
+      "role": "phase-2-quarantine",
+      "distributed": false,
+      "author": "John-John Cabibihan, M. K. Abubasha, Nitish Thakor; Qatar University",
+      "copyright_holder": "Not stated in the record (released under CC0)",
+      "source_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/TJTSCM",
+      "repository": "Harvard Dataverse",
+      "version": "Version 1, released 2018-06-29",
+      "doi": "10.7910/DVN/TJTSCM",
+      "licence": "CC0-1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "copyright_notice": null,
+      "required_attribution": "None required (CC0). Cited as good practice: Cabibihan J-J. CT Data for Upper Limb Prostheses and Lifelike Robotic Arms [Data set]. Harvard Dataverse; 2018. doi:10.7910/DVN/TJTSCM. Paper: Cabibihan J-J, Abubasha MK, Thakor N. A Method for 3D Printing Patient-Specific Prosthetic Arms with High Accuracy Shape and Size. IEEE Access 6:25029-25039 (2018).",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "None (CC0); citation as good practice"
+      ],
+      "additional_terms": "Record-level CC0 1.0; no separate terms of use in the record. Clinical CT of one named-by-study patient: the DICOM headers still hold her birth date, the hospital and the radiographer's name, so copyright permission does not settle privacy (spec 8.3).",
+      "contents": "Three zipped DICOM studies. Only \"Normal Right Arm\" is used: series 3 (1 mm, B60s).",
+      "evidence": [
+        "provenance/imaging/README.md",
+        "data/imaging/datasets.json (case fa-ct-hv-normal-right-arm)"
+      ],
+      "files": [
+        {
+          "path": "(Harvard Dataverse) Normal Right Arm <date>.zip",
+          "bytes": 413081270,
+          "md5": "671c704e0464d440a25454f802245c33",
+          "note": "Downloaded by the project owner; MD5 checked against the Dataverse record on 17 December 2026. The file name holds a date and is not repeated here."
+        },
+        {
+          "path": "(local, git-ignored) local/sources/harvard-tjtscm/normal-right-arm/ct.nii",
+          "sha256": "11d4724dc3c3da7bbb762c10caf9b3e367fb12be953f305ebe3c8787dfe5ce01"
+        }
+      ],
+      "derived_from": [],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-17",
+        "reviewer": null,
+        "notes": "Licence, authors and file checksums read from the Dataverse API. DICOM headers of series 3 checked: not de-identified (birth date, hospital, radiographer name). Outstanding: privacy sign-off, named reviewer."
+      },
       "publication_status": "not-publishable"
     },
     {

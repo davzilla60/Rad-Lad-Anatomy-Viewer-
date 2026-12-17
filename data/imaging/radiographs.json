@@ -9006,6 +9006,238 @@
         "Named reviewer: label positions",
         "A single X-ray showing the whole humerus has not been found with an open licence"
       ]
+    },
+    {
+      "id": "fa-xr-r1",
+      "region": "forearm",
+      "side": "right",
+      "view": "AP and lateral: whole forearm",
+      "view_note": "Two views of the right forearm on one film, elbow to wrist. Left: front view, with the thumb side (radius) on the viewer's left. Right: side view with the elbow bent; the front of the forearm is on the viewer's right.",
+      "side_basis": "R marker on the film. It fits the front view: the radius is on the viewer's left.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude at the project owner's request; the owner approved the download in the development chat on 16 December 2026.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC BY-SA 3.0 (also GFDL)",
+        "rights_status": "attribution and share-alike required (licence checked through the Commons API 16 December 2026)",
+        "basis": "Commons file page: own work, released by its author, Nevit Dilmen.",
+        "note": "Downloaded 16 December 2026 from upload.wikimedia.org (SHA-1 dc62bb976468fd5bcbd59c264e80f96de171c963). The local copy is the original file, unchanged. No patient details are visible on the film.",
+        "url": "https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_PTT06_nevit.jpg",
+        "author": "Nevit Dilmen",
+        "attribution": "Required. Credit: © Nevit Dilmen, \"Medical X-Ray imaging PTT06 nevit.jpg\", Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "9b57e0d409dc108dc8e172c5e924e41f44e86a7ade8c961bdea2d43a1f0cca9f",
+        "bytes": 308489,
+        "width": 2035,
+        "height": 2486,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 16 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "lateral-epicondyle",
+          "name": "Lateral epicondyle",
+          "concept": "humerus",
+          "point": [
+            367,
+            480
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "medial-epicondyle",
+          "name": "Medial epicondyle",
+          "concept": "humerus",
+          "point": [
+            700,
+            460
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "head-of-radius",
+          "name": "Head of radius",
+          "concept": "radius",
+          "point": [
+            440,
+            627
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "neck-of-radius",
+          "name": "Neck of radius",
+          "concept": "radius",
+          "point": [
+            447,
+            705
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "radial-tuberosity",
+          "name": "Radial tuberosity",
+          "concept": "radius",
+          "point": [
+            493,
+            813
+          ],
+          "confidence": "probable",
+          "note": "The bump where the biceps tendon attaches, overlapping the ulna."
+        },
+        {
+          "id": "coronoid-process",
+          "name": "Coronoid process",
+          "concept": "ulna",
+          "point": [
+            620,
+            630
+          ],
+          "confidence": "probable",
+          "note": "Its inner edge."
+        },
+        {
+          "id": "shaft-of-radius",
+          "name": "Shaft of radius",
+          "concept": "radius",
+          "point": [
+            425,
+            1200
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "shaft-of-ulna",
+          "name": "Shaft of ulna",
+          "concept": "ulna",
+          "point": [
+            552,
+            1333
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "interosseous-space",
+          "name": "Interosseous space",
+          "concept": "interosseous-membrane-of-forearm",
+          "point": [
+            500,
+            1600
+          ],
+          "confidence": "clear",
+          "note": "The interosseous membrane fills this gap. It does not show on an X-ray."
+        },
+        {
+          "id": "head-of-ulna",
+          "name": "Head of ulna",
+          "concept": "ulna",
+          "point": [
+            590,
+            1925
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "radial-styloid-process",
+          "name": "Radial styloid process",
+          "concept": "radius",
+          "point": [
+            380,
+            2040
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "scaphoid",
+          "name": "Scaphoid",
+          "concept": "scaphoid-bone",
+          "point": [
+            437,
+            2080
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lunate",
+          "name": "Lunate",
+          "concept": "lunate-bone",
+          "point": [
+            527,
+            2026
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "olecranon-side-view",
+          "name": "Olecranon (side view)",
+          "concept": "ulna",
+          "point": [
+            1387,
+            287
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "capitulum-and-trochlea-overlapping-side-view",
+          "name": "Capitulum and trochlea overlapping (side view)",
+          "concept": "humerus",
+          "point": [
+            1480,
+            253
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "head-of-radius-side-view",
+          "name": "Head of radius (side view)",
+          "concept": "radius",
+          "point": [
+            1487,
+            373
+          ],
+          "confidence": "probable",
+          "note": "It overlaps the ulna on this view."
+        },
+        {
+          "id": "ulna-side-view",
+          "name": "Ulna (side view)",
+          "concept": "ulna",
+          "point": [
+            1455,
+            1200
+          ],
+          "confidence": "clear",
+          "note": "The back bone of the two."
+        },
+        {
+          "id": "radius-side-view",
+          "name": "Radius (side view)",
+          "concept": "radius",
+          "point": [
+            1547,
+            1200
+          ],
+          "confidence": "clear",
+          "note": "The front bone of the two."
+        },
+        {
+          "id": "lower-end-of-radius-side-view",
+          "name": "Lower end of radius (side view)",
+          "concept": "radius",
+          "point": [
+            1593,
+            1650
+          ],
+          "confidence": "clear",
+          "note": "The ulna lies behind it and partly overlaps."
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions",
+        "Named reviewer: confirm the film is normal. The source page does not say; Claude saw no fracture"
+      ]
     }
   ]
 }
