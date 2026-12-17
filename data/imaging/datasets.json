@@ -6992,6 +6992,265 @@
         "The DICOM headers are not de-identified (birth date, hospital, radiographer). Only the converted image is used locally; decide before any publication whether the dataset's own release is enough.",
         "Rights/privacy sign-off for p2-harvard-dataverse-tjtscm-arm-ct (manifest)"
       ]
+    },
+    {
+      "id": "wrist-ct-hv-normal-right-arm",
+      "title": "Wrist CT: right wrist",
+      "dataset": "harvard-dataverse-tjtscm-arm-ct",
+      "source_case": "normal-right-arm",
+      "region": "wrist",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "Supplied by the project owner (17 December 2026) from the Harvard Dataverse dataset 'CT Data for Upper Limb Prostheses and Lifelike Robotic Arms' (Cabibihan et al., CC0): the uninjured right arm of a woman whose left arm was amputated, scanned to design her prosthesis. Series 3 is used: 1 mm slices every 0.7 mm, 0.47 mm pixels, sharp bone kernel B60s. The same scan as fa-ct-hv-normal-right-arm, framed on the wrist (lower radius and ulna to the metacarpal bases). Looked at slice by slice (17 December 2026).",
+      "meta": {
+        "study_type": "CT, right arm (prosthesis design study)",
+        "age": 26,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "SOMATOM Perspective",
+        "pathology": "none stated for this arm (described by the dataset as uninjured)",
+        "kvp": 130,
+        "kernel": "B60s",
+        "patient_position": "head first, prone, arm above the head"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii",
+          "orientation": "RAS voxel axes after conversion, not oblique (DICOM axial, head first prone)",
+          "sha256": "11d4724dc3c3da7bbb762c10caf9b3e367fb12be953f305ebe3c8787dfe5ce01",
+          "bytes": 497549664,
+          "shape": [512, 512, 949],
+          "spacing_mm": [0.4727, 0.4727, 0.7],
+          "affine": [[0.4727, 0.0, -0.0, -110.7637], [0.0, 0.4727, -0.0, -206.7637], [0.0, 0.0, 0.7, -130.5], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, rescale slope 1, intercept -1024 applied)",
+          "start_window": {
+            "width": 2000,
+            "centre": 400
+          },
+          "crop": {
+            "voxels": [[175, 345], [215, 335], [590, 725]],
+            "shape": [170, 120, 135],
+            "start_voxel": [86, 63, 80],
+            "start_note": "Opens on the carpal bones. The coronal plane shows the wrist from the front; scroll the axial plane through the two rows of carpal bones.",
+            "note": "Cropped to the wrist. Same voxel values and spacing; nothing is resampled."
+          },
+          "dicom_series": {
+            "number": 3,
+            "files": 949,
+            "series_sha256": "ff1e24c5c37e1b6661aab2c16210293f54764f5679aa3270428f88416b795c97",
+            "path": "(local external drive, outside repo) CT/Forearm/Patient 1 (the zip from Dataverse, extracted)",
+            "image_type": "ORIGINAL\\PRIMARY\\AXIAL"
+          }
+        }
+      ],
+      "checks": {
+        "side": "Right. The dataset calls this the uninjured right arm, and the anatomy agrees: the thumb is on the outer side. The patient name field in the DICOM header says \"Normal Left Arm\"; that is taken to be a slip.",
+        "contrast": "None.",
+        "position": "The arm lay straight above the head with the back of the hand on the table and the fingers pointing up the stack. On axial slices the back of the hand is at the top and the palm at the bottom; the coronal plane shows the hand from the front, like an X-ray.",
+        "header_text": "The DICOM headers carry a birth date, the hospital and the radiographer's name. None of this is copied into the project: the NIfTI has no header text, and the folder name, which holds a date, is replaced by normal-right-arm.",
+        "image_checksum": "The zip matches the MD5 published on Dataverse (671c704e0464d440a25454f802245c33). Series SHA-256 over the 949 DICOM files: ff1e24c5c37e1b6661aab2c16210293f54764f5679aa3270428f88416b795c97.",
+        "field_of_view": "From the lower radius and ulna to the middle of the metacarpals."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks and any findings on the images",
+        "No masks: every structure is a hand-placed point",
+        "The DICOM headers are not de-identified (birth date, hospital, radiographer). Only the converted image is used locally; decide before any publication whether the dataset's own release is enough.",
+        "Rights/privacy sign-off for p2-harvard-dataverse-tjtscm-arm-ct (manifest)"
+      ]
+    },
+    {
+      "id": "hand-ct-hv-normal-right-arm",
+      "title": "Hand CT: right hand",
+      "dataset": "harvard-dataverse-tjtscm-arm-ct",
+      "source_case": "normal-right-arm",
+      "region": "hand",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "Supplied by the project owner (17 December 2026) from the Harvard Dataverse dataset 'CT Data for Upper Limb Prostheses and Lifelike Robotic Arms' (Cabibihan et al., CC0): the uninjured right arm of a woman whose left arm was amputated, scanned to design her prosthesis. Series 3 is used: 1 mm slices every 0.7 mm, 0.47 mm pixels, sharp bone kernel B60s. The same scan as fa-ct-hv-normal-right-arm, framed on the hand (carpal bones to the fingertips). Looked at slice by slice (17 December 2026).",
+      "meta": {
+        "study_type": "CT, right arm (prosthesis design study)",
+        "age": 26,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "SOMATOM Perspective",
+        "pathology": "none stated for this arm (described by the dataset as uninjured)",
+        "kvp": 130,
+        "kernel": "B60s",
+        "patient_position": "head first, prone, arm above the head"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii",
+          "orientation": "RAS voxel axes after conversion, not oblique (DICOM axial, head first prone)",
+          "sha256": "11d4724dc3c3da7bbb762c10caf9b3e367fb12be953f305ebe3c8787dfe5ce01",
+          "bytes": 497549664,
+          "shape": [512, 512, 949],
+          "spacing_mm": [0.4727, 0.4727, 0.7],
+          "affine": [[0.4727, 0.0, -0.0, -110.7637], [0.0, 0.4727, -0.0, -206.7637], [0.0, 0.0, 0.7, -130.5], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, rescale slope 1, intercept -1024 applied)",
+          "start_window": {
+            "width": 2000,
+            "centre": 400
+          },
+          "crop": {
+            "voxels": [[135, 420], [215, 335], [640, 930]],
+            "shape": [285, 120, 290],
+            "start_voxel": [132, 85, 120],
+            "start_note": "Opens on the coronal plane, which shows the hand from the front like an X-ray. The finger bones sit at slightly different depths: scroll the coronal plane to follow each one.",
+            "note": "Cropped to the hand. Same voxel values and spacing; nothing is resampled."
+          },
+          "dicom_series": {
+            "number": 3,
+            "files": 949,
+            "series_sha256": "ff1e24c5c37e1b6661aab2c16210293f54764f5679aa3270428f88416b795c97",
+            "path": "(local external drive, outside repo) CT/Forearm/Patient 1 (the zip from Dataverse, extracted)",
+            "image_type": "ORIGINAL\\PRIMARY\\AXIAL"
+          }
+        }
+      ],
+      "checks": {
+        "side": "Right. The dataset calls this the uninjured right arm, and the anatomy agrees: the thumb is on the outer side. The patient name field in the DICOM header says \"Normal Left Arm\"; that is taken to be a slip.",
+        "contrast": "None.",
+        "position": "The arm lay straight above the head with the back of the hand on the table and the fingers pointing up the stack. On axial slices the back of the hand is at the top and the palm at the bottom; the coronal plane shows the hand from the front, like an X-ray.",
+        "header_text": "The DICOM headers carry a birth date, the hospital and the radiographer's name. None of this is copied into the project: the NIfTI has no header text, and the folder name, which holds a date, is replaced by normal-right-arm.",
+        "image_checksum": "The zip matches the MD5 published on Dataverse (671c704e0464d440a25454f802245c33). Series SHA-256 over the 949 DICOM files: ff1e24c5c37e1b6661aab2c16210293f54764f5679aa3270428f88416b795c97.",
+        "field_of_view": "From the carpal bones to the fingertips. The end of the thumb lies against the pad the hand rested on."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks and any findings on the images",
+        "No masks: every structure is a hand-placed point",
+        "The DICOM headers are not de-identified (birth date, hospital, radiographer). Only the converted image is used locally; decide before any publication whether the dataset's own release is enough.",
+        "The distal phalanges and the end of the thumb are small on this scan; their labels sit on the middle of each bone.",
+        "Rights/privacy sign-off for p2-harvard-dataverse-tjtscm-arm-ct (manifest)"
+      ]
+    },
+    {
+      "id": "wrist-mri-ts-s0461",
+      "title": "Wrist MRI: 3D scan of the right wrist",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0461",
+      "region": "wrist",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "The sharpest wrist study in the MRI dataset: a 3D gradient-echo scan (Skyra 3 T) with 0.4 mm voxels in every direction, of a 27-year-old woman. Cartilage and joint fluid are bright, so the outline of every carpal bone stands out. Looked at slice by slice (17 December 2026).",
+      "meta": {
+        "study_type": "mri wrist",
+        "age": 27,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra_fit",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "start_layout": "three",
+          "orientation": "RAS, about 8 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "b5308172df6c0ef8c85d31c6345cb6cd17cd1b5adb2978a1da338137c94cbee8",
+          "bytes": 7682475,
+          "shape": [240, 104, 256],
+          "spacing_mm": [0.3906, 0.4, 0.3906],
+          "affine": [[0.3865, -0.0395, 0.041, -88.2569], [0.0409, 0.3972, -0.0206, -82.0729], [-0.0387, 0.0253, 0.3879, -21.9527], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[0, 240], [0, 104], [0, 256]],
+            "shape": [240, 104, 256],
+            "start_voxel": [118, 60, 150],
+            "start_note": "Opens with the three planes crossing in the capitate, on the labelled slice in each plane. This is a 3D scan with 0.4 mm voxels, so the axial and sagittal planes are just as sharp.",
+            "note": "Whole scan kept. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "6a62c72b4aace7fca6230e42a285ddf1599c920f2b15524607bfe04290c38e6c",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Right, worked out from the anatomy together with the NIfTI orientation: with the fingers pointing up the stack and the palm facing the back of the image, the radius and thumb lie on the patient's right, which only fits a right hand. No side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None.",
+        "field_of_view": "From the lower radius and ulna to the metacarpal bases.",
+        "position": "Arm above the head, palm facing the back of the image: on axial slices the back of the wrist is at the top and the palm at the bottom."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Carpal bones were told apart by their outlines on the coronal slices; the smaller labels (median nerve, arteries, ligaments) are marked as probable.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "hand-mri-ts-s0078",
+      "title": "Hand MRI: cross-sections of the right hand",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0078",
+      "region": "hand",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "Labelled 'mri hand both' in the MRI dataset but only one hand is in the picture: a T1 spin-echo study (Skyra 3 T) of a 35-year-old man, sharp within each slice (0.36 mm) with slices 3.3 mm apart across the hand. Fat and bone marrow are bright, tendons and cortex dark. Looked at slice by slice (17 December 2026).",
+      "meta": {
+        "study_type": "mri hand both",
+        "age": 35,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra_fit",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "test"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "RAS, about 9 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "cf9b235e9b86339b0c333a4ac1951480eac53dba577e2cd2b245e106d973281b",
+          "bytes": 7849808,
+          "shape": [384, 264, 74],
+          "spacing_mm": [0.3646, 0.3646, 3.3],
+          "affine": [[0.36, -0.0, 0.521, -139.7739], [0.002, 0.3644, -0.1128, -105.0064], [-0.0575, 0.0126, 3.2567, -88.3394], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[60, 375], [60, 215], [0, 74]],
+            "shape": [315, 155, 74],
+            "start_voxel": [160, 90, 30],
+            "start_note": "Opens on a slice across the middle of the palm. Scroll up the stack for the fingers and down for the wrist.",
+            "note": "Cropped to the hand. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "c7a4b436a4c471c7451652256eb90f6d4cbf4bb859805884b1494a3df4ed7004",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Right, worked out from the anatomy together with the NIfTI orientation: with the fingers pointing up the stack and the palm facing the back of the image, the thumb lies on the patient's right, which only fits a right hand. No side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None seen.",
+        "field_of_view": "From the carpal bones to the fingertips.",
+        "position": "On axial slices the back of the hand is at the top and the palm at the bottom; the thumb is on the left of the picture. The slices are tilted about 9 degrees to the hand."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The slices are 3.3 mm apart, so the coronal and sagittal planes are blurred; label on the axial plane.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
     }
   ],
   "annotations": []

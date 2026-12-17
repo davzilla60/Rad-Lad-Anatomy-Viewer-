@@ -9238,6 +9238,925 @@
         "Named reviewer: label positions",
         "Named reviewer: confirm the film is normal. The source page does not say; Claude saw no fracture"
       ]
+    },
+    {
+      "id": "hand-xr-pa-l1",
+      "region": "hand",
+      "side": "left",
+      "view": "PA (back of hand to the film)",
+      "view_note": "Front view of the left hand, palm on the film. The thumb is on the viewer's right. The marker reads \"sin\" (Latin for left), shown in mirror image.",
+      "side_basis": "The Commons description says the left side. It fits the image: the \"sin\" marker and the thumb on the viewer's right on a back-to-film view.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude at the project owner's request; the owner approved the download in the development chat on 17 December 2026.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0",
+        "rights_status": "public domain dedication; attribution not required (licence checked through the Commons API 17 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, taken at Uddevalla Hospital (29 October 2017). The description says: left side of a 31-year-old man, normal anatomy, no injuries.",
+        "note": "Downloaded 17 December 2026 from upload.wikimedia.org (SHA-1 07af22bc384109454889ce1c52415922ddc8c0aa). The local copy is the original file, unchanged. No patient details are visible on the film.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg",
+        "author": "Mikael Häggström",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"X-ray of normal hand by dorsoplantar projection.jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "fc625315086c915ab0170a6bcb1fc93ffc58ab1cd2bdf331ec2710ee03192b35",
+        "bytes": 505312,
+        "width": 1466,
+        "height": 2082,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 17 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "distal-phalanx-of-little-finger",
+          "name": "Distal phalanx of little finger",
+          "concept": "distal-phalanx-of-fifth-finger-of-hand",
+          "point": [
+            100,
+            450
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "middle-phalanx-of-little-finger",
+          "name": "Middle phalanx of little finger",
+          "concept": "middle-phalanx-of-fifth-finger-of-hand",
+          "point": [
+            175,
+            620
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "proximal-phalanx-of-little-finger",
+          "name": "Proximal phalanx of little finger",
+          "concept": "proximal-phalanx-of-fifth-finger-of-hand",
+          "point": [
+            250,
+            860
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "fifth-metacarpal",
+          "name": "Fifth metacarpal",
+          "concept": "fifth-metacarpal-bone",
+          "point": [
+            330,
+            1250
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "distal-phalanx-of-ring-finger",
+          "name": "Distal phalanx of ring finger",
+          "concept": "distal-phalanx-of-fourth-finger-of-hand",
+          "point": [
+            385,
+            200
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "middle-phalanx-of-ring-finger",
+          "name": "Middle phalanx of ring finger",
+          "concept": "middle-phalanx-of-fourth-finger-of-hand",
+          "point": [
+            410,
+            410
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "proximal-phalanx-of-ring-finger",
+          "name": "Proximal phalanx of ring finger",
+          "concept": "proximal-phalanx-of-fourth-finger-of-hand",
+          "point": [
+            450,
+            720
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "fourth-metacarpal",
+          "name": "Fourth metacarpal",
+          "concept": "fourth-metacarpal-bone",
+          "point": [
+            450,
+            1250
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "distal-phalanx-of-middle-finger",
+          "name": "Distal phalanx of middle finger",
+          "concept": "distal-phalanx-of-third-finger-of-hand",
+          "point": [
+            640,
+            100
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "middle-phalanx-of-middle-finger",
+          "name": "Middle phalanx of middle finger",
+          "concept": "middle-phalanx-of-third-finger-of-hand",
+          "point": [
+            640,
+            340
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "proximal-phalanx-of-middle-finger",
+          "name": "Proximal phalanx of middle finger",
+          "concept": "proximal-phalanx-of-third-finger-of-hand",
+          "point": [
+            650,
+            650
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "third-metacarpal",
+          "name": "Third metacarpal",
+          "concept": "third-metacarpal-bone",
+          "point": [
+            590,
+            1200
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "distal-phalanx-of-index-finger",
+          "name": "Distal phalanx of index finger",
+          "concept": "distal-phalanx-of-second-finger-of-hand",
+          "point": [
+            1000,
+            270
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "middle-phalanx-of-index-finger",
+          "name": "Middle phalanx of index finger",
+          "concept": "middle-phalanx-of-second-finger-of-hand",
+          "point": [
+            960,
+            450
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "proximal-phalanx-of-index-finger",
+          "name": "Proximal phalanx of index finger",
+          "concept": "proximal-phalanx-of-second-finger-of-hand",
+          "point": [
+            900,
+            700
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "second-metacarpal",
+          "name": "Second metacarpal",
+          "concept": "second-metacarpal-bone",
+          "point": [
+            790,
+            1200
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "distal-phalanx-of-thumb",
+          "name": "Distal phalanx of thumb",
+          "concept": "distal-phalanx-of-first-finger-of-hand",
+          "point": [
+            1350,
+            950
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "proximal-phalanx-of-thumb",
+          "name": "Proximal phalanx of thumb",
+          "concept": "proximal-phalanx-of-first-finger-of-hand",
+          "point": [
+            1180,
+            1130
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "first-metacarpal",
+          "name": "First metacarpal",
+          "concept": "first-metacarpal-bone",
+          "point": [
+            980,
+            1450
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "sesamoid-bone-of-the-thumb",
+          "name": "Sesamoid bone of the thumb",
+          "concept": "first-metacarpal-bone",
+          "point": [
+            1005,
+            1287
+          ],
+          "confidence": "probable",
+          "note": "A small normal bone in the tendon beside the head of the first metacarpal."
+        },
+        {
+          "id": "hamate",
+          "name": "Hamate",
+          "concept": "hamate-bone",
+          "point": [
+            460,
+            1630
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "capitate",
+          "name": "Capitate",
+          "concept": "capitate-bone",
+          "point": [
+            530,
+            1640
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "trapezoid",
+          "name": "Trapezoid",
+          "concept": "trapezoid-bone",
+          "point": [
+            640,
+            1590
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "trapezium",
+          "name": "Trapezium",
+          "concept": "trapezium-bone",
+          "point": [
+            730,
+            1660
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "scaphoid",
+          "name": "Scaphoid",
+          "concept": "scaphoid-bone",
+          "point": [
+            620,
+            1725
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lunate",
+          "name": "Lunate",
+          "concept": "lunate-bone",
+          "point": [
+            470,
+            1770
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "triquetrum",
+          "name": "Triquetrum",
+          "concept": "triquetrum-bone",
+          "point": [
+            385,
+            1700
+          ],
+          "confidence": "probable",
+          "note": "The pisiform overlaps it on this view."
+        },
+        {
+          "id": "pisiform",
+          "name": "Pisiform",
+          "concept": "pisiform-bone",
+          "point": [
+            335,
+            1660
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "radial-styloid-process",
+          "name": "Radial styloid process",
+          "concept": "radius",
+          "point": [
+            700,
+            1795
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "ulnar-styloid-process",
+          "name": "Ulnar styloid process",
+          "concept": "ulna",
+          "point": [
+            300,
+            1815
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "radius",
+          "name": "Radius",
+          "concept": "radius",
+          "point": [
+            590,
+            1960
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "ulna",
+          "name": "Ulna",
+          "concept": "ulna",
+          "point": [
+            340,
+            1960
+          ],
+          "confidence": "clear"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
+    },
+    {
+      "id": "hand-xr-lat-l1",
+      "region": "hand",
+      "side": "left",
+      "view": "Lateral",
+      "view_note": "Side view of the left hand. The fingers overlap each other; the thumb is seen on its own to the left.",
+      "side_basis": "The Commons description says the left side. It fits the image: the same patient and session as the front view.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude at the project owner's request; the owner approved the download in the development chat on 17 December 2026.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0",
+        "rights_status": "public domain dedication; attribution not required (licence checked through the Commons API 17 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, taken at Uddevalla Hospital (29 October 2017). The description says: left side of a 31-year-old man, normal anatomy, no injuries.",
+        "note": "Downloaded 17 December 2026 from upload.wikimedia.org (SHA-1 b1708a29ae292ccff95a123087383af1f6d9a32f). The local copy is the original file, unchanged. No patient details are visible on the film.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_lateral_projection.jpg",
+        "author": "Mikael Häggström",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"X-ray of normal hand by lateral projection.jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "d0e25d438a770eb0c5c03c7045707111ad14a684392981a366aab771953c0539",
+        "bytes": 252377,
+        "width": 686,
+        "height": 2123,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 17 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "distal-phalanx-of-thumb",
+          "name": "Distal phalanx of thumb",
+          "concept": "distal-phalanx-of-first-finger-of-hand",
+          "point": [
+            150,
+            780
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "proximal-phalanx-of-thumb",
+          "name": "Proximal phalanx of thumb",
+          "concept": "proximal-phalanx-of-first-finger-of-hand",
+          "point": [
+            175,
+            1050
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "first-metacarpal",
+          "name": "First metacarpal",
+          "concept": "first-metacarpal-bone",
+          "point": [
+            230,
+            1400
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "phalanges-of-the-fingers-overlapping",
+          "name": "Phalanges of the fingers (overlapping)",
+          "concept": "proximal-phalanx-of-third-finger-of-hand",
+          "point": [
+            430,
+            700
+          ],
+          "confidence": "clear",
+          "note": "The four fingers lie on top of each other on this view."
+        },
+        {
+          "id": "metacarpals-overlapping",
+          "name": "Metacarpals (overlapping)",
+          "concept": "third-metacarpal-bone",
+          "point": [
+            470,
+            1200
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "carpal-bones-overlapping",
+          "name": "Carpal bones (overlapping)",
+          "concept": "capitate-bone",
+          "point": [
+            420,
+            1760
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "lower-end-of-radius",
+          "name": "Lower end of radius",
+          "concept": "radius",
+          "point": [
+            460,
+            2010
+          ],
+          "confidence": "probable"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
+    },
+    {
+      "id": "hand-xr-obl-l1",
+      "region": "hand",
+      "side": "left",
+      "view": "Oblique",
+      "view_note": "The left hand turned partly onto its side, which separates the metacarpals and fingers that overlap on the side view. The thumb is on the viewer's right.",
+      "side_basis": "The Commons description says the left side. It fits the image: the same patient and session as the front view.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude at the project owner's request; the owner approved the download in the development chat on 17 December 2026.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0",
+        "rights_status": "public domain dedication; attribution not required (licence checked through the Commons API 17 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, taken at Uddevalla Hospital (29 October 2017). The description says: left side of a 31-year-old man, normal anatomy, no injuries.",
+        "note": "Downloaded 17 December 2026 from upload.wikimedia.org (SHA-1 d651499dd125663cb3b7311f8a6b665887ac0695). The local copy is the original file, unchanged. No patient details are visible on the film.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_oblique_projection.jpg",
+        "author": "Mikael Häggström",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"X-ray of normal hand by oblique projection.jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "c9f8c5a86b6567bc87345bca089708ed667429e857d3e03d39d1d663ec1135a5",
+        "bytes": 388554,
+        "width": 1003,
+        "height": 2098,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 17 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "proximal-phalanx-of-little-finger",
+          "name": "Proximal phalanx of little finger",
+          "concept": "proximal-phalanx-of-fifth-finger-of-hand",
+          "point": [
+            70,
+            850
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "proximal-phalanx-of-ring-finger",
+          "name": "Proximal phalanx of ring finger",
+          "concept": "proximal-phalanx-of-fourth-finger-of-hand",
+          "point": [
+            230,
+            720
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "proximal-phalanx-of-middle-finger",
+          "name": "Proximal phalanx of middle finger",
+          "concept": "proximal-phalanx-of-third-finger-of-hand",
+          "point": [
+            400,
+            690
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "proximal-phalanx-of-index-finger",
+          "name": "Proximal phalanx of index finger",
+          "concept": "proximal-phalanx-of-second-finger-of-hand",
+          "point": [
+            570,
+            700
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "distal-phalanx-of-thumb",
+          "name": "Distal phalanx of thumb",
+          "concept": "distal-phalanx-of-first-finger-of-hand",
+          "point": [
+            830,
+            800
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "proximal-phalanx-of-thumb",
+          "name": "Proximal phalanx of thumb",
+          "concept": "proximal-phalanx-of-first-finger-of-hand",
+          "point": [
+            800,
+            1100
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "first-metacarpal",
+          "name": "First metacarpal",
+          "concept": "first-metacarpal-bone",
+          "point": [
+            720,
+            1420
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "second-metacarpal",
+          "name": "Second metacarpal",
+          "concept": "second-metacarpal-bone",
+          "point": [
+            540,
+            1250
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "fifth-metacarpal",
+          "name": "Fifth metacarpal",
+          "concept": "fifth-metacarpal-bone",
+          "point": [
+            150,
+            1250
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "radius",
+          "name": "Radius",
+          "concept": "radius",
+          "point": [
+            350,
+            1960
+          ],
+          "confidence": "probable"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
+    },
+    {
+      "id": "wrist-xr-pa-l1",
+      "region": "wrist",
+      "side": "left",
+      "view": "PA",
+      "view_note": "Front view of the left wrist, palm on the film. The radius and thumb are on the viewer's right.",
+      "side_basis": "The Commons description says the left side. It fits the image: the \"sin\" marker and the thumb on the viewer's right on a back-to-film view.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude at the project owner's request; the owner approved the download in the development chat on 17 December 2026.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0",
+        "rights_status": "public domain dedication; attribution not required (licence checked through the Commons API 17 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, taken at Uddevalla Hospital (29 October 2017). The description says: left side of a 31-year-old man, normal anatomy, no injuries.",
+        "note": "Downloaded 17 December 2026 from upload.wikimedia.org (SHA-1 d58697fe9e74a208c00d1b92a61ab3d7dd0efd7a). The local copy is the original file, unchanged. No patient details are visible on the film.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_dorsoplantar_projection_(crop).jpg",
+        "author": "Mikael Häggström",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"X-ray of normal wrist by dorsoplantar projection (crop).jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "dde7c775544535845aa6195b0419150187e5b79520b4ff5df818f1f8aab2e029",
+        "bytes": 209131,
+        "width": 690,
+        "height": 980,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 17 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "radius",
+          "name": "Radius",
+          "concept": "radius",
+          "point": [
+            420,
+            750
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "ulna",
+          "name": "Ulna",
+          "concept": "ulna",
+          "point": [
+            180,
+            750
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "radial-styloid-process",
+          "name": "Radial styloid process",
+          "concept": "radius",
+          "point": [
+            545,
+            470
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "ulnar-styloid-process",
+          "name": "Ulnar styloid process",
+          "concept": "ulna",
+          "point": [
+            165,
+            520
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "distal-radio-ulnar-joint",
+          "name": "Distal radio-ulnar joint",
+          "concept": "palmar-radio-ulnar-ligament",
+          "point": [
+            285,
+            570
+          ],
+          "confidence": "clear",
+          "note": "The joint between the ulna and the side of the radius."
+        },
+        {
+          "id": "scaphoid",
+          "name": "Scaphoid",
+          "concept": "scaphoid-bone",
+          "point": [
+            430,
+            370
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lunate",
+          "name": "Lunate",
+          "concept": "lunate-bone",
+          "point": [
+            300,
+            425
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "triquetrum",
+          "name": "Triquetrum",
+          "concept": "triquetrum-bone",
+          "point": [
+            210,
+            385
+          ],
+          "confidence": "probable",
+          "note": "The pisiform overlaps it."
+        },
+        {
+          "id": "pisiform",
+          "name": "Pisiform",
+          "concept": "pisiform-bone",
+          "point": [
+            200,
+            330
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "hamate",
+          "name": "Hamate",
+          "concept": "hamate-bone",
+          "point": [
+            240,
+            250
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "capitate",
+          "name": "Capitate",
+          "concept": "capitate-bone",
+          "point": [
+            340,
+            280
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "trapezoid",
+          "name": "Trapezoid",
+          "concept": "trapezoid-bone",
+          "point": [
+            440,
+            220
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "trapezium",
+          "name": "Trapezium",
+          "concept": "trapezium-bone",
+          "point": [
+            520,
+            250
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "base-of-first-metacarpal",
+          "name": "Base of first metacarpal",
+          "concept": "first-metacarpal-bone",
+          "point": [
+            600,
+            210
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "base-of-second-metacarpal",
+          "name": "Base of second metacarpal",
+          "concept": "second-metacarpal-bone",
+          "point": [
+            470,
+            100
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "base-of-third-metacarpal",
+          "name": "Base of third metacarpal",
+          "concept": "third-metacarpal-bone",
+          "point": [
+            350,
+            80
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "base-of-fourth-metacarpal",
+          "name": "Base of fourth metacarpal",
+          "concept": "fourth-metacarpal-bone",
+          "point": [
+            250,
+            100
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "base-of-fifth-metacarpal",
+          "name": "Base of fifth metacarpal",
+          "concept": "fifth-metacarpal-bone",
+          "point": [
+            130,
+            120
+          ],
+          "confidence": "probable"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
+    },
+    {
+      "id": "wrist-xr-lat-l1",
+      "region": "wrist",
+      "side": "left",
+      "view": "Lateral",
+      "view_note": "Side view of the left wrist. The palm side is on the viewer's right, where the thumb metacarpal lies.",
+      "side_basis": "The Commons description says the left side. It fits the image: the same patient and session as the front view.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude at the project owner's request; the owner approved the download in the development chat on 17 December 2026.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0",
+        "rights_status": "public domain dedication; attribution not required (licence checked through the Commons API 17 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, taken at Uddevalla Hospital (29 October 2017). The description says: left side of a 31-year-old man, normal anatomy, no injuries.",
+        "note": "Downloaded 17 December 2026 from upload.wikimedia.org (SHA-1 fd9a346288f47ecd385f3ac8b6569489fd6f913a). The local copy is the original file, unchanged. No patient details are visible on the film.",
+        "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_lateral_projection_(crop).jpg",
+        "author": "Mikael Häggström",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"X-ray of normal wrist by lateral projection (crop).jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "b0394366fa6ead7fa54f389c1333ce468ab352e9405fcbf8acdb3421e3c4a06f",
+        "bytes": 97783,
+        "width": 559,
+        "height": 825,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 17 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "radius-with-the-ulna-overlapping",
+          "name": "Radius (with the ulna overlapping)",
+          "concept": "radius",
+          "point": [
+            330,
+            650
+          ],
+          "confidence": "clear",
+          "note": "The ulna lies behind the radius on a true side view."
+        },
+        {
+          "id": "lower-end-of-radius",
+          "name": "Lower end of radius",
+          "concept": "radius",
+          "point": [
+            320,
+            470
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "lunate",
+          "name": "Lunate",
+          "concept": "lunate-bone",
+          "point": [
+            270,
+            400
+          ],
+          "confidence": "clear",
+          "note": "Cup-shaped, sitting on the radius."
+        },
+        {
+          "id": "capitate",
+          "name": "Capitate",
+          "concept": "capitate-bone",
+          "point": [
+            265,
+            300
+          ],
+          "confidence": "clear",
+          "note": "Its round head sits in the cup of the lunate."
+        },
+        {
+          "id": "scaphoid",
+          "name": "Scaphoid",
+          "concept": "scaphoid-bone",
+          "point": [
+            340,
+            330
+          ],
+          "confidence": "probable",
+          "note": "Overlapping the other carpal bones, on the palm side."
+        },
+        {
+          "id": "metacarpal-bases-overlapping",
+          "name": "Metacarpal bases (overlapping)",
+          "concept": "third-metacarpal-bone",
+          "point": [
+            250,
+            140
+          ],
+          "confidence": "probable"
+        },
+        {
+          "id": "first-metacarpal",
+          "name": "First metacarpal",
+          "concept": "first-metacarpal-bone",
+          "point": [
+            410,
+            90
+          ],
+          "confidence": "probable"
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
     }
   ]
 }

@@ -690,6 +690,15 @@ limited to what a named reviewer approved.
 - A data test that depended on the order of the scaphoid records was made independent of the order.
 - All labels are AI drafts and have not been checked by a radiologist.
 
+## Step 37: wrist and hand (17 December 2026)
+
+- **3D:** `wrist-hand.glb` (312 objects, 156 on each side, about 306,000 triangles, 6.6 MB) replaces the right-only first-phase model on the wrist and hand pages, which now offer both sides. The old `wrist-hand-right.glb` stays in the project, because the first-phase records and a test still use it. Everything is taken by name: the lower radius and ulna, all 27 hand bones, the wrist and finger ligaments and joint capsules, the small hand muscles, the long tendons with their sheaths and the retinacula, and the arteries, veins and nerves.
+- **Views:** 24 new views. The wrist has 8: the bones from the front and back, the front and back ligaments, the ligaments between the carpal bones, the six extensor tunnels, the ulnar tunnel (Guyon's canal) and the anatomical snuffbox. The hand has 16: the bones from the front and back, the thumb and little-finger muscles, lumbricals, interossei, palmar aponeurosis, flexor and extensor tendons, palm and back-of-hand arteries and nerves, veins, finger joints, and a cut through the palm. The four first-phase wrist views are kept. Bony points (tubercles of the scaphoid and trapezium, hook of hamate) are placed on the bone surface. Labels on muscles, tendons, vessels and nerves are pinned to the widest visible part.
+- **CT:** `wrist-ct-hv-normal-right-arm` (25 draft labels) and `hand-ct-hv-normal-right-arm` (30 draft labels), both framed from the CC0 Harvard Dataverse arm CT already used for the forearm. The bones were separated by computer and each one identified on a colour map; every label sits inside its bone.
+- **MRI:** `wrist-mri-ts-s0461`, a 3D wrist scan with 0.4 mm voxels in every direction, sharp in all three planes and opened in all three (38 draft labels: 15 coronal, 14 axial, 9 sagittal). `hand-mri-ts-s0078`, cross-sections of a hand on T1 (25 draft labels). Neither has masks, so every label was placed by hand.
+- **X-ray:** five films of one normal left hand and wrist by Mikael Häggström (Wikimedia Commons, CC0): `hand-xr-pa-l1` (front view, 32 labels covering every bone of the hand), `hand-xr-lat-l1` (side, 7), `hand-xr-obl-l1` (oblique, 10), `wrist-xr-pa-l1` (front, 18) and `wrist-xr-lat-l1` (side, 7). The download was approved in the chat on 17 December 2026.
+- All labels are AI drafts and have not been checked by a radiologist.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

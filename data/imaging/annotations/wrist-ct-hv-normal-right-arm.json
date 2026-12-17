@@ -1,0 +1,1092 @@
+{
+  "case": "wrist-ct-hv-normal-right-arm",
+  "grid": {
+    "shape": [
+      170,
+      120,
+      135
+    ],
+    "spacing_mm": [
+      0.4727,
+      0.4727,
+      0.7
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-9383fl6ajl",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "radius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -26.31,
+          84.35,
+          321.0
+        ]
+      ],
+      "voxels": [
+        [
+          115.0,
+          44.0,
+          55.0
+        ]
+      ],
+      "text": "Lower end of radius",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-evpiegq2yt",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "ulna",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          1.11,
+          73.47,
+          321.0
+        ]
+      ],
+      "voxels": [
+        [
+          57.0,
+          67.0,
+          55.0
+        ]
+      ],
+      "text": "Head of ulna",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-s1dmjfs5ur",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "radius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 84,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -13.07,
+          66.38,
+          317.5
+        ]
+      ],
+      "voxels": [
+        [
+          87.0,
+          82.0,
+          50.0
+        ]
+      ],
+      "text": "Dorsal (Lister) tubercle",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the ridge on the back of the radius.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-3flc3tn0az",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "scaphoid-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -16.38,
+          75.84,
+          332.2
+        ]
+      ],
+      "voxels": [
+        [
+          94.0,
+          62.0,
+          71.0
+        ]
+      ],
+      "text": "Scaphoid",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-2va8x2nhnw",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "lunate-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -8.82,
+          75.84,
+          332.2
+        ]
+      ],
+      "voxels": [
+        [
+          78.0,
+          62.0,
+          71.0
+        ]
+      ],
+      "text": "Lunate",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-hr5ovamrtk",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "triquetrum-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          4.42,
+          74.42,
+          332.2
+        ]
+      ],
+      "voxels": [
+        [
+          50.0,
+          65.0,
+          71.0
+        ]
+      ],
+      "text": "Triquetrum",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-joce4zo347",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "radius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -26.78,
+          81.04,
+          332.2
+        ]
+      ],
+      "voxels": [
+        [
+          116.0,
+          51.0,
+          71.0
+        ]
+      ],
+      "text": "Radial styloid process",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-nnpl9sjgiw",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "pisiform-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 50,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          11.03,
+          84.35,
+          341.3
+        ]
+      ],
+      "voxels": [
+        [
+          36.0,
+          44.0,
+          84.0
+        ]
+      ],
+      "text": "Pisiform",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-51d8qi5vd3",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "scaphoid-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 47,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -19.22,
+          91.91,
+          343.4
+        ]
+      ],
+      "voxels": [
+        [
+          100.0,
+          28.0,
+          87.0
+        ]
+      ],
+      "text": "Tubercle of scaphoid",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-ps6x1pz9yp",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "trapezium-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 38,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -38.12,
+          92.85,
+          349.7
+        ]
+      ],
+      "voxels": [
+        [
+          140.0,
+          26.0,
+          96.0
+        ]
+      ],
+      "text": "Trapezium",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-aq6jqctlgx",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "trapezoid-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 38,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -31.03,
+          95.22,
+          349.7
+        ]
+      ],
+      "voxels": [
+        [
+          125.0,
+          21.0,
+          96.0
+        ]
+      ],
+      "text": "Trapezoid",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-7cmnzb8i1d",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "capitate-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 38,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -16.38,
+          76.31,
+          349.7
+        ]
+      ],
+      "voxels": [
+        [
+          94.0,
+          61.0,
+          96.0
+        ]
+      ],
+      "text": "Capitate",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-5f19y0uhwo",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "hamate-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 38,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          4.89,
+          73.0,
+          349.7
+        ]
+      ],
+      "voxels": [
+        [
+          49.0,
+          68.0,
+          96.0
+        ]
+      ],
+      "text": "Hamate",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-ykscup9wtr",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "hamate-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 31,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          0.16,
+          81.98,
+          354.6
+        ]
+      ],
+      "voxels": [
+        [
+          59.0,
+          49.0,
+          103.0
+        ]
+      ],
+      "text": "Hook of hamate",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-zvj0ictw1y",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "trapezium-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 31,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -35.29,
+          99.0,
+          354.6
+        ]
+      ],
+      "voxels": [
+        [
+          134.0,
+          13.0,
+          103.0
+        ]
+      ],
+      "text": "Tubercle of trapezium",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-ug6qr6ut7l",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "flexor-retinaculum-of-wrist",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 31,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -17.8,
+          85.76,
+          354.6
+        ]
+      ],
+      "voxels": [
+        [
+          97.0,
+          41.0,
+          103.0
+        ]
+      ],
+      "text": "Carpal tunnel",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the space between the hook of hamate and the trapezium, under the flexor retinaculum. The tendons and median nerve inside it are not told apart on this bone-kernel CT.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-onn3hhaur5",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "radius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -20.16,
+          75.37,
+          326.6
+        ]
+      ],
+      "voxels": [
+        [
+          102.0,
+          63.0,
+          63.0
+        ]
+      ],
+      "text": "Radius",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-sq64z6bk77",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "ulna",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          6.31,
+          75.37,
+          321.0
+        ]
+      ],
+      "voxels": [
+        [
+          46.0,
+          63.0,
+          55.0
+        ]
+      ],
+      "text": "Head of ulna",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-j9sb3xpd4t",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "scaphoid-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -15.44,
+          75.37,
+          332.2
+        ]
+      ],
+      "voxels": [
+        [
+          92.0,
+          63.0,
+          71.0
+        ]
+      ],
+      "text": "Scaphoid",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-kqw7lov40l",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "lunate-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -4.09,
+          75.37,
+          331.5
+        ]
+      ],
+      "voxels": [
+        [
+          68.0,
+          63.0,
+          70.0
+        ]
+      ],
+      "text": "Lunate",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-o3de0s2vl2",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "triquetrum-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.58,
+          75.37,
+          336.4
+        ]
+      ],
+      "voxels": [
+        [
+          56.0,
+          63.0,
+          77.0
+        ]
+      ],
+      "text": "Triquetrum",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-e5h6eej6ga",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "trapezium-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 19,
+      "view": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -40.01,
+          96.16,
+          353.2
+        ]
+      ],
+      "voxels": [
+        [
+          144.0,
+          19.0,
+          101.0
+        ]
+      ],
+      "text": "Trapezium",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-ddggiauoen",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "trapezoid-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 47,
+      "view": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -28.67,
+          82.93,
+          348.3
+        ]
+      ],
+      "voxels": [
+        [
+          120.0,
+          47.0,
+          94.0
+        ]
+      ],
+      "text": "Trapezoid",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-zhv1xfkwsz",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "capitate-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -12.6,
+          75.37,
+          351.8
+        ]
+      ],
+      "voxels": [
+        [
+          86.0,
+          63.0,
+          99.0
+        ]
+      ],
+      "text": "Capitate",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-nl4tobkgh4",
+      "case": "wrist-ct-hv-normal-right-arm",
+      "series": "ct",
+      "concept": "hamate-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -3.15,
+          75.37,
+          344.1
+        ]
+      ],
+      "voxels": [
+        [
+          66.0,
+          63.0,
+          88.0
+        ]
+      ],
+      "text": "Hamate",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    }
+  ]
+}

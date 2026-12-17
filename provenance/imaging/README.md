@@ -716,6 +716,33 @@ s1406 was the only face-bone CT among the head CTs on disk; all its sinuses are 
 
 On s1407 the right maxillary sinus and part of the nose are filled; the cause is not given. On s0554 there are small bright spots in the white matter; the cause is not given. The front slices of s0554 are left out because the dataset blurred the face there. The image files stay in the git-ignored `local/` folder.
 
+## Wrist and hand imaging
+
+| Case | Source | Study |
+| --- | --- | --- |
+| `wrist-ct-hv-normal-right-arm` | Harvard Dataverse, doi:[10.7910/DVN/TJTSCM](https://doi.org/10.7910/DVN/TJTSCM) (CC0 1.0) | The same right-arm CT as `fa-ct-hv-normal-right-arm`, framed on the wrist |
+| `hand-ct-hv-normal-right-arm` | Harvard Dataverse, as above | The same CT, framed on the hand |
+| `wrist-mri-ts-s0461` | TotalSegmentator MRI v3.0.0 | Right wrist, 3D gradient echo with 0.4 mm voxels, 3 T Skyra, 27 F |
+| `hand-mri-ts-s0078` | TotalSegmentator MRI v3.0.0 | Right hand, axial T1 spin echo (0.36 mm in plane, 3.3 mm slices), 3 T Skyra, 35 M |
+| `hand-xr-pa-l1` | Wikimedia Commons, [X-ray of normal hand by dorsoplantar projection.jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg), Mikael Häggström (CC0) | Left hand, front view |
+| `hand-xr-lat-l1` | Wikimedia Commons, [X-ray of normal hand by lateral projection.jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_lateral_projection.jpg), Mikael Häggström (CC0) | Left hand, side view |
+| `hand-xr-obl-l1` | Wikimedia Commons, [X-ray of normal hand by oblique projection.jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_oblique_projection.jpg), Mikael Häggström (CC0) | Left hand, oblique view |
+| `wrist-xr-pa-l1` | Wikimedia Commons, [X-ray of normal wrist by dorsoplantar projection (crop).jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_dorsoplantar_projection_(crop).jpg), Mikael Häggström (CC0) | Left wrist, front view |
+| `wrist-xr-lat-l1` | Wikimedia Commons, [X-ray of normal wrist by lateral projection (crop).jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_lateral_projection_(crop).jpg), Mikael Häggström (CC0) | Left wrist, side view |
+
+- The citation, checks and privacy notes for the Harvard CT are under "Forearm imaging" below.
+- **Side:** all four are right hands. For the MRIs this was worked out from the anatomy together with the NIfTI
+  orientation: with the fingers pointing up the stack and the palm facing the back of the image, the thumb lies on the
+  patient's right.
+- **X-rays:** all five are the same normal left hand and wrist of a 31-year-old man, taken at Uddevalla Hospital
+  (29 October 2017), according to the Commons description. They were downloaded on 17 December 2026 and checked against
+  the SHA-1 that Commons gives; the local copies are the original files. CC0, so attribution is not required, but each
+  record gives a suggested credit.
+- Neither MRI has masks, so every label is hand-placed. On the wrist MRI the carpal bones were told apart by their
+  outlines of bright cartilage on the coronal slices.
+
+The image files stay in the git-ignored `local/` folder.
+
 ## Forearm imaging
 
 | Case | Source | Study |

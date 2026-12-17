@@ -312,7 +312,7 @@
     {
       "id": "wrist", "name": "Wrist", "group": "upper-limb", "status": "available",
       "hub_collections": ["Carpal region"],
-      "viewer": { "asset": "rl-model-wrist-hand-right", "sides": ["right"], "focus": ["scaphoid-bone", "lunate-bone", "capitate-bone", "hamate-bone", "pisiform-bone", "trapezium-bone"], "view": "anterior", "default_systems": ["skeletal"] }
+      "viewer": { "asset": "rl-model-wrist-hand", "sides": ["right", "left"], "focus": ["scaphoid-bone", "lunate-bone", "capitate-bone", "hamate-bone", "pisiform-bone", "trapezium-bone"], "view": "anterior", "default_systems": ["skeletal"], "presets_title": "Views", "min_radius": 0.03 }
     },
     {
       "id": "heart",
@@ -345,7 +345,7 @@
     {
       "id": "hand", "name": "Hand and fingers", "group": "upper-limb", "status": "available",
       "hub_collections": ["Palm", "Region of hand", "Region of digits of hand", "Nail plate", "Nail"],
-      "viewer": { "asset": "rl-model-wrist-hand-right", "sides": ["right"], "focus": ["third-metacarpal-bone", "proximal-phalanx-of-third-finger-of-hand", "first-metacarpal-bone", "fifth-metacarpal-bone"], "view": "anterior", "default_systems": ["skeletal"] }
+      "viewer": { "asset": "rl-model-wrist-hand", "sides": ["right", "left"], "focus": ["third-metacarpal-bone", "proximal-phalanx-of-third-finger-of-hand", "first-metacarpal-bone", "fifth-metacarpal-bone"], "view": "anterior", "default_systems": ["skeletal"], "presets_title": "Views", "min_radius": 0.03 }
     },
     { "id": "hip", "name": "Hip and gluteal region", "group": "lower-limb", "status": "planned", "preview_status": "available", "hub_collections": ["Gluteal region"], "hub_node_regex": "^Hip region",
       "viewer": { "asset": "rl-model-hip", "sides": ["right", "left"], "focus": ["hip-bone", "sacrum"], "view": "anterior", "default_systems": ["skeletal"] } },

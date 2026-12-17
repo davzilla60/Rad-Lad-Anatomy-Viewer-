@@ -1,0 +1,40 @@
+{
+  "id": "wrist-hand",
+  "description": "Wrist and hand regional asset, both sides. Everything is taken by name: the lower radius and ulna, the carpal and metacarpal bones and phalanges, the wrist and hand ligaments and joint capsules, the small muscles of the hand, the forearm muscles whose tendons reach the wrist and hand with their tendon sheaths and the retinacula, and the arteries, veins and nerves of the wrist and hand.",
+  "side": "both",
+  "bbox_min": [
+    -0.45,
+    -0.2,
+    0.6
+  ],
+  "bbox_max": [
+    0.45,
+    0.15,
+    1.25
+  ],
+  "center_min": [
+    9,
+    9,
+    9
+  ],
+  "center_max": [
+    9.1,
+    9.1,
+    9.1
+  ],
+  "include_collections": [
+    "1: Skeletal system",
+    "3: Joints",
+    "4: Muscular system",
+    "5: Cardiovascular system",
+    "7: Nervous system & Sense organs"
+  ],
+  "include_name_regex": "^(\\(Communicating branch of median nerve with ulnar nerve\\)|Abductor digiti minimi of hand|Abductor pollicis brevis|Abductor pollicis longus|Articular capsule of radiocarpal joint|Articular capsules of distal interphalangeal joints|Articular capsules of metacarpophalangeal joints|Articular capsules of proximal interphalangeal joints|Articular disc of distal radio\\-ulnar joint|Brachioradialis muscle|Capitate bone|Capitohamate interosseous ligament|Collateral interphalangeal ligaments of hand|Collateral metacarpophalangeal ligaments|Common flexor tendon sheath|Common palmar digital arteries|Common palmar digital branches of median nerve|Common palmar digital branches of ulnar nerve|Cruciform part of fibrous sheath of digit of hand|Deep branch of radial nerve|Deep branch of ulnar nerve|Deep head of flexor pollicis brevis|Deep palmar arch|Deep transverse metacarpal ligament|Deep venous palmar arch|Distal phalanx of fifth finger of hand|Distal phalanx of first finger of hand|Distal phalanx of fourth finger of hand|Distal phalanx of second finger of hand|Distal phalanx of third finger of hand|Dorsal branch of ulnar nerve|Dorsal carpal anastomosis|Dorsal carpal branch of ulnar artery|Dorsal carpometacarpal ligaments|Dorsal digital arteries of hand|Dorsal digital branches of radial nerve|Dorsal digital branches of ulnar nerve|Dorsal digital veins of hand|Dorsal intercarpal ligaments|Dorsal interossei muscles of hand|Dorsal metacarpal arteries|Dorsal metacarpal ligaments|Dorsal radio\\-ulnar ligament|Dorsal radiocarpal ligament|Dorsal scaphotriquetral ligament|Dorsal ulnocarpal ligament|Dorsal venous network of hand|Extensor carpi radialis brevis|Extensor carpi radialis longus|Extensor digiti minimi|Extensor digitorum|Extensor indicis|Extensor pollicis brevis|Extensor pollicis longus|Extensor retinaculum of wrist|Fifth metacarpal bone|First metacarpal bone|Flexor carpi radialis|Flexor digiti minimi of hand|Flexor digitorum profundus|Flexor pollicis longus|Flexor retinaculum of wrist|Fourth metacarpal bone|Hamate bone|Humeral head of extensor carpi ulnaris|Humeral head of flexor carpi ulnaris|Humero\\-ulnar head of flexor digitorum superficialis|Interosseous membrane of forearm|Interosseous metacarpal ligaments|Lumbrical muscles of hand|Lunate bone|Lunotriquetral interosseous ligament|Median nerve|Middle phalanx of fifth finger of hand|Middle phalanx of fourth finger of hand|Middle phalanx of second finger of hand|Middle phalanx of third finger of hand|Oblique head of adductor pollicis|Opponens digiti minimi muscle of hand|Opponens pollicis muscle|Palmar aponeurosis|Palmar branch of median nerve|Palmar branch of ulnar nerve|Palmar capitohamate ligament|Palmar carpal branch of radial artery|Palmar carpometacarpal ligaments|Palmar digital veins|Palmar interossei muscles|Palmar interphalangeal ligaments|Palmar lunotriquetral ligament|Palmar metacarpal arteries|Palmar metacarpal ligaments|Palmar radio\\-ulnar ligament|Palmar scaphotriquetral ligament|Palmar trapezoideocapitate ligament|Palmaris longus muscle|Pisiform bone|Pisohamate ligament|Pisometacarpal ligament|Pisotriquetral ligament|Pronator quadratus|Proper palmar digital arteries|Proper palmar digital branches of median nerve|Proper palmar digital branches of ulnar nerve|Proximal phalanx of fifth finger of hand|Proximal phalanx of first finger of hand|Proximal phalanx of fourth finger of hand|Proximal phalanx of second finger of hand|Proximal phalanx of third finger of hand|Radial artery|Radial collateral ligament of wrist joint|Radial head of flexor digitorum superficialis|Radial veins|Radiate carpal ligament|Radiocapitate ligament|Radioscaphocapitate ligament|Radius|Scaphocapitate ligament|Scaphoid bone|Scapholunate interosseous ligament|Scaphotrapeziotrapezoidal ligament|Second metacarpal bone|Superficial branch of radial nerve|Superficial branch of ulnar nerve|Superficial head of flexor pollicis brevis|Superficial palmar arch|Superficial transverse metacarpal ligament|Superficial venous palmar arch|Synovial sheaths of digits of hand|Tendon sheath \\- abd\\. pollicis longus \\- ext\\. pollicis brevis|Tendon sheath of extensor carpi ulnaris|Tendon sheath of extensor digiti minimi manus|Tendon sheath of extensor digitorum and extensor indicis|Tendon sheath of extensor pollicis longus|Tendon sheath of extensors carpi radialis|Tendon sheath of flexor carpi radialis|Tendon sheath of flexor pollicis longus|Third metacarpal bone|Transverse head of adductor pollicis|Trapeziotrapezoidal interosseous ligament|Trapezium bone|Trapezoid bone|Trapezoideocapitate interosseous ligament|Triquetrocapitate ligament|Triquetrohamate ligament|Triquetrum bone|Ulna|Ulnar artery|Ulnar head of flexor carpi ulnaris|Ulnar nerve|Ulnar collateral ligament of wrist joint|Ulnar head of extensor carpi ulnaris|Ulnar veins|Ulnocapitate ligament|Ulnolunate ligament|Ulnotriquetral ligament)\\.[lr]$",
+  "exclude_collections_any": [
+    "Lower limb"
+  ],
+  "exclude_name_regex": "(?i)(hairs|nail plate|perionyx)",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "max_subsurf_level": 1,
+  "output": "assets/models/regions/wrist-hand.glb"
+}

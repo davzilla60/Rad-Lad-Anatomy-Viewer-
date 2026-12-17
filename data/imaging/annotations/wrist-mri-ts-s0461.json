@@ -1,0 +1,1651 @@
+{
+  "case": "wrist-mri-ts-s0461",
+  "grid": {
+    "shape": [
+      240,
+      104,
+      256
+    ],
+    "spacing_mm": [
+      0.3906,
+      0.4,
+      0.3906
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-rhjow4y666",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "radius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 60,
+      "view": {
+        "normal": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          33.43,
+          54.06,
+          3.24
+        ]
+      ],
+      "voxels": [
+        [
+          140.0,
+          60.0,
+          75.0
+        ]
+      ],
+      "text": "Radius",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-tyktcazahv",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "ulna",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 60,
+      "view": {
+        "normal": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          58.68,
+          56.66,
+          4.59
+        ]
+      ],
+      "voxels": [
+        [
+          75.0,
+          60.0,
+          72.0
+        ]
+      ],
+      "text": "Head of ulna",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the ulna lies a little behind this slice.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-049cqqki67",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "articular-disc-of-distal-radio-ulnar-joint",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 60,
+      "view": {
+        "normal": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          58.06,
+          57.44,
+          17.86
+        ]
+      ],
+      "voxels": [
+        [
+          73.0,
+          60.0,
+          106.0
+        ]
+      ],
+      "text": "Triangular fibrocartilage (articular disc)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the bright wedge between the ulna and the triquetrum.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-ho2mf4ednn",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "articular-capsule-of-radiocarpal-joint",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 60,
+      "view": {
+        "normal": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          38.49,
+          55.04,
+          10.8
+        ]
+      ],
+      "voxels": [
+        [
+          125.0,
+          60.0,
+          93.0
+        ]
+      ],
+      "text": "Radiocarpal joint",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. The bright line of cartilage between the radius and the proximal carpal row.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-xgz00s5lx3",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "scaphoid-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 60,
+      "view": {
+        "normal": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          27.8,
+          54.54,
+          19.53
+        ]
+      ],
+      "voxels": [
+        [
+          150.0,
+          60.0,
+          118.0
+        ]
+      ],
+      "text": "Scaphoid",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-4ok562ei16",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "lunate-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 60,
+      "view": {
+        "normal": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          41.87,
+          55.7,
+          15.84
+        ]
+      ],
+      "voxels": [
+        [
+          115.0,
+          60.0,
+          105.0
+        ]
+      ],
+      "text": "Lunate",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-ndhiyfzob1",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "triquetrum-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 60,
+      "view": {
+        "normal": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          49.84,
+          56.87,
+          21.74
+        ]
+      ],
+      "voxels": [
+        [
+          93.0,
+          60.0,
+          118.0
+        ]
+      ],
+      "text": "Triquetrum",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-2bssa5uko9",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "scapholunate-interosseous-ligament",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 60,
+      "view": {
+        "normal": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          36.03,
+          55.11,
+          15.65
+        ]
+      ],
+      "voxels": [
+        [
+          130.0,
+          60.0,
+          106.0
+        ]
+      ],
+      "text": "Scapholunate joint",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the ligament itself is thin; the bright line marks the joint between the scaphoid and lunate.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-8vmxxj0x4h",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "capitate-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 60,
+      "view": {
+        "normal": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          35.08,
+          56.06,
+          32.02
+        ]
+      ],
+      "voxels": [
+        [
+          128.0,
+          60.0,
+          148.0
+        ]
+      ],
+      "text": "Capitate",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-a2seyj8t05",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "hamate-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 60,
+      "view": {
+        "normal": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          48.83,
+          57.61,
+          34.97
+        ]
+      ],
+      "voxels": [
+        [
+          92.0,
+          60.0,
+          152.0
+        ]
+      ],
+      "text": "Hamate",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-3scq9ahmg7",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "trapezoid-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 60,
+      "view": {
+        "normal": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          21.44,
+          54.91,
+          35.36
+        ]
+      ],
+      "voxels": [
+        [
+          162.0,
+          60.0,
+          160.0
+        ]
+      ],
+      "text": "Trapezoid",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-j0f3qpvofg",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "capitate-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 60,
+      "view": {
+        "normal": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          39.19,
+          55.87,
+          22.63
+        ]
+      ],
+      "voxels": [
+        [
+          120.0,
+          60.0,
+          123.0
+        ]
+      ],
+      "text": "Midcarpal joint",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. The bright line between the two rows of carpal bones.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-izrze1lgtj",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "second-metacarpal-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 60,
+      "view": {
+        "normal": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          21.15,
+          55.53,
+          45.52
+        ]
+      ],
+      "voxels": [
+        [
+          160.0,
+          60.0,
+          186.0
+        ]
+      ],
+      "text": "Base of second metacarpal",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-fem0dwurd2",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "third-metacarpal-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 60,
+      "view": {
+        "normal": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          37.3,
+          57.29,
+          47.93
+        ]
+      ],
+      "voxels": [
+        [
+          118.0,
+          60.0,
+          188.0
+        ]
+      ],
+      "text": "Base of third metacarpal",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-b9u5ezuhy8",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "fourth-metacarpal-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 60,
+      "view": {
+        "normal": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          52.07,
+          58.8,
+          48.62
+        ]
+      ],
+      "voxels": [
+        [
+          80.0,
+          60.0,
+          186.0
+        ]
+      ],
+      "text": "Base of fourth metacarpal",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-n9m9hyiotl",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "radius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 170,
+      "view": {
+        "normal": [
+          0.1051,
+          -0.0528,
+          -0.9931
+        ],
+        "up": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ]
+      },
+      "points": [
+        [
+          33.02,
+          54.27,
+          7.12
+        ]
+      ],
+      "voxels": [
+        [
+          140.0,
+          60.0,
+          85.0
+        ]
+      ],
+      "text": "Lower end of radius",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-b0zl5wg80w",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "ulna",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 170,
+      "view": {
+        "normal": [
+          0.1051,
+          -0.0528,
+          -0.9931
+        ],
+        "up": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ]
+      },
+      "points": [
+        [
+          56.41,
+          54.73,
+          9.57
+        ]
+      ],
+      "voxels": [
+        [
+          80.0,
+          65.0,
+          85.0
+        ]
+      ],
+      "text": "Head of ulna",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-zdqbygg3ow",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "palmar-radio-ulnar-ligament",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 170,
+      "view": {
+        "normal": [
+          0.1051,
+          -0.0528,
+          -0.9931
+        ],
+        "up": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ]
+      },
+      "points": [
+        [
+          48.56,
+          55.11,
+          8.72
+        ]
+      ],
+      "voxels": [
+        [
+          100.0,
+          62.0,
+          85.0
+        ]
+      ],
+      "text": "Distal radio-ulnar joint",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-njmtmgo704",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "flexor-digitorum-profundus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 170,
+      "view": {
+        "normal": [
+          0.1051,
+          -0.0528,
+          -0.9931
+        ],
+        "up": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ]
+      },
+      "points": [
+        [
+          42.46,
+          69.31,
+          7.32
+        ]
+      ],
+      "voxels": [
+        [
+          112.0,
+          25.0,
+          85.0
+        ]
+      ],
+      "text": "Flexor tendons",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Flexor digitorum superficialis and profundus, before they enter the carpal tunnel.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-w9szgdwnjl",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "extensor-digitorum",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 170,
+      "view": {
+        "normal": [
+          0.1051,
+          -0.0528,
+          -0.9931
+        ],
+        "up": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ]
+      },
+      "points": [
+        [
+          34.21,
+          42.35,
+          7.88
+        ]
+      ],
+      "voxels": [
+        [
+          140.0,
+          90.0,
+          85.0
+        ]
+      ],
+      "text": "Extensor tendons",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the tendons on the back of the wrist.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-pxcjmd6s4k",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "radial-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 170,
+      "view": {
+        "normal": [
+          0.1051,
+          -0.0528,
+          -0.9931
+        ],
+        "up": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ]
+      },
+      "points": [
+        [
+          19.01,
+          61.61,
+          5.24
+        ]
+      ],
+      "voxels": [
+        [
+          174.0,
+          38.0,
+          85.0
+        ]
+      ],
+      "text": "Radial artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-81etqo83qc",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "ulnar-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 170,
+      "view": {
+        "normal": [
+          0.1051,
+          -0.0528,
+          -0.9931
+        ],
+        "up": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ]
+      },
+      "points": [
+        [
+          66.9,
+          67.08,
+          10.02
+        ]
+      ],
+      "voxels": [
+        [
+          50.0,
+          37.0,
+          85.0
+        ]
+      ],
+      "text": "Ulnar artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-nty8nrnhzp",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "flexor-digitorum-profundus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 105,
+      "view": {
+        "normal": [
+          0.1051,
+          -0.0528,
+          -0.9931
+        ],
+        "up": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ]
+      },
+      "points": [
+        [
+          34.12,
+          68.85,
+          32.03
+        ]
+      ],
+      "voxels": [
+        [
+          127.0,
+          28.0,
+          150.0
+        ]
+      ],
+      "text": "Flexor tendons in the carpal tunnel",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-qh7883wvvw",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "median-nerve",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 105,
+      "view": {
+        "normal": [
+          0.1051,
+          -0.0528,
+          -0.9931
+        ],
+        "up": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ]
+      },
+      "points": [
+        [
+          25.92,
+          68.79,
+          31.16
+        ]
+      ],
+      "voxels": [
+        [
+          148.0,
+          26.0,
+          150.0
+        ]
+      ],
+      "text": "Median nerve",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: just under the flexor retinaculum on the thumb side of the tunnel.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-1yiuu9jz0f",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "flexor-retinaculum-of-wrist",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 105,
+      "view": {
+        "normal": [
+          0.1051,
+          -0.0528,
+          -0.9931
+        ],
+        "up": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ]
+      },
+      "points": [
+        [
+          33.1,
+          75.16,
+          31.58
+        ]
+      ],
+      "voxels": [
+        [
+          128.0,
+          12.0,
+          150.0
+        ]
+      ],
+      "text": "Flexor retinaculum",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-7v2s8gqoda",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "capitate-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 105,
+      "view": {
+        "normal": [
+          0.1051,
+          -0.0528,
+          -0.9931
+        ],
+        "up": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ]
+      },
+      "points": [
+        [
+          33.65,
+          53.95,
+          32.77
+        ]
+      ],
+      "voxels": [
+        [
+          132.0,
+          65.0,
+          150.0
+        ]
+      ],
+      "text": "Capitate",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-ms3800vpsf",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "hamate-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 105,
+      "view": {
+        "normal": [
+          0.1051,
+          -0.0528,
+          -0.9931
+        ],
+        "up": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ]
+      },
+      "points": [
+        [
+          50.14,
+          60.91,
+          34.14
+        ]
+      ],
+      "voxels": [
+        [
+          88.0,
+          52.0,
+          150.0
+        ]
+      ],
+      "text": "Hamate",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-dgizmvyl4u",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "abductor-pollicis-brevis",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 105,
+      "view": {
+        "normal": [
+          0.1051,
+          -0.0528,
+          -0.9931
+        ],
+        "up": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ]
+      },
+      "points": [
+        [
+          9.84,
+          65.48,
+          29.64
+        ]
+      ],
+      "voxels": [
+        [
+          190.0,
+          30.0,
+          150.0
+        ]
+      ],
+      "text": "Thenar muscles",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-dfefpw2c85",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "abductor-digiti-minimi-of-hand",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 105,
+      "view": {
+        "normal": [
+          0.1051,
+          -0.0528,
+          -0.9931
+        ],
+        "up": [
+          0.0988,
+          -0.9931,
+          0.0633
+        ]
+      },
+      "points": [
+        [
+          60.79,
+          71.67,
+          34.7
+        ]
+      ],
+      "voxels": [
+        [
+          58.0,
+          28.0,
+          150.0
+        ]
+      ],
+      "text": "Hypothenar muscles",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-bkvqpaf0uc",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "radius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 121,
+      "view": {
+        "normal": [
+          0.9895,
+          0.1047,
+          0.0991
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          43.04,
+          53.65,
+          -5.56
+        ]
+      ],
+      "voxels": [
+        [
+          118.0,
+          62.0,
+          50.0
+        ]
+      ],
+      "text": "Radius (side view)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-kcdl8g7hnt",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "articular-capsule-of-radiocarpal-joint",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 121,
+      "view": {
+        "normal": [
+          0.9895,
+          0.1047,
+          0.0991
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          41.03,
+          55.41,
+          12.62
+        ]
+      ],
+      "voxels": [
+        [
+          118.0,
+          60.0,
+          97.0
+        ]
+      ],
+      "text": "Radiocarpal joint",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. The radius and lunate meet here.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-nkk2gm2nad",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "lunate-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 121,
+      "view": {
+        "normal": [
+          0.9895,
+          0.1047,
+          0.0991
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          40.5,
+          55.68,
+          17.67
+        ]
+      ],
+      "voxels": [
+        [
+          118.0,
+          60.0,
+          110.0
+        ]
+      ],
+      "text": "Lunate (side view)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Cup-shaped: the head of the capitate sits in it.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-xaluebya1p",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "capitate-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 121,
+      "view": {
+        "normal": [
+          0.9895,
+          0.1047,
+          0.0991
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          40.05,
+          55.91,
+          21.93
+        ]
+      ],
+      "voxels": [
+        [
+          118.0,
+          60.0,
+          121.0
+        ]
+      ],
+      "text": "Midcarpal joint",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Between the lunate and the head of the capitate.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-66itytcpe6",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "capitate-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 121,
+      "view": {
+        "normal": [
+          0.9895,
+          0.1047,
+          0.0991
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          39.18,
+          54.46,
+          32.15
+        ]
+      ],
+      "voxels": [
+        [
+          118.0,
+          65.0,
+          147.0
+        ]
+      ],
+      "text": "Capitate (side view)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-bzrmr3rs8a",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "third-metacarpal-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 121,
+      "view": {
+        "normal": [
+          0.9895,
+          0.1047,
+          0.0991
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          38.31,
+          53.01,
+          42.36
+        ]
+      ],
+      "voxels": [
+        [
+          118.0,
+          70.0,
+          173.0
+        ]
+      ],
+      "text": "Carpometacarpal joint",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: between the capitate and the base of the third metacarpal.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-iwb09ic1lk",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "third-metacarpal-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 121,
+      "view": {
+        "normal": [
+          0.9895,
+          0.1047,
+          0.0991
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          37.53,
+          53.4,
+          49.73
+        ]
+      ],
+      "voxels": [
+        [
+          118.0,
+          70.0,
+          192.0
+        ]
+      ],
+      "text": "Base of third metacarpal (side view)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-9di52tegij",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "flexor-digitorum-profundus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 121,
+      "view": {
+        "normal": [
+          0.9895,
+          0.1047,
+          0.0991
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          38.57,
+          65.33,
+          26.78
+        ]
+      ],
+      "voxels": [
+        [
+          118.0,
+          37.0,
+          135.0
+        ]
+      ],
+      "text": "Flexor tendons (side view)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the dark band on the palm side, running through the carpal tunnel.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-qdgwqohr1f",
+      "case": "wrist-mri-ts-s0461",
+      "series": "mri",
+      "concept": "extensor-digitorum",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 121,
+      "view": {
+        "normal": [
+          0.9895,
+          0.1047,
+          0.0991
+        ],
+        "up": [
+          -0.1051,
+          0.0528,
+          0.9931
+        ]
+      },
+      "points": [
+        [
+          40.45,
+          44.38,
+          30.06
+        ]
+      ],
+      "voxels": [
+        [
+          118.0,
+          90.0,
+          140.0
+        ]
+      ],
+      "text": "Extensor tendons (side view)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the dark band on the back of the wrist.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    }
+  ]
+}
