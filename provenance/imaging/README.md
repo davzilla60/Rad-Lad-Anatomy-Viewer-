@@ -716,6 +716,33 @@ s1406 was the only face-bone CT among the head CTs on disk; all its sinuses are 
 
 On s1407 the right maxillary sinus and part of the nose are filled; the cause is not given. On s0554 there are small bright spots in the white matter; the cause is not given. The front slices of s0554 are left out because the dataset blurred the face there. The image files stay in the git-ignored `local/` folder.
 
+## Pituitary fossa imaging
+
+| Case | Source | Study |
+| --- | --- | --- |
+| `pituitary-ct-ts-s0855` | TotalSegmentator CT v2.0.1 | Head CT angiogram, Siemens Somatom Definition Flash, 55 M, resampled to 1.5 mm |
+| `pituitary-mri-ts-s0407` | TotalSegmentator MRI v3.0.0 | 3D T1 gradient echo with inversion, 1 mm voxels, 1.5 T Siemens Espree, 32 M |
+
+- Neither scan has masks for the gland, sella or vessels, so every label is hand-placed. On the CT a stray
+  "prostate" mask in the head is a segmentation error and is left out (`exclude_labels`).
+- The MRI's contrast is not recorded; the bright carotid arteries suggest an injection.
+- The dataset's two 'mri hypophyse' studies are of children and were not used.
+
+The image files stay in the git-ignored `local/` folder.
+
+## Cervical spine imaging
+
+| Case | Source | Study |
+| --- | --- | --- |
+| `cspine-ct-ts-s0263` | TotalSegmentator CT v2.0.1 | Neck CT, Siemens Somatom Definition Flash, 44 M, resampled to 1.5 mm |
+| `cspine-mri-ts-s0417` | TotalSegmentator MRI v3.0.0 | Sagittal T2 of the cervical spine, 3 T Siemens Prisma, 24 M |
+
+- The CT was picked for a straight neck (C1 and C7 within about 1 mm from side to side) and full cover from the skull
+  base to T1. The MRI has 13 sagittal slices, 3.6 mm apart, and is shown in the sagittal plane only.
+- The MRI vertebra and disc masks are single combined masks. The levels were counted down from C2; C1 has no mask.
+
+The image files stay in the git-ignored `local/` folder.
+
 ## Wrist and hand imaging
 
 | Case | Source | Study |

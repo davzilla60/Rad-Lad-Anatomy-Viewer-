@@ -24,6 +24,9 @@ They are used where Z-Anatomy's own mesh is licence-restricted (kidneys) or miss
 
 A config can also split a mesh into parts by its atlas materials (key "split_by_material"): the lung segments.
 
+Key "trim" ({"name_regex", "z_min", "z_max"}, Blender metres) cuts named long structures to the region: the
+atlas has one mesh for each spinal ligament and the spinal cord, running the length of the spine.
+
 The sidecar is the provenance link between the derived asset and the original atlas.
 """
 from __future__ import annotations
@@ -387,6 +390,22 @@ def main():
         mesh.transform(obj.matrix_world)
         if obj.matrix_world.determinant() < 0:
             mesh.flip_normals()  # the atlas mirrors the right side to make the left, which turns surfaces inside out
+        trim = cfg.get("trim")
+        trimmed = None
+        if trim and re.search(trim["name_regex"], src_name):
+            bm = bmesh.new()
+            bm.from_mesh(mesh)
+            for key, normal, inner in (("z_min", (0, 0, 1), True), ("z_max", (0, 0, 1), False)):
+                if key in trim:  # clear_inner removes what lies below the plane, clear_outer what lies above
+                    bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], dist=1e-6,
+                                           plane_co=(0, 0, trim[key]), plane_no=normal,
+                                           clear_inner=inner, clear_outer=not inner)
+            bm.to_mesh(mesh)
+            bm.free()
+            trimmed = {k: trim[k] for k in ("z_min", "z_max") if k in trim}
+            if len(mesh.polygons) == 0:
+                bpy.data.meshes.remove(mesh)
+                continue
         src_mats = [s.material.name if s.material else None for s in obj.material_slots] or [None]
         if src_name in split_objects:  # clearing the materials resets the faces' material numbers
             slot_of_face[src_name] = [p.material_index for p in mesh.polygons]
@@ -417,6 +436,8 @@ def main():
             "vertices": len(mesh.vertices),
             "triangles": tris,
         })
+        if trimmed:
+            records[-1]["trimmed_to_blender_z"] = trimmed
         if src_name in cfg.get("concept_names", {}):
             records[-1]["concept_name"] = cfg["concept_names"][src_name]
 

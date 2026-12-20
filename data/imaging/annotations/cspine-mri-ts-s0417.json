@@ -1,0 +1,791 @@
+{
+  "case": "cspine-mri-ts-s0417",
+  "grid": {
+    "shape": [
+      13,
+      200,
+      340
+    ],
+    "spacing_mm": [
+      3.6,
+      0.5729,
+      0.5729
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-ffc5531hg6",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "axis-c2",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          -26.33,
+          103.62
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          122.0,
+          282.0
+        ]
+      ],
+      "text": "Dens (odontoid peg)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-zg9vnmbm1r",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "atlas-c1",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          -36.64,
+          105.34
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          140.0,
+          285.0
+        ]
+      ],
+      "text": "Anterior arch of atlas",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-twnxihce7t",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "atlas-c1",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          12.05,
+          93.88
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          55.0,
+          265.0
+        ]
+      ],
+      "text": "Posterior arch of atlas",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-jxmzs5zgtg",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "axis-c2",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          -26.33,
+          82.42
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          122.0,
+          245.0
+        ]
+      ],
+      "text": "Body of C2",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-1lr4gsqokh",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "vertebra-c3",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          -28.05,
+          61.8
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          125.0,
+          209.0
+        ]
+      ],
+      "text": "C3",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-nrjue03ohn",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "vertebra-c4",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          -28.62,
+          44.04
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          126.0,
+          178.0
+        ]
+      ],
+      "text": "C4",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-t00db9o1hk",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "vertebra-c5",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          -28.62,
+          27.42
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          126.0,
+          149.0
+        ]
+      ],
+      "text": "C5",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-6uxe54ix0l",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "vertebra-c6",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          -27.48,
+          10.23
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          124.0,
+          119.0
+        ]
+      ],
+      "text": "C6",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-u8eslrfixq",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "vertebra-c7",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          -22.89,
+          -6.38
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          116.0,
+          90.0
+        ]
+      ],
+      "text": "C7",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-5ilgp3iqqc",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "vertebra-t1",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          -13.15,
+          -23.57
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          99.0,
+          60.0
+        ]
+      ],
+      "text": "T1",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-8dd68nekqj",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "intervertebral-disc-c2-c3",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          -26.9,
+          70.96
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          123.0,
+          225.0
+        ]
+      ],
+      "text": "C2-C3 disc",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-pzdelo5knf",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "intervertebral-disc-c5-c6",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          -29.2,
+          18.83
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          127.0,
+          134.0
+        ]
+      ],
+      "text": "C5-C6 disc",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. The bright centre is the nucleus pulposus; discs lose this brightness with age.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-3kf2luxc4n",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "intervertebral-disc-c6-c7",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          -27.48,
+          1.64
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          124.0,
+          104.0
+        ]
+      ],
+      "text": "C6-C7 disc",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-9hykr242d8",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "white-matter-of-spinal-cord",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          -13.15,
+          44.04
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          99.0,
+          178.0
+        ]
+      ],
+      "text": "Spinal cord",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Grey on T2, with bright CSF in front of and behind it.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-ryfe75taey",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "medulla-oblongata",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          -4.56,
+          116.8
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          84.0,
+          305.0
+        ]
+      ],
+      "text": "Medulla oblongata",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: where the brainstem runs into the cord at the foramen magnum.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-duf0w1rpjl",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "cerebellar-tonsil",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          9.19,
+          113.93
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          60.0,
+          300.0
+        ]
+      ],
+      "text": "Cerebellar tonsil",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable. The tip should sit no lower than about 5 mm below the foramen magnum.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-df8v0z88hf",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "occipital-bone",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          -42.37,
+          124.24
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          150.0,
+          318.0
+        ]
+      ],
+      "text": "Clivus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-be7dc4osqn",
+      "case": "cspine-mri-ts-s0417",
+      "series": "mri",
+      "concept": "oropharynx",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 6,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          1.76,
+          -43.52,
+          79.56
+        ]
+      ],
+      "voxels": [
+        [
+          6.0,
+          152.0,
+          240.0
+        ]
+      ],
+      "text": "Pharynx (airway)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the dark air column in front of the spine.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    }
+  ]
+}

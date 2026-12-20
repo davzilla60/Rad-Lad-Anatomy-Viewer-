@@ -1,0 +1,2417 @@
+{
+  "asset_output": "assets/models/regions/cervical-spine.glb",
+  "config_id": "cervical-spine",
+  "config": {
+    "id": "cervical-spine",
+    "description": "Cervical spine regional asset (skull base to T1) for the Phase 2 C-spine module. Both sides. Everything is taken by name: the occipital bone, C1-C7 and T1, the C2-C3 to C7-T1 discs, the spinal ligaments, the spinal cord and its coverings, the spinal nerve roots and upper brachial plexus, the vertebral, basilar and spinal arteries, and the deep neck and suboccipital muscles. The atlas has one mesh for each long spinal ligament and for the spinal cord, so these are trimmed to the neck. An unsided duplicate of iliocostalis colli is left out (the left and right copies are kept). The atlas has no alar, transverse or tectorial ligaments.",
+    "side": "both",
+    "include_collections": [],
+    "include_name_regex": "^(Atlas \\(C1\\)|Axis \\(C2\\)|Vertebra C[3-7]|Vertebra T1|Occipital bone|Intervertebral disc (C[2-6]-C[3-7]|C7-T1)|Nucleus pulposus (C[2-6]-C[3-7]|C7-T1)|Anterior longitudinal ligament|Posterior longitudinal ligament|Ligamenta flava|Interspinous ligaments|Intertransverse ligaments|Supraspinous ligament|Nuchal ligament|White matter of spinal cord|Anterior horn of spinal cord|Posterior horn of spinal cord|Spinal dura|Medulla oblongata|Spinal ganglion|Anterior root of spinal nerve|Posterior root of spinal nerve|Roots of brachial plexus|(Superior|Middle|Inferior) trunk of brachial plexus|Vertebral artery|Vertebral vein|Basilar artery|Anterior spinal artery|Deep cervical artery|Occipital artery|Longus colli muscle|Longus capitis muscle|Rectus (anterior|lateralis|posterior major|posterior minor) capitis muscle|Obliquus (superior|inferior) capitis muscle|Semispinalis colli muscle|Splenius (capitis|colli) muscle|Multifidus colli muscle|Interspinales colli muscles|Longissimus (capitis|colli) muscle|Spinalis (capitis|colli) muscle|Iliocostalis colli muscle|Levator scapulae|Scalenus (anterior|medius|posterior) muscle)(\\.[lr])?$",
+    "exclude_name_regex": "(?i)(hairs|nail plate)|^Iliocostalis colli muscle$",
+    "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+    "trim": {
+      "name_regex": "^(Anterior longitudinal ligament|Posterior longitudinal ligament|Ligamenta flava|Interspinous ligaments|Intertransverse ligaments|Supraspinous ligament|White matter of spinal cord|Anterior horn of spinal cord|Posterior horn of spinal cord|Spinal dura|Spinal ganglion|Anterior root of spinal nerve|Posterior root of spinal nerve|Vertebral vein|Anterior spinal artery)(\\.[lr])?$",
+      "z_min": 1.415
+    },
+    "max_subsurf_level": 1,
+    "output": "assets/models/regions/cervical-spine.glb"
+  },
+  "source_file": "Startup.blend",
+  "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+  "blender_version": "5.3.0",
+  "output_sha256": "282d20cccf9f098314ee00ec73d0b9494c1dd15c056958aa336b6ba54ef8a428",
+  "output_bytes": 4106564,
+  "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
+  "excluded_restricted_matches": [],
+  "node_count": 103,
+  "triangles_total": 179887,
+  "nodes": [
+    {
+      "node": "Anterior horn of spinal cord",
+      "source_object": "Anterior horn of spinal cord",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs"
+      ],
+      "source_materials": [
+        "Brain-Inner"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1246,
+      "triangles": 2400,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Anterior longitudinal ligament",
+      "source_object": "Anterior longitudinal ligament",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 698,
+      "triangles": 1368,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Anterior root of spinal nerve.l",
+      "source_object": "Anterior root of spinal nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Nerves",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 318,
+      "triangles": 528,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Anterior root of spinal nerve.r",
+      "source_object": "Anterior root of spinal nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Nerves",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 318,
+      "triangles": 528,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Anterior spinal artery.l",
+      "source_object": "Anterior spinal artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 150,
+      "triangles": 288,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Anterior spinal artery.r",
+      "source_object": "Anterior spinal artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 150,
+      "triangles": 288,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Atlas (C1)",
+      "source_object": "Atlas (C1)",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Cervical vertebrae",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1106,
+      "triangles": 2194
+    },
+    {
+      "node": "Axis (C2)",
+      "source_object": "Axis (C2)",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Cervical vertebrae",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1168,
+      "triangles": 2334
+    },
+    {
+      "node": "Basilar artery",
+      "source_object": "Basilar artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic arteries",
+        "Vertebral artery'"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Deep cervical artery.l",
+      "source_object": "Deep cervical artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Neck",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 270,
+      "triangles": 528
+    },
+    {
+      "node": "Deep cervical artery.r",
+      "source_object": "Deep cervical artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Neck",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 270,
+      "triangles": 528
+    },
+    {
+      "node": "Iliocostalis colli muscle.r",
+      "source_object": "Iliocostalis colli muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1027,
+      "triangles": 2050
+    },
+    {
+      "node": "Inferior trunk of brachial plexus.l",
+      "source_object": "Inferior trunk of brachial plexus.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Inferior trunk of brachial plexus",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Inferior trunk of brachial plexus.r",
+      "source_object": "Inferior trunk of brachial plexus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Inferior trunk of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Interspinales colli muscles.l",
+      "source_object": "Interspinales colli muscles.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 234,
+      "triangles": 444
+    },
+    {
+      "node": "Interspinales colli muscles.r",
+      "source_object": "Interspinales colli muscles.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 234,
+      "triangles": 444
+    },
+    {
+      "node": "Interspinous ligaments",
+      "source_object": "Interspinous ligaments",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament",
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage",
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 106,
+      "triangles": 202,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Intertransverse ligaments.l",
+      "source_object": "Intertransverse ligaments.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 1487,
+      "triangles": 2962,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Intertransverse ligaments.r",
+      "source_object": "Intertransverse ligaments.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 1487,
+      "triangles": 2962,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Intervertebral disc C2-C3",
+      "source_object": "Intervertebral disc C2-C3",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 426,
+      "triangles": 848
+    },
+    {
+      "node": "Intervertebral disc C3-C4",
+      "source_object": "Intervertebral disc C3-C4",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 346,
+      "triangles": 688
+    },
+    {
+      "node": "Intervertebral disc C4-C5",
+      "source_object": "Intervertebral disc C4-C5",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 430,
+      "triangles": 856
+    },
+    {
+      "node": "Intervertebral disc C5-C6",
+      "source_object": "Intervertebral disc C5-C6",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 486,
+      "triangles": 968
+    },
+    {
+      "node": "Intervertebral disc C6-C7",
+      "source_object": "Intervertebral disc C6-C7",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 415,
+      "triangles": 834
+    },
+    {
+      "node": "Intervertebral disc C7-T1",
+      "source_object": "Intervertebral disc C7-T1",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 586,
+      "triangles": 1168
+    },
+    {
+      "node": "Levator scapulae.l",
+      "source_object": "Levator scapulae.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Dorsal scapular nerve",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1543,
+      "triangles": 3082
+    },
+    {
+      "node": "Levator scapulae.r",
+      "source_object": "Levator scapulae.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Dorsal scapular nerve",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1543,
+      "triangles": 3082
+    },
+    {
+      "node": "Ligamenta flava",
+      "source_object": "Ligamenta flava",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 780,
+      "triangles": 1532,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Longissimus capitis muscle.l",
+      "source_object": "Longissimus capitis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 785,
+      "triangles": 1574
+    },
+    {
+      "node": "Longissimus capitis muscle.r",
+      "source_object": "Longissimus capitis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 785,
+      "triangles": 1574
+    },
+    {
+      "node": "Longissimus colli muscle.l",
+      "source_object": "Longissimus colli muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 915,
+      "triangles": 1826
+    },
+    {
+      "node": "Longissimus colli muscle.r",
+      "source_object": "Longissimus colli muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 915,
+      "triangles": 1826
+    },
+    {
+      "node": "Longus capitis muscle.l",
+      "source_object": "Longus capitis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 988,
+      "triangles": 1980
+    },
+    {
+      "node": "Longus capitis muscle.r",
+      "source_object": "Longus capitis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 988,
+      "triangles": 1980
+    },
+    {
+      "node": "Longus colli muscle.l",
+      "source_object": "Longus colli muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 3154,
+      "triangles": 6294
+    },
+    {
+      "node": "Longus colli muscle.r",
+      "source_object": "Longus colli muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 3154,
+      "triangles": 6294
+    },
+    {
+      "node": "Medulla oblongata.l",
+      "source_object": "Medulla oblongata.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Medulla oblongata"
+      ],
+      "source_materials": [
+        "Brain"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 3042,
+      "triangles": 6080
+    },
+    {
+      "node": "Medulla oblongata.r",
+      "source_object": "Medulla oblongata.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Brain"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 3042,
+      "triangles": 6080
+    },
+    {
+      "node": "Middle trunk of brachial plexus.l",
+      "source_object": "Middle trunk of brachial plexus.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Middle trunk of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Middle trunk of brachial plexus.r",
+      "source_object": "Middle trunk of brachial plexus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Middle trunk of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Multifidus colli muscle.l",
+      "source_object": "Multifidus colli muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Transversospinal muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 696,
+      "triangles": 1390
+    },
+    {
+      "node": "Multifidus colli muscle.r",
+      "source_object": "Multifidus colli muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Transversospinal muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 696,
+      "triangles": 1390
+    },
+    {
+      "node": "Nuchal ligament",
+      "source_object": "Nuchal ligament",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 326,
+      "triangles": 648
+    },
+    {
+      "node": "Nucleus pulposus C2-C3",
+      "source_object": "Nucleus pulposus C2-C3",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus C3-C4",
+      "source_object": "Nucleus pulposus C3-C4",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus C4-C5",
+      "source_object": "Nucleus pulposus C4-C5",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus C5-C6",
+      "source_object": "Nucleus pulposus C5-C6",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus C6-C7",
+      "source_object": "Nucleus pulposus C6-C7",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus C7-T1",
+      "source_object": "Nucleus pulposus C7-T1",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Obliquus inferior capitis muscle.l",
+      "source_object": "Obliquus inferior capitis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Suboccipital muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 272,
+      "triangles": 540
+    },
+    {
+      "node": "Obliquus inferior capitis muscle.r",
+      "source_object": "Obliquus inferior capitis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Suboccipital muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 272,
+      "triangles": 540
+    },
+    {
+      "node": "Obliquus superior capitis muscle.l",
+      "source_object": "Obliquus superior capitis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Suboccipital muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 325,
+      "triangles": 654
+    },
+    {
+      "node": "Obliquus superior capitis muscle.r",
+      "source_object": "Obliquus superior capitis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Suboccipital muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 325,
+      "triangles": 654
+    },
+    {
+      "node": "Occipital artery.l",
+      "source_object": "Occipital artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 1182,
+      "triangles": 2256
+    },
+    {
+      "node": "Occipital artery.r",
+      "source_object": "Occipital artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 1182,
+      "triangles": 2256
+    },
+    {
+      "node": "Occipital bone",
+      "source_object": "Occipital bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Suture-1",
+        "Suture-2",
+        "Suture-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3757,
+      "triangles": 7531
+    },
+    {
+      "node": "Posterior horn of spinal cord",
+      "source_object": "Posterior horn of spinal cord",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs"
+      ],
+      "source_materials": [
+        "Brain-Inner"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1856,
+      "triangles": 3584,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Posterior longitudinal ligament",
+      "source_object": "Posterior longitudinal ligament",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1144,
+      "triangles": 2260,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Posterior root of spinal nerve.l",
+      "source_object": "Posterior root of spinal nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Nerves",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 270,
+      "triangles": 432,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Posterior root of spinal nerve.r",
+      "source_object": "Posterior root of spinal nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Nerves",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 270,
+      "triangles": 432,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Rectus anterior capitis muscle.l",
+      "source_object": "Rectus anterior capitis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 200,
+      "triangles": 396
+    },
+    {
+      "node": "Rectus anterior capitis muscle.r",
+      "source_object": "Rectus anterior capitis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 200,
+      "triangles": 396
+    },
+    {
+      "node": "Rectus lateralis capitis muscle.l",
+      "source_object": "Rectus lateralis capitis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 182,
+      "triangles": 360
+    },
+    {
+      "node": "Rectus lateralis capitis muscle.r",
+      "source_object": "Rectus lateralis capitis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 182,
+      "triangles": 360
+    },
+    {
+      "node": "Rectus posterior major capitis muscle.l",
+      "source_object": "Rectus posterior major capitis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Suboccipital muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 396,
+      "triangles": 788
+    },
+    {
+      "node": "Rectus posterior major capitis muscle.r",
+      "source_object": "Rectus posterior major capitis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Suboccipital muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 396,
+      "triangles": 788
+    },
+    {
+      "node": "Rectus posterior minor capitis muscle.l",
+      "source_object": "Rectus posterior minor capitis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Suboccipital muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 214,
+      "triangles": 432
+    },
+    {
+      "node": "Rectus posterior minor capitis muscle.r",
+      "source_object": "Rectus posterior minor capitis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Suboccipital muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 214,
+      "triangles": 432
+    },
+    {
+      "node": "Roots of brachial plexus.l",
+      "source_object": "Roots of brachial plexus.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Supraclavicular part of brachial plexus",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 426,
+      "triangles": 768
+    },
+    {
+      "node": "Roots of brachial plexus.r",
+      "source_object": "Roots of brachial plexus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Supraclavicular part of brachial plexus",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 426,
+      "triangles": 768
+    },
+    {
+      "node": "Scalenus anterior muscle.l",
+      "source_object": "Scalenus anterior muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 700,
+      "triangles": 1386
+    },
+    {
+      "node": "Scalenus anterior muscle.r",
+      "source_object": "Scalenus anterior muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 700,
+      "triangles": 1386
+    },
+    {
+      "node": "Scalenus medius muscle.l",
+      "source_object": "Scalenus medius muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1037,
+      "triangles": 2078
+    },
+    {
+      "node": "Scalenus medius muscle.r",
+      "source_object": "Scalenus medius muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1037,
+      "triangles": 2078
+    },
+    {
+      "node": "Scalenus posterior muscle.l",
+      "source_object": "Scalenus posterior muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 665,
+      "triangles": 1326
+    },
+    {
+      "node": "Scalenus posterior muscle.r",
+      "source_object": "Scalenus posterior muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 665,
+      "triangles": 1326
+    },
+    {
+      "node": "Semispinalis colli muscle.l",
+      "source_object": "Semispinalis colli muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Transversospinal muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1292,
+      "triangles": 2584
+    },
+    {
+      "node": "Semispinalis colli muscle.r",
+      "source_object": "Semispinalis colli muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Transversospinal muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1292,
+      "triangles": 2584
+    },
+    {
+      "node": "Spinal dura",
+      "source_object": "Spinal dura",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 6803,
+      "triangles": 13016,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Spinal ganglion.l",
+      "source_object": "Spinal ganglion.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 387,
+      "triangles": 724,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Spinal ganglion.r",
+      "source_object": "Spinal ganglion.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 387,
+      "triangles": 724,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Spinalis capitis muscle.l",
+      "source_object": "Spinalis capitis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1275,
+      "triangles": 2560
+    },
+    {
+      "node": "Spinalis capitis muscle.r",
+      "source_object": "Spinalis capitis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1275,
+      "triangles": 2560
+    },
+    {
+      "node": "Spinalis colli muscle.l",
+      "source_object": "Spinalis colli muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 298,
+      "triangles": 596
+    },
+    {
+      "node": "Spinalis colli muscle.r",
+      "source_object": "Spinalis colli muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 298,
+      "triangles": 596
+    },
+    {
+      "node": "Splenius capitis muscle.l",
+      "source_object": "Splenius capitis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2629,
+      "triangles": 5262
+    },
+    {
+      "node": "Splenius capitis muscle.r",
+      "source_object": "Splenius capitis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2629,
+      "triangles": 5262
+    },
+    {
+      "node": "Splenius colli muscle.l",
+      "source_object": "Splenius colli muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2158,
+      "triangles": 4314
+    },
+    {
+      "node": "Splenius colli muscle.r",
+      "source_object": "Splenius colli muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2158,
+      "triangles": 4314
+    },
+    {
+      "node": "Superior trunk of brachial plexus.l",
+      "source_object": "Superior trunk of brachial plexus.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system",
+        "Superior trunk of brachial plexus",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Superior trunk of brachial plexus.r",
+      "source_object": "Superior trunk of brachial plexus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Superior trunk of brachial plexus",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Supraspinous ligament",
+      "source_object": "Supraspinous ligament",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 70,
+      "triangles": 128,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Vertebra C3",
+      "source_object": "Vertebra C3",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Cervical vertebrae",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1216,
+      "triangles": 2440
+    },
+    {
+      "node": "Vertebra C4",
+      "source_object": "Vertebra C4",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Cervical vertebrae",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 972,
+      "triangles": 1940
+    },
+    {
+      "node": "Vertebra C5",
+      "source_object": "Vertebra C5",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Cervical vertebrae",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1164,
+      "triangles": 2336
+    },
+    {
+      "node": "Vertebra C6",
+      "source_object": "Vertebra C6",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Cervical vertebrae",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1148,
+      "triangles": 2304
+    },
+    {
+      "node": "Vertebra C7",
+      "source_object": "Vertebra C7",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Cervical vertebrae",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1078,
+      "triangles": 2164
+    },
+    {
+      "node": "Vertebra T1",
+      "source_object": "Vertebra T1",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 973,
+      "triangles": 1946
+    },
+    {
+      "node": "Vertebral artery.l",
+      "source_object": "Vertebral artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Neck",
+        "Systemic arteries",
+        "Vertebral artery'"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 414,
+      "triangles": 816
+    },
+    {
+      "node": "Vertebral artery.r",
+      "source_object": "Vertebral artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Neck",
+        "Systemic arteries",
+        "Vertebral artery'"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 414,
+      "triangles": 816
+    },
+    {
+      "node": "Vertebral vein.l",
+      "source_object": "Vertebral vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Neck",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 293,
+      "triangles": 572,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "Vertebral vein.r",
+      "source_object": "Vertebral vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Neck",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 293,
+      "triangles": 572,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    },
+    {
+      "node": "White matter of spinal cord",
+      "source_object": "White matter of spinal cord",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs"
+      ],
+      "source_materials": [
+        "White matter"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2188,
+      "triangles": 4220,
+      "trimmed_to_blender_z": {
+        "z_min": 1.415
+      }
+    }
+  ]
+}

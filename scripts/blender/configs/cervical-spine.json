@@ -1,0 +1,15 @@
+{
+  "id": "cervical-spine",
+  "description": "Cervical spine regional asset (skull base to T1) for the Phase 2 C-spine module. Both sides. Everything is taken by name: the occipital bone, C1-C7 and T1, the C2-C3 to C7-T1 discs, the spinal ligaments, the spinal cord and its coverings, the spinal nerve roots and upper brachial plexus, the vertebral, basilar and spinal arteries, and the deep neck and suboccipital muscles. The atlas has one mesh for each long spinal ligament and for the spinal cord, so these are trimmed to the neck. An unsided duplicate of iliocostalis colli is left out (the left and right copies are kept). The atlas has no alar, transverse or tectorial ligaments.",
+  "side": "both",
+  "include_collections": [],
+  "include_name_regex": "^(Atlas \\(C1\\)|Axis \\(C2\\)|Vertebra C[3-7]|Vertebra T1|Occipital bone|Intervertebral disc (C[2-6]-C[3-7]|C7-T1)|Nucleus pulposus (C[2-6]-C[3-7]|C7-T1)|Anterior longitudinal ligament|Posterior longitudinal ligament|Ligamenta flava|Interspinous ligaments|Intertransverse ligaments|Supraspinous ligament|Nuchal ligament|White matter of spinal cord|Anterior horn of spinal cord|Posterior horn of spinal cord|Spinal dura|Medulla oblongata|Spinal ganglion|Anterior root of spinal nerve|Posterior root of spinal nerve|Roots of brachial plexus|(Superior|Middle|Inferior) trunk of brachial plexus|Vertebral artery|Vertebral vein|Basilar artery|Anterior spinal artery|Deep cervical artery|Occipital artery|Longus colli muscle|Longus capitis muscle|Rectus (anterior|lateralis|posterior major|posterior minor) capitis muscle|Obliquus (superior|inferior) capitis muscle|Semispinalis colli muscle|Splenius (capitis|colli) muscle|Multifidus colli muscle|Interspinales colli muscles|Longissimus (capitis|colli) muscle|Spinalis (capitis|colli) muscle|Iliocostalis colli muscle|Levator scapulae|Scalenus (anterior|medius|posterior) muscle)(\\.[lr])?$",
+  "exclude_name_regex": "(?i)(hairs|nail plate)|^Iliocostalis colli muscle$",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "trim": {
+    "name_regex": "^(Anterior longitudinal ligament|Posterior longitudinal ligament|Ligamenta flava|Interspinous ligaments|Intertransverse ligaments|Supraspinous ligament|White matter of spinal cord|Anterior horn of spinal cord|Posterior horn of spinal cord|Spinal dura|Spinal ganglion|Anterior root of spinal nerve|Posterior root of spinal nerve|Vertebral vein|Anterior spinal artery)(\\.[lr])?$",
+    "z_min": 1.415
+  },
+  "max_subsurf_level": 1,
+  "output": "assets/models/regions/cervical-spine.glb"
+}

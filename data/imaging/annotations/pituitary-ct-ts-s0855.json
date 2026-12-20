@@ -1,0 +1,791 @@
+{
+  "case": "pituitary-ct-ts-s0855",
+  "grid": {
+    "shape": [
+      80,
+      85,
+      65
+    ],
+    "spacing_mm": [
+      1.5,
+      1.5,
+      1.5
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-y3dt0ud2rt",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "anterior-pituitary",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 39,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -10.24,
+          -188.24,
+          319.8
+        ]
+      ],
+      "voxels": [
+        [
+          40.0,
+          36.0,
+          25.0
+        ]
+      ],
+      "text": "Pituitary gland",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the gland is the soft tissue that fills the sella and takes up contrast. CT cannot tell the anterior and posterior lobes apart; MRI can.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-dyo3xypcs3",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "sphenoid-bone",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 39,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -10.24,
+          -186.74,
+          316.8
+        ]
+      ],
+      "voxels": [
+        [
+          40.0,
+          35.0,
+          23.0
+        ]
+      ],
+      "text": "Floor of the sella turcica",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-v0jy6fofmt",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "sphenoid-bone",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 39,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -10.24,
+          -179.24,
+          324.3
+        ]
+      ],
+      "voxels": [
+        [
+          40.0,
+          30.0,
+          28.0
+        ]
+      ],
+      "text": "Dorsum sellae",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-91qngpl92g",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "sphenoid-bone",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 39,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -10.24,
+          -194.24,
+          325.8
+        ]
+      ],
+      "voxels": [
+        [
+          40.0,
+          40.0,
+          29.0
+        ]
+      ],
+      "text": "Tuberculum sellae",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-drbq5l76l6",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "occipital-bone",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 39,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -10.24,
+          -179.24,
+          309.3
+        ]
+      ],
+      "voxels": [
+        [
+          40.0,
+          30.0,
+          18.0
+        ]
+      ],
+      "text": "Clivus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-bwvfi1ots6",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "sphenoid-sinus",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 39,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -10.24,
+          -201.74,
+          313.8
+        ]
+      ],
+      "voxels": [
+        [
+          40.0,
+          45.0,
+          21.0
+        ]
+      ],
+      "text": "Sphenoid sinus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Air (black) under the front of the sella; surgeons reach the gland through it.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-9getatcqhw",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "anterior-cerebral-artery",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 39,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -10.24,
+          -197.24,
+          330.3
+        ]
+      ],
+      "voxels": [
+        [
+          40.0,
+          42.0,
+          32.0
+        ]
+      ],
+      "text": "Anterior cerebral arteries",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the bright vessel above the front of the sella.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-dbbr8ak2ls",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "anterior-pituitary",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 35,
+      "view": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -13.24,
+          -186.74,
+          319.8
+        ]
+      ],
+      "voxels": [
+        [
+          42.0,
+          35.0,
+          25.0
+        ]
+      ],
+      "text": "Pituitary gland",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the gland is the soft tissue that fills the sella and takes up contrast. CT cannot tell the anterior and posterior lobes apart; MRI can.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-1832z7p27j",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "internal-carotid-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 35,
+      "view": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -22.24,
+          -186.74,
+          319.8
+        ]
+      ],
+      "voxels": [
+        [
+          48.0,
+          35.0,
+          25.0
+        ]
+      ],
+      "text": "Internal carotid artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. In the cavernous sinus, bright with contrast.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-f6e8fj6wuv",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "internal-carotid-artery",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 35,
+      "view": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -2.74,
+          -186.74,
+          318.3
+        ]
+      ],
+      "voxels": [
+        [
+          35.0,
+          35.0,
+          24.0
+        ]
+      ],
+      "text": "Internal carotid artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-errmzfjhix",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "cavernous-sinus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 35,
+      "view": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -28.24,
+          -186.74,
+          319.8
+        ]
+      ],
+      "voxels": [
+        [
+          52.0,
+          35.0,
+          25.0
+        ]
+      ],
+      "text": "Cavernous sinus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the enhancing venous space beside the carotid. Nerves III, IV, V1, V2 and VI run through it but are not seen on CT.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-dq5k4s6biq",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "cavernous-sinus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 35,
+      "view": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          3.26,
+          -186.74,
+          318.3
+        ]
+      ],
+      "voxels": [
+        [
+          31.0,
+          35.0,
+          24.0
+        ]
+      ],
+      "text": "Cavernous sinus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-g2ijur28l6",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "sphenoid-bone",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 35,
+      "view": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          -11.74,
+          -186.74,
+          313.8
+        ]
+      ],
+      "voxels": [
+        [
+          41.0,
+          35.0,
+          21.0
+        ]
+      ],
+      "text": "Floor of the sella turcica",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-qlcnvjdo0u",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "anterior-pituitary",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 39,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -11.74,
+          -186.74,
+          319.8
+        ]
+      ],
+      "voxels": [
+        [
+          41.0,
+          35.0,
+          25.0
+        ]
+      ],
+      "text": "Pituitary gland",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the gland is the soft tissue that fills the sella and takes up contrast. CT cannot tell the anterior and posterior lobes apart; MRI can.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-xwhybmil5o",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "internal-carotid-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 39,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -22.24,
+          -186.74,
+          319.8
+        ]
+      ],
+      "voxels": [
+        [
+          48.0,
+          35.0,
+          25.0
+        ]
+      ],
+      "text": "Internal carotid artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-gc3kjl03rb",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "internal-carotid-artery",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 39,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -2.74,
+          -186.74,
+          319.8
+        ]
+      ],
+      "voxels": [
+        [
+          35.0,
+          35.0,
+          25.0
+        ]
+      ],
+      "text": "Internal carotid artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-14f65evvxc",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "sphenoid-bone",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 39,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -10.24,
+          -177.74,
+          319.8
+        ]
+      ],
+      "voxels": [
+        [
+          40.0,
+          29.0,
+          25.0
+        ]
+      ],
+      "text": "Dorsum sellae",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-pui9pwwgg2",
+      "case": "pituitary-ct-ts-s0855",
+      "series": "ct",
+      "concept": "sphenoid-sinus",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 39,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -13.24,
+          -201.74,
+          319.8
+        ]
+      ],
+      "voxels": [
+        [
+          42.0,
+          45.0,
+          25.0
+        ]
+      ],
+      "text": "Sphenoid sinus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    }
+  ]
+}

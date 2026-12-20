@@ -1,0 +1,1562 @@
+{
+  "asset_output": "assets/models/regions/pituitary-fossa.glb",
+  "config_id": "pituitary-fossa",
+  "config": {
+    "id": "pituitary-fossa",
+    "description": "The pituitary gland in the sella turcica (hypophysial fossa) of the sphenoid bone, with the structures around it: the sphenoid sinus below, the optic nerves, chiasm and hypothalamus above, the cavernous sinuses with the internal carotid arteries and cranial nerves III, IV, V1, V2 and VI at its sides, the circle of Willis, and the clivus and brainstem behind.",
+    "side": "both",
+    "bbox_min": [
+      -0.2,
+      -0.25,
+      1.0
+    ],
+    "bbox_max": [
+      0.2,
+      0.2,
+      1.8
+    ],
+    "include_collections": [],
+    "include_name_regex": "^(Sphenoid bone|Sinus of sphenoid bone|Occipital bone|Temporal bone|Ethmoid bone|Posterior cells of ethmoid bone|Vomer|Palatine bone|Adenohypophysis|Neurohypophysis|Infundibular stalk|Hypothalamus|Mamillary body|Third ventricle|Pineal gland|Midbrain|Pons|Optic nerve \\(II\\)|Optic chiasm|Optic tract|Oculomotor nerve \\(III\\)|Trochlear nerve \\(IV\\)|Trigeminal nerve \\(V\\)|Sensory root of trigeminal nerve|Motor root of trigeminal nerve|Ophthalmic nerve|Maxillary nerve|Abducens nerve \\(VI\\)|Internal carotid artery|Cavernous sinus|Anterior intercavernous sinus|Posterior intercavernous sinus|Basilar venous plexus|Superior petrosal sinus|Inferior petrosal sinus|Superior ophthalmic vein|Basilar artery|Anterior cerebral artery|Middle cerebral artery \\(M1\\-segment\\)|Posterior cerebral artery|Posterior communicating artery|Anterior communicating artery|Ophthalmic artery|Superior cerebellar artery)(\\.[lrj])?$",
+    "exclude_name_regex": "(?i)(hairs|nail plate)",
+    "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea\\b|labyrinth|semicircular|^vestibul(e|ar)|kidney|renal|^white matter of telencephalon)",
+    "max_subsurf_level": 1,
+    "tissue_by_name": {
+      "Optic nerve (II)": "NerveCN2",
+      "Optic chiasm": "NerveCN2",
+      "Optic tract": "NerveCN2",
+      "Oculomotor nerve (III)": "NerveCN3",
+      "Trochlear nerve (IV)": "NerveCN4",
+      "Trigeminal nerve (V)": "NerveCN5",
+      "Motor root of trigeminal nerve": "NerveCN5",
+      "Sensory root of trigeminal nerve": "NerveCN5",
+      "Ophthalmic nerve": "NerveCN5V1",
+      "Maxillary nerve": "NerveCN5V2",
+      "Abducens nerve (VI)": "NerveCN6",
+      "Midbrain": "BrainStem",
+      "Pons": "BrainStem",
+      "Adenohypophysis": "Pituitary",
+      "Neurohypophysis": "Pituitary",
+      "Infundibular stalk": "Pituitary",
+      "Sinus of sphenoid bone": "AirCell",
+      "Posterior cells of ethmoid bone": "AirCell"
+    },
+    "concept_names": {
+      "Adenohypophysis": "Anterior pituitary",
+      "Neurohypophysis": "Posterior pituitary"
+    },
+    "output": "assets/models/regions/pituitary-fossa.glb"
+  },
+  "source_file": "Startup.blend",
+  "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+  "blender_version": "5.3.0",
+  "output_sha256": "cb16cff664bb4739cd2545f42eb57a2c164939cac8a0d6dd2fcbb029bc046346",
+  "output_bytes": 3911384,
+  "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
+  "excluded_restricted_matches": [],
+  "node_count": 71,
+  "triangles_total": 168006,
+  "nodes": [
+    {
+      "node": "Abducens nerve (VI).l",
+      "source_object": "Abducens nerve (VI).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "NerveCN6"
+      ],
+      "laterality": "left",
+      "vertices": 444,
+      "triangles": 832
+    },
+    {
+      "node": "Abducens nerve (VI).r",
+      "source_object": "Abducens nerve (VI).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "NerveCN6"
+      ],
+      "laterality": "right",
+      "vertices": 444,
+      "triangles": 832
+    },
+    {
+      "node": "Adenohypophysis",
+      "source_object": "Adenohypophysis",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Endocrine glands"
+      ],
+      "source_materials": [
+        "Nucleus"
+      ],
+      "tissues": [
+        "Pituitary"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 369,
+      "triangles": 680,
+      "concept_name": "Anterior pituitary"
+    },
+    {
+      "node": "Anterior cerebral artery.l",
+      "source_object": "Anterior cerebral artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Anterior cerebral artery.r",
+      "source_object": "Anterior cerebral artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Anterior communicating artery",
+      "source_object": "Anterior communicating artery",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 55,
+      "triangles": 106
+    },
+    {
+      "node": "Anterior intercavernous sinus",
+      "source_object": "Anterior intercavernous sinus",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Basilar artery",
+      "source_object": "Basilar artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic arteries",
+        "Vertebral artery'"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Basilar venous plexus",
+      "source_object": "Basilar venous plexus",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 7170,
+      "triangles": 14048
+    },
+    {
+      "node": "Cavernous sinus.l",
+      "source_object": "Cavernous sinus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 1266,
+      "triangles": 2432
+    },
+    {
+      "node": "Cavernous sinus.r",
+      "source_object": "Cavernous sinus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 1266,
+      "triangles": 2432
+    },
+    {
+      "node": "Ethmoid bone",
+      "source_object": "Ethmoid bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-7",
+        "Suture-3",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 5082,
+      "triangles": 10130
+    },
+    {
+      "node": "Hypothalamus",
+      "source_object": "Hypothalamus",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head",
+        "Hypothalamus"
+      ],
+      "source_materials": [
+        "White matter"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2148,
+      "triangles": 4258
+    },
+    {
+      "node": "Inferior petrosal sinus.l",
+      "source_object": "Inferior petrosal sinus.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "node": "Inferior petrosal sinus.r",
+      "source_object": "Inferior petrosal sinus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "node": "Internal carotid artery.l",
+      "source_object": "Internal carotid artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Neck",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 246,
+      "triangles": 480
+    },
+    {
+      "node": "Internal carotid artery.r",
+      "source_object": "Internal carotid artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Neck",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 246,
+      "triangles": 480
+    },
+    {
+      "node": "Mamillary body.l",
+      "source_object": "Mamillary body.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 112,
+      "triangles": 220
+    },
+    {
+      "node": "Mamillary body.r",
+      "source_object": "Mamillary body.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head"
+      ],
+      "source_materials": [
+        "Nucleus"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 112,
+      "triangles": 220
+    },
+    {
+      "node": "Maxillary nerve.l",
+      "source_object": "Maxillary nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V2"
+      ],
+      "laterality": "left",
+      "vertices": 738,
+      "triangles": 1336
+    },
+    {
+      "node": "Maxillary nerve.r",
+      "source_object": "Maxillary nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V2"
+      ],
+      "laterality": "right",
+      "vertices": 738,
+      "triangles": 1336
+    },
+    {
+      "node": "Midbrain.l",
+      "source_object": "Midbrain.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Midbrain"
+      ],
+      "source_materials": [
+        "Frontal lobe"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "left",
+      "vertices": 3049,
+      "triangles": 6092
+    },
+    {
+      "node": "Midbrain.r",
+      "source_object": "Midbrain.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Midbrain"
+      ],
+      "source_materials": [
+        "Frontal lobe"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "right",
+      "vertices": 3049,
+      "triangles": 6092
+    },
+    {
+      "node": "Middle cerebral artery (M1-segment).l",
+      "source_object": "Middle cerebral artery (M1-segment).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 126,
+      "triangles": 240
+    },
+    {
+      "node": "Middle cerebral artery (M1-segment).r",
+      "source_object": "Middle cerebral artery (M1-segment).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 126,
+      "triangles": 240
+    },
+    {
+      "node": "Motor root of trigeminal nerve.l",
+      "source_object": "Motor root of trigeminal nerve.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5"
+      ],
+      "laterality": "left",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Motor root of trigeminal nerve.r",
+      "source_object": "Motor root of trigeminal nerve.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5"
+      ],
+      "laterality": "right",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Neurohypophysis",
+      "source_object": "Neurohypophysis",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Endocrine glands"
+      ],
+      "source_materials": [
+        "Nucleus"
+      ],
+      "tissues": [
+        "Pituitary"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 325,
+      "triangles": 592,
+      "concept_name": "Posterior pituitary"
+    },
+    {
+      "node": "Occipital bone",
+      "source_object": "Occipital bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Suture-1",
+        "Suture-2",
+        "Suture-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3757,
+      "triangles": 7531
+    },
+    {
+      "node": "Oculomotor nerve (III).l",
+      "source_object": "Oculomotor nerve (III).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Oculomotor nerve (III)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "NerveCN3"
+      ],
+      "laterality": "left",
+      "vertices": 846,
+      "triangles": 1496
+    },
+    {
+      "node": "Oculomotor nerve (III).r",
+      "source_object": "Oculomotor nerve (III).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Oculomotor nerve (III)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "NerveCN3"
+      ],
+      "laterality": "right",
+      "vertices": 846,
+      "triangles": 1496
+    },
+    {
+      "node": "Ophthalmic artery.l",
+      "source_object": "Ophthalmic artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "node": "Ophthalmic artery.r",
+      "source_object": "Ophthalmic artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "node": "Ophthalmic nerve.l",
+      "source_object": "Ophthalmic nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V1"
+      ],
+      "laterality": "left",
+      "vertices": 642,
+      "triangles": 1144
+    },
+    {
+      "node": "Ophthalmic nerve.r",
+      "source_object": "Ophthalmic nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V1"
+      ],
+      "laterality": "right",
+      "vertices": 642,
+      "triangles": 1144
+    },
+    {
+      "node": "Optic chiasm.l",
+      "source_object": "Optic chiasm.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "left",
+      "vertices": 448,
+      "triangles": 890
+    },
+    {
+      "node": "Optic chiasm.r",
+      "source_object": "Optic chiasm.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "right",
+      "vertices": 448,
+      "triangles": 890
+    },
+    {
+      "node": "Optic nerve (II).l",
+      "source_object": "Optic nerve (II).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Optic nerve (II)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "left",
+      "vertices": 162,
+      "triangles": 296
+    },
+    {
+      "node": "Optic nerve (II).r",
+      "source_object": "Optic nerve (II).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Optic nerve (II)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "right",
+      "vertices": 162,
+      "triangles": 296
+    },
+    {
+      "node": "Optic tract.l",
+      "source_object": "Optic tract.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head",
+        "Optic tract"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "left",
+      "vertices": 1168,
+      "triangles": 2332
+    },
+    {
+      "node": "Optic tract.r",
+      "source_object": "Optic tract.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head",
+        "Optic tract"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "right",
+      "vertices": 1168,
+      "triangles": 2332
+    },
+    {
+      "node": "Palatine bone.l",
+      "source_object": "Palatine bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Suture-2",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 732,
+      "triangles": 1460
+    },
+    {
+      "node": "Palatine bone.r",
+      "source_object": "Palatine bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Suture-2",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 732,
+      "triangles": 1460
+    },
+    {
+      "node": "Pineal gland",
+      "source_object": "Pineal gland",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Endocrine glands"
+      ],
+      "source_materials": [
+        "Nucleus"
+      ],
+      "tissues": [
+        "Other"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 319,
+      "triangles": 634
+    },
+    {
+      "node": "Pons.l",
+      "source_object": "Pons.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Pons"
+      ],
+      "source_materials": [
+        "Brain"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "left",
+      "vertices": 5088,
+      "triangles": 10171
+    },
+    {
+      "node": "Pons.r",
+      "source_object": "Pons.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Brainstem",
+        "Central nervous system",
+        "Head",
+        "Pons"
+      ],
+      "source_materials": [
+        "Brain"
+      ],
+      "tissues": [
+        "BrainStem"
+      ],
+      "laterality": "right",
+      "vertices": 5088,
+      "triangles": 10171
+    },
+    {
+      "node": "Posterior cells of ethmoid bone.l",
+      "source_object": "Posterior cells of ethmoid bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system"
+      ],
+      "source_materials": [
+        null
+      ],
+      "tissues": [
+        "AirCell"
+      ],
+      "laterality": "left",
+      "vertices": 614,
+      "triangles": 1216
+    },
+    {
+      "node": "Posterior cells of ethmoid bone.r",
+      "source_object": "Posterior cells of ethmoid bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system"
+      ],
+      "source_materials": [
+        null
+      ],
+      "tissues": [
+        "AirCell"
+      ],
+      "laterality": "right",
+      "vertices": 614,
+      "triangles": 1216
+    },
+    {
+      "node": "Posterior cerebral artery.l",
+      "source_object": "Posterior cerebral artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic arteries",
+        "Vertebral artery'"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 2880,
+      "triangles": 5616
+    },
+    {
+      "node": "Posterior cerebral artery.r",
+      "source_object": "Posterior cerebral artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic arteries",
+        "Vertebral artery'"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 2880,
+      "triangles": 5616
+    },
+    {
+      "node": "Posterior communicating artery.l",
+      "source_object": "Posterior communicating artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Posterior communicating artery.r",
+      "source_object": "Posterior communicating artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Posterior intercavernous sinus",
+      "source_object": "Posterior intercavernous sinus",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 126,
+      "triangles": 240
+    },
+    {
+      "node": "Sensory root of trigeminal nerve.l",
+      "source_object": "Sensory root of trigeminal nerve.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Peripheral nervous system",
+        "Sensory root of trigeminal nerve",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nucleus (afferent fibers)"
+      ],
+      "tissues": [
+        "NerveCN5"
+      ],
+      "laterality": "left",
+      "vertices": 1378,
+      "triangles": 2752
+    },
+    {
+      "node": "Sensory root of trigeminal nerve.r",
+      "source_object": "Sensory root of trigeminal nerve.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Peripheral nervous system",
+        "Sensory root of trigeminal nerve",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nucleus (afferent fibers)"
+      ],
+      "tissues": [
+        "NerveCN5"
+      ],
+      "laterality": "right",
+      "vertices": 1378,
+      "triangles": 2752
+    },
+    {
+      "node": "Sinus of sphenoid bone",
+      "source_object": "Sinus of sphenoid bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Suture-1"
+      ],
+      "tissues": [
+        "AirCell"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 210,
+      "triangles": 384
+    },
+    {
+      "node": "Sphenoid bone",
+      "source_object": "Sphenoid bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Suture-1",
+        "Suture-2",
+        "Suture-3",
+        "Suture-6",
+        "Suture-7",
+        "Suture-8"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3650,
+      "triangles": 7308
+    },
+    {
+      "node": "Superior cerebellar artery.l",
+      "source_object": "Superior cerebellar artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic arteries",
+        "Vertebral artery'"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 936,
+      "triangles": 1824
+    },
+    {
+      "node": "Superior cerebellar artery.r",
+      "source_object": "Superior cerebellar artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic arteries",
+        "Vertebral artery'"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 936,
+      "triangles": 1824
+    },
+    {
+      "node": "Superior ophthalmic vein.l",
+      "source_object": "Superior ophthalmic vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Superior ophthalmic vein.r",
+      "source_object": "Superior ophthalmic vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Superior petrosal sinus.l",
+      "source_object": "Superior petrosal sinus.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "node": "Superior petrosal sinus.r",
+      "source_object": "Superior petrosal sinus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "node": "Temporal bone.l",
+      "source_object": "Temporal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Suture-1",
+        "Suture-2",
+        "Suture-4",
+        "Suture-7",
+        "Cartilage",
+        "Suture-6"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 7051,
+      "triangles": 14094
+    },
+    {
+      "node": "Temporal bone.r",
+      "source_object": "Temporal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Suture-1",
+        "Suture-2",
+        "Suture-4",
+        "Suture-7",
+        "Cartilage",
+        "Suture-6"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 7051,
+      "triangles": 14094
+    },
+    {
+      "node": "Third ventricle",
+      "source_object": "Third ventricle",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head",
+        "Third ventricle"
+      ],
+      "source_materials": [
+        "LCR"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2158,
+      "triangles": 4315
+    },
+    {
+      "node": "Trigeminal nerve (V).l",
+      "source_object": "Trigeminal nerve (V).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5"
+      ],
+      "laterality": "left",
+      "vertices": 228,
+      "triangles": 400
+    },
+    {
+      "node": "Trigeminal nerve (V).r",
+      "source_object": "Trigeminal nerve (V).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5"
+      ],
+      "laterality": "right",
+      "vertices": 228,
+      "triangles": 400
+    },
+    {
+      "node": "Trochlear nerve (IV).l",
+      "source_object": "Trochlear nerve (IV).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "NerveCN4"
+      ],
+      "laterality": "left",
+      "vertices": 330,
+      "triangles": 632
+    },
+    {
+      "node": "Trochlear nerve (IV).r",
+      "source_object": "Trochlear nerve (IV).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "NerveCN4"
+      ],
+      "laterality": "right",
+      "vertices": 330,
+      "triangles": 632
+    },
+    {
+      "node": "Vomer",
+      "source_object": "Vomer",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-1"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 514,
+      "triangles": 1022
+    }
+  ]
+}

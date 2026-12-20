@@ -1,0 +1,45 @@
+{
+  "id": "pituitary-fossa",
+  "description": "The pituitary gland in the sella turcica (hypophysial fossa) of the sphenoid bone, with the structures around it: the sphenoid sinus below, the optic nerves, chiasm and hypothalamus above, the cavernous sinuses with the internal carotid arteries and cranial nerves III, IV, V1, V2 and VI at its sides, the circle of Willis, and the clivus and brainstem behind.",
+  "side": "both",
+  "bbox_min": [
+    -0.2,
+    -0.25,
+    1.0
+  ],
+  "bbox_max": [
+    0.2,
+    0.2,
+    1.8
+  ],
+  "include_collections": [],
+  "include_name_regex": "^(Sphenoid bone|Sinus of sphenoid bone|Occipital bone|Temporal bone|Ethmoid bone|Posterior cells of ethmoid bone|Vomer|Palatine bone|Adenohypophysis|Neurohypophysis|Infundibular stalk|Hypothalamus|Mamillary body|Third ventricle|Pineal gland|Midbrain|Pons|Optic nerve \\(II\\)|Optic chiasm|Optic tract|Oculomotor nerve \\(III\\)|Trochlear nerve \\(IV\\)|Trigeminal nerve \\(V\\)|Sensory root of trigeminal nerve|Motor root of trigeminal nerve|Ophthalmic nerve|Maxillary nerve|Abducens nerve \\(VI\\)|Internal carotid artery|Cavernous sinus|Anterior intercavernous sinus|Posterior intercavernous sinus|Basilar venous plexus|Superior petrosal sinus|Inferior petrosal sinus|Superior ophthalmic vein|Basilar artery|Anterior cerebral artery|Middle cerebral artery \\(M1\\-segment\\)|Posterior cerebral artery|Posterior communicating artery|Anterior communicating artery|Ophthalmic artery|Superior cerebellar artery)(\\.[lrj])?$",
+  "exclude_name_regex": "(?i)(hairs|nail plate)",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea\\b|labyrinth|semicircular|^vestibul(e|ar)|kidney|renal|^white matter of telencephalon)",
+  "max_subsurf_level": 1,
+  "tissue_by_name": {
+    "Optic nerve (II)": "NerveCN2",
+    "Optic chiasm": "NerveCN2",
+    "Optic tract": "NerveCN2",
+    "Oculomotor nerve (III)": "NerveCN3",
+    "Trochlear nerve (IV)": "NerveCN4",
+    "Trigeminal nerve (V)": "NerveCN5",
+    "Motor root of trigeminal nerve": "NerveCN5",
+    "Sensory root of trigeminal nerve": "NerveCN5",
+    "Ophthalmic nerve": "NerveCN5V1",
+    "Maxillary nerve": "NerveCN5V2",
+    "Abducens nerve (VI)": "NerveCN6",
+    "Midbrain": "BrainStem",
+    "Pons": "BrainStem",
+    "Adenohypophysis": "Pituitary",
+    "Neurohypophysis": "Pituitary",
+    "Infundibular stalk": "Pituitary",
+    "Sinus of sphenoid bone": "AirCell",
+    "Posterior cells of ethmoid bone": "AirCell"
+  },
+  "concept_names": {
+    "Adenohypophysis": "Anterior pituitary",
+    "Neurohypophysis": "Posterior pituitary"
+  },
+  "output": "assets/models/regions/pituitary-fossa.glb"
+}

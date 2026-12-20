@@ -317,6 +317,60 @@
       "publication_status": "preview-only"
     },
     {
+      "id": "rl-model-cervical-spine",
+      "title": "Rad-Lad cervical spine regional model (GLB)",
+      "type": "derived-3d-model",
+      "role": "derived",
+      "distributed": true,
+      "author": "Rad-Lad (derived from Z-Anatomy / BodyParts3D)",
+      "copyright_holder": "Z-Anatomy contributors and DBCLS; Rad-Lad modifications",
+      "source_url": null,
+      "repository": "this repository",
+      "version": "0.1.0",
+      "doi": null,
+      "licence": "CC-BY-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "Derived from Z-Anatomy (CC BY-SA 4.0) and BodyParts3D (DBCLS, CC BY-SA 2.1 JP). Modified by Rad-Lad. Distributed under CC BY-SA 4.0.",
+      "required_attribution": "Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0; BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan; modified by Rad-Lad",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution",
+        "ShareAlike (this file and any adaptation stay CC BY-SA 4.0)",
+        "Indicate changes"
+      ],
+      "modifications": [
+        "Selected 103 structures (68 kinds, both sides) for the cervical spine (scripts/blender/configs/cervical-spine.json), all by name: occipital bone, C1-C7 and T1, the C2-C3 to C7-T1 discs, spinal ligaments, spinal cord and dura, spinal nerve roots and upper brachial plexus, vertebral, basilar and spinal arteries, vertebral veins, and the deep neck and suboccipital muscles",
+        "Modifiers evaluated (subdivision capped at level 1; curve resolution reduced) and world transforms baked",
+        "Original materials replaced with simple tissue colours",
+        "The long spinal ligaments, spinal cord, dura, nerve roots, spinal ganglia, vertebral veins and anterior spinal artery (one mesh each for the whole spine in the atlas) cut off below T1 (Blender z 1.415 m)",
+        "Exported to GLB (Y-up)"
+      ],
+      "evidence": [
+        "provenance/derived/cervical-spine.json",
+        "scripts/blender/extract_region.py"
+      ],
+      "files": [
+        {
+          "path": "assets/models/regions/cervical-spine.glb",
+          "sha256": "SEE_SIDECAR"
+        }
+      ],
+      "derived_from": [
+        "src-zanatomy-template",
+        "src-bodyparts3d"
+      ],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-09",
+        "reviewer": null,
+        "notes": "No restricted (Dundee inner ear / Cowley kidney) structures in selection. Anatomy, laterality and naming review pending. Both sides; midline structures taken by name to match the TotalSegmentator CT and MRI labels."
+      },
+      "publication_status": "preview-only"
+    },    {
       "id": "rl-model-lumbar-spine",
       "title": "Rad-Lad lumbar spine regional model (GLB)",
       "type": "derived-3d-model",
@@ -1088,6 +1142,61 @@
         "date": "2026-12-16",
         "reviewer": null,
         "notes": "The vestibular and cochlear branches, the vestibular nuclei and the inner ear are left out: they may come from the non-commercial Dundee inner ear model. Anatomy review pending."
+      },
+      "publication_status": "preview-only"
+    },
+    {
+      "id": "rl-model-pituitary-fossa",
+      "title": "Rad-Lad pituitary fossa model: the pituitary gland in the sella turcica with the sphenoid sinus, optic chiasm, cavernous sinuses, internal carotid arteries and nearby cranial nerves (GLB)",
+      "type": "derived-3d-model",
+      "role": "derived",
+      "distributed": true,
+      "author": "Rad-Lad (derived from Z-Anatomy / BodyParts3D)",
+      "copyright_holder": "Z-Anatomy contributors, DBCLS and University of Dundee (CAHID); Rad-Lad modifications",
+      "source_url": null,
+      "repository": "this repository",
+      "version": "0.1.0",
+      "doi": null,
+      "licence": "CC-BY-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "Derived from Z-Anatomy (CC BY-SA 4.0) and BodyParts3D (DBCLS, CC BY-SA 2.1 JP). Cranial nerves: University of Dundee, CAHID (CC BY 4.0). Modified by Rad-Lad. Distributed under CC BY-SA 4.0.",
+      "required_attribution": "Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0; BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan; Cranial Nerves and Foramina - University of Dundee, CAHID - CC BY 4.0; modified by Rad-Lad",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution",
+        "ShareAlike (this file and any adaptation stay CC BY-SA 4.0)",
+        "Indicate changes"
+      ],
+      "modifications": [
+        "Selected 71 structures from Z-Anatomy by name (scripts/blender/configs/pituitary-fossa.json)",
+        "Modifiers evaluated (subdivision capped at level 1) and world transforms baked",
+        "Original materials replaced with simple tissue colours, one colour per cranial nerve as in the cranial nerve model",
+        "Exported to GLB (Y-up); no other geometric editing"
+      ],
+      "evidence": [
+        "provenance/derived/pituitary-fossa.json",
+        "scripts/blender/extract_region.py"
+      ],
+      "files": [
+        {
+          "path": "assets/models/regions/pituitary-fossa.glb",
+          "sha256": "SEE_SIDECAR"
+        }
+      ],
+      "derived_from": [
+        "src-zanatomy-template",
+        "src-bodyparts3d",
+        "x-dundee-cranial-nerves"
+      ],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-21",
+        "reviewer": null,
+        "notes": "The source has no separate pituitary stalk or diaphragma sellae; bony landmarks (clinoid processes, dorsum sellae, tuberculum sellae) are marked in the views from the positions of the source model's own label lines. Anatomy review pending."
       },
       "publication_status": "preview-only"
     },

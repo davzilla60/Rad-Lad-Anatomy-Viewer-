@@ -7251,6 +7251,266 @@
         "The slices are 3.3 mm apart, so the coronal and sagittal planes are blurred; label on the axial plane.",
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
       ]
+    },
+    {
+      "id": "cspine-ct-ts-s0263",
+      "title": "C-spine CT: neck of a 44-year-old man",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s0263",
+      "region": "cervical-spine",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the TotalSegmentator CT studies labelled 'ct spine', 'ct neck' and 'ct polytrauma', 113 have masks for all seven cervical vertebrae. They were compared on how far the neck leans to one side (C1 to C7), on coverage from the skull base to T1, and on the 'no_pathology' label (18 December 2026). s0263 chosen: neck CT of a 44-year-old man, 'no_pathology', the neck within about 1 mm of straight, the skull base and T1 both in view. Rejected: s1220 (already the neck CT, and the neck leans 10 mm), s0642 (C1 cut off by the top of the scan). All TotalSegmentator v2 CTs are resampled to 1.5 mm, so fine bone detail is soft.",
+      "meta": {
+        "study_type": "ct neck",
+        "age": 44,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom definition flash",
+        "kvp": 100,
+        "pathology": "no_pathology (dataset label, not a radiologist review)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "ed9b3c90887ced4a949326b4d55293929a881d44f6e6914c3da637f94fd73e68",
+          "bytes": 6540390,
+          "shape": [171, 171, 161],
+          "spacing_mm": [1.5, 1.5, 1.5],
+          "affine": [[1.5, 0.0, 0.0, -127.75], [0.0, 1.5, 0.0, 23.75], [0.0, 0.0, 1.5, 445.8], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, no scaling)",
+          "start_window": {
+            "width": 2000,
+            "centre": 400
+          },
+          "crop": {
+            "voxels": [[40, 140], [25, 125], [30, 161]],
+            "shape": [100, 100, 131],
+            "start_voxel": [51, 54, 62],
+            "start_note": "Opens on the midline: the sagittal plane runs down the middle of the vertebral bodies, the spinal canal and the spinous processes.",
+            "note": "Cut to the neck: 197 mm from the top of T1 to the skull base, 150 mm across and 150 mm front to back. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "51f5c4b5cb8e2299f399219168a35eb3d2bbebfefb78d937d96be2f8b344aa74",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (the RAS x of the right lateral mass of the atlas is larger than the left)",
+        "field_of_view": "Skull base to T1; C1-C7 complete. The jaw and the upper airway are in view.",
+        "alignment": "The midline of C1 and C7 are within about 1 mm of each other from side to side, so one sagittal slice runs through every vertebra.",
+        "metal": "none seen",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks and the vertebra masks (TotalSegmentator output, model-assisted), and any degenerative change",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "cspine-mri-ts-s0417",
+      "title": "C-spine MRI: sagittal T2 of a 24-year-old man",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0417",
+      "region": "cervical-spine",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the 37 'mri cervical spine' studies in the MRI dataset, ten sagittal T2 scans were compared on the middle slice (18 December 2026). s0417 chosen: 24-year-old man, 3 T (Siemens Prisma), sharp in-plane detail (0.57 mm), the whole cord visible from the brainstem to T3 with bright fluid around it, and young discs that are still bright. Alternatives: s0477 (24 M, 1.5 T), s0428 (38 F), s0564 (35 F). Not used: s0506 and s0107 (small field of view), s0527 (T1).",
+      "meta": {
+        "study_type": "mri cervical spine",
+        "age": 24,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Prisma",
+        "sequence": "T2-weighted (fluid bright).",
+        "slice_thickness_mm": 3,
+        "field_strength_t": 3,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "sagittal",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "9e339ca4ab46d861f61085c80e8ddb407b673569a14966d71588aab2eae7b60e",
+          "bytes": 2577672,
+          "shape": [13, 384, 384],
+          "spacing_mm": [3.6, 0.5729, 0.5729],
+          "affine": [[3.6, 0.0, 0.0, -23.3582], [0.0, 0.5729, -0.0, -100.8564], [0.0, 0.0, 0.5729, -57.9432], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[0, 13], [100, 300], [0, 340]],
+            "shape": [13, 200, 340],
+            "start_voxel": [6, 122, 178],
+            "start_note": "Opens on the midline slice, through the vertebral bodies and the spinal cord. The other slices step out to each side (13 slices, 3.6 mm apart).",
+            "note": "Cut to the neck: from T3 to the brainstem, all 13 slices kept. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "ed0d0edeaccc0853c164a524faeb277e0f04a54edc163627620e5e5a86e28e84",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Midline structures. The slices run from one side to the other; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None.",
+        "field_of_view": "From the brainstem and cerebellum to T3. C1 has no mask; the vertebra and disc masks are single combined masks, split into levels by counting down from C2."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The vertebra levels were counted down from C2 (the dens); confirm the count. The smaller labels (atlas arches, clivus, airway) are marked as probable.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "pituitary-ct-ts-s0855",
+      "title": "Pituitary CT: head CT angiogram of a 55-year-old man",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s0855",
+      "region": "pituitary-fossa",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the 65 'ct angiography head' studies in TotalSegmentator CT v2.0.1, the unused ones labelled 'no_pathology' were compared on the midline slice (21 December 2026). s0855 chosen: 55-year-old man, the whole skull base in view, the sella and sphenoid sinus clearly outlined, and contrast in the arteries, so the internal carotid arteries stand out beside the gland. Not used: s0460 (no contrast in the vessels), s1147, s0526 and s0563 (scans of the neck only), s0706 (the skull base is cut off). All TotalSegmentator v2 CTs are resampled to 1.5 mm, so the sella is only about six voxels across.",
+      "meta": {
+        "study_type": "ct angiography head",
+        "age": 55,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom definition flash",
+        "kvp": 120,
+        "contrast": "Intravenous contrast, arterial phase (CT angiogram).",
+        "pathology": "no_pathology (dataset label, not a radiologist review)",
+        "split": "train"
+      },
+      "exclude_labels": {
+        "prostate": "Segmentation error: a prostate mask placed in the head."
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "059ef31ebd33f7758b40411a58ffea39e5aa64a0dfe7059e248c4c53b48f6526",
+          "bytes": 3602439,
+          "shape": [167, 167, 114],
+          "spacing_mm": [1.5, 1.5, 1.5],
+          "affine": [[1.5, 0.0, 0.0, -124.7559], [0.0, 1.5, 0.0, 51.7441], [0.0, 0.0, 1.5, 259.8], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, no scaling)",
+          "start_window": {
+            "width": 1200,
+            "centre": 300
+          },
+          "crop": {
+            "voxels": [[50, 130], [55, 140], [15, 80]],
+            "shape": [80, 85, 65],
+            "start_voxel": [40, 36, 25],
+            "start_note": "Opens with the crosshair in the pituitary gland: the sagittal plane is the midline and the coronal plane runs through the sella.",
+            "note": "Cut to the skull base around the sella: 120 mm side to side, 128 mm front to back, 98 mm top to bottom. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "1b58f0d4ad7dbdb8ee37cf08fde15f9e5190eae8c7a7902d836f4eff1c145283",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (the RAS x of the right internal carotid artery is larger than the left)",
+        "field_of_view": "Whole head down to C2.",
+        "masks": "No masks are shown: the dataset has no masks for the sella, gland or carotid arteries, and C1 and C2 lie below the crop. A stray \"prostate\" mask in the head is a segmentation error and is left out.",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks (hand-placed from the CT numbers) and the masks (TotalSegmentator output, model-assisted)",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "pituitary-mri-ts-s0407",
+      "title": "Pituitary MRI: 3D T1 of a 32-year-old man",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0407",
+      "region": "pituitary-fossa",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the adult 'mri head' studies in the MRI dataset, six 3D T1 scans with 1 mm voxels were compared on the midline slice (21 December 2026). s0407 chosen: 32-year-old man, sharp, with the whole skull base in view and the carotid arteries bright beside the sella. Alternatives: s0368 (38 F), s0526 (33 F). Not used: the two 'mri hypophyse' studies, which are of children, and the other children's studies.",
+      "meta": {
+        "study_type": "mri head",
+        "age": 32,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Espree",
+        "sequence": "3D T1-weighted gradient echo with inversion (MPRAGE-type), 1 mm voxels.",
+        "field_strength_t": 1.5,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "start_layout": "three",
+          "orientation": "RAS, about 6 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "61f958722871f032d050c57fa16dcfd86311b2862ecd95d2d67aab9e31b935d3",
+          "bytes": 12739425,
+          "shape": [192, 256, 256],
+          "spacing_mm": [1.0, 1.0, 1.0],
+          "affine": [[0.9946, -0.0971, 0.0362, -94.0501], [0.097, 0.9953, 0.0035, -151.1918], [-0.0364, -0.0, 0.9993, -133.8776], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[50, 145], [80, 190], [90, 190]],
+            "shape": [95, 110, 100],
+            "start_voxel": [47, 51, 41],
+            "start_note": "Opens with the three planes crossing in the pituitary gland. This is a 3D scan with 1 mm voxels, so all three planes are equally sharp.",
+            "note": "Cut to the skull base around the sella: 95 mm side to side, 110 mm front to back, 100 mm top to bottom. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "3cdbe001aff2a950158ea9d49e163a51cf40dab894989b4060a376991f9e5aef",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "Not recorded. The carotid arteries are bright, which suggests a contrast injection.",
+        "field_of_view": "Whole head; cut here to the skull base around the sella."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "No masks for the gland, sella or vessels: every label is hand-placed. The sella is only about 10 voxels across.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
     }
   ],
   "annotations": []

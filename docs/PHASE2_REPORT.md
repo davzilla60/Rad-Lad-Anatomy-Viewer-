@@ -699,6 +699,24 @@ limited to what a named reviewer approved.
 - **X-ray:** five films of one normal left hand and wrist by Mikael Häggström (Wikimedia Commons, CC0): `hand-xr-pa-l1` (front view, 32 labels covering every bone of the hand), `hand-xr-lat-l1` (side, 7), `hand-xr-obl-l1` (oblique, 10), `wrist-xr-pa-l1` (front, 18) and `wrist-xr-lat-l1` (side, 7). The download was approved in the chat on 17 December 2026.
 - All labels are AI drafts and have not been checked by a radiologist.
 
+## Step 38: cervical spine (18 December 2026)
+
+- **3D:** `cervical-spine.glb` (103 objects, about 180,000 triangles, 4.1 MB), a new Cervical spine section with both sides. It holds the occipital bone, C1 to T1, the discs, the spinal ligaments, the spinal cord with its roots, dura and ganglia, the roots and trunks of the brachial plexus, the vertebral and basilar arteries, and the deep neck muscles. The long ligaments, the cord and the vertebral veins run the whole length of the spine in the source model, so the build script gained a `trim` option that cuts named meshes at a set height; here they are cut just below T1.
+- **Gaps in the source model:** Z-Anatomy has no alar, transverse or tectorial ligaments, so the ligaments that hold the dens in place are missing. The left iliocostalis colli is also left out: in the source it is an unsided copy that cannot be told apart from the right one by name.
+- **Views:** 15 views: the bones from the side and the front, the atlas and axis from above and from the front, a typical vertebra (C5) from above, the discs, a midline cut, the front ligaments, the spinal cord, the vertebral artery, the brachial plexus roots, the suboccipital muscles, the deep front and back muscles, and a cross-section at C5.
+- **CT:** `cspine-ct-ts-s0263`, a neck CT of a 44-year-old man from TotalSegmentator CT v2.0.1 (35 draft labels on the midline sagittal slice, axial slices through the dens and C5, and a coronal slice through the dens). The neck is within about 1 mm of straight, so one sagittal slice runs through every vertebra.
+- **MRI:** `cspine-mri-ts-s0417`, a sagittal T2 of a 24-year-old man (3 T Prisma) from TotalSegmentator MRI v3.0.0 (18 draft labels on the midline slice). The vertebra and disc masks are combined masks; the levels were counted down from C2.
+- All labels are AI drafts and have not been checked by a radiologist.
+
+## Step 39: pituitary fossa (21 December 2026)
+
+- **3D:** `pituitary-fossa.glb` (71 objects, about 168,000 triangles, 3.9 MB), a new Pituitary fossa section with both sides. It holds the sphenoid bone with its sinus, the clivus, the anterior and posterior pituitary, the hypothalamus, optic nerves, chiasm and tracts, the cavernous and intercavernous sinuses, the internal carotid arteries and circle of Willis, and cranial nerves III, IV, V (with V1 and V2) and VI.
+- **Bony landmarks:** Z-Anatomy has no separate meshes for the parts of the sella. Its label lines (objects ending in `.j`) point at them, so the tip of each line gives the position of the tuberculum sellae, dorsum sellae, clinoid processes, optic canal, foramina rotundum, ovale and spinosum, and the clivus. The source has no separate pituitary stalk or diaphragma sellae; the stalk is marked by its label-line position.
+- **Views:** 9 views: the sella from above, a midline cut, the gland with the hypothalamus, the optic chiasm above the gland, a coronal cut through the gland, the nerves through the cavernous sinus, the arteries (circle of Willis), the venous sinuses, and the sphenoid sinus as the surgical route.
+- **CT:** `pituitary-ct-ts-s0855`, a head CT angiogram of a 55-year-old man from TotalSegmentator CT v2.0.1 (18 draft labels on the midline sagittal, coronal and axial slices through the sella). The labels were placed from the CT numbers: the gland enhances to about 80 to 150 HU between the contrast-filled carotids.
+- **MRI:** `pituitary-mri-ts-s0407`, a 3D T1 scan with 1 mm voxels of a 32-year-old man from TotalSegmentator MRI v3.0.0 (15 draft labels in all three planes). The two 'mri hypophyse' studies in the dataset are of children and were not used.
+- All labels are AI drafts and have not been checked by a radiologist.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

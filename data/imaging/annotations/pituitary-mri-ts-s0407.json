@@ -1,0 +1,662 @@
+{
+  "case": "pituitary-mri-ts-s0407",
+  "grid": {
+    "shape": [
+      95,
+      110,
+      100
+    ],
+    "spacing_mm": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-xv40yokljv",
+      "case": "pituitary-mri-ts-s0407",
+      "series": "mri",
+      "concept": "anterior-pituitary",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 47,
+      "view": {
+        "normal": [
+          0.9946,
+          0.097,
+          0.0364
+        ],
+        "up": [
+          -0.0362,
+          -0.0035,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          5.55,
+          10.93,
+          -6.49
+        ]
+      ],
+      "voxels": [
+        [
+          47.0,
+          51.0,
+          41.0
+        ]
+      ],
+      "text": "Pituitary gland",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable. On this scan the front and back lobes cannot be told apart.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-jchalh6o03",
+      "case": "pituitary-mri-ts-s0407",
+      "series": "mri",
+      "concept": "occipital-bone",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 47,
+      "view": {
+        "normal": [
+          0.9946,
+          0.097,
+          0.0364
+        ],
+        "up": [
+          -0.0362,
+          -0.0035,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          5.5,
+          15.95,
+          -18.49
+        ]
+      ],
+      "voxels": [
+        [
+          47.0,
+          46.0,
+          29.0
+        ]
+      ],
+      "text": "Clivus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Bright fatty marrow on T1.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-d50xolcomi",
+      "case": "pituitary-mri-ts-s0407",
+      "series": "mri",
+      "concept": "sphenoid-sinus",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 47,
+      "view": {
+        "normal": [
+          0.9946,
+          0.097,
+          0.0364
+        ],
+        "up": [
+          -0.0362,
+          -0.0035,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          6.98,
+          0.02,
+          -16.49
+        ]
+      ],
+      "voxels": [
+        [
+          47.0,
+          62.0,
+          31.0
+        ]
+      ],
+      "text": "Sphenoid sinus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Air is black on MRI.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-kjzhjxv17k",
+      "case": "pituitary-mri-ts-s0407",
+      "series": "mri",
+      "concept": "pons",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 47,
+      "view": {
+        "normal": [
+          0.9946,
+          0.097,
+          0.0364
+        ],
+        "up": [
+          -0.0362,
+          -0.0035,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          3.74,
+          29.85,
+          -7.49
+        ]
+      ],
+      "voxels": [
+        [
+          47.0,
+          32.0,
+          40.0
+        ]
+      ],
+      "text": "Pons",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-doya6h3zhy",
+      "case": "pituitary-mri-ts-s0407",
+      "series": "mri",
+      "concept": "optic-chiasm",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 47,
+      "view": {
+        "normal": [
+          0.9946,
+          0.097,
+          0.0364
+        ],
+        "up": [
+          -0.0362,
+          -0.0035,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          5.24,
+          8.89,
+          7.5
+        ]
+      ],
+      "voxels": [
+        [
+          47.0,
+          53.0,
+          55.0
+        ]
+      ],
+      "text": "Optic chiasm",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: just above the gland, separated from it by dark fluid.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-tqjh0xzm3s",
+      "case": "pituitary-mri-ts-s0407",
+      "series": "mri",
+      "concept": "anterior-pituitary",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 51,
+      "view": {
+        "normal": [
+          0.0971,
+          -0.9953,
+          0.0
+        ],
+        "up": [
+          -0.0362,
+          -0.0035,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          5.55,
+          10.93,
+          -6.49
+        ]
+      ],
+      "voxels": [
+        [
+          47.0,
+          51.0,
+          41.0
+        ]
+      ],
+      "text": "Pituitary gland",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable. On this scan the front and back lobes cannot be told apart.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-v5czli8byf",
+      "case": "pituitary-mri-ts-s0407",
+      "series": "mri",
+      "concept": "internal-carotid-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 51,
+      "view": {
+        "normal": [
+          0.0971,
+          -0.9953,
+          0.0
+        ],
+        "up": [
+          -0.0362,
+          -0.0035,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          -5.39,
+          9.87,
+          -6.89
+        ]
+      ],
+      "voxels": [
+        [
+          58.0,
+          51.0,
+          41.0
+        ]
+      ],
+      "text": "Internal carotid artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-z5a6hogv55",
+      "case": "pituitary-mri-ts-s0407",
+      "series": "mri",
+      "concept": "internal-carotid-artery",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 51,
+      "view": {
+        "normal": [
+          0.0971,
+          -0.9953,
+          0.0
+        ],
+        "up": [
+          -0.0362,
+          -0.0035,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          17.45,
+          12.1,
+          -5.06
+        ]
+      ],
+      "voxels": [
+        [
+          35.0,
+          51.0,
+          42.0
+        ]
+      ],
+      "text": "Internal carotid artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-nt11e959i6",
+      "case": "pituitary-mri-ts-s0407",
+      "series": "mri",
+      "concept": "cavernous-sinus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 51,
+      "view": {
+        "normal": [
+          0.0971,
+          -0.9953,
+          0.0
+        ],
+        "up": [
+          -0.0362,
+          -0.0035,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          -9.26,
+          9.49,
+          -10.04
+        ]
+      ],
+      "voxels": [
+        [
+          62.0,
+          51.0,
+          38.0
+        ]
+      ],
+      "text": "Cavernous sinus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-pi2zjos9hr",
+      "case": "pituitary-mri-ts-s0407",
+      "series": "mri",
+      "concept": "cavernous-sinus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 51,
+      "view": {
+        "normal": [
+          0.0971,
+          -0.9953,
+          0.0
+        ],
+        "up": [
+          -0.0362,
+          -0.0035,
+          0.9993
+        ]
+      },
+      "points": [
+        [
+          21.54,
+          12.49,
+          -7.91
+        ]
+      ],
+      "voxels": [
+        [
+          31.0,
+          51.0,
+          39.0
+        ]
+      ],
+      "text": "Cavernous sinus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-yyw8n9fl2l",
+      "case": "pituitary-mri-ts-s0407",
+      "series": "mri",
+      "concept": "anterior-pituitary",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 58,
+      "view": {
+        "normal": [
+          0.0362,
+          0.0035,
+          -0.9993
+        ],
+        "up": [
+          0.0971,
+          -0.9953,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          5.45,
+          11.93,
+          -6.49
+        ]
+      ],
+      "voxels": [
+        [
+          47.0,
+          50.0,
+          41.0
+        ]
+      ],
+      "text": "Pituitary gland",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable. On this scan the front and back lobes cannot be told apart.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-3a2q0ce98o",
+      "case": "pituitary-mri-ts-s0407",
+      "series": "mri",
+      "concept": "internal-carotid-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 58,
+      "view": {
+        "normal": [
+          0.0362,
+          0.0035,
+          -0.9993
+        ],
+        "up": [
+          0.0971,
+          -0.9953,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -5.39,
+          9.87,
+          -6.89
+        ]
+      ],
+      "voxels": [
+        [
+          58.0,
+          51.0,
+          41.0
+        ]
+      ],
+      "text": "Internal carotid artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-zzdvjtpjvd",
+      "case": "pituitary-mri-ts-s0407",
+      "series": "mri",
+      "concept": "internal-carotid-artery",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 58,
+      "view": {
+        "normal": [
+          0.0362,
+          0.0035,
+          -0.9993
+        ],
+        "up": [
+          0.0971,
+          -0.9953,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          17.39,
+          13.09,
+          -6.06
+        ]
+      ],
+      "voxels": [
+        [
+          35.0,
+          50.0,
+          41.0
+        ]
+      ],
+      "text": "Internal carotid artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-q43cp4pp44",
+      "case": "pituitary-mri-ts-s0407",
+      "series": "mri",
+      "concept": "sphenoid-sinus",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 58,
+      "view": {
+        "normal": [
+          0.0362,
+          0.0035,
+          -0.9993
+        ],
+        "up": [
+          0.0971,
+          -0.9953,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          6.91,
+          -3.0,
+          -6.49
+        ]
+      ],
+      "voxels": [
+        [
+          47.0,
+          65.0,
+          41.0
+        ]
+      ],
+      "text": "Sphenoid sinus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-9hfqevif4p",
+      "case": "pituitary-mri-ts-s0407",
+      "series": "mri",
+      "concept": "pons",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 58,
+      "view": {
+        "normal": [
+          0.0362,
+          0.0035,
+          -0.9993
+        ],
+        "up": [
+          0.0971,
+          -0.9953,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          3.7,
+          29.84,
+          -6.49
+        ]
+      ],
+      "voxels": [
+        [
+          47.0,
+          32.0,
+          41.0
+        ]
+      ],
+      "text": "Pons",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    }
+  ]
+}
