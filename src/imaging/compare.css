@@ -1,0 +1,20 @@
+/* Compare view (compare.html): two scans of one region side by side. Development only, like the imaging page. */
+#compare-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 8px 14px; background: var(--panel); border-bottom: 1px solid var(--line); }
+#compare-bar select { max-width: 30ch; padding: 3px 4px; }
+#compare-bar .pick { display: flex; align-items: center; gap: 6px; font-size: .9rem; }
+#compare-bar .structs { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 4px; max-height: 5.6em; overflow: auto; }
+#compare-bar .structs .lead { font-size: .85rem; color: var(--ink-soft); margin-right: 4px; }
+.chip { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 1px 9px; font-size: .82rem; min-height: 0; cursor: pointer; }
+.chip:hover { border-color: var(--olive); }
+.chip.on { background: var(--olive); color: #fff; border-color: var(--olive); }
+#compare-main { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 4px; background: #333; min-height: 0; }
+.cmp-pane { display: flex; flex-direction: column; min-width: 0; min-height: 0; background: #000; }
+.cmp-head { display: flex; align-items: baseline; gap: 8px; padding: 4px 10px; background: #1d1d1d; color: #eee; font-size: .85rem; }
+.cmp-head .badge { font-weight: 700; padding: 0 6px; border-radius: 4px; background: var(--olive); color: #fff; }
+.cmp-head .badge.mri { background: #3d6fa8; }
+.cmp-head .note { color: #ffd84d; }
+.cmp-head a { color: #b9d7ff; margin-left: auto; white-space: nowrap; }
+.cmp-pane iframe { flex: 1; width: 100%; border: 0; min-height: 0; background: #000; }
+@media (max-width: 900px) { #compare-main { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; } }
+/* Phones: each scan gets most of the screen and the page scrolls. */
+@media (max-width: 560px) { #compare-main { flex: none; grid-template-rows: 82vh 82vh; } #compare-bar .structs { max-height: 4.2em; } }

@@ -717,6 +717,22 @@ limited to what a named reviewer approved.
 - **MRI:** `pituitary-mri-ts-s0407`, a 3D T1 scan with 1 mm voxels of a 32-year-old man from TotalSegmentator MRI v3.0.0 (15 draft labels in all three planes). The two 'mri hypophyse' studies in the dataset are of children and were not used.
 - All labels are AI drafts and have not been checked by a radiologist.
 
+## Step 40: compare view (21 December 2026)
+
+- **Compare view:** a new development page, `compare.html`, shows two scans of one region side by side, usually the
+  CT next to the MRI. Any region with two or more scans gets it automatically (21 regions today; the dental region
+  has one scan, so it shows a short message instead). It opens from a new Compare tile in the viewing-mode switch,
+  a link on each scan page, and a link in the body page's region summary.
+- Each side keeps its own plane, slice, window and label controls; either side can be changed to any other scan of
+  the region, and the sides can be swapped.
+- The scans are different patients, so they are linked by structure, not slice: choosing a structure on one side,
+  or a chip in the bar of structures labelled on both, moves the other side to the same structure. If it is not
+  labelled there, that side says so.
+- Also fixed: opening a scan with a structure that has a hand annotation but no mask now goes to the annotation
+  instead of saying the structure is not labelled.
+- Checked in the browser on all 21 regions (both sides load), on the pituitary fossa and ankle in both directions,
+  and at phone width. See `src/imaging/README.md`.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

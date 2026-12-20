@@ -36,6 +36,8 @@ export class AnnotationPanel {
     private caseInfo: { id: string; series: string; grid: AnnotationFile["grid"] },
     /** Called when the structure changes, so the page can enable or disable the drawing tools. */
     private onStructure: (s: StructureChoice | null) => void,
+    /** Called when the user goes to an annotation from the list (the compare view follows it in the other scan). */
+    private onGoTo?: (concept: string, side: "left" | "right" | null) => void,
   ) {}
 
   async init() {
@@ -58,6 +60,21 @@ export class AnnotationPanel {
   }
 
   getStructure() { return this.structure; }
+
+  /** Go to the annotation for a structure, the same side first, then midline. False when there is none. */
+  async goToStructure(concept: string, side: "left" | "right" | null): Promise<boolean> {
+    const rank = (s: string | null) => (side && s === side ? 0 : s === null ? 1 : 2);
+    const hit = [...this.records.entries()].filter(([, r]) => r.concept === concept)
+      .sort((a, b) => rank(a[1].side) - rank(b[1].side) || a[1].created.localeCompare(b[1].created))[0];
+    if (!hit) return false;
+    const [uid, r] = hit;
+    const centre = r.points.reduce((a, p) => [a[0] + p[0] / r.points.length, a[1] + p[1] / r.points.length, a[2] + p[2] / r.points.length], [0, 0, 0] as Vec3);
+    await this.viewer.goTo(centre, r.plane as Plane);
+    this.viewer.selectAnnotation(uid);
+    this.selected = uid;
+    this.renderList();
+    return true;
+  }
 
   /** Set the structure for the next annotations (e.g. from a label row on the page). */
   setStructure(concept: string, side: "left" | "right" | null) {
@@ -211,7 +228,7 @@ export class AnnotationPanel {
           h("span", { class: "small muted" }, ` ${KIND_NAMES[r.kind]} · ${r.plane} ${r.slice + 1}`)),
         h("div", { class: "btn-row" },
           sel,
-          h("button", { type: "button", onclick: async () => { await this.viewer.goTo(centre, r.plane as Plane); this.viewer.selectAnnotation(uid); this.selected = uid; this.renderList(); } }, "Go to"),
+          h("button", { type: "button", onclick: async () => { await this.viewer.goTo(centre, r.plane as Plane); this.viewer.selectAnnotation(uid); this.selected = uid; this.renderList(); this.onGoTo?.(r.concept, r.side); } }, "Go to"),
           h("button", { type: "button", onclick: () => this.remove(uid) }, "Delete")),
         r.reviewer ? h("div", { class: "small muted" }, `${STATUS_NAMES[r.review_status]} by ${r.reviewer}, ${r.reviewed?.slice(0, 10)}`) : null,
       ));

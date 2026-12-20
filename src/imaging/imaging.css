@@ -66,3 +66,15 @@ fieldset.issues label.row { margin: 2px 0; }
 .mask-mark.accepted { color: #1b7f3b; }
 .mask-mark.needs_correction { color: #a35a00; }
 .mask-mark.rejected, .mask-mark.stale { color: #b3261e; }
+/* One pane of the compare view (compare.html): no page chrome or case panel, narrower controls. After the
+   narrow-screen rule on purpose: a half-width pane must keep the side-by-side layout. */
+body.compare-pane #preview-banner, body.compare-pane .topbar, body.compare-pane #info { display: none; }
+body.compare-pane .imaging-main { grid-template-columns: 190px 1fr; grid-template-rows: none; }
+body.compare-pane #ct-stage { grid-row: auto; }
+body.compare-pane .imaging-main > aside { padding: 6px 8px; font-size: .88rem; }
+.compare-link { font-weight: 600; }
+@media (max-width: 560px) {
+  body.compare-pane .imaging-main { grid-template-columns: 1fr; grid-template-rows: minmax(0, 1fr) 34%; }
+  body.compare-pane #ct-stage { grid-row: 1; }
+  body.compare-pane #controls { grid-row: 2; border-right: 0; border-top: 1px solid var(--line); }
+}

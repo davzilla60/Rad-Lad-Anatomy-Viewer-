@@ -13,6 +13,8 @@ export interface LearnerHooks {
   atlasHref(concept: string, side: string | null): string;
   /** Highlight a label row on the page. */
   highlight(value: number): void;
+  /** The user went to a structure from the list (the compare view follows it in the other scan). */
+  picked?(concept: string, side: string | null): void;
 }
 
 const KIND_NAMES = { landmark: "Landmark", arrow: "Arrow", outline: "Outline" } as const;
@@ -89,7 +91,7 @@ export class LearnerPanel {
           h("span", { class: "small muted" }, ` ${KIND_NAMES[a.kind]} · ${a.plane} ${a.slice + 1}`)),
         a.notes ? h("div", { class: "small" }, a.notes) : null,
         h("div", { class: "btn-row" },
-          h("button", { type: "button", onclick: () => this.goToAnnotation(a) }, "Go to"),
+          h("button", { type: "button", onclick: async () => { await this.goToAnnotation(a); this.hooks.picked?.(a.concept, a.side); } }, "Go to"),
           atlas(a.concept, a.side)),
         byWho(a.reviewer, a.reviewed));
       this.items.set(a.id, li);
@@ -98,7 +100,7 @@ export class LearnerPanel {
     const maskList = h("ul", { class: "ann-list" }, masks.map((m) => h("li", {},
       h("strong", {}, this.maskNames.get(m.label_value) ?? m.label),
       h("div", { class: "btn-row" },
-        h("button", { type: "button", onclick: async () => { await this.viewer.jumpToLabel(m.label_value); this.hooks.highlight(m.label_value); } }, "Go to"),
+        h("button", { type: "button", onclick: async () => { await this.viewer.jumpToLabel(m.label_value); this.hooks.highlight(m.label_value); if (m.concepts[0]) this.hooks.picked?.(m.concepts[0], m.side); } }, "Go to"),
         m.concepts[0] ? atlas(m.concepts[0], m.side) : null),
       byWho(m.reviewer, m.reviewed))));
 

@@ -89,11 +89,29 @@ The function rewrites each slice's metadata after loading. Checked on all three 
 patient-space point equals the NIfTI affine applied to its voxel index (to 0.01 mm) and lies on the right mask, and
 each mask's slice range matches the label file. The CT's slice ranges are unchanged.
 
+## Compare view
+
+`compare.html?region=<id>&left=<case>&right=<case>[&structure=<concept>][&side=left|right][&learner=1]` shows two
+scans of a region side by side, usually a CT next to an MRI. Every region with two or more registered scans in
+`data/imaging/datasets.json` gets it, with nothing set per region: the Compare tile in the viewing-mode switch, the
+"Compare side by side" link under "Other scans of this region", and a link in the body page's region summary all
+open it. With no `left`/`right` it opens the region's CT next to its MRI (the same side first), else its first two
+scans.
+
+- Each side is the normal imaging page in a frame (`imaging.html?dataset=<case>&compare=1`), with its own plane,
+  slice, window and label controls. In compare mode the page hides its header and case panel.
+- The two scans are different patients, so they are linked by structure, not by slice. Going to a structure on
+  one side (a label name, or "Go to" on an annotation) sends its concept and side to the other side, which goes to
+  the same structure if it is labelled there: an annotation first, then a mask, the same side first. The bar
+  above lists the structures labelled on both scans; a structure labelled on different sides of the body (a right
+  ankle CT and a left ankle MRI) is listed once, without a side.
+- The frames and the compare page exchange messages only with each other, on the same origin.
+- On phones each scan opens in a single plane and the controls sit below the image.
+
 ## Not done yet
 
-Measurement tools, mask correction (the editor records what is wrong but cannot repaint a mask), DICOM loading, CT and
-MRI side by side, and a mobile layout pass (on narrow
-screens the three planes are small).
+Measurement tools, mask correction (the editor records what is wrong but cannot repaint a mask), DICOM loading, and
+a mobile layout pass for the single-scan page (on narrow screens the three planes are small).
 
 ## Annotation editor (spec 5.4, first version)
 

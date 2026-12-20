@@ -168,6 +168,10 @@ export class HubPage {
             s.side && s.side !== "unknown" ? h("span", { class: "muted small" }, ` · ${s.side === "both" ? "both sides" : `${s.side} side`}`) : "",
           ))),
         )),
+        // Two or more CT/MRI scans: the compare view (any region, nothing set per region).
+        scans.filter((s) => s.kind !== "xray").length > 1
+          ? h("p", { class: "small" }, h("a", { href: `./compare.html?region=${encodeURIComponent(region.id)}` }, "Compare two scans side by side ↗"))
+          : "",
       ));
     }
     // Other regions with something to see, so the summary leads on around the body.

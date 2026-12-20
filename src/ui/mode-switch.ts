@@ -7,7 +7,7 @@ import radiographs from "../../data/imaging/radiographs.json";
 import regions from "../../data/regions/regions.json";
 import { h } from "./dom";
 
-export type ViewMode = "3d" | "xray" | "ct" | "mri";
+export type ViewMode = "3d" | "xray" | "ct" | "mri" | "compare";
 export interface ModeContext {
   region?: string;
   structure?: string;
@@ -18,11 +18,13 @@ export interface ModeContext {
   lock?: boolean;
 }
 
-const MODES: { id: ViewMode; short: string; name: string; modality?: string }[] = [
+const MODES: { id: ViewMode; short: string; name: string; word?: string; modality?: string }[] = [
   { id: "3d", short: "3D", name: "3D model" },
   { id: "xray", short: "X-ray", name: "X-ray" },
   { id: "ct", short: "CT", name: "CT scan", modality: "CT" },
   { id: "mri", short: "MRI", name: "MRI scan", modality: "MRI" },
+  // Two scans of the region side by side (CT next to MRI where both exist). Offered for any region with two scans.
+  { id: "compare", short: "Compare", name: "two scans side by side", word: " scans" },
 ];
 
 // Icons: 24 x 24, drawn with the current text colour. Built with createElementNS (no innerHTML, see dom.ts).
@@ -53,6 +55,14 @@ const ICONS: Record<ViewMode, Shape[]> = {
     ["rect", { x: 2.6, y: 3.4, width: 18.8, height: 14.6, rx: 3.2 }],
     ["circle", { cx: 12, cy: 10.7, r: 4.3 }],
     ["path", { d: "M5.4 7.6c-1 2-1 4.2 0 6.2M18.6 7.6c1 2 1 4.2 0 6.2M6.5 21h11M12 18v3" }],
+  ],
+  // Compare: two scan panels side by side with a link between them.
+  compare: [
+    ["rect", { x: 2.4, y: 4, width: 8.2, height: 13.6, rx: 1.8 }],
+    ["rect", { x: 13.4, y: 4, width: 8.2, height: 13.6, rx: 1.8 }],
+    ["circle", { cx: 6.5, cy: 10.8, r: 2.2, fill: "currentColor", "fill-opacity": 0.35 }],
+    ["circle", { cx: 17.5, cy: 10.8, r: 2.2, fill: "currentColor", "fill-opacity": 0.35 }],
+    ["path", { d: "M6.5 20.6h11M10.6 10.8h2.8" }],
   ],
 };
 function icon(mode: ViewMode): SVGSVGElement {
@@ -106,6 +116,34 @@ export function regionImaging(region: string, lock = false): { kind: "xray" | "c
   return [...xr, ...scans.filter((s) => s.kind === "ct"), ...scans.filter((s) => s.kind === "mri")];
 }
 
+
+/**
+ * The two scans a region opens with in the compare view: a CT next to an MRI where the region has both (same side
+ * first), otherwise its first two scans. Null when the region has fewer than two scans.
+ */
+export function comparePair(region: string | undefined, side?: string | null): [Case, Case] | null {
+  if (!region) return null;
+  const cases = (registry.cases as Case[]).filter((c) => c.region === region);
+  if (cases.length < 2) return null;
+  const ct = caseFor("CT", region, side), mri = caseFor("MRI", region, side);
+  if (ct && mri) return [ct, mri];
+  const fits = (c: Case) => !side || c.side === side || c.side === "both";
+  const sorted = [...cases.filter(fits), ...cases.filter((c) => !fits(c))];
+  return [sorted[0], sorted[1]];
+}
+
+/** Link to the compare view of a region, keeping the structure, side and learner view. */
+export function compareHref(region: string | undefined, ctx: { structure?: string; side?: string | null; learner?: boolean; lock?: boolean; left?: string; right?: string } = {}): string | null {
+  const pair = comparePair(region, ctx.side);
+  if (!pair || !region) return null;
+  const q = new URLSearchParams({ region, left: ctx.left ?? pair[0].id, right: ctx.right ?? pair[1].id });
+  if (ctx.structure) q.set("structure", ctx.structure);
+  if (ctx.structure && ctx.side) q.set("side", ctx.side);
+  if (ctx.learner) q.set("learner", "1");
+  if (ctx.lock) q.set("lock", "1");
+  return `./compare.html?${q}`;
+}
+
 /** A region the 3D atlas can open (available, or available in preview builds, which is what the dev server runs). */
 function has3d(region: string | undefined) {
   const r = (regions.regions as { id: string; status: string; preview_status?: string; viewer?: unknown }[]).find((x) => x.id === region);
@@ -122,6 +160,7 @@ function hrefFor(mode: (typeof MODES)[number], ctx: ModeContext): string | null 
     if (ctx.region && ctx.lock) q.set("lock", "1");
     return `./${q.size ? `?${q}` : ""}`;
   }
+  if (mode.id === "compare") return compareHref(ctx.region, ctx);
   if (mode.id === "xray") {
     const x = xrayFor(ctx.region, ctx.side);
     if (!x) return null;
@@ -156,7 +195,7 @@ export function lockBrandLink(region: string | undefined) {
 export function modeSwitch(active: ViewMode, getContext: () => ModeContext): HTMLElement & { refresh(): void } {
   const links = MODES.map((m) => {
     const a = h("a", { class: "mode-tile", "data-mode": m.id },
-      h("span", { class: "mode-icon" }), h("span", { class: "mode-text" }, h("span", { class: "mode-short" }, m.short), h("span", { class: "mode-word" }, " Anatomy")));
+      h("span", { class: "mode-icon" }), h("span", { class: "mode-text" }, h("span", { class: "mode-short" }, m.short), h("span", { class: "mode-word" }, m.word ?? " Anatomy")));
     a.querySelector(".mode-icon")!.append(icon(m.id));
     return { m, a };
   });
@@ -183,9 +222,9 @@ export function modeSwitch(active: ViewMode, getContext: () => ModeContext): HTM
       const what = ctx.structure ? ` (${words(ctx.structure)}${ctx.side ? `, ${ctx.side}` : ""})` : ctx.region ? ` (${words(ctx.region)})` : "";
       const why = isActive ? "You are here"
         : href ? `Open the ${m.name}${what}`
-          : ctx.region ? (m.id === "3d" ? `No 3D model of the ${words(ctx.region)} yet` : `No ${m.short} ${m.id === "xray" ? "image" : "scan"} of the ${words(ctx.region)} yet`) : `Choose a region first`;
+          : ctx.region ? (m.id === "3d" ? `No 3D model of the ${words(ctx.region)} yet` : m.id === "compare" ? `The ${words(ctx.region)} needs two scans to compare` : `No ${m.short} ${m.id === "xray" ? "image" : "scan"} of the ${words(ctx.region)} yet`) : `Choose a region first`;
       a.title = why;
-      a.setAttribute("aria-label", `${m.short} Anatomy${isActive ? " (current)" : href ? "" : ` – unavailable: ${why}`}`);
+      a.setAttribute("aria-label", `${m.short}${m.word ?? " Anatomy"}${isActive ? " (current)" : href ? "" : ` – unavailable: ${why}`}`);
     }
   };
   // Keep the links current right before they are used; the page may have changed region or structure since.

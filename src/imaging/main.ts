@@ -2,9 +2,10 @@
 // its local export (local/imaging/<case>/, written by scripts/imaging/export_case.py and served only by the dev
 // server). Production builds do not include this page or the data: the source is not cleared for publication.
 //
-// URL: imaging.html?dataset=<case id>&layout=three|single&plane=axial|coronal|sagittal&slice=<n>[&learner=1]
+// URL: imaging.html?dataset=<case id>&layout=three|single&plane=axial|coronal|sagittal&slice=<n>[&learner=1][&compare=1]
 //   plane = the active plane (the one shown in the single layout); slice = its slice.
 //   learner=1: the learner view (only reviewed annotations and accepted masks, read-only); otherwise the editor.
+//   compare=1: one pane of the compare view (compare.html), see compare.ts.
 import "../styles.css";
 import "./imaging.css";
 import registry from "../../data/imaging/datasets.json";
@@ -13,7 +14,7 @@ import { parseUrlState } from "../core/url-state";
 import { clear, h } from "../ui/dom";
 import type { CtViewer, Layout, Plane } from "./ct-viewer";
 import { VesselOverlay, loadVessels, type VesselDoc } from "./vessel-overlay";
-import { lockBrandLink, modeSwitch } from "../ui/mode-switch";
+import { compareHref, lockBrandLink, modeSwitch } from "../ui/mode-switch";
 
 interface LabelRow {
   value: number;
@@ -80,6 +81,32 @@ function labelName(r: LabelRow): string {
 const $ = (id: string) => document.getElementById(id)!;
 /** The structure the user is on (from the link, then the last label chosen); the mode switch carries it across. */
 let current: { structure?: string; side: string | null } = { side: null };
+
+/**
+ * Inside the compare view (compare.html shows two of these pages side by side): the page chrome and the case panel
+ * are hidden, and the structure the user goes to is passed to the other pane through the parent page. Messages go
+ * only to and from the parent page on the same origin.
+ */
+const inCompare = new URLSearchParams(location.search).get("compare") === "1" && window.parent !== window;
+function announce(concept: string | undefined, side: string | null) {
+  if (inCompare && concept) window.parent.postMessage({ type: "radlad:compare-picked", concept, side }, location.origin);
+}
+/** Go to a structure on this scan (annotation first, then mask); set once the viewer is ready. */
+let seek: ((concept: string, side: "left" | "right" | null) => Promise<boolean>) | null = null;
+if (inCompare) {
+  document.body.classList.add("compare-pane");
+  window.addEventListener("message", async (e: MessageEvent) => {
+    if (e.source !== window.parent || e.origin !== location.origin) return;
+    const d = e.data as { type?: string; concept?: unknown; side?: unknown };
+    if (!d || d.type !== "radlad:compare-goto" || typeof d.concept !== "string" || !seek) return;
+    const side = d.side === "left" || d.side === "right" ? d.side : null;
+    current = { structure: d.concept, side };
+    const ok = await seek(d.concept, side);
+    $("status").textContent = ok ? "" : `${words(d.concept)} is not labelled on this scan.`;
+    if (!ok) setTimeout(() => { if ($("status").textContent?.includes(words(d.concept as string))) $("status").textContent = ""; }, 4000);
+    window.parent.postMessage({ type: "radlad:compare-result", concept: d.concept, ok }, location.origin);
+  });
+}
 
 async function main() {
   const { state, warnings } = parseUrlState(location.search);
@@ -170,7 +197,22 @@ async function main() {
   const loaded = await loadVessels(rec.id);
   const vessels = loaded && { ...loaded, vessels: loaded.vessels.filter((v) => !learner || v.review_status === "reviewed") };
   const ui = buildControls(viewer, exp, rec.region, PLANE_COLOURS, hooks, acquiredOnly ? planeLinks(rec, acquired!) : null, vessels, opening.start_masks !== false);
-  if (learner) { await startLearnerView(viewer, rec, exp, ui, state.structure, state.side ?? null); return; }
+  // Masks: the label that carries the concept, the same side first.
+  const seekMask = async (concept: string, side: string | null) => {
+    const r = exp.table.filter((x) => x.targets.some((t) => t.concept === concept))
+      .sort((a, b) => Number(b.side === side) - Number(a.side === side))[0];
+    if (!r) return false;
+    await viewer.jumpToLabel(r.value);
+    ui.highlight(r.value);
+    return true;
+  };
+  const ready = () => { if (inCompare) window.parent.postMessage({ type: "radlad:compare-ready", case: rec.id }, location.origin); };
+  if (learner) {
+    const lp = await startLearnerView(viewer, rec, exp, ui, state.structure, state.side ?? null);
+    seek = async (c, s) => (await lp.goToStructure(c, s)) || seekMask(c, s);
+    ready();
+    return;
+  }
   if (wanted) { await viewer.jumpToLabel(wanted.value); ui.highlight(wanted.value); }
 
   // Annotation editor (spec 5.4), dev only like the rest of this page.
@@ -178,11 +220,13 @@ async function main() {
   const { AnnotationPanel } = await import("./annotation-panel");
   const panel = new AnnotationPanel($("annotations"), viewer,
     { id: rec.id, series: ct.id, grid: { shape: (ct.crop?.shape ?? ct.shape) as [number, number, number], spacing_mm: ct.spacing_mm as [number, number, number] } },
-    (s) => ui.setAnnotating(!!s));
+    (s) => ui.setAnnotating(!!s), (c, s) => { current = { structure: c, side: s }; announce(c, s); });
   hooks.pickStructure = (concept, side) => panel.setStructure(concept, side);
   await panel.init();
   // Arriving from the 3D atlas: that structure is ready to annotate.
   if (state.structure) panel.setStructure(state.structure, state.side ?? null);
+  // No mask for it, but a hand annotation: go there instead.
+  if (state.structure && !wanted && state.slice === undefined && await panel.goToStructure(state.structure, state.side ?? null)) status.textContent = "";
 
   // Mask review (spec 5.4 step 3): a decision for each TotalSegmentator label.
   const { MaskReviewPanel } = await import("./mask-review-panel");
@@ -192,6 +236,8 @@ async function main() {
   hooks.pickLabel = (value) => masks.select(value, false);
   await masks.init();
   if (wanted) await masks.select(wanted.value, false);
+  seek = async (c, s) => (await panel.goToStructure(c, s)) || seekMask(c, s);
+  ready();
 
   const preview = h("a", { href: "#" }, "Preview the learner view") as HTMLAnchorElement;
   preview.addEventListener("click", () => { const q = new URLSearchParams(location.search); q.set("learner", "1"); preview.href = `?${q}`; });
@@ -211,11 +257,13 @@ async function startLearnerView(
   editor.delete("learner");
   const panel = new LearnerPanel($("annotations"), viewer, rc,
     new Map(exp.table.map((r) => [r.value, labelName(r)])), `?${editor}`,
-    { atlasHref: (c, s) => atlasHref(rec.region, c, s), highlight: (v) => ui.highlight(v) });
+    { atlasHref: (c, s) => atlasHref(rec.region, c, s), highlight: (v) => ui.highlight(v),
+      picked: (c, s) => { current = { structure: c, side: s }; announce(c, s); } });
   await panel.init();
-  if (structure && !(await panel.goToStructure(structure, side))) {
-    $("status").textContent = `Nothing has been reviewed for "${words(structure)}" on this scan yet.`;
+  if (structure) {
+    $("status").textContent = (await panel.goToStructure(structure, side)) ? "" : `Nothing has been reviewed for "${words(structure)}" on this scan yet.`;
   }
+  return panel;
 }
 
 interface Hooks {
@@ -339,6 +387,7 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
       h("span", { class: "swatch", style: `background: rgb(${r.colour.join(",")})` }),
       h("button", { type: "button", class: "link", title: "Go to this structure", onclick: async () => {
         current = { structure: concepts[0] ?? r.targets[0]?.concept, side: r.side };
+        announce(current.structure, r.side);
         if (concepts[0]) hooks.pickStructure?.(concepts[0], r.side);
         hooks.pickLabel?.(r.value);
         await viewer.jumpToLabel(r.value);
@@ -574,8 +623,15 @@ function otherScans(rec: (typeof registry.cases)[number]) {
   const others = registry.cases.filter((c) => c.region === rec.region && c.id !== rec.id);
   if (!others.length) return null;
   const here = new URLSearchParams(location.search);
+  // Compare: this scan on the left, and the region's other modality (or its next scan) on the right.
+  const modality = (c: typeof rec) => registry.datasets.find((d) => d.id === c.dataset)?.modality;
+  const partner = others.find((c) => modality(c) !== modality(rec)) ?? others[0];
+  const cmp = compareHref(rec.region, {
+    left: rec.id, right: partner.id, structure: current.structure, side: current.side, learner: here.get("learner") === "1",
+  });
   return h("div", {},
     h("h3", {}, "Other scans of this region"),
+    cmp ? h("p", { class: "small" }, h("a", { class: "compare-link", href: cmp }, "Compare side by side ↗"), " · this scan next to another, linked by structure") : null,
     h("ul", { class: "small" }, others.map((c) => {
       const ds = registry.datasets.find((d) => d.id === c.dataset);
       const img = c.series.find((s) => s.modality !== "SEG") as { acquisition_plane?: string };
