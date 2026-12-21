@@ -1,5 +1,7 @@
 /* Compare view (compare.html): two scans of one region side by side. Development only, like the imaging page. */
 #compare-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 8px 14px; background: var(--panel); border-bottom: 1px solid var(--line); }
+#compare-bar .variant-switch { margin: 0; }
+#compare-bar .versions:empty { display: none; }
 #compare-bar select { max-width: 30ch; padding: 3px 4px; }
 #compare-bar .pick { display: flex; align-items: center; gap: 6px; font-size: .9rem; }
 #compare-bar .structs { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 4px; max-height: 5.6em; overflow: auto; }

@@ -10157,6 +10157,836 @@
       "outstanding": [
         "Named reviewer: label positions"
       ]
+    },
+    {
+      "id": "pelvis-xr-ap-male-1",
+      "region": "pelvis",
+      "side": "both",
+      "view": "AP pelvis (male)",
+      "view_note": "Front view of the whole pelvis, from the iliac crests to below the lesser trochanters. An 'R' marker is on the viewer's left, the patient's right. The same image as hip-xr-ap-pelvis-r1 in Hip, labelled here for the pelvis.",
+      "side_basis": "Both sides on one film. The 'R' side marker on the image confirms the patient's right is on the viewer's left; paired labels carry their own side.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 12 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC BY-SA 3.0 (Creative Commons Attribution-ShareAlike 3.0 Unported); also offered under GFDL 1.2+",
+        "rights_status": "attribution and share-alike required (licence checked on the file page 12 December 2026)",
+        "basis": "Commons file page: own work by Nevit Dilmen, dual-licensed CC BY-SA 3.0 Unported and GFDL 1.2 or later, uploaded 21 December 2011.",
+        "note": "Downloaded 12 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: a medical X-ray image, may not be to scale; no age, sex or history given. Appears to be an adult (no open growth plates) with no metal. A 4 cm scale bar is burnt into the right edge; no patient details are visible. The patient is taken to be male from the outline of the external genitalia on the film; the source page does not give the sex.",
+        "url": "https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_TTY07_nevit.jpg",
+        "author": "Nevit Dilmen (Wikimedia Commons user, own work)",
+        "attribution": "Required. Credit: © Nevit Dilmen, \"Medical X-Ray imaging TTY07 nevit.jpg\", Wikimedia Commons, 2011, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Adaptations must be shared under the same licence."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "7e6a4bacf0ac999f101877a2144f4c1a895544c7b98f6059d0cd6882b83f33c1",
+        "bytes": 1156799,
+        "width": 2486,
+        "height": 2035,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 22 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "iliac-crest-right",
+          "name": "Iliac crest (right)",
+          "concept": "hip-bone",
+          "point": [
+            408,
+            75
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "iliac-crest-left",
+          "name": "Iliac crest (left)",
+          "concept": "hip-bone",
+          "point": [
+            1883,
+            107
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "ilium-right",
+          "name": "Ilium, wing (right)",
+          "concept": "hip-bone",
+          "point": [
+            533,
+            444
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "ilium-left",
+          "name": "Ilium, wing (left)",
+          "concept": "hip-bone",
+          "point": [
+            1776,
+            444
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "asis-right",
+          "name": "ASIS (right)",
+          "concept": "hip-bone",
+          "point": [
+            264,
+            566
+          ],
+          "confidence": "probable",
+          "side": "right",
+          "note": "Anterior superior iliac spine."
+        },
+        {
+          "id": "asis-left",
+          "name": "ASIS (left)",
+          "concept": "hip-bone",
+          "point": [
+            2055,
+            690
+          ],
+          "confidence": "probable",
+          "side": "left",
+          "note": "Anterior superior iliac spine."
+        },
+        {
+          "id": "greater-sciatic-notch-right",
+          "name": "Greater sciatic notch (right)",
+          "concept": "hip-bone",
+          "point": [
+            775,
+            745
+          ],
+          "confidence": "probable",
+          "side": "right",
+          "note": "A notch in the hip bone; the link opens the hip bone."
+        },
+        {
+          "id": "greater-sciatic-notch-left",
+          "name": "Greater sciatic notch (left)",
+          "concept": "hip-bone",
+          "point": [
+            1522,
+            775
+          ],
+          "confidence": "probable",
+          "side": "left",
+          "note": "A notch in the hip bone; the link opens the hip bone."
+        },
+        {
+          "id": "pelvic-brim-right",
+          "name": "Pelvic brim (right)",
+          "concept": "hip-bone",
+          "point": [
+            745,
+            860
+          ],
+          "confidence": "clear",
+          "side": "right",
+          "note": "The edge between the false pelvis above and the true pelvis below."
+        },
+        {
+          "id": "pelvic-brim-left",
+          "name": "Pelvic brim (left)",
+          "concept": "hip-bone",
+          "point": [
+            1540,
+            870
+          ],
+          "confidence": "clear",
+          "side": "left",
+          "note": "The edge between the false pelvis above and the true pelvis below."
+        },
+        {
+          "id": "si-joint-right",
+          "name": "Sacroiliac joint (right)",
+          "concept": null,
+          "point": [
+            820,
+            610
+          ],
+          "confidence": "probable",
+          "side": "right",
+          "note": "A joint, so it has no single bone to link to in 3D."
+        },
+        {
+          "id": "si-joint-left",
+          "name": "Sacroiliac joint (left)",
+          "concept": null,
+          "point": [
+            1480,
+            635
+          ],
+          "confidence": "probable",
+          "side": "left",
+          "note": "A joint, so it has no single bone to link to in 3D."
+        },
+        {
+          "id": "sacrum",
+          "name": "Sacrum",
+          "concept": "sacrum",
+          "point": [
+            1160,
+            560
+          ],
+          "confidence": "probable",
+          "note": "Overlapped by bowel gas."
+        },
+        {
+          "id": "sacral-foramen-left",
+          "name": "Sacral foramen (left)",
+          "concept": "sacrum",
+          "point": [
+            1310,
+            665
+          ],
+          "confidence": "probable",
+          "side": "left",
+          "note": "The curved line above it is the upper edge of the foramen."
+        },
+        {
+          "id": "acetabular-roof-right",
+          "name": "Acetabular roof (right)",
+          "concept": "hip-bone",
+          "point": [
+            550,
+            893
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "acetabular-roof-left",
+          "name": "Acetabular roof (left)",
+          "concept": "hip-bone",
+          "point": [
+            1690,
+            962
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "teardrop-right",
+          "name": "Acetabular teardrop (right)",
+          "concept": "hip-bone",
+          "point": [
+            757,
+            1200
+          ],
+          "confidence": "probable",
+          "side": "right",
+          "note": "The floor of the acetabulum seen end-on."
+        },
+        {
+          "id": "teardrop-left",
+          "name": "Acetabular teardrop (left)",
+          "concept": "hip-bone",
+          "point": [
+            1450,
+            1245
+          ],
+          "confidence": "probable",
+          "side": "left",
+          "note": "The floor of the acetabulum seen end-on."
+        },
+        {
+          "id": "femoral-head-right",
+          "name": "Femoral head (right)",
+          "concept": "femur",
+          "point": [
+            540,
+            1060
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "femoral-head-left",
+          "name": "Femoral head (left)",
+          "concept": "femur",
+          "point": [
+            1670,
+            1130
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "superior-pubic-ramus-right",
+          "name": "Superior pubic ramus (right)",
+          "concept": "hip-bone",
+          "point": [
+            930,
+            1222
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "superior-pubic-ramus-left",
+          "name": "Superior pubic ramus (left)",
+          "concept": "hip-bone",
+          "point": [
+            1275,
+            1230
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "pubic-body-right",
+          "name": "Body of the pubis (right)",
+          "concept": "hip-bone",
+          "point": [
+            1032,
+            1330
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "pubic-body-left",
+          "name": "Body of the pubis (left)",
+          "concept": "hip-bone",
+          "point": [
+            1165,
+            1330
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "pubic-symphysis",
+          "name": "Pubic symphysis",
+          "concept": "pubic-symphysis",
+          "point": [
+            1095,
+            1330
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "obturator-foramen-right",
+          "name": "Obturator foramen (right)",
+          "concept": "hip-bone",
+          "point": [
+            865,
+            1350
+          ],
+          "confidence": "clear",
+          "side": "right",
+          "note": "A gap in the hip bone; the link opens the hip bone."
+        },
+        {
+          "id": "obturator-foramen-left",
+          "name": "Obturator foramen (left)",
+          "concept": "hip-bone",
+          "point": [
+            1350,
+            1350
+          ],
+          "confidence": "clear",
+          "side": "left",
+          "note": "A gap in the hip bone; the link opens the hip bone."
+        },
+        {
+          "id": "ischiopubic-ramus-right",
+          "name": "Ischiopubic ramus (right)",
+          "concept": "hip-bone",
+          "point": [
+            960,
+            1450
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "ischiopubic-ramus-left",
+          "name": "Ischiopubic ramus (left)",
+          "concept": "hip-bone",
+          "point": [
+            1230,
+            1450
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "ischial-tuberosity-right",
+          "name": "Ischial tuberosity (right)",
+          "concept": "hip-bone",
+          "point": [
+            740,
+            1500
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "ischial-tuberosity-left",
+          "name": "Ischial tuberosity (left)",
+          "concept": "hip-bone",
+          "point": [
+            1440,
+            1480
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "subpubic-angle",
+          "name": "Subpubic angle",
+          "concept": null,
+          "point": [
+            1095,
+            1490
+          ],
+          "confidence": "clear",
+          "note": "The angle under the symphysis. It is narrower in men and wider in women. A space, so it has nothing to link to in 3D."
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions, and whether the film is normal",
+        "Attribution text shown with the image (CC BY-SA 3.0) before any publication"
+      ]
+    },
+    {
+      "id": "pelvis-xr-ap-female-1",
+      "region": "pelvis-female",
+      "side": "both",
+      "view": "AP pelvis (female)",
+      "view_note": "Front view of the whole pelvis, from the iliac crests to below the lesser trochanters. An 'R' marker is on the viewer's left, the patient's right. Compare it with the male film: here the inlet is wider and rounder and the angle under the symphysis is wider.",
+      "side_basis": "Both sides on one film. The 'R' side marker on the image confirms the patient's right is on the viewer's left; paired labels carry their own side.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 22 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC BY-SA 3.0 (Creative Commons Attribution-ShareAlike 3.0 Unported); also offered under GFDL 1.2+",
+        "rights_status": "attribution and share-alike required (licence checked on the file page 22 December 2026)",
+        "basis": "Commons file page: own work by Nevit Dilmen, dual-licensed CC BY-SA 3.0 Unported and GFDL 1.2 or later, uploaded 20 December 2011.",
+        "note": "Downloaded 22 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons files it under 'X-rays of the female pelvis', and the wide pubic arch and round inlet fit that; the page itself gives no age, sex or history. Appears to be an adult (no open growth plates) with no metal. A 4 cm scale bar is burnt into the image; no patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_SAL07_nevit.jpg",
+        "author": "Nevit Dilmen (Wikimedia Commons user, own work)",
+        "attribution": "Required. Credit: © Nevit Dilmen, \"Medical X-Ray imaging SAL07 nevit.jpg\", Wikimedia Commons, 2011, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Adaptations must be shared under the same licence."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "a4ce7f1590769a2bf0f287ce8bfab920ecd427909737d7215e98d504ded4879c",
+        "bytes": 1062356,
+        "width": 2486,
+        "height": 2035,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 22 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "iliac-crest-right",
+          "name": "Iliac crest (right)",
+          "concept": "hip-bone",
+          "point": [
+            590,
+            196
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "iliac-crest-left",
+          "name": "Iliac crest (left)",
+          "concept": "hip-bone",
+          "point": [
+            1870,
+            216
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "ilium-right",
+          "name": "Ilium, wing (right)",
+          "concept": "hip-bone",
+          "point": [
+            480,
+            560
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "ilium-left",
+          "name": "Ilium, wing (left)",
+          "concept": "hip-bone",
+          "point": [
+            1880,
+            560
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "asis-right",
+          "name": "ASIS (right)",
+          "concept": "hip-bone",
+          "point": [
+            250,
+            405
+          ],
+          "confidence": "probable",
+          "side": "right",
+          "note": "Anterior superior iliac spine, the front end of the iliac crest."
+        },
+        {
+          "id": "asis-left",
+          "name": "ASIS (left)",
+          "concept": "hip-bone",
+          "point": [
+            2126,
+            458
+          ],
+          "confidence": "probable",
+          "side": "left",
+          "note": "Anterior superior iliac spine, the front end of the iliac crest."
+        },
+        {
+          "id": "si-joint-right",
+          "name": "Sacroiliac joint (right)",
+          "concept": null,
+          "point": [
+            893,
+            640
+          ],
+          "confidence": "probable",
+          "side": "right",
+          "note": "A joint, so it has no single bone to link to in 3D."
+        },
+        {
+          "id": "si-joint-left",
+          "name": "Sacroiliac joint (left)",
+          "concept": null,
+          "point": [
+            1484,
+            640
+          ],
+          "confidence": "probable",
+          "side": "left",
+          "note": "A joint, so it has no single bone to link to in 3D."
+        },
+        {
+          "id": "sacrum",
+          "name": "Sacrum",
+          "concept": "sacrum",
+          "point": [
+            1160,
+            790
+          ],
+          "confidence": "probable",
+          "note": "Overlapped by bowel gas."
+        },
+        {
+          "id": "sacral-foramen-right",
+          "name": "Sacral foramen (right)",
+          "concept": "sacrum",
+          "point": [
+            1057,
+            438
+          ],
+          "confidence": "probable",
+          "side": "right"
+        },
+        {
+          "id": "sacral-foramen-left",
+          "name": "Sacral foramen (left)",
+          "concept": "sacrum",
+          "point": [
+            1335,
+            535
+          ],
+          "confidence": "probable",
+          "side": "left"
+        },
+        {
+          "id": "greater-sciatic-notch-right",
+          "name": "Greater sciatic notch (right)",
+          "concept": "hip-bone",
+          "point": [
+            780,
+            768
+          ],
+          "confidence": "probable",
+          "side": "right",
+          "note": "A notch in the hip bone; the link opens the hip bone."
+        },
+        {
+          "id": "greater-sciatic-notch-left",
+          "name": "Greater sciatic notch (left)",
+          "concept": "hip-bone",
+          "point": [
+            1560,
+            766
+          ],
+          "confidence": "probable",
+          "side": "left",
+          "note": "A notch in the hip bone; the link opens the hip bone."
+        },
+        {
+          "id": "pelvic-brim-right",
+          "name": "Pelvic brim (right)",
+          "concept": "hip-bone",
+          "point": [
+            731,
+            905
+          ],
+          "confidence": "clear",
+          "side": "right",
+          "note": "The edge of the pelvic inlet. It is usually wider and rounder in women."
+        },
+        {
+          "id": "pelvic-brim-left",
+          "name": "Pelvic brim (left)",
+          "concept": "hip-bone",
+          "point": [
+            1619,
+            905
+          ],
+          "confidence": "clear",
+          "side": "left",
+          "note": "The edge of the pelvic inlet. It is usually wider and rounder in women."
+        },
+        {
+          "id": "acetabular-roof-right",
+          "name": "Acetabular roof (right)",
+          "concept": "hip-bone",
+          "point": [
+            563,
+            984
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "acetabular-roof-left",
+          "name": "Acetabular roof (left)",
+          "concept": "hip-bone",
+          "point": [
+            1777,
+            984
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "teardrop-right",
+          "name": "Acetabular teardrop (right)",
+          "concept": "hip-bone",
+          "point": [
+            785,
+            1225
+          ],
+          "confidence": "probable",
+          "side": "right",
+          "note": "The floor of the acetabulum seen end-on."
+        },
+        {
+          "id": "teardrop-left",
+          "name": "Acetabular teardrop (left)",
+          "concept": "hip-bone",
+          "point": [
+            1562,
+            1225
+          ],
+          "confidence": "probable",
+          "side": "left",
+          "note": "The floor of the acetabulum seen end-on."
+        },
+        {
+          "id": "femoral-head-right",
+          "name": "Femoral head (right)",
+          "concept": "femur",
+          "point": [
+            560,
+            1120
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "femoral-head-left",
+          "name": "Femoral head (left)",
+          "concept": "femur",
+          "point": [
+            1800,
+            1120
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "greater-trochanter-right",
+          "name": "Greater trochanter (right)",
+          "concept": "femur",
+          "point": [
+            262,
+            1200
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "greater-trochanter-left",
+          "name": "Greater trochanter (left)",
+          "concept": "femur",
+          "point": [
+            2095,
+            1200
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "superior-pubic-ramus-right",
+          "name": "Superior pubic ramus (right)",
+          "concept": "hip-bone",
+          "point": [
+            925,
+            1250
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "superior-pubic-ramus-left",
+          "name": "Superior pubic ramus (left)",
+          "concept": "hip-bone",
+          "point": [
+            1405,
+            1250
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "pubic-body-right",
+          "name": "Body of the pubis (right)",
+          "concept": "hip-bone",
+          "point": [
+            1070,
+            1337
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "pubic-body-left",
+          "name": "Body of the pubis (left)",
+          "concept": "hip-bone",
+          "point": [
+            1257,
+            1337
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "pubic-symphysis",
+          "name": "Pubic symphysis",
+          "concept": "pubic-symphysis",
+          "point": [
+            1160,
+            1337
+          ],
+          "confidence": "clear"
+        },
+        {
+          "id": "obturator-foramen-right",
+          "name": "Obturator foramen (right)",
+          "concept": "hip-bone",
+          "point": [
+            870,
+            1330
+          ],
+          "confidence": "clear",
+          "side": "right",
+          "note": "A gap in the hip bone; the link opens the hip bone."
+        },
+        {
+          "id": "obturator-foramen-left",
+          "name": "Obturator foramen (left)",
+          "concept": "hip-bone",
+          "point": [
+            1463,
+            1330
+          ],
+          "confidence": "clear",
+          "side": "left",
+          "note": "A gap in the hip bone; the link opens the hip bone."
+        },
+        {
+          "id": "ischiopubic-ramus-right",
+          "name": "Ischiopubic ramus (right)",
+          "concept": "hip-bone",
+          "point": [
+            985,
+            1440
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "ischiopubic-ramus-left",
+          "name": "Ischiopubic ramus (left)",
+          "concept": "hip-bone",
+          "point": [
+            1330,
+            1445
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "ischial-tuberosity-right",
+          "name": "Ischial tuberosity (right)",
+          "concept": "hip-bone",
+          "point": [
+            745,
+            1450
+          ],
+          "confidence": "clear",
+          "side": "right"
+        },
+        {
+          "id": "ischial-tuberosity-left",
+          "name": "Ischial tuberosity (left)",
+          "concept": "hip-bone",
+          "point": [
+            1580,
+            1450
+          ],
+          "confidence": "clear",
+          "side": "left"
+        },
+        {
+          "id": "subpubic-angle",
+          "name": "Subpubic angle",
+          "concept": null,
+          "point": [
+            1160,
+            1560
+          ],
+          "confidence": "clear",
+          "note": "The angle under the symphysis. It is wider in women and narrower in men. A space, so it has nothing to link to in 3D."
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions, and whether the film is normal",
+        "Attribution text shown with the image (CC BY-SA 3.0) before any publication"
+      ]
     }
   ]
 }

@@ -16,6 +16,14 @@
       "source_asset": "src-openear",
       "coordinate_system": "metres; +Y superior, +Z anterior, +X subject's left (glTF); origin near the cochlea; only roughly upright",
       "status": "available"
+    },
+    {
+      "id": "vh-female",
+      "name": "Visible Human Female (Human Reference Atlas)",
+      "description": "The Human Reference Atlas female body: organs modelled from the Visible Human Female, a donated body. One real person's anatomy, not the Z-Anatomy body: sizes and positions are its own.",
+      "source_asset": "src-hra-vh-female",
+      "coordinate_system": "metres; +Y superior, +Z anterior, +X subject's left (glTF); moved sideways so the midline is at x = 0",
+      "status": "available"
     }
   ]
 }

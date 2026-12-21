@@ -12,7 +12,7 @@ import "./xray.css";
 import registry from "../../data/imaging/radiographs.json";
 import { placeTags } from "./tags";
 import { clear, h } from "../ui/dom";
-import { lockBrandLink, modeSwitch } from "../ui/mode-switch";
+import { lockBrandLink, modeSwitch, regionName, variantLinks } from "../ui/mode-switch";
 
 // Dentist (FDI) numbers of baby teeth: 51-55, 61-65, 71-75, 81-85.
 const BABY_TOOTH = /^[5-8][1-5]$/;
@@ -22,7 +22,7 @@ type LabelMode = "names" | "numbers" | "off";
 
 const cases = registry.cases as XCase[];
 /** "shoulder" -> "Shoulder", "lower-leg" -> "Lower leg". */
-const regionWord = (r: string) => r.charAt(0).toUpperCase() + r.slice(1).replace(/-/g, " ");
+const regionWord = (r: string) => regionName(r).replace(/^./, (c) => c.toUpperCase());
 const params = new URLSearchParams(location.search);
 const S = {
   c: cases.find((c) => c.id === params.get("case")) ?? cases[0],
@@ -176,6 +176,7 @@ function setHot(id: string | null) {
 function renderControls() {
   clear(controls);
   controls.append(
+    variantLinks("xray", S.c.region, { lock: new URLSearchParams(location.search).get("lock") === "1" }) ?? "",
     h("h3", {}, `${regionWord(S.c.region)} X-rays`),
     h("ul", { class: "xr-cases" }, cases.filter((c) => c.region === S.c.region).map((c) => h("li", {},
       h("button", { type: "button", class: c.id === S.c.id ? "active" : "", "aria-pressed": String(c.id === S.c.id), onclick: () => openCase(c, null) },

@@ -1,0 +1,2253 @@
+{
+  "case": "pelvis-mri-female-ax-ts-s0208",
+  "grid": {
+    "shape": [
+      344,
+      255,
+      55
+    ],
+    "spacing_mm": [
+      0.625,
+      0.625,
+      3.0
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-tg7tghivx2",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "pubic-symphysis",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 43,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          18.84,
+          -10.63,
+          -155.46
+        ]
+      ],
+      "voxels": [
+        [
+          160.0,
+          189.0,
+          11.0
+        ]
+      ],
+      "text": "Pubic symphysis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-mtzh91kdpc",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "urethra",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 43,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          16.97,
+          15.59,
+          -161.36
+        ]
+      ],
+      "voxels": [
+        [
+          163.0,
+          146.0,
+          11.0
+        ]
+      ],
+      "text": "Urethra",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the front part of the dark tissue behind the symphysis.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-ybnglxvni8",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "vagina",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 43,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          16.97,
+          27.17,
+          -163.97
+        ]
+      ],
+      "voxels": [
+        [
+          163.0,
+          127.0,
+          11.0
+        ]
+      ],
+      "text": "Vagina",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: a flat band behind the urethra.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-40hbla5i0s",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "external-anal-sphincter",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 43,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          16.97,
+          45.47,
+          -168.1
+        ]
+      ],
+      "voxels": [
+        [
+          163.0,
+          97.0,
+          11.0
+        ]
+      ],
+      "text": "Anal canal and sphincters",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-2d5q27ly6u",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "hip-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 43,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          -44.91,
+          49.73,
+          -169.06
+        ]
+      ],
+      "voxels": [
+        [
+          262.0,
+          90.0,
+          11.0
+        ]
+      ],
+      "text": "Ischial tuberosity",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-c34jc3exaa",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "hip-bone",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 43,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          76.34,
+          49.73,
+          -169.06
+        ]
+      ],
+      "voxels": [
+        [
+          68.0,
+          90.0,
+          11.0
+        ]
+      ],
+      "text": "Ischial tuberosity",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-yrk8fvfth9",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "obturator-externus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 43,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          -36.16,
+          8.88,
+          -159.85
+        ]
+      ],
+      "voxels": [
+        [
+          248.0,
+          157.0,
+          11.0
+        ]
+      ],
+      "text": "Obturator externus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: one of the dark muscles in front of the ischium.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-6xv43akwut",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "obturator-externus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 43,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          68.84,
+          8.88,
+          -159.85
+        ]
+      ],
+      "voxels": [
+        [
+          80.0,
+          157.0,
+          11.0
+        ]
+      ],
+      "text": "Obturator externus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: one of the dark muscles in front of the ischium.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-at5xggks4z",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "urethra",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 39,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          16.97,
+          13.35,
+          -148.56
+        ]
+      ],
+      "voxels": [
+        [
+          163.0,
+          154.0,
+          15.0
+        ]
+      ],
+      "text": "Urethra",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. The round spot in front of the vagina.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-vqgo3iqxpe",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "vagina",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 39,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          16.97,
+          23.72,
+          -150.89
+        ]
+      ],
+      "voxels": [
+        [
+          163.0,
+          137.0,
+          15.0
+        ]
+      ],
+      "text": "Vagina",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. The wide, flat band between the urethra and the anal canal.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-o927g5ryf4",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "external-anal-sphincter",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 39,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          16.97,
+          46.27,
+          -155.98
+        ]
+      ],
+      "voxels": [
+        [
+          163.0,
+          100.0,
+          15.0
+        ]
+      ],
+      "text": "Anal canal and sphincters",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-c2g23yqf4i",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "obturator-internus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 39,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          -18.66,
+          31.03,
+          -152.54
+        ]
+      ],
+      "voxels": [
+        [
+          220.0,
+          125.0,
+          15.0
+        ]
+      ],
+      "text": "Obturator internus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-kelew4to47",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "obturator-internus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 39,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          55.09,
+          31.03,
+          -152.54
+        ]
+      ],
+      "voxels": [
+        [
+          102.0,
+          125.0,
+          15.0
+        ]
+      ],
+      "text": "Obturator internus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-kykzpg2sqd",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "urinary-bladder",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 35,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          16.97,
+          0.14,
+          -133.28
+        ]
+      ],
+      "voxels": [
+        [
+          163.0,
+          180.0,
+          19.0
+        ]
+      ],
+      "text": "Urinary bladder",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Most of the urine is dark, with a bright layer in front. Contrast collecting in the urine can do this.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-8ms4nb1m6g",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "vagina",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 35,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          16.97,
+          23.91,
+          -138.64
+        ]
+      ],
+      "voxels": [
+        [
+          163.0,
+          141.0,
+          19.0
+        ]
+      ],
+      "text": "Vagina",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the upper part, behind the bladder.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-18lw6fplw5",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "rectum",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 35,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          16.97,
+          44.64,
+          -143.31
+        ]
+      ],
+      "voxels": [
+        [
+          163.0,
+          107.0,
+          19.0
+        ]
+      ],
+      "text": "Lower rectum",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-ia2t8be3pc",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "femur",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 35,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          -57.41,
+          16.6,
+          -136.99
+        ]
+      ],
+      "voxels": [
+        [
+          282.0,
+          153.0,
+          19.0
+        ]
+      ],
+      "text": "Femoral head",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-a1pctuv904",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "rectus-abdominis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 35,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          15.72,
+          -26.69,
+          -127.23
+        ]
+      ],
+      "voxels": [
+        [
+          165.0,
+          224.0,
+          19.0
+        ]
+      ],
+      "text": "Rectus abdominis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-mzzhw3snrr",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "urinary-bladder",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 30,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          9.47,
+          8.31,
+          -119.75
+        ]
+      ],
+      "voxels": [
+        [
+          175.0,
+          172.0,
+          24.0
+        ]
+      ],
+      "text": "Urinary bladder",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-qcvyq98ofd",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "cervix-of-uterus",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 30,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          15.09,
+          22.94,
+          -123.04
+        ]
+      ],
+      "voxels": [
+        [
+          166.0,
+          148.0,
+          24.0
+        ]
+      ],
+      "text": "Cervix",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-rsf41qwokj",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "rectum",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 30,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          18.84,
+          43.06,
+          -127.58
+        ]
+      ],
+      "voxels": [
+        [
+          160.0,
+          115.0,
+          24.0
+        ]
+      ],
+      "text": "Rectum",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-ajedmp7pgv",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "femur",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 30,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          -56.16,
+          15.63,
+          -121.39
+        ]
+      ],
+      "voxels": [
+        [
+          280.0,
+          160.0,
+          24.0
+        ]
+      ],
+      "text": "Femoral head",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-ld6kxcbrwx",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "femur",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 30,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          88.84,
+          15.63,
+          -121.39
+        ]
+      ],
+      "voxels": [
+        [
+          48.0,
+          160.0,
+          24.0
+        ]
+      ],
+      "text": "Femoral head",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-9p5be78ph5",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "gluteus-maximus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 30,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          -19.91,
+          71.72,
+          -134.04
+        ]
+      ],
+      "voxels": [
+        [
+          222.0,
+          68.0,
+          24.0
+        ]
+      ],
+      "text": "Gluteus maximus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-8scmlrnbxs",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "gluteus-maximus-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 30,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          55.09,
+          71.72,
+          -134.04
+        ]
+      ],
+      "voxels": [
+        [
+          102.0,
+          68.0,
+          24.0
+        ]
+      ],
+      "text": "Gluteus maximus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-9dz5gsa82v",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "uterus",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 23,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          3.22,
+          30.61,
+          -103.24
+        ]
+      ],
+      "voxels": [
+        [
+          185.0,
+          143.0,
+          31.0
+        ]
+      ],
+      "text": "Uterus (lower part)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: where the body of the uterus meets the cervix.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-05wuq54xmv",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "rectum",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 23,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          18.84,
+          62.92,
+          -110.53
+        ]
+      ],
+      "voxels": [
+        [
+          160.0,
+          90.0,
+          31.0
+        ]
+      ],
+      "text": "Rectum",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-pchugrqkqs",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "urinary-bladder",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 23,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          -4.91,
+          11.1,
+          -98.85
+        ]
+      ],
+      "voxels": [
+        [
+          198.0,
+          175.0,
+          31.0
+        ]
+      ],
+      "text": "Top of the bladder",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-jto3y1fdu3",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "descending-and-sigmoid-colon",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 23,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          20.09,
+          -7.19,
+          -94.73
+        ]
+      ],
+      "voxels": [
+        [
+          158.0,
+          205.0,
+          31.0
+        ]
+      ],
+      "text": "Sigmoid colon",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-qiukduasup",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "external-iliac-vein",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 23,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          -26.16,
+          -9.63,
+          -94.18
+        ]
+      ],
+      "voxels": [
+        [
+          232.0,
+          209.0,
+          31.0
+        ]
+      ],
+      "text": "External iliac vein",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-eo13fmw7ne",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "hip-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 23,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          -54.91,
+          20.24,
+          -100.91
+        ]
+      ],
+      "voxels": [
+        [
+          278.0,
+          160.0,
+          31.0
+        ]
+      ],
+      "text": "Hip bone",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-6m4alaaql4",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "hip-bone",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 23,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          92.59,
+          20.24,
+          -100.91
+        ]
+      ],
+      "voxels": [
+        [
+          42.0,
+          160.0,
+          31.0
+        ]
+      ],
+      "text": "Hip bone",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-qbjxdhud0g",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "uterus",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 18,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          -3.03,
+          50.98,
+          -92.46
+        ]
+      ],
+      "voxels": [
+        [
+          195.0,
+          115.0,
+          36.0
+        ]
+      ],
+      "text": "Uterus: muscle wall (myometrium)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-vlh4z0nl08",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "uterus",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 18,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          8.22,
+          30.25,
+          -87.79
+        ]
+      ],
+      "voxels": [
+        [
+          177.0,
+          149.0,
+          36.0
+        ]
+      ],
+      "text": "Uterus: lining (endometrium)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the bright ring in the middle of the uterus.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-fglhi5exj8",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "ovary",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 18,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          -24.91,
+          21.71,
+          -85.86
+        ]
+      ],
+      "voxels": [
+        [
+          230.0,
+          163.0,
+          36.0
+        ]
+      ],
+      "text": "Ovary",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the small bright circles are follicles, normal at this age.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-sgasf2jymu",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "rectum",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 18,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          12.59,
+          83.29,
+          -99.74
+        ]
+      ],
+      "voxels": [
+        [
+          170.0,
+          62.0,
+          36.0
+        ]
+      ],
+      "text": "Rectum",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-xo20xn7pbd",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "descending-and-sigmoid-colon",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 18,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          43.84,
+          29.64,
+          -87.65
+        ]
+      ],
+      "voxels": [
+        [
+          120.0,
+          150.0,
+          36.0
+        ]
+      ],
+      "text": "Sigmoid colon",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-rx8dd8nl1a",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "external-iliac-vein",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 18,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          -26.78,
+          -2.68,
+          -80.37
+        ]
+      ],
+      "voxels": [
+        [
+          233.0,
+          203.0,
+          36.0
+        ]
+      ],
+      "text": "External iliac vein",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-k97ytujn0l",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "external-iliac-vein",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 18,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          61.97,
+          1.59,
+          -81.33
+        ]
+      ],
+      "voxels": [
+        [
+          91.0,
+          196.0,
+          36.0
+        ]
+      ],
+      "text": "External iliac vein",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-jfvkmkkazj",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "piriformis-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 18,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          68.84,
+          66.22,
+          -95.89
+        ]
+      ],
+      "voxels": [
+        [
+          80.0,
+          90.0,
+          36.0
+        ]
+      ],
+      "text": "Piriformis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-qb5br4c2hl",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "piriformis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 18,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          -43.66,
+          55.86,
+          -93.56
+        ]
+      ],
+      "voxels": [
+        [
+          260.0,
+          107.0,
+          36.0
+        ]
+      ],
+      "text": "Piriformis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-8pfjkybsff",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "uterus",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 14,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          15.72,
+          56.67,
+          -81.44
+        ]
+      ],
+      "voxels": [
+        [
+          165.0,
+          110.0,
+          40.0
+        ]
+      ],
+      "text": "Uterus: body",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-9on58uj2j8",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "uterus",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 14,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          -1.16,
+          62.76,
+          -82.81
+        ]
+      ],
+      "voxels": [
+        [
+          192.0,
+          100.0,
+          40.0
+        ]
+      ],
+      "text": "Uterus: lining (endometrium)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the bright stripe inside the uterus.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-8dnlx39dx3",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "rectum",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 14,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          6.34,
+          88.98,
+          -88.72
+        ]
+      ],
+      "voxels": [
+        [
+          180.0,
+          57.0,
+          40.0
+        ]
+      ],
+      "text": "Rectum",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-vohksq1oax",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "piriformis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 14,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          -34.28,
+          62.76,
+          -82.81
+        ]
+      ],
+      "voxels": [
+        [
+          245.0,
+          100.0,
+          40.0
+        ]
+      ],
+      "text": "Piriformis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-hq6358ldjr",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "piriformis-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 14,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          62.59,
+          62.76,
+          -82.81
+        ]
+      ],
+      "voxels": [
+        [
+          90.0,
+          100.0,
+          40.0
+        ]
+      ],
+      "text": "Piriformis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-erkdqs2xjo",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "psoas-major",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 14,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          -42.41,
+          6.06,
+          -70.03
+        ]
+      ],
+      "voxels": [
+        [
+          258.0,
+          193.0,
+          40.0
+        ]
+      ],
+      "text": "Psoas and iliacus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-8qfaqofhd7",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "psoas-major",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 14,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          80.09,
+          6.06,
+          -70.03
+        ]
+      ],
+      "voxels": [
+        [
+          62.0,
+          193.0,
+          40.0
+        ]
+      ],
+      "text": "Psoas and iliacus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-mm0yw8872v",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "ovary",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          45.72,
+          47.36,
+          -51.66
+        ]
+      ],
+      "voxels": [
+        [
+          117.0,
+          135.0,
+          49.0
+        ]
+      ],
+      "text": "Ovary",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the small bright circles look like follicles.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-xre1510xl0",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "sacrum",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          15.72,
+          102.23,
+          -64.03
+        ]
+      ],
+      "voxels": [
+        [
+          165.0,
+          45.0,
+          49.0
+        ]
+      ],
+      "text": "Sacrum",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-8x24jjpy82",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "hip-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          -43.66,
+          59.55,
+          -54.41
+        ]
+      ],
+      "voxels": [
+        [
+          260.0,
+          115.0,
+          49.0
+        ]
+      ],
+      "text": "Ilium",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-eu334sfpno",
+      "case": "pelvis-mri-female-ax-ts-s0208",
+      "series": "mri",
+      "concept": "hip-bone",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0,
+          -0.2198,
+          -0.9755
+        ],
+        "up": [
+          0.0,
+          -0.9755,
+          0.2198
+        ]
+      },
+      "points": [
+        [
+          78.22,
+          56.5,
+          -53.73
+        ]
+      ],
+      "voxels": [
+        [
+          65.0,
+          120.0,
+          49.0
+        ]
+      ],
+      "text": "Ilium",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    }
+  ]
+}

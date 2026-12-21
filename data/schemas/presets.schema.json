@@ -134,7 +134,7 @@
           },
           "landmarks": {
             "type": "array",
-            "description": "Named points on a structure (e.g. bony landmarks), on the subject's right side, in model metres. Mirrored for the left.",
+            "description": "Named points on a structure (e.g. bony landmarks), on the subject's right side, in model metres. Mirrored for the left unless point_left is given.",
             "items": {
               "type": "object",
               "additionalProperties": false,
@@ -152,6 +152,15 @@
                   "pattern": "^[a-z0-9][a-z0-9-]*$"
                 },
                 "point": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 3,
+                  "maxItems": 3
+                },
+                "point_left": {
+                  "description": "The same point on the left side, for a model that is not symmetrical.",
                   "type": "array",
                   "items": {
                     "type": "number"

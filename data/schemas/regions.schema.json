@@ -28,6 +28,24 @@
           "group": {
             "type": "string"
           },
+          "variant": {
+            "description": "Versions of one body region (e.g. male and female pelvis). Records with the same 'of' share a switch on every page; the record whose id equals 'of' stands for them all on the body page.",
+            "type": "object",
+            "required": [
+              "of",
+              "label"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "of": {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9-]*$"
+              },
+              "label": {
+                "type": "string"
+              }
+            }
+          },
           "status": {
             "enum": [
               "available",

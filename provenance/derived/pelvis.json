@@ -1,0 +1,3643 @@
+{
+  "asset_output": "assets/models/regions/pelvis.glb",
+  "config_id": "pelvis",
+  "config": {
+    "id": "pelvis",
+    "description": "Male pelvis and perineum, both sides: the pelvic bones, sacro-iliac and pubic ligaments, pelvic floor, bladder, rectum, prostate, seminal glands and external genitalia, with the iliac vessels, the pelvic nerves and the pelvic lymph nodes. The Z-Anatomy and BodyParts3D bodies are male, so there is no uterus, ovary or vagina. The ureters come from BodyParts3D 4.0, as in the abdomen model. Long structures (femurs, psoas, descending colon, sciatic and femoral nerves and vessels) are cut to the region. The source has no separate superficial perineal muscles, internal anal sphincter, bulbo-urethral glands or prostate zones.",
+    "side": "both",
+    "bbox_min": [
+      -0.2,
+      -0.2,
+      0.72
+    ],
+    "bbox_max": [
+      0.2,
+      0.2,
+      1.06
+    ],
+    "include_collections": [],
+    "include_name_regex": "^(Hip bone|Sacrum|Coccyx|Vertebra L5|Femur|Intervertebral disc L5-S1|Pubic symphysis|Interpubic disc|Sacrococcygeal symphysis|(Superior|Inferior) pubic ligament|(Anterior|Posterior|Interosseous) sacro-iliac ligament|Iliolumbar ligament|Sacrospinous ligament|Sacrotuberous ligament|Obturator membrane|Inguinal ligament|Iliococcygeus muscle|Pubococcygeus muscle|Pubo-analis muscle|Coccygeus muscle|Tendinous arch of levator ani|External anal sphincter|Obturator internus|Obturator externus|Piriformis muscle|Iliacus muscle|Psoas major|Gluteus (maximus|medius|minimus) muscle|Urinary bladder|Urethra|Prostate|Seminal gland|Ductus deferens|Ejaculatory duct|Testis|Epididymis|Corpus cavernosum of penis|Corpus spongiosum of penis|Glans penis|Sigmoid colon|Descending colon|(Common|External|Internal) iliac (artery|vein)|(Anterior|Posterior) division of internal iliac artery|(Superior|Inferior) gluteal artery|(Superior|Inferior) gluteal veins|Internal pudendal (artery|vein)|Obturator artery|Superior anorectal artery|Median sacral artery|Lateral sacral veins|Iliolumbar artery|Inferior epigastric artery|Femoral (artery|vein|nerve)|(Left|Right) testicular (artery|vein)|Sciatic nerve|Pudendal nerve|Obturator nerve|Superior gluteal nerve|Posterior femoral cutaneous nerve|Nerve to piriformis muscle|Lateral femoral cutaneous nerve|Cauda equina|(Medial|Intermediate|Lateral) (common|external) iliac nodes|Obturator nodes|Lateral sacral nodes|Median sacral nodes|Pararectal nodes|Prevesical nodes|Postvesical nodes|Lateral vesical nodes|(Superior|Inferior) gluteal nodes|(Superomedial|Superolateral|Inferior) superficial inguinal nodes)(\\.[lr])?$",
+    "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea\\b|labyrinth|semicircular|^vestibul(e|ar)|kidney|renal)",
+    "max_subsurf_level": 1,
+    "no_subsurf_name_regex": "^(Psoas|Gluteus|Iliacus)",
+    "trim": {
+      "name_regex": "^(Femur|Ureter|Psoas major|Descending colon|Sciatic nerve|Femoral (artery|vein|nerve)|(Left|Right) testicular (artery|vein)|Obturator nerve|Cauda equina|Posterior femoral cutaneous nerve|Lateral femoral cutaneous nerve|Inferior epigastric artery|Median sacral artery)(\\.[lr])?$",
+      "z_min": 0.775,
+      "z_max": 1.03
+    },
+    "tissue_by_name": {
+      "Prostate": "Prostate",
+      "Seminal gland": "SeminalGland",
+      "Ductus deferens": "SpermDuct",
+      "Ejaculatory duct": "SpermDuct",
+      "Testis": "Testis",
+      "Epididymis": "SpermDuct",
+      "Corpus cavernosum of penis": "Erectile",
+      "Corpus spongiosum of penis": "Erectile2",
+      "Glans penis": "Erectile2",
+      "Urinary bladder": "Urinary",
+      "Urethra": "Urethra",
+      "Tendinous arch of levator ani": "Tendon",
+      "Inguinal ligament": "Ligament"
+    },
+    "concept_names": {
+      "Sigmoid colon": "Rectum",
+      "Descending colon": "Descending and sigmoid colon"
+    },
+    "bodyparts3d": {
+      "source": "src-bodyparts3d-4.0",
+      "archive": "partof_BP3D_4.0_obj_99.zip",
+      "archive_sha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+      "transform": {
+        "scale": [
+          1,
+          1,
+          1.0757
+        ],
+        "offset_m": [
+          0,
+          0.0982,
+          -0.0153
+        ]
+      },
+      "transform_basis": "Z-Anatomy stretched the same BodyParts3D body by 7.6% in height. Measured from the gallbladder and duodenum, which are in both: after this transform the duodenum matches within 0.1 mm (median) and the gallbladder within 1.3 mm.",
+      "structures": [
+        {
+          "name": "Ureter.r",
+          "fma": "FMA15571",
+          "files": [
+            "FJ3146"
+          ],
+          "tissue": "Urinary",
+          "kind": "duct",
+          "system": "urinary"
+        },
+        {
+          "name": "Ureter.l",
+          "fma": "FMA15572",
+          "files": [
+            "FJ3144"
+          ],
+          "tissue": "Urinary",
+          "kind": "duct",
+          "system": "urinary"
+        }
+      ]
+    },
+    "output": "assets/models/regions/pelvis.glb"
+  },
+  "source_file": "Startup.blend",
+  "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+  "blender_version": "5.3.0",
+  "output_sha256": "6575a62f7e88fa580668b5f87803d3aeee138732d6e09905f55ae375bef846ad",
+  "output_bytes": 4336876,
+  "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
+  "excluded_restricted_matches": [],
+  "node_count": 167,
+  "triangles_total": 195202,
+  "nodes": [
+    {
+      "node": "Anterior division of internal iliac artery.l",
+      "source_object": "Anterior division of internal iliac artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 108,
+      "triangles": 192
+    },
+    {
+      "node": "Anterior division of internal iliac artery.r",
+      "source_object": "Anterior division of internal iliac artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 108,
+      "triangles": 192
+    },
+    {
+      "node": "Anterior sacro-iliac ligament.l",
+      "source_object": "Anterior sacro-iliac ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Left lower limb",
+        "Sacro-iliac joint",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 254,
+      "triangles": 504
+    },
+    {
+      "node": "Anterior sacro-iliac ligament.r",
+      "source_object": "Anterior sacro-iliac ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Right lower limb",
+        "Sacro-iliac joint",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 254,
+      "triangles": 504
+    },
+    {
+      "node": "Cauda equina",
+      "source_object": "Cauda equina",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Nerves",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1032,
+      "triangles": 1872,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Coccygeus muscle.l",
+      "source_object": "Coccygeus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 521,
+      "triangles": 1034
+    },
+    {
+      "node": "Coccygeus muscle.r",
+      "source_object": "Coccygeus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 521,
+      "triangles": 1034
+    },
+    {
+      "node": "Coccyx",
+      "source_object": "Coccyx",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Abdomen",
+        "Axial skeleton",
+        "Back",
+        "Bony pelvis",
+        "Pelvis",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 589,
+      "triangles": 1166
+    },
+    {
+      "node": "Common iliac artery.l",
+      "source_object": "Common iliac artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Common iliac artery.r",
+      "source_object": "Common iliac artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Common iliac vein.l",
+      "source_object": "Common iliac vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Common iliac vein.r",
+      "source_object": "Common iliac vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Corpus cavernosum of penis",
+      "source_object": "Corpus cavernosum of penis",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Genital systems'",
+        "Pelvis",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Erectile"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 646,
+      "triangles": 1288
+    },
+    {
+      "node": "Corpus spongiosum of penis",
+      "source_object": "Corpus spongiosum of penis",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Genital systems'",
+        "Pelvis",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Erectile2"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 282,
+      "triangles": 560
+    },
+    {
+      "node": "Descending colon",
+      "source_object": "Descending colon",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive canal",
+        "Digestive system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Intestine"
+      ],
+      "tissues": [
+        "Colon"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2272,
+      "triangles": 4496,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      },
+      "concept_name": "Descending and sigmoid colon"
+    },
+    {
+      "node": "Ductus deferens.l",
+      "source_object": "Ductus deferens.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Genital systems'",
+        "Pelvis",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ductus"
+      ],
+      "tissues": [
+        "SpermDuct"
+      ],
+      "laterality": "left",
+      "vertices": 414,
+      "triangles": 816
+    },
+    {
+      "node": "Ductus deferens.r",
+      "source_object": "Ductus deferens.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Genital systems'",
+        "Pelvis",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ductus"
+      ],
+      "tissues": [
+        "SpermDuct"
+      ],
+      "laterality": "right",
+      "vertices": 414,
+      "triangles": 816
+    },
+    {
+      "node": "Ejaculatory duct.l",
+      "source_object": "Ejaculatory duct.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Genital systems'",
+        "Pelvis",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ductus"
+      ],
+      "tissues": [
+        "SpermDuct"
+      ],
+      "laterality": "left",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Ejaculatory duct.r",
+      "source_object": "Ejaculatory duct.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Genital systems'",
+        "Pelvis",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ductus"
+      ],
+      "tissues": [
+        "SpermDuct"
+      ],
+      "laterality": "right",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Epididymis.l",
+      "source_object": "Epididymis.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Genital systems'",
+        "Pelvis",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SpermDuct"
+      ],
+      "laterality": "left",
+      "vertices": 218,
+      "triangles": 432
+    },
+    {
+      "node": "Epididymis.r",
+      "source_object": "Epididymis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Genital systems'",
+        "Pelvis",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SpermDuct"
+      ],
+      "laterality": "right",
+      "vertices": 218,
+      "triangles": 432
+    },
+    {
+      "node": "External anal sphincter.l",
+      "source_object": "External anal sphincter.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Digestive system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 103,
+      "triangles": 202
+    },
+    {
+      "node": "External anal sphincter.r",
+      "source_object": "External anal sphincter.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Digestive system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 103,
+      "triangles": 202
+    },
+    {
+      "node": "External iliac artery.l",
+      "source_object": "External iliac artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "External iliac artery.r",
+      "source_object": "External iliac artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "External iliac vein.l",
+      "source_object": "External iliac vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "External iliac vein.r",
+      "source_object": "External iliac vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Femoral artery.l",
+      "source_object": "Femoral artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 180,
+      "triangles": 348,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Femoral artery.r",
+      "source_object": "Femoral artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 180,
+      "triangles": 348,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Femoral nerve.l",
+      "source_object": "Femoral nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Branches of posterior part of lumbar plexus",
+        "Femoral nerve",
+        "Left lower limb",
+        "Lumbar plexus",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 210,
+      "triangles": 384,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Femoral nerve.r",
+      "source_object": "Femoral nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Branches of posterior part of lumbar plexus",
+        "Femoral nerve",
+        "Lumbar plexus",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 210,
+      "triangles": 384,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Femoral vein.l",
+      "source_object": "Femoral vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 150,
+      "triangles": 288,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Femoral vein.r",
+      "source_object": "Femoral vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 150,
+      "triangles": 288,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Femur.l",
+      "source_object": "Femur.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 868,
+      "triangles": 1669,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Femur.r",
+      "source_object": "Femur.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 868,
+      "triangles": 1669,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Glans penis",
+      "source_object": "Glans penis",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Genital systems'",
+        "Pelvis",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Erectile2"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 694,
+      "triangles": 1391
+    },
+    {
+      "node": "Gluteus maximus muscle.l",
+      "source_object": "Gluteus maximus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Superficial gluteal muscles",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1663,
+      "triangles": 3326
+    },
+    {
+      "node": "Gluteus maximus muscle.r",
+      "source_object": "Gluteus maximus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb",
+        "Superficial gluteal muscles",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1663,
+      "triangles": 3326
+    },
+    {
+      "node": "Gluteus medius muscle.l",
+      "source_object": "Gluteus medius muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Superficial gluteal muscles"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2590,
+      "triangles": 5176
+    },
+    {
+      "node": "Gluteus medius muscle.r",
+      "source_object": "Gluteus medius muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb",
+        "Superficial gluteal muscles"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2590,
+      "triangles": 5176
+    },
+    {
+      "node": "Gluteus minimus muscle.l",
+      "source_object": "Gluteus minimus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Superficial gluteal muscles"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 3127,
+      "triangles": 6250
+    },
+    {
+      "node": "Gluteus minimus muscle.r",
+      "source_object": "Gluteus minimus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb",
+        "Superficial gluteal muscles"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 3127,
+      "triangles": 6250
+    },
+    {
+      "node": "Hip bone.l",
+      "source_object": "Hip bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Bony pelvis",
+        "Left lower limb",
+        "Pelvis"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Bone-6",
+        "Bone-7",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 1894,
+      "triangles": 3788
+    },
+    {
+      "node": "Hip bone.r",
+      "source_object": "Hip bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Bony pelvis",
+        "Pelvis",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Bone-6",
+        "Bone-7",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 1894,
+      "triangles": 3788
+    },
+    {
+      "node": "Iliacus muscle.l",
+      "source_object": "Iliacus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Femoral nerve",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2179,
+      "triangles": 4354
+    },
+    {
+      "node": "Iliacus muscle.r",
+      "source_object": "Iliacus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Femoral nerve",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2179,
+      "triangles": 4354
+    },
+    {
+      "node": "Iliococcygeus muscle.l",
+      "source_object": "Iliococcygeus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 979,
+      "triangles": 1962
+    },
+    {
+      "node": "Iliococcygeus muscle.r",
+      "source_object": "Iliococcygeus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 979,
+      "triangles": 1962
+    },
+    {
+      "node": "Iliolumbar artery.l",
+      "source_object": "Iliolumbar artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Iliolumbar artery.r",
+      "source_object": "Iliolumbar artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Iliolumbar ligament.l",
+      "source_object": "Iliolumbar ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Fibrous joints of pelvic girdle",
+        "Left lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 60,
+      "triangles": 112
+    },
+    {
+      "node": "Iliolumbar ligament.r",
+      "source_object": "Iliolumbar ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Fibrous joints of pelvic girdle",
+        "Right lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 60,
+      "triangles": 112
+    },
+    {
+      "node": "Inferior epigastric artery.l",
+      "source_object": "Inferior epigastric artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 180,
+      "triangles": 348,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Inferior epigastric artery.r",
+      "source_object": "Inferior epigastric artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 180,
+      "triangles": 348,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Inferior gluteal artery.l",
+      "source_object": "Inferior gluteal artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 330,
+      "triangles": 624
+    },
+    {
+      "node": "Inferior gluteal artery.r",
+      "source_object": "Inferior gluteal artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 330,
+      "triangles": 624
+    },
+    {
+      "node": "Inferior gluteal nodes.l",
+      "source_object": "Inferior gluteal nodes.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-1"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "left",
+      "vertices": 344,
+      "triangles": 672
+    },
+    {
+      "node": "Inferior gluteal nodes.r",
+      "source_object": "Inferior gluteal nodes.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-1"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "right",
+      "vertices": 344,
+      "triangles": 672
+    },
+    {
+      "node": "Inferior gluteal veins.l",
+      "source_object": "Inferior gluteal veins.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 384,
+      "triangles": 720
+    },
+    {
+      "node": "Inferior gluteal veins.r",
+      "source_object": "Inferior gluteal veins.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 384,
+      "triangles": 720
+    },
+    {
+      "node": "Inferior pubic ligament",
+      "source_object": "Inferior pubic ligament",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Pubic symphysis"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 50,
+      "triangles": 96
+    },
+    {
+      "node": "Inferior superficial inguinal nodes.l",
+      "source_object": "Inferior superficial inguinal nodes.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-2"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "left",
+      "vertices": 344,
+      "triangles": 672
+    },
+    {
+      "node": "Inferior superficial inguinal nodes.r",
+      "source_object": "Inferior superficial inguinal nodes.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-2"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "right",
+      "vertices": 344,
+      "triangles": 672
+    },
+    {
+      "node": "Inguinal ligament.l",
+      "source_object": "Inguinal ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Abdominal part of muscular system",
+        "Muscles",
+        "Muscles of abdomen",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 530,
+      "triangles": 1056
+    },
+    {
+      "node": "Inguinal ligament.r",
+      "source_object": "Inguinal ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Abdominal part of muscular system",
+        "Muscles",
+        "Muscles of abdomen",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 530,
+      "triangles": 1056
+    },
+    {
+      "node": "Intermediate common iliac nodes",
+      "source_object": "Intermediate common iliac nodes",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-2"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 344,
+      "triangles": 672
+    },
+    {
+      "node": "Intermediate external iliac nodes.l",
+      "source_object": "Intermediate external iliac nodes.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-2"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "left",
+      "vertices": 602,
+      "triangles": 1176
+    },
+    {
+      "node": "Intermediate external iliac nodes.r",
+      "source_object": "Intermediate external iliac nodes.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-2"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "right",
+      "vertices": 602,
+      "triangles": 1176
+    },
+    {
+      "node": "Internal iliac artery.l",
+      "source_object": "Internal iliac artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Internal iliac artery.r",
+      "source_object": "Internal iliac artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Internal iliac vein.l",
+      "source_object": "Internal iliac vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Internal iliac vein.r",
+      "source_object": "Internal iliac vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Internal pudendal artery.l",
+      "source_object": "Internal pudendal artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 684,
+      "triangles": 1344
+    },
+    {
+      "node": "Internal pudendal artery.r",
+      "source_object": "Internal pudendal artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 684,
+      "triangles": 1344
+    },
+    {
+      "node": "Internal pudendal vein.l",
+      "source_object": "Internal pudendal vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 294,
+      "triangles": 576
+    },
+    {
+      "node": "Internal pudendal vein.r",
+      "source_object": "Internal pudendal vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 294,
+      "triangles": 576
+    },
+    {
+      "node": "Interosseous sacro-iliac ligament.l",
+      "source_object": "Interosseous sacro-iliac ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Left lower limb",
+        "Sacro-iliac joint",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 200
+    },
+    {
+      "node": "Interosseous sacro-iliac ligament.r",
+      "source_object": "Interosseous sacro-iliac ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Right lower limb",
+        "Sacro-iliac joint",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 200
+    },
+    {
+      "node": "Interpubic disc",
+      "source_object": "Interpubic disc",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Pubic symphysis"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 210,
+      "triangles": 416
+    },
+    {
+      "node": "Intervertebral disc L5-S1",
+      "source_object": "Intervertebral disc L5-S1",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Intervertebral disc",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1795,
+      "triangles": 3586
+    },
+    {
+      "node": "Lateral common iliac nodes",
+      "source_object": "Lateral common iliac nodes",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-7"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 688,
+      "triangles": 1344
+    },
+    {
+      "node": "Lateral femoral cutaneous nerve.l",
+      "source_object": "Lateral femoral cutaneous nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Branches of posterior part of lumbar plexus",
+        "Left lower limb",
+        "Lumbar plexus",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 168,
+      "triangles": 312,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Lateral femoral cutaneous nerve.r",
+      "source_object": "Lateral femoral cutaneous nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Branches of posterior part of lumbar plexus",
+        "Lumbar plexus",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 168,
+      "triangles": 312,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Lateral sacral nodes.l",
+      "source_object": "Lateral sacral nodes.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-3"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "left",
+      "vertices": 430,
+      "triangles": 840
+    },
+    {
+      "node": "Lateral sacral nodes.r",
+      "source_object": "Lateral sacral nodes.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-3"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "right",
+      "vertices": 430,
+      "triangles": 840
+    },
+    {
+      "node": "Lateral sacral veins.l",
+      "source_object": "Lateral sacral veins.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 126,
+      "triangles": 240
+    },
+    {
+      "node": "Lateral sacral veins.r",
+      "source_object": "Lateral sacral veins.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 126,
+      "triangles": 240
+    },
+    {
+      "node": "Lateral vesical nodes.l",
+      "source_object": "Lateral vesical nodes.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-4"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "left",
+      "vertices": 516,
+      "triangles": 1008
+    },
+    {
+      "node": "Lateral vesical nodes.r",
+      "source_object": "Lateral vesical nodes.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-4"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "right",
+      "vertices": 516,
+      "triangles": 1008
+    },
+    {
+      "node": "Left testicular artery",
+      "source_object": "Left testicular artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 552,
+      "triangles": 1092,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Left testicular vein",
+      "source_object": "Left testicular vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 552,
+      "triangles": 1092,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Medial common iliac nodes",
+      "source_object": "Medial common iliac nodes",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Lymphoid system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-4"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 516,
+      "triangles": 1008
+    },
+    {
+      "node": "Medial external iliac nodes.l",
+      "source_object": "Medial external iliac nodes.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Lymphoid system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-8"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "left",
+      "vertices": 688,
+      "triangles": 1344
+    },
+    {
+      "node": "Medial external iliac nodes.r",
+      "source_object": "Medial external iliac nodes.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Lymphoid system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-8"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "right",
+      "vertices": 688,
+      "triangles": 1344
+    },
+    {
+      "node": "Median sacral artery",
+      "source_object": "Median sacral artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 246,
+      "triangles": 480,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Median sacral nodes",
+      "source_object": "Median sacral nodes",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-1"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 344,
+      "triangles": 672
+    },
+    {
+      "node": "Nerve to piriformis muscle.l",
+      "source_object": "Nerve to piriformis muscle.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left lower limb",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 132,
+      "triangles": 240
+    },
+    {
+      "node": "Nerve to piriformis muscle.r",
+      "source_object": "Nerve to piriformis muscle.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 132,
+      "triangles": 240
+    },
+    {
+      "node": "Obturator artery.l",
+      "source_object": "Obturator artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "node": "Obturator artery.r",
+      "source_object": "Obturator artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "node": "Obturator externus.l",
+      "source_object": "Obturator externus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Deep gluteal muscles",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 582,
+      "triangles": 1156
+    },
+    {
+      "node": "Obturator externus.r",
+      "source_object": "Obturator externus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Medial compartment of thigh",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 582,
+      "triangles": 1156
+    },
+    {
+      "node": "Obturator internus.l",
+      "source_object": "Obturator internus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Deep gluteal muscles",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Obturator nerve"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1882,
+      "triangles": 3760
+    },
+    {
+      "node": "Obturator internus.r",
+      "source_object": "Obturator internus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Deep gluteal muscles",
+        "Muscles",
+        "Muscles of lower limb",
+        "Obturator nerve",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1882,
+      "triangles": 3760
+    },
+    {
+      "node": "Obturator membrane.l",
+      "source_object": "Obturator membrane.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Left lower limb",
+        "Obturator membrane"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 538,
+      "triangles": 1072
+    },
+    {
+      "node": "Obturator membrane.r",
+      "source_object": "Obturator membrane.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Obturator membrane",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 538,
+      "triangles": 1072
+    },
+    {
+      "node": "Obturator nerve.l",
+      "source_object": "Obturator nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left lower limb",
+        "Lumbar plexus",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Obturator nerve",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 276,
+      "triangles": 516,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Obturator nerve.r",
+      "source_object": "Obturator nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Lumbar plexus",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Obturator nerve",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 276,
+      "triangles": 516,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Obturator nodes.l",
+      "source_object": "Obturator nodes.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-1"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "left",
+      "vertices": 344,
+      "triangles": 672
+    },
+    {
+      "node": "Obturator nodes.r",
+      "source_object": "Obturator nodes.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-1"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "right",
+      "vertices": 344,
+      "triangles": 672
+    },
+    {
+      "node": "Pararectal nodes",
+      "source_object": "Pararectal nodes",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-5"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 516,
+      "triangles": 1008
+    },
+    {
+      "node": "Piriformis muscle.l",
+      "source_object": "Piriformis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Deep gluteal muscles",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 752,
+      "triangles": 1500
+    },
+    {
+      "node": "Piriformis muscle.r",
+      "source_object": "Piriformis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Deep gluteal muscles",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 752,
+      "triangles": 1500
+    },
+    {
+      "node": "Posterior division of internal iliac artery.l",
+      "source_object": "Posterior division of internal iliac artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 108,
+      "triangles": 192
+    },
+    {
+      "node": "Posterior division of internal iliac artery.r",
+      "source_object": "Posterior division of internal iliac artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 108,
+      "triangles": 192
+    },
+    {
+      "node": "Posterior femoral cutaneous nerve.l",
+      "source_object": "Posterior femoral cutaneous nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left lower limb",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 204,
+      "triangles": 372,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Posterior femoral cutaneous nerve.r",
+      "source_object": "Posterior femoral cutaneous nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 204,
+      "triangles": 372,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Posterior sacro-iliac ligament.l",
+      "source_object": "Posterior sacro-iliac ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Left lower limb",
+        "Sacro-iliac joint",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 716,
+      "triangles": 1508
+    },
+    {
+      "node": "Posterior sacro-iliac ligament.r",
+      "source_object": "Posterior sacro-iliac ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Right lower limb",
+        "Sacro-iliac joint",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 716,
+      "triangles": 1508
+    },
+    {
+      "node": "Postvesical nodes",
+      "source_object": "Postvesical nodes",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Lymphoid system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-7"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 516,
+      "triangles": 1008
+    },
+    {
+      "node": "Prevesical nodes",
+      "source_object": "Prevesical nodes",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-2"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 258,
+      "triangles": 504
+    },
+    {
+      "node": "Prostate",
+      "source_object": "Prostate",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Genital systems'",
+        "Pelvis",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "Prostate"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 236,
+      "triangles": 468
+    },
+    {
+      "node": "Psoas major.l",
+      "source_object": "Psoas major.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1778,
+      "triangles": 3413,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Psoas major.r",
+      "source_object": "Psoas major.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1778,
+      "triangles": 3413,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Pubic symphysis",
+      "source_object": "Pubic symphysis",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Pubic symphysis"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 210,
+      "triangles": 416
+    },
+    {
+      "node": "Pubo-analis muscle.l",
+      "source_object": "Pubo-analis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 716,
+      "triangles": 1440
+    },
+    {
+      "node": "Pubo-analis muscle.r",
+      "source_object": "Pubo-analis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 716,
+      "triangles": 1440
+    },
+    {
+      "node": "Pubococcygeus muscle.l",
+      "source_object": "Pubococcygeus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1252,
+      "triangles": 2512
+    },
+    {
+      "node": "Pubococcygeus muscle.r",
+      "source_object": "Pubococcygeus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1252,
+      "triangles": 2512
+    },
+    {
+      "node": "Pudendal nerve.l",
+      "source_object": "Pudendal nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Pelvis"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 330,
+      "triangles": 624
+    },
+    {
+      "node": "Pudendal nerve.r",
+      "source_object": "Pudendal nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Pelvis"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 330,
+      "triangles": 624
+    },
+    {
+      "node": "Right testicular artery.r",
+      "source_object": "Right testicular artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 552,
+      "triangles": 1092,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Right testicular vein",
+      "source_object": "Right testicular vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 552,
+      "triangles": 1092,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Sacrococcygeal symphysis",
+      "source_object": "Sacrococcygeal symphysis",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Intervertebral disc",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 96,
+      "triangles": 188
+    },
+    {
+      "node": "Sacrospinous ligament.l",
+      "source_object": "Sacrospinous ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Fibrous joints of pelvic girdle",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 142,
+      "triangles": 280
+    },
+    {
+      "node": "Sacrospinous ligament.r",
+      "source_object": "Sacrospinous ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Fibrous joints of pelvic girdle",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 142,
+      "triangles": 280
+    },
+    {
+      "node": "Sacrotuberous ligament.l",
+      "source_object": "Sacrotuberous ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Left lower limb",
+        "Sacrotuberous ligament"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 330,
+      "triangles": 656
+    },
+    {
+      "node": "Sacrotuberous ligament.r",
+      "source_object": "Sacrotuberous ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Right lower limb",
+        "Sacrotuberous ligament"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 330,
+      "triangles": 656
+    },
+    {
+      "node": "Sacrum",
+      "source_object": "Sacrum",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Abdomen",
+        "Axial skeleton",
+        "Back",
+        "Bony pelvis",
+        "Pelvis",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 5832,
+      "triangles": 11676
+    },
+    {
+      "node": "Sciatic nerve.l",
+      "source_object": "Sciatic nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left lower limb",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 348,
+      "triangles": 660,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Sciatic nerve.r",
+      "source_object": "Sciatic nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 348,
+      "triangles": 660,
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      }
+    },
+    {
+      "node": "Seminal gland.l",
+      "source_object": "Seminal gland.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Genital systems'",
+        "Pelvis",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SeminalGland"
+      ],
+      "laterality": "left",
+      "vertices": 182,
+      "triangles": 360
+    },
+    {
+      "node": "Seminal gland.r",
+      "source_object": "Seminal gland.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Genital systems'",
+        "Pelvis",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SeminalGland"
+      ],
+      "laterality": "right",
+      "vertices": 182,
+      "triangles": 360
+    },
+    {
+      "node": "Sigmoid colon",
+      "source_object": "Sigmoid colon",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Abdomen",
+        "Digestive canal",
+        "Digestive system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Intestine"
+      ],
+      "tissues": [
+        "Colon"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1716,
+      "triangles": 3432,
+      "concept_name": "Rectum"
+    },
+    {
+      "node": "Superior anorectal artery",
+      "source_object": "Superior anorectal artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 198,
+      "triangles": 384
+    },
+    {
+      "node": "Superior gluteal artery.l",
+      "source_object": "Superior gluteal artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 1536,
+      "triangles": 2880
+    },
+    {
+      "node": "Superior gluteal artery.r",
+      "source_object": "Superior gluteal artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 1536,
+      "triangles": 2880
+    },
+    {
+      "node": "Superior gluteal nerve.l",
+      "source_object": "Superior gluteal nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left lower limb",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 306,
+      "triangles": 576
+    },
+    {
+      "node": "Superior gluteal nerve.r",
+      "source_object": "Superior gluteal nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 306,
+      "triangles": 576
+    },
+    {
+      "node": "Superior gluteal nodes.l",
+      "source_object": "Superior gluteal nodes.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-4"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "left",
+      "vertices": 344,
+      "triangles": 672
+    },
+    {
+      "node": "Superior gluteal nodes.r",
+      "source_object": "Superior gluteal nodes.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Lymph-4"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "right",
+      "vertices": 344,
+      "triangles": 672
+    },
+    {
+      "node": "Superior gluteal veins.l",
+      "source_object": "Superior gluteal veins.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 408,
+      "triangles": 720
+    },
+    {
+      "node": "Superior gluteal veins.r",
+      "source_object": "Superior gluteal veins.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 408,
+      "triangles": 720
+    },
+    {
+      "node": "Superior pubic ligament",
+      "source_object": "Superior pubic ligament",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Pubic symphysis"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 50,
+      "triangles": 96
+    },
+    {
+      "node": "Superolateral superficial inguinal nodes.l",
+      "source_object": "Superolateral superficial inguinal nodes.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-3"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "left",
+      "vertices": 258,
+      "triangles": 504
+    },
+    {
+      "node": "Superolateral superficial inguinal nodes.r",
+      "source_object": "Superolateral superficial inguinal nodes.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-3"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "right",
+      "vertices": 258,
+      "triangles": 504
+    },
+    {
+      "node": "Superomedial superficial inguinal nodes.l",
+      "source_object": "Superomedial superficial inguinal nodes.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-6"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "left",
+      "vertices": 258,
+      "triangles": 504
+    },
+    {
+      "node": "Superomedial superficial inguinal nodes.r",
+      "source_object": "Superomedial superficial inguinal nodes.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs"
+      ],
+      "source_materials": [
+        "Lymph-6"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "right",
+      "vertices": 258,
+      "triangles": 504
+    },
+    {
+      "node": "Tendinous arch of levator ani.l",
+      "source_object": "Tendinous arch of levator ani.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Tendon"
+      ],
+      "tissues": [
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 377,
+      "triangles": 750
+    },
+    {
+      "node": "Tendinous arch of levator ani.r",
+      "source_object": "Tendinous arch of levator ani.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Tendon"
+      ],
+      "tissues": [
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 377,
+      "triangles": 750
+    },
+    {
+      "node": "Testis.l",
+      "source_object": "Testis.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Genital systems'",
+        "Pelvis",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Testis"
+      ],
+      "laterality": "left",
+      "vertices": 680,
+      "triangles": 1356
+    },
+    {
+      "node": "Testis.r",
+      "source_object": "Testis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Genital systems'",
+        "Pelvis",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Testis"
+      ],
+      "laterality": "right",
+      "vertices": 680,
+      "triangles": 1356
+    },
+    {
+      "node": "Urethra",
+      "source_object": "Urethra",
+      "source_type": "CURVE",
+      "source_collections": [
+        "8: Visceral systems",
+        "Pelvis",
+        "Trunk",
+        "Urinary system"
+      ],
+      "source_materials": [
+        "Ductus"
+      ],
+      "tissues": [
+        "Urethra"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 246,
+      "triangles": 480
+    },
+    {
+      "node": "Urinary bladder",
+      "source_object": "Urinary bladder",
+      "source_type": "MESH",
+      "source_collections": [
+        "8: Visceral systems",
+        "Pelvis",
+        "Trunk",
+        "Urinary system"
+      ],
+      "source_materials": [
+        "Organ"
+      ],
+      "tissues": [
+        "Urinary"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1520,
+      "triangles": 3036
+    },
+    {
+      "node": "Vertebra L5",
+      "source_object": "Vertebra L5",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Abdomen",
+        "Axial skeleton",
+        "Back",
+        "Lumbar vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2016,
+      "triangles": 4032
+    },
+    {
+      "node": "Ureter.r",
+      "source": "src-bodyparts3d-4.0",
+      "source_object": "Ureter.r",
+      "source_ids": [
+        "FMA15571"
+      ],
+      "source_files": [
+        {
+          "file": "FJ3146.obj",
+          "sha256": "72328b8bf65ae1103fc0b4e11ef2b2c689f2dcf421c62876a0feb3c4501d4bab"
+        }
+      ],
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      },
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "duct",
+      "system": "urinary",
+      "tissues": [
+        "Urinary"
+      ],
+      "laterality": "right",
+      "vertices": 315,
+      "triangles": 607
+    },
+    {
+      "node": "Ureter.l",
+      "source": "src-bodyparts3d-4.0",
+      "source_object": "Ureter.l",
+      "source_ids": [
+        "FMA15572"
+      ],
+      "source_files": [
+        {
+          "file": "FJ3144.obj",
+          "sha256": "1d18fa6fb23c41d25cc9a78e8587a128489f4eb2af1dfd46c55c024b8b55b4c5"
+        }
+      ],
+      "trimmed_to_blender_z": {
+        "z_min": 0.775,
+        "z_max": 1.03
+      },
+      "source_type": "OBJ",
+      "source_collections": [],
+      "source_materials": [],
+      "kind": "duct",
+      "system": "urinary",
+      "tissues": [
+        "Urinary"
+      ],
+      "laterality": "left",
+      "vertices": 268,
+      "triangles": 516
+    }
+  ]
+}

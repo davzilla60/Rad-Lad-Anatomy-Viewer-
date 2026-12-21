@@ -323,7 +323,45 @@
       "viewer": {"asset": "rl-model-thorax", "sides": ["right", "left"], "both_sides": true, "focus": ["superior-lobe-of-right-lung", "superior-lobe-of-left-lung", "inferior-lobe-of-right-lung", "inferior-lobe-of-left-lung", "trachea"], "view": "anterior", "default_systems": ["respiratory", "heart", "cardiovascular-arterial", "cardiovascular-venous", "digestive"], "default_hidden": ["apical-segment-of-right-lung-si", "posterior-segment-of-right-lung-sii", "anterior-segment-of-right-lung-siii", "lateral-segment-of-right-lung-siv", "medial-segment-of-right-lung-sv", "apicoposterior-segment-of-left-lung-si-sii", "anterior-segment-of-left-lung-siii", "superior-lingular-segment-of-left-lung-siv", "inferior-lingular-segment-of-left-lung-sv", "superior-segment-of-right-lung-svi", "medial-basal-segment-of-right-lung-svii", "anterior-basal-segment-of-right-lung-sviii", "lateral-basal-segment-of-right-lung-six", "posterior-basal-segment-of-right-lung-sx", "superior-segment-of-left-lung-svi", "anteromedial-basal-segment-of-left-lung-svii-sviii", "lateral-basal-segment-of-left-lung-six", "posterior-basal-segment-of-left-lung-sx", "pleura", "posterior-intercostal-arteries", "first-posterior-intercostal-artery", "second-posterior-intercostal-artery", "supreme-intercostal-artery", "internal-thoracic-artery", "internal-thoracic-veins"], "presets_title": "Organs"}},
     { "id": "abdomen", "name": "Abdomen", "group": "abdomen-pelvis", "status": "planned", "preview_status": "available", "hub_collections": ["Regions of abdomen", "Epigastric region", "Umbilical region"],
       "viewer": {"asset": "rl-model-abdomen", "sides": ["right", "left"], "both_sides": true, "focus": ["liver", "stomach", "transverse-colon", "urinary-bladder"], "view": "anterior", "default_systems": ["digestive", "lymphatic", "urinary", "endocrine"], "default_hidden": ["posterior-segment-of-liver-i", "left-posterior-lateral-segment-of-liver-ii", "left-anterior-lateral-segment-of-liver-iii", "left-medial-segment-of-liver-iv", "anterior-medial-segment-of-liver-v", "anterior-lateral-segment-of-liver-vi", "posterior-lateral-segment-of-liver-vii", "posterior-medial-segment-of-liver-viii", "greater-omentum", "lesser-omentum", "mesocolon", "meso-appendix"], "presets_title": "Organs"} },
-    { "id": "pelvis", "name": "Pelvis and perineum", "group": "abdomen-pelvis", "status": "planned", "hub_collections": ["Regions of perineum", "Anal region"], "hub_node_regex": "^(Sacral region|Pubic)" },
+    { "id": "pelvis", "name": "Pelvis and perineum", "variant": { "of": "pelvis", "label": "Male" }, "group": "abdomen-pelvis", "status": "planned", "preview_status": "available", "hub_collections": ["Regions of perineum", "Anal region"], "hub_node_regex": "^(Sacral region|Pubic)", "viewer": {"asset": "rl-model-pelvis", "sides": ["right", "left"], "both_sides": true, "focus": ["urinary-bladder", "prostate", "rectum", "sacrum"], "view": "anterior", "default_systems": ["skeletal", "articular", "urinary", "digestive", "reproductive"], "default_hidden": ["descending-and-sigmoid-colon"], "presets_title": "Views"} },
+    {
+      "id": "pelvis-female",
+      "name": "Pelvis (female)",
+      "variant": { "of": "pelvis", "label": "Female" },
+      "group": "abdomen-pelvis",
+      "status": "planned",
+      "preview_status": "available",
+      "viewer": {
+        "asset": "rl-model-pelvis-female",
+        "sides": [
+          "right",
+          "left"
+        ],
+        "both_sides": true,
+        "focus": [
+          "uterus",
+          "urinary-bladder",
+          "sacrum",
+          "hip-bone"
+        ],
+        "view": "anterior",
+        "default_systems": [
+          "skeletal",
+          "articular",
+          "urinary",
+          "digestive",
+          "reproductive"
+        ],
+        "default_hidden": [
+          "broad-ligament-of-uterus",
+          "vesico-uterine-pouch",
+          "mesosalpinx",
+          "mesovarium"
+        ],
+        "presets_title": "Views",
+        "source_note": "Built from the Visible Human Female (Human Reference Atlas). A different body from the male model, so sizes and positions are its own. It has no muscles, vessels, nerves, bowel or pelvic floor, and only the upper end of the vagina."
+      }
+    },
     {
       "id": "upper-arm",
       "name": "Humerus and upper arm",

@@ -151,6 +151,14 @@ TISSUE_COLOURS = {
     "BrainNucleusSensory": (0.24, 0.46, 0.80, 1.0),
     "BrainNucleusParasympathetic": (0.30, 0.62, 0.34, 1.0),
     "AirCell": (0.62, 0.82, 0.80, 1.0),
+    # Pelvis (male): given by name in the config.
+    "Prostate": (0.78, 0.46, 0.60, 1.0),
+    "SeminalGland": (0.90, 0.66, 0.40, 1.0),
+    "SpermDuct": (0.52, 0.70, 0.62, 1.0),
+    "Testis": (0.88, 0.74, 0.70, 1.0),
+    "Erectile": (0.72, 0.42, 0.48, 1.0),
+    "Erectile2": (0.86, 0.60, 0.62, 1.0),
+    "Urethra": (0.94, 0.88, 0.40, 1.0),
 }
 
 ORGAN_RULES = [
@@ -318,6 +326,22 @@ def cap_subsurf(objs, max_level: int, curve_resolution: int, curve_bevel_resolut
                 mod.levels = 0 if plain and re.search(plain, obj.name) else min(mod.levels, max_level)
 
 
+def trim_mesh(mesh, name: str, trim: dict | None):
+    """Cut a named long structure to the region (config key "trim"); returns the limits used, or None."""
+    if not trim or not re.search(trim["name_regex"], name):
+        return None
+    bm = bmesh.new()
+    bm.from_mesh(mesh)
+    for key, inner in (("z_min", True), ("z_max", False)):
+        if key in trim:  # clear_inner removes what lies below the plane, clear_outer what lies above
+            bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], dist=1e-6,
+                                   plane_co=(0, 0, trim[key]), plane_no=(0, 0, 1),
+                                   clear_inner=inner, clear_outer=not inner)
+    bm.to_mesh(mesh)
+    bm.free()
+    return {k: trim[k] for k in ("z_min", "z_max") if k in trim}
+
+
 def bodyparts3d_mesh(folder: Path, spec: dict, transform: dict):
     """One structure from one or more BodyParts3D OBJ files (mm), moved onto the Z-Anatomy body (m)."""
     verts, faces, files = [], [], []
@@ -390,19 +414,8 @@ def main():
         mesh.transform(obj.matrix_world)
         if obj.matrix_world.determinant() < 0:
             mesh.flip_normals()  # the atlas mirrors the right side to make the left, which turns surfaces inside out
-        trim = cfg.get("trim")
-        trimmed = None
-        if trim and re.search(trim["name_regex"], src_name):
-            bm = bmesh.new()
-            bm.from_mesh(mesh)
-            for key, normal, inner in (("z_min", (0, 0, 1), True), ("z_max", (0, 0, 1), False)):
-                if key in trim:  # clear_inner removes what lies below the plane, clear_outer what lies above
-                    bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], dist=1e-6,
-                                           plane_co=(0, 0, trim[key]), plane_no=normal,
-                                           clear_inner=inner, clear_outer=not inner)
-            bm.to_mesh(mesh)
-            bm.free()
-            trimmed = {k: trim[k] for k in ("z_min", "z_max") if k in trim}
+        trimmed = trim_mesh(mesh, src_name, cfg.get("trim"))
+        if trimmed:
             if len(mesh.polygons) == 0:
                 bpy.data.meshes.remove(mesh)
                 continue
@@ -481,6 +494,7 @@ def main():
         sys.exit("this config needs --bodyparts3d <folder of OBJ files>")
     for spec in bp3d["structures"] if bp3d else []:
         mesh, files = bodyparts3d_mesh(Path(args.bodyparts3d), spec, bp3d["transform"])
+        trimmed = trim_mesh(mesh, spec["name"], cfg.get("trim"))
         mesh.materials.append(tissue_mat(spec["tissue"]))
         if spec["name"] in bpy.data.objects:  # the atlas's own object of that name, which is not exported
             bpy.data.objects[spec["name"]].name = spec["name"] + ".__source"
@@ -497,6 +511,7 @@ def main():
             "source_object": spec["name"],
             "source_ids": [spec["fma"]],
             "source_files": files,
+            **({"trimmed_to_blender_z": trimmed} if trimmed else {}),
             "source_type": "OBJ",
             "source_collections": [],
             "source_materials": [],

@@ -5,6 +5,7 @@ import type { Concept, Instance, Preset, Region, ViewName } from "../core/types"
 import { AVAILABLE_MODES, type ClipState, type Mode, type UrlState } from "../core/url-state";
 import { VisibilityState, type LayerItem } from "../dissection/visibility";
 import { h, clear, toast } from "../ui/dom";
+import { variantsOf, variantSwitch } from "../ui/variant-switch";
 
 const MODE_LABELS: Record<string, string> = { explore: "Explore", dissection: "Dissection" };
 
@@ -42,6 +43,7 @@ export class RegionPage {
       return;
     }
     this.region = region;
+    this.app.info.region = region.id;
     const sides = region.viewer.sides;
     this.side = state.side && sides.includes(state.side) ? state.side : sides[0];
     if (state.side && state.side !== this.side) toast(`The ${state.side} side is not available yet for this region; showing the ${this.side} side.`);
@@ -58,7 +60,7 @@ export class RegionPage {
 
     this.app.setCrumbs([{ label: "Body", href: "./" }, { label: region.name }]);
     this.buildSidebar();
-    this.app.info.renderEmpty();
+    this.app.info.renderEmpty(undefined, region.viewer.source_note);
     await this.app.loadModel(asset.files[0].path);
     const missing = instances.filter((i) => !viewer.hasNode(i.node));
     if (missing.length) console.warn("Instances without mesh:", missing.map((m) => m.node));
@@ -96,7 +98,12 @@ export class RegionPage {
         this.select(requested.id, false);
         if (state.isolate) this.vis.isolate([requested.id]);
         viewer.frame(this.focusNodes([requested.id]), state.view ?? undefined, false, region.viewer.min_radius ?? 0.045);
-      } else toast(`Structure "${state.structure}" is not available in this view.`);
+      } else {
+        // A structure only the other version has (e.g. the pelvic muscles, from a female scan): say so.
+        const other = requested && variantsOf(data.regions.values(), region.id).find((r) => r.id !== region!.id && requested.regions.includes(r.id));
+        toast(other ? `${requested!.name} is not in the ${region.variant!.label.toLowerCase()} 3D model. The ${other.variant!.label.toLowerCase()} model has it.`
+          : `Structure "${state.structure}" is not available in this view.`);
+      }
     }
     this.renderSidebarState();
     this.app.replaceUrl();
@@ -173,10 +180,10 @@ export class RegionPage {
     else ids = vis.filter((i) => this.concept(i.id)?.kind === "bone").map((i) => i.id);
     if (this.selected && !ids.includes(this.selected)) ids.unshift(this.selected);
     ids = ids.filter((id) => vis.some((x) => x.id === id)).slice(0, 30);
-    // Landmarks are given on the right-hand bone; the models are symmetrical, so the left is the mirror image.
+    // Landmarks are given on the right-hand bone; the left is the mirror image, unless the preset gives it.
     const marks = (p?.landmarks ?? []).filter((m) => vis.some((x) => x.id === m.structure)).map((m) => ({
       node: this.byConcept.get(m.structure)!.node, text: m.name, onClick: () => this.select(m.structure),
-      at: [this.side === "left" ? -m.point[0] : m.point[0], m.point[1], m.point[2]] as [number, number, number],
+      at: (this.side !== "left" ? m.point : m.point_left ?? [-m.point[0], m.point[1], m.point[2]]) as [number, number, number],
     }));
     v.setLabels([...marks, ...ids.map((id) => ({ node: this.byConcept.get(id)!.node, text: this.concept(id)?.name ?? id, along: this.concept(id)?.kind === "nerve", onClick: () => this.select(id) }))]);
   }
@@ -196,7 +203,7 @@ export class RegionPage {
     if (!conceptId || !this.byConcept.has(conceptId)) {
       this.selected = null;
       viewer.setHighlighted([]);
-      info.renderEmpty();
+      info.renderEmpty(undefined, this.region.viewer?.source_note);
       this.app.setCrumbs([{ label: "Body", href: "./" }, { label: this.region.name }]);
     } else {
       this.selected = conceptId;
@@ -372,7 +379,17 @@ export class RegionPage {
     this.els.list = h("div", { class: "structure-list" });
     const listPanel = h("details", { class: "panel" }, h("summary", {}, h("h2", {}, "Structures")), this.els.list);
 
-    side.append(modeTabs, ...(presetsTitle ? [presetPanel ?? "", layers] : [layers, presetPanel ?? ""]), this.els.dissection, clipPanel, display, listPanel);
+    // Male / female: the same page for the other version, keeping the selected structure where it has one.
+    const variants = variantSwitch(variantsOf(data.regions.values(), this.region.id).filter((r) => r.status === "available").map((r) => ({
+      label: r.variant!.label, active: r.id === this.region.id, href: `?region=${r.id}`,
+      title: `Open the ${r.variant!.label.toLowerCase()} 3D model and its views`,
+      onclick: () => {
+        const keep = this.selected && this.concept(this.selected)?.regions.includes(r.id) ? this.selected : undefined;
+        this.app.navigate({ page: "viewer", mode: this.mode, region: r.id, structure: keep, labels: this.labels || undefined });
+      },
+    })));
+
+    side.append(variants ?? "", modeTabs, ...(presetsTitle ? [presetPanel ?? "", layers] : [layers, presetPanel ?? ""]), this.els.dissection, clipPanel, display, listPanel);
     this.renderStructureList();
   }
 

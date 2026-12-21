@@ -1,0 +1,1319 @@
+{
+  "asset_output": "assets/models/regions/pelvis-female.glb",
+  "config_id": "pelvis-female",
+  "config": {
+    "id": "pelvis-female",
+    "output": "assets/models/regions/pelvis-female.glb",
+    "source": "src-hra-vh-female",
+    "reference_body": "vh-female",
+    "source_note": "Human Reference Atlas 3D reference organs, Visible Human Female (10 GLB files)",
+    "shift_m": [
+      0.009,
+      0,
+      0
+    ],
+    "shift_note": "glTF axes, metres. Moves the midline (pubic symphysis) to x = 0; nothing else is moved, turned or scaled.",
+    "weld_m": 1e-05,
+    "trim": {
+      "name_regex": "^Ureter",
+      "z_min": -1.0,
+      "z_max": 0.17
+    },
+    "extra_tissue_colours": {
+      "Uterus": [
+        0.8,
+        0.4,
+        0.42,
+        1
+      ],
+      "Cervix": [
+        0.9,
+        0.58,
+        0.52,
+        1
+      ],
+      "Vagina": [
+        0.72,
+        0.42,
+        0.56,
+        1
+      ],
+      "Ovary": [
+        0.93,
+        0.8,
+        0.45,
+        1
+      ],
+      "UterineTube": [
+        0.72,
+        0.38,
+        0.62,
+        1
+      ]
+    },
+    "not_used": "Spongy bone inside the hip bones; the anterior and posterior wall meshes (they repeat the outline of the uterus); the ostium mesh (named for the other end of the tube); ureteral orifices; kidney calyces and renal pelvis.",
+    "structures": [
+      {
+        "name": "Hip bone.r",
+        "concept_name": "Hip bone",
+        "concept_id": "hip-bone",
+        "kind": "bone",
+        "system": "skeletal",
+        "tissue": "Bone",
+        "file": "3d-vh-f-pelvis.glb",
+        "parts": [
+          "VH_F_ilium_compact_bone_R",
+          "VH_F_ischium_compact_bone_R",
+          "VH_F_pubis_compact_bone_R"
+        ]
+      },
+      {
+        "name": "Ureter.r",
+        "concept_name": "Ureter",
+        "concept_id": "ureter",
+        "kind": "duct",
+        "system": "urinary",
+        "tissue": "Urinary",
+        "file": "3d-vh-f-ureter-r.glb",
+        "parts": [
+          "VH_F_right_ureter"
+        ]
+      },
+      {
+        "name": "Ovary.r",
+        "concept_name": "Ovary",
+        "concept_id": "ovary",
+        "kind": "organ",
+        "system": "reproductive",
+        "tissue": "Ovary",
+        "file": "3d-vh-f-ovary-r.glb",
+        "parts": [
+          "VH_F_right_ovary"
+        ]
+      },
+      {
+        "name": "Uterine tube.r",
+        "concept_name": "Uterine tube",
+        "concept_id": "uterine-tube",
+        "kind": "duct",
+        "system": "reproductive",
+        "tissue": "UterineTube",
+        "file": "3d-vh-f-fallopian-tube-r.glb",
+        "parts": [
+          "VH_F_isthmus_of_fallopian_tube_R",
+          "VH_F_ampulla_of_uterine_tube_R",
+          "VH_F_uterine_tube_infundibulum_R",
+          "VH_F_fibria_of_uterine_tube_R"
+        ]
+      },
+      {
+        "name": "Round ligament of uterus.r",
+        "concept_name": "Round ligament of uterus",
+        "concept_id": "round-ligament-of-uterus",
+        "kind": "ligament",
+        "system": "reproductive",
+        "tissue": "Ligament",
+        "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+        "parts": [
+          "VH_F_left_round_ligament_of_uterus"
+        ],
+        "note": "The source file names this mesh 'left', but it lies on the right of the body (its other ligaments, tubes and ovaries are named correctly), so the side is corrected here."
+      },
+      {
+        "name": "Uterosacral ligament.r",
+        "concept_name": "Uterosacral ligament",
+        "concept_id": "uterosacral-ligament",
+        "kind": "ligament",
+        "system": "reproductive",
+        "tissue": "Ligament",
+        "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+        "parts": [
+          "VH_F_right_uterosacral_ligament"
+        ]
+      },
+      {
+        "name": "Cardinal ligament of uterus.r",
+        "concept_name": "Cardinal ligament of uterus",
+        "concept_id": "cardinal-ligament-of-uterus",
+        "kind": "ligament",
+        "system": "reproductive",
+        "tissue": "Ligament",
+        "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+        "parts": [
+          "VH_F_right_cardinal_ligament_of_uterus"
+        ]
+      },
+      {
+        "name": "Suspensory ligament of ovary.r",
+        "concept_name": "Suspensory ligament of ovary",
+        "concept_id": "suspensory-ligament-of-ovary",
+        "kind": "ligament",
+        "system": "reproductive",
+        "tissue": "Ligament",
+        "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+        "parts": [
+          "VH_F_suspensory_ligament_of_ovary_R"
+        ]
+      },
+      {
+        "name": "Ligament of ovary.r",
+        "concept_name": "Ligament of ovary",
+        "concept_id": "ligament-of-ovary",
+        "kind": "ligament",
+        "system": "reproductive",
+        "tissue": "Ligament",
+        "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+        "parts": [
+          "VH_F_ovarian_ligament_R"
+        ]
+      },
+      {
+        "name": "Mesosalpinx.r",
+        "concept_name": "Mesosalpinx",
+        "concept_id": "mesosalpinx",
+        "kind": "peritoneum",
+        "system": "reproductive",
+        "tissue": "Peritoneum",
+        "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+        "parts": [
+          "VH_F_mesosalpinx_R"
+        ]
+      },
+      {
+        "name": "Mesovarium.r",
+        "concept_name": "Mesovarium",
+        "concept_id": "mesovarium",
+        "kind": "peritoneum",
+        "system": "reproductive",
+        "tissue": "Peritoneum",
+        "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+        "parts": [
+          "VH_F_mesovarium_R"
+        ]
+      },
+      {
+        "name": "Hip bone.l",
+        "concept_name": "Hip bone",
+        "concept_id": "hip-bone",
+        "kind": "bone",
+        "system": "skeletal",
+        "tissue": "Bone",
+        "file": "3d-vh-f-pelvis.glb",
+        "parts": [
+          "VH_F_ilium_compact_bone_L",
+          "VH_F_ischium_compact_bone_L",
+          "VH_F_pubis_compact_bone_L"
+        ]
+      },
+      {
+        "name": "Ureter.l",
+        "concept_name": "Ureter",
+        "concept_id": "ureter",
+        "kind": "duct",
+        "system": "urinary",
+        "tissue": "Urinary",
+        "file": "3d-vh-f-ureter-l.glb",
+        "parts": [
+          "VH_F_left_ureter"
+        ]
+      },
+      {
+        "name": "Ovary.l",
+        "concept_name": "Ovary",
+        "concept_id": "ovary",
+        "kind": "organ",
+        "system": "reproductive",
+        "tissue": "Ovary",
+        "file": "3d-vh-f-ovary-l.glb",
+        "parts": [
+          "VH_F_left_ovary"
+        ]
+      },
+      {
+        "name": "Uterine tube.l",
+        "concept_name": "Uterine tube",
+        "concept_id": "uterine-tube",
+        "kind": "duct",
+        "system": "reproductive",
+        "tissue": "UterineTube",
+        "file": "3d-vh-f-fallopian-tube-l.glb",
+        "parts": [
+          "VH_F_isthmus_of_fallopian_tube_L",
+          "VH_F_ampulla_of_uterine_tube_L",
+          "VH_F_uterine_tube_infundibulum_L",
+          "VH_F_fibria_of_uterine_tube_L"
+        ]
+      },
+      {
+        "name": "Round ligament of uterus.l",
+        "concept_name": "Round ligament of uterus",
+        "concept_id": "round-ligament-of-uterus",
+        "kind": "ligament",
+        "system": "reproductive",
+        "tissue": "Ligament",
+        "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+        "parts": [
+          "VH_F_right_round_ligament_of_uterus"
+        ],
+        "note": "The source file names this mesh 'right', but it lies on the left of the body (its other ligaments, tubes and ovaries are named correctly), so the side is corrected here."
+      },
+      {
+        "name": "Uterosacral ligament.l",
+        "concept_name": "Uterosacral ligament",
+        "concept_id": "uterosacral-ligament",
+        "kind": "ligament",
+        "system": "reproductive",
+        "tissue": "Ligament",
+        "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+        "parts": [
+          "VH_F_left_uterosacral_ligament"
+        ]
+      },
+      {
+        "name": "Cardinal ligament of uterus.l",
+        "concept_name": "Cardinal ligament of uterus",
+        "concept_id": "cardinal-ligament-of-uterus",
+        "kind": "ligament",
+        "system": "reproductive",
+        "tissue": "Ligament",
+        "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+        "parts": [
+          "VH_F_left_cardinal_ligament_of_uterus"
+        ]
+      },
+      {
+        "name": "Suspensory ligament of ovary.l",
+        "concept_name": "Suspensory ligament of ovary",
+        "concept_id": "suspensory-ligament-of-ovary",
+        "kind": "ligament",
+        "system": "reproductive",
+        "tissue": "Ligament",
+        "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+        "parts": [
+          "VH_F_suspensory_ligament_of_ovary_L"
+        ]
+      },
+      {
+        "name": "Ligament of ovary.l",
+        "concept_name": "Ligament of ovary",
+        "concept_id": "ligament-of-ovary",
+        "kind": "ligament",
+        "system": "reproductive",
+        "tissue": "Ligament",
+        "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+        "parts": [
+          "VH_F_ovarian_ligament_L"
+        ]
+      },
+      {
+        "name": "Mesosalpinx.l",
+        "concept_name": "Mesosalpinx",
+        "concept_id": "mesosalpinx",
+        "kind": "peritoneum",
+        "system": "reproductive",
+        "tissue": "Peritoneum",
+        "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+        "parts": [
+          "VH_F_mesosalpinx_L"
+        ]
+      },
+      {
+        "name": "Mesovarium.l",
+        "concept_name": "Mesovarium",
+        "concept_id": "mesovarium",
+        "kind": "peritoneum",
+        "system": "reproductive",
+        "tissue": "Peritoneum",
+        "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+        "parts": [
+          "VH_F_mesovarium_L"
+        ]
+      },
+      {
+        "name": "Sacrum",
+        "concept_name": "Sacrum",
+        "concept_id": "sacrum",
+        "kind": "bone",
+        "system": "skeletal",
+        "tissue": "Bone",
+        "file": "3d-vh-f-pelvis.glb",
+        "parts": [
+          "VH_F_sacrum"
+        ]
+      },
+      {
+        "name": "Coccyx",
+        "concept_name": "Coccyx",
+        "concept_id": "coccyx",
+        "kind": "bone",
+        "system": "skeletal",
+        "tissue": "Bone",
+        "file": "3d-vh-f-pelvis.glb",
+        "parts": [
+          "VH_F_coccyx"
+        ]
+      },
+      {
+        "name": "Urinary bladder",
+        "concept_name": "Urinary bladder",
+        "concept_id": "urinary-bladder",
+        "kind": "organ",
+        "system": "urinary",
+        "tissue": "Urinary",
+        "file": "3d-vh-f-urinary-bladder.glb",
+        "parts": [
+          "VH_F_fundus_of_urinary_bladder_dome",
+          "VH_F_fundus_of_urinary_bladder_base",
+          "VH_F_urinary_bladder_neck_smooth_muscle",
+          "VH_F_trigone_of_urinary_bladder"
+        ]
+      },
+      {
+        "name": "Uterus",
+        "concept_name": "Uterus",
+        "concept_id": "uterus",
+        "kind": "organ",
+        "system": "reproductive",
+        "tissue": "Uterus",
+        "file": "3d-vh-f-uterus.glb",
+        "parts": [
+          "VH_F_body_of_uterus",
+          "VH_F_fundus_of_uterus",
+          "VH_F_cornua",
+          "VH_F_lower_uterine_segment"
+        ]
+      },
+      {
+        "name": "Cervix of uterus",
+        "concept_name": "Cervix of uterus",
+        "concept_id": "cervix-of-uterus",
+        "kind": "organ",
+        "system": "reproductive",
+        "tissue": "Cervix",
+        "file": "3d-vh-f-uterus.glb",
+        "parts": [
+          "VH_F_cervix",
+          "VH_F_internal_cervical_os",
+          "VH_F_external_cervical_os"
+        ]
+      },
+      {
+        "name": "Cervicovaginal junction",
+        "concept_name": "Cervicovaginal junction",
+        "concept_id": "cervicovaginal-junction",
+        "kind": "organ",
+        "system": "reproductive",
+        "tissue": "Vagina",
+        "file": "3d-vh-f-uterus.glb",
+        "parts": [
+          "VH_F_cervicovaginal_junction"
+        ],
+        "note": "The upper end of the vagina, around the cervix. The source has no mesh of the rest of the vagina."
+      },
+      {
+        "name": "Broad ligament of uterus",
+        "concept_name": "Broad ligament of uterus",
+        "concept_id": "broad-ligament-of-uterus",
+        "kind": "peritoneum",
+        "system": "reproductive",
+        "tissue": "Peritoneum",
+        "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+        "parts": [
+          "VH_F_broad_ligament"
+        ]
+      },
+      {
+        "name": "Vesico-uterine pouch",
+        "concept_name": "Vesico-uterine pouch",
+        "concept_id": "vesico-uterine-pouch",
+        "kind": "peritoneum",
+        "system": "reproductive",
+        "tissue": "Peritoneum",
+        "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+        "parts": [
+          "VH_F_uterovesical_pouch"
+        ]
+      }
+    ]
+  },
+  "source_file": "Human Reference Atlas 3D reference organs, Visible Human Female (10 GLB files)",
+  "reference_body": "vh-female",
+  "blender_version": "5.3.0",
+  "output_sha256": "86c81fcf4ccb9dcd2b69c7e51eb12b671a48aa44743b2e5fcbf336754dec1676",
+  "output_bytes": 4721968,
+  "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left; the source frame moved by the config's shift_m",
+  "excluded_restricted_matches": [],
+  "node_count": 30,
+  "triangles_total": 258603,
+  "nodes": [
+    {
+      "node": "Hip bone.r",
+      "source": "src-hra-vh-female",
+      "source_object": "Hip bone.r",
+      "source_ids": [
+        "VH_F_ilium_compact_bone_R",
+        "VH_F_ischium_compact_bone_R",
+        "VH_F_pubis_compact_bone_R"
+      ],
+      "source_files": [
+        {
+          "file": "3d-vh-f-pelvis.glb",
+          "sha256": "6ef3436e42b7203afcdfa075e57098e97c4e1aaaec08cfdacf6300ba3d5a551d",
+          "triangles": 22280
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Hip bone",
+      "concept_id": "hip-bone",
+      "kind": "bone",
+      "system": "skeletal",
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 10984,
+      "triangles": 22257
+    },
+    {
+      "node": "Ureter.r",
+      "source": "src-hra-vh-female",
+      "source_object": "Ureter.r",
+      "source_ids": [
+        "VH_F_right_ureter"
+      ],
+      "source_files": [
+        {
+          "file": "3d-vh-f-ureter-r.glb",
+          "sha256": "5f800b7dfd8056054ee030fad32de4e648920fbf1bada134fb989b2cc66f4436",
+          "triangles": 12952
+        }
+      ],
+      "trimmed_to_blender_z": {
+        "z_min": -1.0,
+        "z_max": 0.17
+      },
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Ureter",
+      "concept_id": "ureter",
+      "kind": "duct",
+      "system": "urinary",
+      "tissues": [
+        "Urinary"
+      ],
+      "laterality": "right",
+      "vertices": 4664,
+      "triangles": 9290
+    },
+    {
+      "node": "Ovary.r",
+      "source": "src-hra-vh-female",
+      "source_object": "Ovary.r",
+      "source_ids": [
+        "VH_F_right_ovary"
+      ],
+      "source_files": [
+        {
+          "file": "3d-vh-f-ovary-r.glb",
+          "sha256": "381df741bf3d2511716e68db3ff70d94c0eda770d28a503af2d9fcb7b65113f8",
+          "triangles": 410
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Ovary",
+      "concept_id": "ovary",
+      "kind": "organ",
+      "system": "reproductive",
+      "tissues": [
+        "Ovary"
+      ],
+      "laterality": "right",
+      "vertices": 207,
+      "triangles": 410
+    },
+    {
+      "node": "Uterine tube.r",
+      "source": "src-hra-vh-female",
+      "source_object": "Uterine tube.r",
+      "source_ids": [
+        "VH_F_isthmus_of_fallopian_tube_R",
+        "VH_F_ampulla_of_uterine_tube_R",
+        "VH_F_uterine_tube_infundibulum_R",
+        "VH_F_fibria_of_uterine_tube_R"
+      ],
+      "source_files": [
+        {
+          "file": "3d-vh-f-fallopian-tube-r.glb",
+          "sha256": "eec911de07307d1a27cfe27c939e3f3562590e5c419e27decaf3b1d7b13ab038",
+          "triangles": 17770
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Uterine tube",
+      "concept_id": "uterine-tube",
+      "kind": "duct",
+      "system": "reproductive",
+      "tissues": [
+        "UterineTube"
+      ],
+      "laterality": "right",
+      "vertices": 8905,
+      "triangles": 17770
+    },
+    {
+      "node": "Round ligament of uterus.r",
+      "source": "src-hra-vh-female",
+      "source_object": "Round ligament of uterus.r",
+      "source_ids": [
+        "VH_F_left_round_ligament_of_uterus"
+      ],
+      "source_files": [
+        {
+          "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+          "sha256": "ba7bd64c8c40cca6c12d944be4aa7cecd6ecc1fa577be3000337ce114f44f846",
+          "triangles": 1024
+        }
+      ],
+      "note": "The source file names this mesh 'left', but it lies on the right of the body (its other ligaments, tubes and ovaries are named correctly), so the side is corrected here.",
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Round ligament of uterus",
+      "concept_id": "round-ligament-of-uterus",
+      "kind": "ligament",
+      "system": "reproductive",
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 514,
+      "triangles": 1024
+    },
+    {
+      "node": "Uterosacral ligament.r",
+      "source": "src-hra-vh-female",
+      "source_object": "Uterosacral ligament.r",
+      "source_ids": [
+        "VH_F_right_uterosacral_ligament"
+      ],
+      "source_files": [
+        {
+          "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+          "sha256": "ba7bd64c8c40cca6c12d944be4aa7cecd6ecc1fa577be3000337ce114f44f846",
+          "triangles": 1990
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Uterosacral ligament",
+      "concept_id": "uterosacral-ligament",
+      "kind": "ligament",
+      "system": "reproductive",
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 997,
+      "triangles": 1990
+    },
+    {
+      "node": "Cardinal ligament of uterus.r",
+      "source": "src-hra-vh-female",
+      "source_object": "Cardinal ligament of uterus.r",
+      "source_ids": [
+        "VH_F_right_cardinal_ligament_of_uterus"
+      ],
+      "source_files": [
+        {
+          "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+          "sha256": "ba7bd64c8c40cca6c12d944be4aa7cecd6ecc1fa577be3000337ce114f44f846",
+          "triangles": 4056
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Cardinal ligament of uterus",
+      "concept_id": "cardinal-ligament-of-uterus",
+      "kind": "ligament",
+      "system": "reproductive",
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 2030,
+      "triangles": 4056
+    },
+    {
+      "node": "Suspensory ligament of ovary.r",
+      "source": "src-hra-vh-female",
+      "source_object": "Suspensory ligament of ovary.r",
+      "source_ids": [
+        "VH_F_suspensory_ligament_of_ovary_R"
+      ],
+      "source_files": [
+        {
+          "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+          "sha256": "ba7bd64c8c40cca6c12d944be4aa7cecd6ecc1fa577be3000337ce114f44f846",
+          "triangles": 880
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Suspensory ligament of ovary",
+      "concept_id": "suspensory-ligament-of-ovary",
+      "kind": "ligament",
+      "system": "reproductive",
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 442,
+      "triangles": 880
+    },
+    {
+      "node": "Ligament of ovary.r",
+      "source": "src-hra-vh-female",
+      "source_object": "Ligament of ovary.r",
+      "source_ids": [
+        "VH_F_ovarian_ligament_R"
+      ],
+      "source_files": [
+        {
+          "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+          "sha256": "ba7bd64c8c40cca6c12d944be4aa7cecd6ecc1fa577be3000337ce114f44f846",
+          "triangles": 198
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Ligament of ovary",
+      "concept_id": "ligament-of-ovary",
+      "kind": "ligament",
+      "system": "reproductive",
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 104,
+      "triangles": 198
+    },
+    {
+      "node": "Mesosalpinx.r",
+      "source": "src-hra-vh-female",
+      "source_object": "Mesosalpinx.r",
+      "source_ids": [
+        "VH_F_mesosalpinx_R"
+      ],
+      "source_files": [
+        {
+          "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+          "sha256": "ba7bd64c8c40cca6c12d944be4aa7cecd6ecc1fa577be3000337ce114f44f846",
+          "triangles": 1755
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Mesosalpinx",
+      "concept_id": "mesosalpinx",
+      "kind": "peritoneum",
+      "system": "reproductive",
+      "tissues": [
+        "Peritoneum"
+      ],
+      "laterality": "right",
+      "vertices": 969,
+      "triangles": 1755
+    },
+    {
+      "node": "Mesovarium.r",
+      "source": "src-hra-vh-female",
+      "source_object": "Mesovarium.r",
+      "source_ids": [
+        "VH_F_mesovarium_R"
+      ],
+      "source_files": [
+        {
+          "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+          "sha256": "ba7bd64c8c40cca6c12d944be4aa7cecd6ecc1fa577be3000337ce114f44f846",
+          "triangles": 183
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Mesovarium",
+      "concept_id": "mesovarium",
+      "kind": "peritoneum",
+      "system": "reproductive",
+      "tissues": [
+        "Peritoneum"
+      ],
+      "laterality": "right",
+      "vertices": 119,
+      "triangles": 183
+    },
+    {
+      "node": "Hip bone.l",
+      "source": "src-hra-vh-female",
+      "source_object": "Hip bone.l",
+      "source_ids": [
+        "VH_F_ilium_compact_bone_L",
+        "VH_F_ischium_compact_bone_L",
+        "VH_F_pubis_compact_bone_L"
+      ],
+      "source_files": [
+        {
+          "file": "3d-vh-f-pelvis.glb",
+          "sha256": "6ef3436e42b7203afcdfa075e57098e97c4e1aaaec08cfdacf6300ba3d5a551d",
+          "triangles": 23452
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Hip bone",
+      "concept_id": "hip-bone",
+      "kind": "bone",
+      "system": "skeletal",
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 11542,
+      "triangles": 23388
+    },
+    {
+      "node": "Ureter.l",
+      "source": "src-hra-vh-female",
+      "source_object": "Ureter.l",
+      "source_ids": [
+        "VH_F_left_ureter"
+      ],
+      "source_files": [
+        {
+          "file": "3d-vh-f-ureter-l.glb",
+          "sha256": "a530ed1b4064221db5d3e82774911a9735ebe6c878ec2671be3faff7cf849df9",
+          "triangles": 14944
+        }
+      ],
+      "trimmed_to_blender_z": {
+        "z_min": -1.0,
+        "z_max": 0.17
+      },
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Ureter",
+      "concept_id": "ureter",
+      "kind": "duct",
+      "system": "urinary",
+      "tissues": [
+        "Urinary"
+      ],
+      "laterality": "left",
+      "vertices": 5414,
+      "triangles": 10786
+    },
+    {
+      "node": "Ovary.l",
+      "source": "src-hra-vh-female",
+      "source_object": "Ovary.l",
+      "source_ids": [
+        "VH_F_left_ovary"
+      ],
+      "source_files": [
+        {
+          "file": "3d-vh-f-ovary-l.glb",
+          "sha256": "defd5cdc4b053b4e92193c5864bab2abae1807864ffde8bde7a7cb57f4736609",
+          "triangles": 424
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Ovary",
+      "concept_id": "ovary",
+      "kind": "organ",
+      "system": "reproductive",
+      "tissues": [
+        "Ovary"
+      ],
+      "laterality": "left",
+      "vertices": 214,
+      "triangles": 424
+    },
+    {
+      "node": "Uterine tube.l",
+      "source": "src-hra-vh-female",
+      "source_object": "Uterine tube.l",
+      "source_ids": [
+        "VH_F_isthmus_of_fallopian_tube_L",
+        "VH_F_ampulla_of_uterine_tube_L",
+        "VH_F_uterine_tube_infundibulum_L",
+        "VH_F_fibria_of_uterine_tube_L"
+      ],
+      "source_files": [
+        {
+          "file": "3d-vh-f-fallopian-tube-l.glb",
+          "sha256": "34817c498e038b599b338f8a35e6c1b3cbda576255c4f2ecca6d9efdebac6c15",
+          "triangles": 18281
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Uterine tube",
+      "concept_id": "uterine-tube",
+      "kind": "duct",
+      "system": "reproductive",
+      "tissues": [
+        "UterineTube"
+      ],
+      "laterality": "left",
+      "vertices": 9162,
+      "triangles": 18280
+    },
+    {
+      "node": "Round ligament of uterus.l",
+      "source": "src-hra-vh-female",
+      "source_object": "Round ligament of uterus.l",
+      "source_ids": [
+        "VH_F_right_round_ligament_of_uterus"
+      ],
+      "source_files": [
+        {
+          "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+          "sha256": "ba7bd64c8c40cca6c12d944be4aa7cecd6ecc1fa577be3000337ce114f44f846",
+          "triangles": 902
+        }
+      ],
+      "note": "The source file names this mesh 'right', but it lies on the left of the body (its other ligaments, tubes and ovaries are named correctly), so the side is corrected here.",
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Round ligament of uterus",
+      "concept_id": "round-ligament-of-uterus",
+      "kind": "ligament",
+      "system": "reproductive",
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 453,
+      "triangles": 902
+    },
+    {
+      "node": "Uterosacral ligament.l",
+      "source": "src-hra-vh-female",
+      "source_object": "Uterosacral ligament.l",
+      "source_ids": [
+        "VH_F_left_uterosacral_ligament"
+      ],
+      "source_files": [
+        {
+          "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+          "sha256": "ba7bd64c8c40cca6c12d944be4aa7cecd6ecc1fa577be3000337ce114f44f846",
+          "triangles": 1948
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Uterosacral ligament",
+      "concept_id": "uterosacral-ligament",
+      "kind": "ligament",
+      "system": "reproductive",
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 976,
+      "triangles": 1948
+    },
+    {
+      "node": "Cardinal ligament of uterus.l",
+      "source": "src-hra-vh-female",
+      "source_object": "Cardinal ligament of uterus.l",
+      "source_ids": [
+        "VH_F_left_cardinal_ligament_of_uterus"
+      ],
+      "source_files": [
+        {
+          "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+          "sha256": "ba7bd64c8c40cca6c12d944be4aa7cecd6ecc1fa577be3000337ce114f44f846",
+          "triangles": 4056
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Cardinal ligament of uterus",
+      "concept_id": "cardinal-ligament-of-uterus",
+      "kind": "ligament",
+      "system": "reproductive",
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 2030,
+      "triangles": 4056
+    },
+    {
+      "node": "Suspensory ligament of ovary.l",
+      "source": "src-hra-vh-female",
+      "source_object": "Suspensory ligament of ovary.l",
+      "source_ids": [
+        "VH_F_suspensory_ligament_of_ovary_L"
+      ],
+      "source_files": [
+        {
+          "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+          "sha256": "ba7bd64c8c40cca6c12d944be4aa7cecd6ecc1fa577be3000337ce114f44f846",
+          "triangles": 1270
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Suspensory ligament of ovary",
+      "concept_id": "suspensory-ligament-of-ovary",
+      "kind": "ligament",
+      "system": "reproductive",
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 637,
+      "triangles": 1270
+    },
+    {
+      "node": "Ligament of ovary.l",
+      "source": "src-hra-vh-female",
+      "source_object": "Ligament of ovary.l",
+      "source_ids": [
+        "VH_F_ovarian_ligament_L"
+      ],
+      "source_files": [
+        {
+          "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+          "sha256": "ba7bd64c8c40cca6c12d944be4aa7cecd6ecc1fa577be3000337ce114f44f846",
+          "triangles": 208
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Ligament of ovary",
+      "concept_id": "ligament-of-ovary",
+      "kind": "ligament",
+      "system": "reproductive",
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 110,
+      "triangles": 208
+    },
+    {
+      "node": "Mesosalpinx.l",
+      "source": "src-hra-vh-female",
+      "source_object": "Mesosalpinx.l",
+      "source_ids": [
+        "VH_F_mesosalpinx_L"
+      ],
+      "source_files": [
+        {
+          "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+          "sha256": "ba7bd64c8c40cca6c12d944be4aa7cecd6ecc1fa577be3000337ce114f44f846",
+          "triangles": 1914
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Mesosalpinx",
+      "concept_id": "mesosalpinx",
+      "kind": "peritoneum",
+      "system": "reproductive",
+      "tissues": [
+        "Peritoneum"
+      ],
+      "laterality": "left",
+      "vertices": 1057,
+      "triangles": 1914
+    },
+    {
+      "node": "Mesovarium.l",
+      "source": "src-hra-vh-female",
+      "source_object": "Mesovarium.l",
+      "source_ids": [
+        "VH_F_mesovarium_L"
+      ],
+      "source_files": [
+        {
+          "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+          "sha256": "ba7bd64c8c40cca6c12d944be4aa7cecd6ecc1fa577be3000337ce114f44f846",
+          "triangles": 644
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Mesovarium",
+      "concept_id": "mesovarium",
+      "kind": "peritoneum",
+      "system": "reproductive",
+      "tissues": [
+        "Peritoneum"
+      ],
+      "laterality": "left",
+      "vertices": 359,
+      "triangles": 644
+    },
+    {
+      "node": "Sacrum",
+      "source": "src-hra-vh-female",
+      "source_object": "Sacrum",
+      "source_ids": [
+        "VH_F_sacrum"
+      ],
+      "source_files": [
+        {
+          "file": "3d-vh-f-pelvis.glb",
+          "sha256": "6ef3436e42b7203afcdfa075e57098e97c4e1aaaec08cfdacf6300ba3d5a551d",
+          "triangles": 19636
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Sacrum",
+      "concept_id": "sacrum",
+      "kind": "bone",
+      "system": "skeletal",
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 9786,
+      "triangles": 19636
+    },
+    {
+      "node": "Coccyx",
+      "source": "src-hra-vh-female",
+      "source_object": "Coccyx",
+      "source_ids": [
+        "VH_F_coccyx"
+      ],
+      "source_files": [
+        {
+          "file": "3d-vh-f-pelvis.glb",
+          "sha256": "6ef3436e42b7203afcdfa075e57098e97c4e1aaaec08cfdacf6300ba3d5a551d",
+          "triangles": 1390
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Coccyx",
+      "concept_id": "coccyx",
+      "kind": "bone",
+      "system": "skeletal",
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 697,
+      "triangles": 1390
+    },
+    {
+      "node": "Urinary bladder",
+      "source": "src-hra-vh-female",
+      "source_object": "Urinary bladder",
+      "source_ids": [
+        "VH_F_fundus_of_urinary_bladder_dome",
+        "VH_F_fundus_of_urinary_bladder_base",
+        "VH_F_urinary_bladder_neck_smooth_muscle",
+        "VH_F_trigone_of_urinary_bladder"
+      ],
+      "source_files": [
+        {
+          "file": "3d-vh-f-urinary-bladder.glb",
+          "sha256": "4bec5fdc117cbc4247a7d16f22f320717264f0fe7cae75fcb2e06432e1ab1a3c",
+          "triangles": 40916
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Urinary bladder",
+      "concept_id": "urinary-bladder",
+      "kind": "organ",
+      "system": "urinary",
+      "tissues": [
+        "Urinary"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 20610,
+      "triangles": 40916
+    },
+    {
+      "node": "Uterus",
+      "source": "src-hra-vh-female",
+      "source_object": "Uterus",
+      "source_ids": [
+        "VH_F_body_of_uterus",
+        "VH_F_fundus_of_uterus",
+        "VH_F_cornua",
+        "VH_F_lower_uterine_segment"
+      ],
+      "source_files": [
+        {
+          "file": "3d-vh-f-uterus.glb",
+          "sha256": "41014d2b222c2dbbe8d1cc38206b0099ce76d79659a9fdea9f28b8c7d669b864",
+          "triangles": 10474
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Uterus",
+      "concept_id": "uterus",
+      "kind": "organ",
+      "system": "reproductive",
+      "tissues": [
+        "Uterus"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 5319,
+      "triangles": 10474
+    },
+    {
+      "node": "Cervix of uterus",
+      "source": "src-hra-vh-female",
+      "source_object": "Cervix of uterus",
+      "source_ids": [
+        "VH_F_cervix",
+        "VH_F_internal_cervical_os",
+        "VH_F_external_cervical_os"
+      ],
+      "source_files": [
+        {
+          "file": "3d-vh-f-uterus.glb",
+          "sha256": "41014d2b222c2dbbe8d1cc38206b0099ce76d79659a9fdea9f28b8c7d669b864",
+          "triangles": 3994
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Cervix of uterus",
+      "concept_id": "cervix-of-uterus",
+      "kind": "organ",
+      "system": "reproductive",
+      "tissues": [
+        "Cervix"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2041,
+      "triangles": 3994
+    },
+    {
+      "node": "Cervicovaginal junction",
+      "source": "src-hra-vh-female",
+      "source_object": "Cervicovaginal junction",
+      "source_ids": [
+        "VH_F_cervicovaginal_junction"
+      ],
+      "source_files": [
+        {
+          "file": "3d-vh-f-uterus.glb",
+          "sha256": "41014d2b222c2dbbe8d1cc38206b0099ce76d79659a9fdea9f28b8c7d669b864",
+          "triangles": 3766
+        }
+      ],
+      "note": "The upper end of the vagina, around the cervix. The source has no mesh of the rest of the vagina.",
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Cervicovaginal junction",
+      "concept_id": "cervicovaginal-junction",
+      "kind": "organ",
+      "system": "reproductive",
+      "tissues": [
+        "Vagina"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1952,
+      "triangles": 3766
+    },
+    {
+      "node": "Broad ligament of uterus",
+      "source": "src-hra-vh-female",
+      "source_object": "Broad ligament of uterus",
+      "source_ids": [
+        "VH_F_broad_ligament"
+      ],
+      "source_files": [
+        {
+          "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+          "sha256": "ba7bd64c8c40cca6c12d944be4aa7cecd6ecc1fa577be3000337ce114f44f846",
+          "triangles": 29442
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Broad ligament of uterus",
+      "concept_id": "broad-ligament-of-uterus",
+      "kind": "peritoneum",
+      "system": "reproductive",
+      "tissues": [
+        "Peritoneum"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 14901,
+      "triangles": 29442
+    },
+    {
+      "node": "Vesico-uterine pouch",
+      "source": "src-hra-vh-female",
+      "source_object": "Vesico-uterine pouch",
+      "source_ids": [
+        "VH_F_uterovesical_pouch"
+      ],
+      "source_files": [
+        {
+          "file": "VH_F_Ligaments_Uterus_Ovaries.glb",
+          "sha256": "ba7bd64c8c40cca6c12d944be4aa7cecd6ecc1fa577be3000337ce114f44f846",
+          "triangles": 25352
+        }
+      ],
+      "source_type": "GLB",
+      "source_collections": [],
+      "source_materials": [],
+      "concept_name": "Vesico-uterine pouch",
+      "concept_id": "vesico-uterine-pouch",
+      "kind": "peritoneum",
+      "system": "reproductive",
+      "tissues": [
+        "Peritoneum"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 12840,
+      "triangles": 25352
+    }
+  ]
+}

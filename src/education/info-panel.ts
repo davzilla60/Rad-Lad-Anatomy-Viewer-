@@ -55,18 +55,22 @@ export class InfoPanel {
     this.renderEmpty();
   }
 
-  renderEmpty(message = "Select a structure on the model, or use search, to see its information.") {
+  renderEmpty(message = "Select a structure on the model, or use search, to see its information.", note?: string) {
     this.current = null;
     clear(this.root);
     this.root.append(h("p", { class: "muted" }, message));
+    if (note) this.root.append(h("h3", {}, "About this model"), h("p", { class: "small" }, note));
   }
+
+  /** The region shown in 3D, so that scans of its other version (male / female) are not offered. */
+  region: string | undefined;
 
   /** `sided` is false for unpaired structures (liver, sacrum): their side is not shown. */
   async show(concept: Concept, side: string, sided = true) {
     this.current = { concept, side };
     const edu = await this.data.educationFor(concept.id);
     // Imaging cases are drafts and their images are only served by the dev server, so the link is dev-only.
-    const ctCases = import.meta.env.DEV ? await this.data.imagingCasesFor(concept.id, side) : [];
+    const ctCases = import.meta.env.DEV ? await this.data.imagingCasesFor(concept.id, side, this.region) : [];
     // What a reviewer has approved for this structure on each case (dev server files; spec 5.3 levels 1 and 2).
     const reviewed = new Map<string, { annotations: number; masks: number }>();
     if (import.meta.env.DEV && ctCases.length) {

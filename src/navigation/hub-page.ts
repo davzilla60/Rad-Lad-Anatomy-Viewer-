@@ -5,6 +5,7 @@ import type { App } from "../app";
 import type { Region } from "../core/types";
 import type { UrlState } from "../core/url-state";
 import { h, clear } from "../ui/dom";
+import { variantsOf } from "../ui/variant-switch";
 
 const SKIN = "#dcc2b0";
 const SKIN_AVAILABLE = "#a9d8ad";
@@ -89,6 +90,8 @@ export class HubPage {
     const sides = this.has3d(regionId) ? [] : this.scans(regionId).map((x) => x.side);
     return sides.length && sides.every((x) => x === "left") ? "left" : "right";
   }
+  /** Regions listed on the body page: versions of one region (male / female) share the entry of the first. */
+  private listed() { return [...this.app.data.regions.values()].filter((r) => !r.variant || r.variant.of === r.id); }
   private scans(regionId: string) { return this.app.imaging?.(regionId) ?? []; }
   private has3d(regionId: string) { return this.app.data.regions.get(regionId)?.status === "available"; }
   /** "" for a 3D region, "scans" for scans only, "planned" otherwise. */
@@ -113,7 +116,7 @@ export class HubPage {
 
   private buildSidebar() {
     const groups = new Map<string, Region[]>();
-    for (const r of this.app.data.regions.values()) groups.set(r.group ?? "other", [...(groups.get(r.group ?? "other") ?? []), r]);
+    for (const r of this.listed()) groups.set(r.group ?? "other", [...(groups.get(r.group ?? "other") ?? []), r]);
     const names: Record<string, string> = { "head-neck": "Head and neck", thorax: "Thorax", "abdomen-pelvis": "Abdomen and pelvis", "upper-limb": "Upper limb", "lower-limb": "Lower limb" };
     const side = this.app.sidebar;
     clear(side);
@@ -134,7 +137,8 @@ export class HubPage {
 
   private select(regionId: string | null, side: "left" | "right" = "right") {
     const { data, viewer, info } = this.app;
-    const region = regionId ? data.regions.get(regionId) : undefined;
+    const asked = regionId ? data.regions.get(regionId) : undefined;
+    const region = asked?.variant ? data.regions.get(asked.variant.of) ?? asked : asked;
     if (!region) {
       this.selected = null;
       viewer.setHighlighted([]);
@@ -147,13 +151,16 @@ export class HubPage {
     const root = this.app.infoRoot;
     clear(root);
     const has3d = region.status === "available";
+    const versions = variantsOf(data.regions.values(), region.id).filter((r) => r.status === "available");
     const scans = this.scans(region.id);
     const kinds = (["xray", "ct", "mri"] as const).map((k) => ({ k, items: scans.filter((s) => s.kind === k) })).filter((g) => g.items.length);
-    const summary = [has3d ? "3D model" : null, ...kinds.map((g) => `${g.items.length} ${KIND_NAMES[g.k]}${g.items.length > 1 ? "s" : ""}`)].filter(Boolean);
+    const summary = [versions.length > 1 ? `${versions.length} 3D models (${versions.map((r) => r.variant!.label.toLowerCase()).join(" and ")})` : has3d ? "3D model" : null, ...kinds.map((g) => `${g.items.length} ${KIND_NAMES[g.k]}${g.items.length > 1 ? "s" : ""}`)].filter(Boolean);
     root.append(h("header", { class: "info-head" },
       h("h2", {}, region.name),
       h("p", { class: "meta" }, summary.length ? `Available: ${summary.join(", ")}` : "Planned – not yet available"),
-      has3d
+      versions.length > 1
+        ? h("div", { class: "btn-row" }, versions.map((r) => h("button", { type: "button", class: "primary", onclick: () => this.open(r, side) }, `Open ${r.variant!.label.toLowerCase()} 3D viewer`)))
+        : has3d
         ? h("button", { type: "button", class: "primary", onclick: () => this.open(region, side) }, `Open ${region.name.toLowerCase()} 3D viewer`)
         : h("p", { class: "muted small" }, scans.length ? "No 3D model of this region yet." : "This region will be added in a later release."),
     ));
@@ -175,7 +182,7 @@ export class HubPage {
       ));
     }
     // Other regions with something to see, so the summary leads on around the body.
-    const others = [...this.app.data.regions.values()].filter((r) => r.id !== region.id && this.tagFor(r.id) !== "planned");
+    const others = this.listed().filter((r) => r.id !== region.id && this.tagFor(r.id) !== "planned");
     if (others.length) {
       root.append(h("section", { class: "hub-scans" },
         h("h3", {}, "Other regions"),

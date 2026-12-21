@@ -7,10 +7,10 @@ Content editors change these files; the viewer reads them at runtime.
 |---|---|
 | `anatomy/concepts.json` | Anatomical **concepts** (side-independent): stable `id`, name, Latin, kind, systems, regions, aliases, source IDs, ontology mappings, review status per track |
 | `anatomy/instances.json` | A concept on a **reference body** and side: `scaphoid-bone.right@za-adult` → asset + glTF node + dissection depth |
-| `anatomy/reference-bodies.json` | Reference bodies (today: `za-adult`). Male/female/paediatric/variant bodies are added here |
+| `anatomy/reference-bodies.json` | Reference bodies (today: `za-adult` and `vh-female`, among others). Male/female/paediatric/variant bodies are added here |
 | `anatomy/education/<concept>.json` | Educational fields by level (foundation / intermediate / advanced) and the **Medical Imaging Relevance** block. Every statement has `references` and `review_status` |
 | `anatomy/references.json` | Bibliography cited by id |
-| `regions/regions.json` | Body regions, availability, and which asset/side/focus the viewer uses |
+| `regions/regions.json` | Body regions, availability, and which asset/side/focus the viewer uses. `variant` marks versions of one region (male and female pelvis), which share a switch |
 | `regions/hub-nodes.json` | Generated: hub mesh → region |
 | `systems/systems.json` | Systems / layers, colour and dissection depth |
 | `presets/presets.json` | Saved views: visibility, isolate, opacity, labels, selection, camera, clipping |

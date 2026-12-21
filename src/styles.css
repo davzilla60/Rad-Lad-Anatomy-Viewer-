@@ -110,6 +110,14 @@ main#app { flex: 1; display: grid; grid-template-columns: 290px 1fr 360px; min-h
 .panel h2, details.panel summary h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-soft); margin: 4px 0 8px; display: inline; }
 .panel > h2 { display: block; }
 .panel h3 { font-size: .85rem; margin: 10px 0 4px; }
+/* Male / female (ui/variant-switch.ts) */
+.variant-switch { display: flex; margin-bottom: 12px; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #fff; }
+.variant-switch a { flex: 1; display: grid; place-items: center; min-height: 36px; padding: 4px 12px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: .92rem; text-align: center; }
+.variant-switch a + a { border-left: 1px solid var(--line); }
+.variant-switch a[href]:not(.active):hover { background: #eaf6ea; }
+.variant-switch a.active { background: var(--olive); color: #fff; cursor: default; }
+.variant-switch a[aria-disabled] { opacity: .45; }
+.variant-switch a:focus-visible { outline-offset: -3px; }
 .tabs { display: flex; gap: 4px; margin-bottom: 12px; }
 .tabs button { flex: 1; }
 .tabs button[aria-selected="true"] { background: var(--black); color: #fff; border-color: var(--black); }

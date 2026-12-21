@@ -14,7 +14,7 @@ import { parseUrlState } from "../core/url-state";
 import { clear, h } from "../ui/dom";
 import type { CtViewer, Layout, Plane } from "./ct-viewer";
 import { VesselOverlay, loadVessels, type VesselDoc } from "./vessel-overlay";
-import { compareHref, lockBrandLink, modeSwitch } from "../ui/mode-switch";
+import { compareHref, lockBrandLink, modeSwitch, regionName, variantLinks } from "../ui/mode-switch";
 
 interface LabelRow {
   value: number;
@@ -403,6 +403,7 @@ function buildControls(viewer: CtViewer, exp: CaseExport, region: string, planeC
   }));
 
   side.append(
+    (inCompare ? null : variantLinks(isMr(exp) ? "MRI" : "CT", region, { plane: acquiredPlane, learner: new URLSearchParams(location.search).get("learner") === "1", lock: new URLSearchParams(location.search).get("lock") === "1" })) ?? "",
     vessels?.vessels.length ? vesselSection(viewer, vessels, region) : "",
     ...(links ? [] : [h("section", {}, h("h3", {}, "Layout"), h("div", { class: "btn-row" }, layoutBtns))]),
     h("section", {}, h("h3", {}, "Plane"), h("div", { class: "btn-row" }, planeBtns),
@@ -583,7 +584,7 @@ function renderInfo(rec: (typeof registry.cases)[number], ds: (typeof registry.d
   ].filter((x) => x != null && x !== "").join(", ");
   const labelOrigin = (ds as { label_origin?: string }).label_origin ?? "model-generated (TotalSegmentator)";
   info.append(
-    h("h2", {}, `${words(rec.region)} ${modalityName(exp)} (draft)`),
+    h("h2", {}, `${words(regionName(rec.region))} ${modalityName(exp)} (draft)`),
     h("p", { class: "warn" }, `Draft, unreviewed. Local development only: the source data is not cleared for publication. ${exp.table.length
       ? `Labels are ${labelOrigin} and have not been checked by a radiologist.`
       : "There are no model labels for this region: structures are shown only as hand annotations."}`),

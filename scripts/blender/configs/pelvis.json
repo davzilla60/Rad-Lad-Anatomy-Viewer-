@@ -1,0 +1,85 @@
+{
+  "id": "pelvis",
+  "description": "Male pelvis and perineum, both sides: the pelvic bones, sacro-iliac and pubic ligaments, pelvic floor, bladder, rectum, prostate, seminal glands and external genitalia, with the iliac vessels, the pelvic nerves and the pelvic lymph nodes. The Z-Anatomy and BodyParts3D bodies are male, so there is no uterus, ovary or vagina. The ureters come from BodyParts3D 4.0, as in the abdomen model. Long structures (femurs, psoas, descending colon, sciatic and femoral nerves and vessels) are cut to the region. The source has no separate superficial perineal muscles, internal anal sphincter, bulbo-urethral glands or prostate zones.",
+  "side": "both",
+  "bbox_min": [
+    -0.2,
+    -0.2,
+    0.72
+  ],
+  "bbox_max": [
+    0.2,
+    0.2,
+    1.06
+  ],
+  "include_collections": [],
+  "include_name_regex": "^(Hip bone|Sacrum|Coccyx|Vertebra L5|Femur|Intervertebral disc L5-S1|Pubic symphysis|Interpubic disc|Sacrococcygeal symphysis|(Superior|Inferior) pubic ligament|(Anterior|Posterior|Interosseous) sacro-iliac ligament|Iliolumbar ligament|Sacrospinous ligament|Sacrotuberous ligament|Obturator membrane|Inguinal ligament|Iliococcygeus muscle|Pubococcygeus muscle|Pubo-analis muscle|Coccygeus muscle|Tendinous arch of levator ani|External anal sphincter|Obturator internus|Obturator externus|Piriformis muscle|Iliacus muscle|Psoas major|Gluteus (maximus|medius|minimus) muscle|Urinary bladder|Urethra|Prostate|Seminal gland|Ductus deferens|Ejaculatory duct|Testis|Epididymis|Corpus cavernosum of penis|Corpus spongiosum of penis|Glans penis|Sigmoid colon|Descending colon|(Common|External|Internal) iliac (artery|vein)|(Anterior|Posterior) division of internal iliac artery|(Superior|Inferior) gluteal artery|(Superior|Inferior) gluteal veins|Internal pudendal (artery|vein)|Obturator artery|Superior anorectal artery|Median sacral artery|Lateral sacral veins|Iliolumbar artery|Inferior epigastric artery|Femoral (artery|vein|nerve)|(Left|Right) testicular (artery|vein)|Sciatic nerve|Pudendal nerve|Obturator nerve|Superior gluteal nerve|Posterior femoral cutaneous nerve|Nerve to piriformis muscle|Lateral femoral cutaneous nerve|Cauda equina|(Medial|Intermediate|Lateral) (common|external) iliac nodes|Obturator nodes|Lateral sacral nodes|Median sacral nodes|Pararectal nodes|Prevesical nodes|Postvesical nodes|Lateral vesical nodes|(Superior|Inferior) gluteal nodes|(Superomedial|Superolateral|Inferior) superficial inguinal nodes)(\\.[lr])?$",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea\\b|labyrinth|semicircular|^vestibul(e|ar)|kidney|renal)",
+  "max_subsurf_level": 1,
+  "no_subsurf_name_regex": "^(Psoas|Gluteus|Iliacus)",
+  "trim": {
+    "name_regex": "^(Femur|Ureter|Psoas major|Descending colon|Sciatic nerve|Femoral (artery|vein|nerve)|(Left|Right) testicular (artery|vein)|Obturator nerve|Cauda equina|Posterior femoral cutaneous nerve|Lateral femoral cutaneous nerve|Inferior epigastric artery|Median sacral artery)(\\.[lr])?$",
+    "z_min": 0.775,
+    "z_max": 1.03
+  },
+  "tissue_by_name": {
+    "Prostate": "Prostate",
+    "Seminal gland": "SeminalGland",
+    "Ductus deferens": "SpermDuct",
+    "Ejaculatory duct": "SpermDuct",
+    "Testis": "Testis",
+    "Epididymis": "SpermDuct",
+    "Corpus cavernosum of penis": "Erectile",
+    "Corpus spongiosum of penis": "Erectile2",
+    "Glans penis": "Erectile2",
+    "Urinary bladder": "Urinary",
+    "Urethra": "Urethra",
+    "Tendinous arch of levator ani": "Tendon",
+    "Inguinal ligament": "Ligament"
+  },
+  "concept_names": {
+    "Sigmoid colon": "Rectum",
+    "Descending colon": "Descending and sigmoid colon"
+  },
+  "bodyparts3d": {
+    "source": "src-bodyparts3d-4.0",
+    "archive": "partof_BP3D_4.0_obj_99.zip",
+    "archive_sha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "transform": {
+      "scale": [
+        1,
+        1,
+        1.0757
+      ],
+      "offset_m": [
+        0,
+        0.0982,
+        -0.0153
+      ]
+    },
+    "transform_basis": "Z-Anatomy stretched the same BodyParts3D body by 7.6% in height. Measured from the gallbladder and duodenum, which are in both: after this transform the duodenum matches within 0.1 mm (median) and the gallbladder within 1.3 mm.",
+    "structures": [
+      {
+        "name": "Ureter.r",
+        "fma": "FMA15571",
+        "files": [
+          "FJ3146"
+        ],
+        "tissue": "Urinary",
+        "kind": "duct",
+        "system": "urinary"
+      },
+      {
+        "name": "Ureter.l",
+        "fma": "FMA15572",
+        "files": [
+          "FJ3144"
+        ],
+        "tissue": "Urinary",
+        "kind": "duct",
+        "system": "urinary"
+      }
+    ]
+  },
+  "output": "assets/models/regions/pelvis.glb"
+}

@@ -10,6 +10,7 @@ import { attributionPanel, creditsPage } from "./ui/attribution";
 import { clear, h, toast } from "./ui/dom";
 import { AnatomyViewer } from "./viewer/anatomy-viewer";
 import { RegionPage } from "./viewer/region-page";
+import { variantFamily } from "./ui/variant-switch";
 
 type Page = HubPage | RegionPage;
 
@@ -81,7 +82,7 @@ export class App {
   private regionPage(): RegionPage | null { return this.page instanceof RegionPage ? this.page : null; }
 
   async route(state: UrlState) {
-    if (this.lock) state = lockToRegion(state, this.lock);
+    if (this.lock) state = this.locked(state);
     else delete state.lock;
     const seq = ++this.navSeq;
     this.page?.unmount();
@@ -113,8 +114,15 @@ export class App {
     return this.lock ? { ...s, lock: true } : s;
   }
 
+  /** Keep a target inside the locked region. Its other version (male / female) is still the same body region. */
+  private locked(state: UrlState): UrlState {
+    if (!this.lock) return state;
+    if (state.region && variantFamily(this.data.regions.values(), this.lock).includes(state.region)) this.lock = state.region;
+    return lockToRegion(state, this.lock);
+  }
+
   navigate(state: UrlState, replace = false) {
-    if (this.lock) state = lockToRegion(state, this.lock);
+    if (this.lock) state = this.locked(state);
     this.setHistory(serializeUrlState(state), replace);
     this.route(state);
   }
@@ -224,10 +232,13 @@ export class App {
     let active = -1;
     const results = () => [...list.querySelectorAll<HTMLLIElement>("li")];
     const close = () => { list.hidden = true; input.setAttribute("aria-expanded", "false"); active = -1; };
+    const inModel = (conceptId: string) => this.data.instances.some((i) => i.concept === conceptId);
     const choose = (conceptId: string) => {
       close();
       input.value = "";
       const rp = this.regionPage();
+      // A structure with no 3D piece (the source bodies are male: uterus, cervix, vagina) is only labelled on scans.
+      if (!inModel(conceptId)) { toast(`${this.data.concepts.get(conceptId)?.name ?? "This structure"} is not in the 3D model. It is labelled on the scans of its region.`); return; }
       if (rp && rp.searchScope().has(conceptId)) rp.select(conceptId);
       else if (this.lock) toast("That structure is not part of this region.");
       else this.navigate({ page: "viewer", mode: "explore", structure: conceptId });
@@ -241,7 +252,7 @@ export class App {
       found.forEach((c, i) => {
         const inView = rp?.searchScope().has(c.id);
         list.append(h("li", { role: "option", id: `sr-${i}`, "data-id": c.id, onmousedown: (e: Event) => { e.preventDefault(); choose(c.id); } },
-          c.name, c.latin ? h("small", { lang: "la" }, ` ${c.latin.value}`) : null, rp && !inView ? h("small", {}, " (other view)") : null));
+          c.name, c.latin ? h("small", { lang: "la" }, ` ${c.latin.value}`) : null, !inModel(c.id) ? h("small", {}, " (scans only)") : rp && !inView ? h("small", {}, " (other view)") : null));
       });
       list.hidden = false;
       input.setAttribute("aria-expanded", "true");

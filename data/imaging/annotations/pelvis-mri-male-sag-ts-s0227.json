@@ -1,0 +1,705 @@
+{
+  "case": "pelvis-mri-male-sag-ts-s0227",
+  "grid": {
+    "shape": [
+      24,
+      280,
+      350
+    ],
+    "spacing_mm": [
+      3.0,
+      0.625,
+      0.625
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-sg74ezz4zs",
+      "case": "pelvis-mri-male-sag-ts-s0227",
+      "series": "mri",
+      "concept": "urinary-bladder",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          26.2,
+          2.28,
+          -44.23
+        ]
+      ],
+      "voxels": [
+        [
+          12.0,
+          180.0,
+          140.0
+        ]
+      ],
+      "text": "Urinary bladder",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Urine is bright on T2.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-5g1yh0hv26",
+      "case": "pelvis-mri-male-sag-ts-s0227",
+      "series": "mri",
+      "concept": "prostate",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          26.2,
+          17.91,
+          -64.23
+        ]
+      ],
+      "voxels": [
+        [
+          12.0,
+          155.0,
+          108.0
+        ]
+      ],
+      "text": "Prostate",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-dabvh33tfl",
+      "case": "pelvis-mri-male-sag-ts-s0227",
+      "series": "mri",
+      "concept": "pubic-symphysis",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          26.2,
+          -23.97,
+          -76.73
+        ]
+      ],
+      "voxels": [
+        [
+          12.0,
+          222.0,
+          88.0
+        ]
+      ],
+      "text": "Pubic symphysis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-wvqv723ct8",
+      "case": "pelvis-mri-male-sag-ts-s0227",
+      "series": "mri",
+      "concept": "rectum",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          26.2,
+          61.66,
+          -50.48
+        ]
+      ],
+      "voxels": [
+        [
+          12.0,
+          85.0,
+          130.0
+        ]
+      ],
+      "text": "Rectum",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Filled with gas, which is black.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-353sxdb3vw",
+      "case": "pelvis-mri-male-sag-ts-s0227",
+      "series": "mri",
+      "concept": "descending-and-sigmoid-colon",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          26.2,
+          21.03,
+          -16.11
+        ]
+      ],
+      "voxels": [
+        [
+          12.0,
+          150.0,
+          185.0
+        ]
+      ],
+      "text": "Sigmoid colon",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-aw4yw27ng9",
+      "case": "pelvis-mri-male-sag-ts-s0227",
+      "series": "mri",
+      "concept": "corpus-spongiosum-of-penis",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          26.2,
+          26.03,
+          -117.98
+        ]
+      ],
+      "voxels": [
+        [
+          12.0,
+          142.0,
+          22.0
+        ]
+      ],
+      "text": "Bulb of the penis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-dduscyz71d",
+      "case": "pelvis-mri-male-sag-ts-s0227",
+      "series": "mri",
+      "concept": "sacrum",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          26.2,
+          24.16,
+          58.89
+        ]
+      ],
+      "voxels": [
+        [
+          12.0,
+          145.0,
+          305.0
+        ]
+      ],
+      "text": "Sacrum (S1)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-kqu0uskyla",
+      "case": "pelvis-mri-male-sag-ts-s0227",
+      "series": "mri",
+      "concept": "intervertebral-disc-l5-s1",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          26.2,
+          13.53,
+          67.02
+        ]
+      ],
+      "voxels": [
+        [
+          12.0,
+          162.0,
+          318.0
+        ]
+      ],
+      "text": "L5-S1 disc",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-t9gxuzx69l",
+      "case": "pelvis-mri-male-sag-ts-s0227",
+      "series": "mri",
+      "concept": "cauda-equina",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          26.2,
+          61.66,
+          52.64
+        ]
+      ],
+      "voxels": [
+        [
+          12.0,
+          85.0,
+          295.0
+        ]
+      ],
+      "text": "Cauda equina and spinal fluid",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-l27ck8hqu1",
+      "case": "pelvis-mri-male-sag-ts-s0227",
+      "series": "mri",
+      "concept": "coccyx",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 11,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          26.2,
+          97.28,
+          -57.98
+        ]
+      ],
+      "voxels": [
+        [
+          12.0,
+          28.0,
+          118.0
+        ]
+      ],
+      "text": "Coccyx",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable level: the border with the sacrum was not counted.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-23vv0g4giy",
+      "case": "pelvis-mri-male-sag-ts-s0227",
+      "series": "mri",
+      "concept": "external-anal-sphincter",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 12,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          29.2,
+          53.53,
+          -100.48
+        ]
+      ],
+      "voxels": [
+        [
+          11.0,
+          98.0,
+          50.0
+        ]
+      ],
+      "text": "Anal canal and sphincters",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-pshs95zup2",
+      "case": "pelvis-mri-male-sag-ts-s0227",
+      "series": "mri",
+      "concept": "corpus-cavernosum-of-penis",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 12,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          29.2,
+          -21.47,
+          -116.11
+        ]
+      ],
+      "voxels": [
+        [
+          11.0,
+          218.0,
+          25.0
+        ]
+      ],
+      "text": "Corpus cavernosum",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the slice may lie between the two sides.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-cpef8glbfp",
+      "case": "pelvis-mri-male-sag-ts-s0227",
+      "series": "mri",
+      "concept": "corpus-spongiosum-of-penis",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 12,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          29.2,
+          26.03,
+          -114.23
+        ]
+      ],
+      "voxels": [
+        [
+          11.0,
+          142.0,
+          28.0
+        ]
+      ],
+      "text": "Bulb of the penis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-6g6jbbm5bo",
+      "case": "pelvis-mri-male-sag-ts-s0227",
+      "series": "mri",
+      "concept": "prostate",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 5,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          8.2,
+          17.91,
+          -64.23
+        ]
+      ],
+      "voxels": [
+        [
+          18.0,
+          155.0,
+          108.0
+        ]
+      ],
+      "text": "Prostate: outer part",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Bright on T2; probably the peripheral zone.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-ng4uc9wewd",
+      "case": "pelvis-mri-male-sag-ts-s0227",
+      "series": "mri",
+      "concept": "urinary-bladder",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 5,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          8.2,
+          2.28,
+          -37.98
+        ]
+      ],
+      "voxels": [
+        [
+          18.0,
+          180.0,
+          150.0
+        ]
+      ],
+      "text": "Urinary bladder",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    },
+    {
+      "id": "a-in5eocswwg",
+      "case": "pelvis-mri-male-sag-ts-s0227",
+      "series": "mri",
+      "concept": "hip-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 5,
+      "view": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "points": [
+        [
+          8.2,
+          -28.97,
+          -66.11
+        ]
+      ],
+      "voxels": [
+        [
+          18.0,
+          230.0,
+          105.0
+        ]
+      ],
+      "text": "Pubic bone",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-17T21:00:00Z",
+      "modified": "2026-12-17T21:00:00Z"
+    }
+  ]
+}

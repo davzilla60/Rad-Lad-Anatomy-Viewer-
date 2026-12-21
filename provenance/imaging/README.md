@@ -716,6 +716,22 @@ s1406 was the only face-bone CT among the head CTs on disk; all its sinuses are 
 
 On s1407 the right maxillary sinus and part of the nose are filled; the cause is not given. On s0554 there are small bright spots in the white matter; the cause is not given. The front slices of s0554 are left out because the dataset blurred the face there. The image files stay in the git-ignored `local/` folder.
 
+## Pelvis imaging
+
+| Case | Source | Study |
+| --- | --- | --- |
+| `pelvis-ct-ts-s0204` | TotalSegmentator CT v2.0.1 (CC BY 4.0) | Abdomen-pelvis CT, 36 M, "no pathology", 1.5 mm grid, cut to the pelvis |
+| `pelvis-mri-male-sag-ts-s0227` | TotalSegmentator MRI v3.0.0 | Pelvis MRI, sagittal T2, 1.5 T, 74 M |
+| `pelvis-mri-male-ax-ts-s0234` | TotalSegmentator MRI v3.0.0 | Pelvis MRI, axial T2, 3 T, 76 M |
+| `pelvis-mri-female-sag-ts-s0179` | TotalSegmentator MRI v3.0.0 | Pelvis MRI, sagittal T2, 1.5 T, 71 F |
+| `pelvis-ct-female-ts-s0139` | TotalSegmentator CT v2.0.1 (CC BY 4.0) | Abdomen-pelvis CT with contrast, 30 F, "no pathology", 1.5 mm grid, cut to the pelvis |
+| `pelvis-mri-female-ax-ts-s0208` | TotalSegmentator MRI v3.0.0 | Pelvis MRI, axial T2, 3 T, 28 F (the same scan as `hip-mri-ts-s0208`) |
+| `pelvis-mri-female-cor-ts-s0169` | TotalSegmentator MRI v3.0.0 | Pelvis MRI, coronal T2, 0.55 T, 51 F |
+| `pelvis-xr-ap-male-1` | Wikimedia Commons, Nevit Dilmen (CC BY-SA 3.0, attribution required) | The same X-ray as `hip-xr-ap-pelvis-r1`, labelled for the pelvis. Taken to be male from the soft-tissue outline; the source page gives no sex |
+| `pelvis-xr-ap-female-1` | Wikimedia Commons, Nevit Dilmen (CC BY-SA 3.0, attribution required) | [Medical X-Ray imaging SAL07 nevit.jpg](https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_SAL07_nevit.jpg). Commons lists it as a female pelvis; the page gives no age or sex |
+
+The image files stay in the git-ignored `local/` folder.
+
 ## Pituitary fossa imaging
 
 | Case | Source | Study |

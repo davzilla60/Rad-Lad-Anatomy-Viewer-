@@ -6,6 +6,7 @@ import registry from "../../data/imaging/datasets.json";
 import radiographs from "../../data/imaging/radiographs.json";
 import regions from "../../data/regions/regions.json";
 import { h } from "./dom";
+import { regionText, variantFamily, variantsOf, variantSwitch, type VariantOption, type VariantRegion } from "./variant-switch";
 
 export type ViewMode = "3d" | "xray" | "ct" | "mri" | "compare";
 export interface ModeContext {
@@ -77,6 +78,10 @@ function icon(mode: ViewMode): SVGSVGElement {
   return svg;
 }
 
+const REGIONS = regions.regions as VariantRegion[];
+/** A region's name in running text ("female pelvis"). */
+export const regionName = (id: string) => regionText(REGIONS, id);
+
 type Case = (typeof registry.cases)[number] & { side?: string };
 /** The registered case to open for a modality and region: same side (or both sides) first, then registry order. */
 export function caseFor(modality: string, region: string | undefined, side?: string | null): Case | undefined {
@@ -95,14 +100,17 @@ export function xrayFor(region: string | undefined, side?: string | null) {
 }
 
 /**
- * Everything registered for a region: X-rays, CTs and MRIs, with a link to each (for the body page).
+ * Everything registered for a region and its other versions (male / female): X-rays, CTs and MRIs, with a link to
+ * each (for the body page).
  * Links carry lock=1 when `lock` is set.
  */
 export function regionImaging(region: string, lock = false): { kind: "xray" | "ct" | "mri"; label: string; href: string; side?: string }[] {
   const tail = lock ? "&lock=1" : "";
-  const xr = radiographs.cases.filter((c) => c.region === region)
+  const family = variantFamily(REGIONS, region);
+  const inFamily = <T extends { region: string }>(cases: T[]) => family.flatMap((id) => cases.filter((c) => c.region === id));
+  const xr = inFamily(radiographs.cases)
     .map((c) => ({ kind: "xray" as const, label: c.view, href: `./xray.html?case=${encodeURIComponent(c.id)}${tail}`, side: c.side }));
-  const scans = (registry.cases as Case[]).filter((c) => c.region === region).map((c) => {
+  const scans = inFamily(registry.cases as Case[]).map((c) => {
     const modality = registry.datasets.find((d) => d.id === c.dataset)?.modality;
     const img = c.series.find((s) => s.modality !== "SEG") as { acquisition_plane?: string };
     const seq = (c.meta as { sequence?: string }).sequence?.split(/[ ,(]/)[0];
@@ -179,6 +187,26 @@ function hrefFor(mode: (typeof MODES)[number], ctx: ModeContext): string | null 
   return `./imaging.html?${q}`;
 }
 
+/**
+ * Male / female switch for the X-ray and scan pages: opens the other version's page of the same kind (an MRI in the
+ * same plane where there is one). Null for a region with one version.
+ */
+export function variantLinks(kind: "xray" | "CT" | "MRI", region: string, opts: { plane?: string; learner?: boolean; lock?: boolean } = {}): HTMLElement | null {
+  const planeOf = (c: Case) => (c.series.find((s) => s.modality !== "SEG") as { acquisition_plane?: string }).acquisition_plane;
+  const options = variantsOf(REGIONS, region).map((r): VariantOption => {
+    const samePlane = kind === "MRI" && opts.plane ? (registry.cases as Case[]).find((c) => c.region === r.id && planeOf(c) === opts.plane) : undefined;
+    const c = kind === "xray" ? xrayFor(r.id) : samePlane ?? caseFor(kind, r.id);
+    const q = new URLSearchParams(c ? { [kind === "xray" ? "case" : "dataset"]: c.id } : {});
+    if (opts.learner) q.set("learner", "1");
+    if (opts.lock) q.set("lock", "1");
+    return {
+      label: r.variant!.label, active: r.id === region, href: c ? `./${kind === "xray" ? "xray" : "imaging"}.html?${q}` : null,
+      title: c ? `Open the ${r.variant!.label.toLowerCase()} ${kind === "xray" ? "X-ray" : kind} (a different patient)` : undefined,
+    };
+  });
+  return variantSwitch(options);
+}
+
 const words = (s: string) => s.replace(/-/g, " ");
 
 /**
@@ -219,10 +247,10 @@ export function modeSwitch(active: ViewMode, getContext: () => ModeContext): HTM
         a.setAttribute("aria-disabled", "true");
         a.tabIndex = 0; // still reachable, so keyboard users hear why it is unavailable
       }
-      const what = ctx.structure ? ` (${words(ctx.structure)}${ctx.side ? `, ${ctx.side}` : ""})` : ctx.region ? ` (${words(ctx.region)})` : "";
+      const what = ctx.structure ? ` (${words(ctx.structure)}${ctx.side ? `, ${ctx.side}` : ""})` : ctx.region ? ` (${regionName(ctx.region)})` : "";
       const why = isActive ? "You are here"
         : href ? `Open the ${m.name}${what}`
-          : ctx.region ? (m.id === "3d" ? `No 3D model of the ${words(ctx.region)} yet` : m.id === "compare" ? `The ${words(ctx.region)} needs two scans to compare` : `No ${m.short} ${m.id === "xray" ? "image" : "scan"} of the ${words(ctx.region)} yet`) : `Choose a region first`;
+          : ctx.region ? (m.id === "3d" ? `No 3D model of the ${regionName(ctx.region)} yet` : m.id === "compare" ? `The ${regionName(ctx.region)} needs two scans to compare` : `No ${m.short} ${m.id === "xray" ? "image" : "scan"} of the ${regionName(ctx.region)} yet`) : `Choose a region first`;
       a.title = why;
       a.setAttribute("aria-label", `${m.short}${m.word ?? " Anatomy"}${isActive ? " (current)" : href ? "" : ` – unavailable: ${why}`}`);
     }

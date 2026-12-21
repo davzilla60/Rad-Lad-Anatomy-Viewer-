@@ -1266,7 +1266,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -2240,7 +2241,8 @@
         "articular"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -4864,6 +4866,32 @@
       }
     },
     {
+      "id": "broad-ligament-of-uterus",
+      "name": "Broad ligament of uterus",
+      "source_ids": [
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_broad_ligament"
+        }
+      ],
+      "kind": "peritoneum",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis-female"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "buccal-artery",
       "name": "Buccal artery",
       "source_ids": [
@@ -5402,6 +5430,39 @@
       }
     },
     {
+      "id": "cardinal-ligament-of-uterus",
+      "name": "Cardinal ligament of uterus",
+      "source_ids": [
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_right_cardinal_ligament_of_uterus"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_left_cardinal_ligament_of_uterus"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis-female"
+      ],
+      "synonyms": [
+        "Transverse cervical ligament",
+        "Mackenrodt ligament"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "cauda-equina",
       "name": "Cauda equina",
       "source_ids": [
@@ -5415,7 +5476,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "lumbar-spine"
+        "lumbar-spine",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -5652,6 +5714,72 @@
         "cranial-nerves"
       ],
       "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "cervicovaginal-junction",
+      "name": "Cervicovaginal junction",
+      "source_ids": [
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_cervicovaginal_junction"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis-female"
+      ],
+      "synonyms": [
+        "Vaginal vault",
+        "Vaginal fornix",
+        "Upper vagina"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "cervix-of-uterus",
+      "name": "Cervix of uterus",
+      "source_ids": [
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_cervix"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_internal_cervical_os"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_external_cervical_os"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis-female"
+      ],
+      "synonyms": [
+        "Cervix"
+      ],
       "aliases": [],
       "review": {
         "anatomy": "unreviewed",
@@ -6161,12 +6289,44 @@
       }
     },
     {
+      "id": "coccygeus-muscle",
+      "name": "Coccygeus muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Coccygeus muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "coccygeus"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "coccyx",
       "name": "Coccyx",
       "source_ids": [
         {
           "source": "z-anatomy",
           "id": "Coccyx"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_coccyx"
         }
       ],
       "kind": "bone",
@@ -6174,7 +6334,9 @@
         "skeletal"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis",
+        "pelvis-female"
       ],
       "synonyms": [],
       "aliases": [],
@@ -6566,7 +6728,8 @@
       ],
       "regions": [
         "hip",
-        "abdomen"
+        "abdomen",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -6603,7 +6766,8 @@
       ],
       "regions": [
         "hip",
-        "abdomen"
+        "abdomen",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -7239,6 +7403,58 @@
       ],
       "regions": [
         "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "corpus-cavernosum-of-penis",
+      "name": "Corpus cavernosum of penis",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Corpus cavernosum of penis"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "corpus-spongiosum-of-penis",
+      "name": "Corpus spongiosum of penis",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Corpus spongiosum of penis"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -8771,7 +8987,8 @@
         "digestive"
       ],
       "regions": [
-        "abdomen"
+        "abdomen",
+        "pelvis"
       ],
       "synonyms": [
         "Descending colon",
@@ -10825,6 +11042,32 @@
       }
     },
     {
+      "id": "ductus-deferens",
+      "name": "Ductus deferens",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Ductus deferens"
+        }
+      ],
+      "kind": "duct",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "duodenum",
       "name": "Duodenum",
       "source_ids": [
@@ -10898,6 +11141,32 @@
       }
     },
     {
+      "id": "ejaculatory-duct",
+      "name": "Ejaculatory duct",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Ejaculatory duct"
+        }
+      ],
+      "kind": "duct",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "eleventh-rib",
       "name": "Eleventh rib",
       "source_ids": [
@@ -10932,6 +11201,32 @@
       "latin": {
         "value": "Undecima costa",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "epididymis",
+      "name": "Epididymis",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Epididymis"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -11534,6 +11829,32 @@
       }
     },
     {
+      "id": "external-anal-sphincter",
+      "name": "External anal sphincter",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "External anal sphincter"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "external-carotid-artery",
       "name": "External carotid artery",
       "source_ids": [
@@ -11584,7 +11905,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -11620,7 +11942,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -11899,7 +12222,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -11971,7 +12295,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -12007,7 +12332,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -12044,7 +12370,8 @@
       ],
       "regions": [
         "hip",
-        "knee"
+        "knee",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -13620,6 +13947,32 @@
       }
     },
     {
+      "id": "glans-penis",
+      "name": "Glans penis",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Glans penis"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "glenoid-labrum",
       "name": "Glenoid labrum",
       "source_ids": [
@@ -13724,7 +14077,8 @@
         "muscular"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [
@@ -13762,7 +14116,8 @@
         "muscular"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [
@@ -13800,7 +14155,8 @@
         "muscular"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [
@@ -14324,6 +14680,30 @@
         {
           "source": "z-anatomy",
           "id": "Hip bone"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_ilium_compact_bone_R"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_ischium_compact_bone_R"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_pubis_compact_bone_R"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_ilium_compact_bone_L"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_ischium_compact_bone_L"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_pubis_compact_bone_L"
         }
       ],
       "kind": "bone",
@@ -14332,7 +14712,9 @@
       ],
       "regions": [
         "hip",
-        "abdomen"
+        "abdomen",
+        "pelvis",
+        "pelvis-female"
       ],
       "synonyms": [],
       "aliases": [
@@ -14787,7 +15169,8 @@
         "muscular"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [
@@ -14809,6 +15192,34 @@
       "latin": {
         "value": "Musculus iliacus",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "iliococcygeus-muscle",
+      "name": "Iliococcygeus muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Iliococcygeus muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "iliococcygeus"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -14940,7 +15351,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "lumbar-spine"
+        "lumbar-spine",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -14976,7 +15388,8 @@
         "articular"
       ],
       "regions": [
-        "lumbar-spine"
+        "lumbar-spine",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -15331,6 +15744,32 @@
       }
     },
     {
+      "id": "inferior-epigastric-artery",
+      "name": "Inferior epigastric artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior epigastric artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "inferior-extensor-retinaculum-of-ankle",
       "name": "Inferior extensor retinaculum of ankle",
       "source_ids": [
@@ -15519,7 +15958,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -15542,6 +15982,32 @@
       }
     },
     {
+      "id": "inferior-gluteal-nodes",
+      "name": "Inferior gluteal nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior gluteal nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "inferior-gluteal-veins",
       "name": "Inferior gluteal veins",
       "source_ids": [
@@ -15555,7 +16021,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -16330,6 +16797,32 @@
       }
     },
     {
+      "id": "inferior-pubic-ligament",
+      "name": "Inferior pubic ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior pubic ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "inferior-rectus-muscle",
       "name": "Inferior rectus muscle",
       "source_ids": [
@@ -16507,6 +17000,32 @@
       "latin": {
         "value": "Bursa subtendinea inferior musculi bicipitis femoris",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "inferior-superficial-inguinal-nodes",
+      "name": "Inferior superficial inguinal nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inferior superficial inguinal nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -17059,6 +17578,32 @@
       }
     },
     {
+      "id": "inguinal-ligament",
+      "name": "Inguinal ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Inguinal ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "fascial"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "insula",
       "name": "Insula",
       "source_ids": [
@@ -17309,6 +17854,32 @@
       }
     },
     {
+      "id": "intermediate-common-iliac-nodes",
+      "name": "Intermediate common iliac nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intermediate common iliac nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "intermediate-cuneiform-bone",
       "name": "Intermediate cuneiform bone",
       "source_ids": [
@@ -17382,6 +17953,32 @@
       "latin": {
         "value": "Nervus cutaneus intermedius dorsalis pedis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "intermediate-external-iliac-nodes",
+      "name": "Intermediate external iliac nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intermediate external iliac nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -17581,7 +18178,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -17617,7 +18215,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -17747,6 +18346,58 @@
       "latin": {
         "value": "Vena jugularis interna",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "internal-pudendal-artery",
+      "name": "Internal pudendal artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Internal pudendal artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "internal-pudendal-vein",
+      "name": "Internal pudendal vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Internal pudendal vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -17912,7 +18563,8 @@
         "articular"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -17932,6 +18584,32 @@
       "latin": {
         "value": "Ligamentum sacroiliacum interosseum",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "interpubic-disc",
+      "name": "Interpubic disc",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Interpubic disc"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -18585,7 +19263,8 @@
         "articular"
       ],
       "regions": [
-        "lumbar-spine"
+        "lumbar-spine",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -19415,6 +20094,32 @@
       }
     },
     {
+      "id": "lateral-common-iliac-nodes",
+      "name": "Lateral common iliac nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral common iliac nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "lateral-crico-arytenoid-muscle",
       "name": "Lateral crico-arytenoid muscle",
       "source_ids": [
@@ -19505,7 +20210,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -20312,6 +21018,32 @@
       }
     },
     {
+      "id": "lateral-sacral-nodes",
+      "name": "Lateral sacral nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral sacral nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "lateral-sacral-veins",
       "name": "Lateral sacral veins",
       "source_ids": [
@@ -20325,7 +21057,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -20820,6 +21553,32 @@
       ],
       "regions": [
         "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "lateral-vesical-nodes",
+      "name": "Lateral vesical nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Lateral vesical nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -21576,6 +22335,58 @@
       }
     },
     {
+      "id": "left-testicular-artery",
+      "name": "Left testicular artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left testicular artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "left-testicular-vein",
+      "name": "Left testicular vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Left testicular vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "left-ventricle",
       "name": "Left ventricle",
       "source_ids": [
@@ -21954,6 +22765,39 @@
       "latin": {
         "value": "Ligamentum capitis femoris",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "ligament-of-ovary",
+      "name": "Ligament of ovary",
+      "source_ids": [
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_ovarian_ligament_R"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_ovarian_ligament_L"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis-female"
+      ],
+      "synonyms": [
+        "Ovarian ligament",
+        "Utero-ovarian ligament"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -23970,6 +24814,32 @@
       }
     },
     {
+      "id": "medial-common-iliac-nodes",
+      "name": "Medial common iliac nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial common iliac nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "medial-cuneiform-bone",
       "name": "Medial cuneiform bone",
       "source_ids": [
@@ -24043,6 +24913,32 @@
       "latin": {
         "value": "Nervus cutaneus medialis dorsalis pedis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "medial-external-iliac-nodes",
+      "name": "Medial external iliac nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Medial external iliac nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -25018,6 +25914,58 @@
       }
     },
     {
+      "id": "median-sacral-artery",
+      "name": "Median sacral artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Median sacral artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "median-sacral-nodes",
+      "name": "Median sacral nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Median sacral nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "median-thyrohyoid-ligament",
       "name": "Median thyrohyoid ligament",
       "source_ids": [
@@ -25325,6 +26273,66 @@
       "latin": {
         "value": "Mesocolon",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "mesosalpinx",
+      "name": "Mesosalpinx",
+      "source_ids": [
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_mesosalpinx_R"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_mesosalpinx_L"
+        }
+      ],
+      "kind": "peritoneum",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis-female"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "mesovarium",
+      "name": "Mesovarium",
+      "source_ids": [
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_mesovarium_R"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_mesovarium_L"
+        }
+      ],
+      "kind": "peritoneum",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis-female"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -27036,7 +28044,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [
@@ -27869,7 +28878,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -27905,7 +28915,8 @@
         "muscular"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -27941,7 +28952,8 @@
         "muscular"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -27977,7 +28989,8 @@
         "articular"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -28014,7 +29027,8 @@
       ],
       "regions": [
         "lumbar-spine",
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -28034,6 +29048,32 @@
       "latin": {
         "value": "Nervus obturatorius",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "obturator-nodes",
+      "name": "Obturator nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Obturator nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -28859,6 +29899,36 @@
       "systems": [
         "respiratory"
       ]
+    },
+    {
+      "id": "ovary",
+      "name": "Ovary",
+      "source_ids": [
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_right_ovary"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_left_ovary"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis-female"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
     },
     {
       "id": "palatine-bone",
@@ -29829,6 +30899,32 @@
       }
     },
     {
+      "id": "pararectal-nodes",
+      "name": "Pararectal nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Pararectal nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "parasternal-nodes",
       "name": "Parasternal nodes",
       "source_ids": [
@@ -30515,7 +31611,8 @@
         "muscular"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [
@@ -32450,7 +33547,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -32662,7 +33760,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -33408,7 +34507,8 @@
         "articular"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -33889,6 +34989,32 @@
       }
     },
     {
+      "id": "postvesical-nodes",
+      "name": "Postvesical nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Postvesical nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "precentral-gyrus",
       "name": "Precentral gyrus",
       "source_ids": [
@@ -34124,6 +35250,32 @@
       "latin": {
         "value": "Nodi pretracheales",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "prevesical-nodes",
+      "name": "Prevesical nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Prevesical nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -34448,6 +35600,32 @@
       "latin": {
         "value": "Rami digitales plantares proprii nervi plantaris medialis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "prostate",
+      "name": "Prostate",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Prostate"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -34873,7 +36051,8 @@
       "regions": [
         "lumbar-spine",
         "hip",
-        "abdomen"
+        "abdomen",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -34909,7 +36088,8 @@
         "articular"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -34929,6 +36109,62 @@
       "latin": {
         "value": "Symphysis pubica",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "pubo-analis-muscle",
+      "name": "Pubo-analis muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Pubo-analis muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "pubo-analis"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "pubococcygeus-muscle",
+      "name": "Pubococcygeus muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Pubococcygeus muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "pubococcygeus"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -34965,6 +36201,32 @@
       "latin": {
         "value": "Ligamentum pubofemorale",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "pudendal-nerve",
+      "name": "Pudendal nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Pudendal nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -35776,7 +37038,8 @@
         "digestive"
       ],
       "regions": [
-        "abdomen"
+        "abdomen",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -36914,6 +38177,58 @@
       }
     },
     {
+      "id": "right-testicular-artery",
+      "name": "Right testicular artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right testicular artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "right-testicular-vein",
+      "name": "Right testicular vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Right testicular vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "right-ventricle",
       "name": "Right ventricle",
       "source_ids": [
@@ -37017,6 +38332,62 @@
       }
     },
     {
+      "id": "round-ligament-of-uterus",
+      "name": "Round ligament of uterus",
+      "source_ids": [
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_left_round_ligament_of_uterus"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_right_round_ligament_of_uterus"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis-female"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "sacrococcygeal-symphysis",
+      "name": "Sacrococcygeal symphysis",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sacrococcygeal symphysis"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "sacrospinous-ligament",
       "name": "Sacrospinous ligament",
       "source_ids": [
@@ -37030,7 +38401,8 @@
         "articular"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -37066,7 +38438,8 @@
         "articular"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -37095,6 +38468,10 @@
         {
           "source": "z-anatomy",
           "id": "Sacrum"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_sacrum"
         }
       ],
       "kind": "bone",
@@ -37104,7 +38481,9 @@
       "regions": [
         "lumbar-spine",
         "hip",
-        "abdomen"
+        "abdomen",
+        "pelvis",
+        "pelvis-female"
       ],
       "synonyms": [],
       "aliases": [],
@@ -37724,7 +39103,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -37999,6 +39379,32 @@
       "latin": {
         "value": "Musculus semimembranosus",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "seminal-gland",
+      "name": "Seminal gland",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Seminal gland"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -41541,6 +42947,32 @@
       }
     },
     {
+      "id": "superior-anorectal-artery",
+      "name": "Superior anorectal artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior anorectal artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "superior-basal-vein-of-left-lung",
       "name": "Superior basal vein of left lung",
       "source_ids": [
@@ -41943,7 +43375,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -41979,7 +43412,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -42002,6 +43436,32 @@
       }
     },
     {
+      "id": "superior-gluteal-nodes",
+      "name": "Superior gluteal nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior gluteal nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "superior-gluteal-veins",
       "name": "Superior gluteal veins",
       "source_ids": [
@@ -42015,7 +43475,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "hip"
+        "hip",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -42701,6 +44162,32 @@
       }
     },
     {
+      "id": "superior-pubic-ligament",
+      "name": "Superior pubic ligament",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior pubic ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "superior-rectus-muscle",
       "name": "Superior rectus muscle",
       "source_ids": [
@@ -43364,6 +44851,58 @@
       }
     },
     {
+      "id": "superolateral-superficial-inguinal-nodes",
+      "name": "Superolateral superficial inguinal nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superolateral superficial inguinal nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "superomedial-superficial-inguinal-nodes",
+      "name": "Superomedial superficial inguinal nodes",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superomedial superficial inguinal nodes"
+        }
+      ],
+      "kind": "lymph-node",
+      "systems": [
+        "lymphatic"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "supinator",
       "name": "Supinator",
       "source_ids": [
@@ -43789,6 +45328,38 @@
       }
     },
     {
+      "id": "suspensory-ligament-of-ovary",
+      "name": "Suspensory ligament of ovary",
+      "source_ids": [
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_suspensory_ligament_of_ovary_R"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_suspensory_ligament_of_ovary_L"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis-female"
+      ],
+      "synonyms": [
+        "Infundibulopelvic ligament"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "sympathetic-nerves",
       "name": "Sympathetic nerves",
       "source_ids": [
@@ -44162,6 +45733,32 @@
       ],
       "regions": [
         "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "tendinous-arch-of-levator-ani",
+      "name": "Tendinous arch of levator ani",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Tendinous arch of levator ani"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -44875,6 +46472,32 @@
       "latin": {
         "value": "Musculus teres minor",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "testis",
+      "name": "Testis",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Testis"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -47739,6 +49362,14 @@
         {
           "source": "src-bodyparts3d-4.0",
           "id": "FMA15572"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_right_ureter"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_left_ureter"
         }
       ],
       "kind": "duct",
@@ -47746,7 +49377,9 @@
         "urinary"
       ],
       "regions": [
-        "abdomen"
+        "abdomen",
+        "pelvis",
+        "pelvis-female"
       ],
       "synonyms": [
         "Renal pelvis"
@@ -47771,12 +49404,12 @@
       }
     },
     {
-      "id": "urinary-bladder",
-      "name": "Urinary bladder",
+      "id": "urethra",
+      "name": "Urethra",
       "source_ids": [
         {
           "source": "z-anatomy",
-          "id": "Urinary bladder"
+          "id": "Urethra"
         }
       ],
       "kind": "organ",
@@ -47784,7 +49417,51 @@
         "urinary"
       ],
       "regions": [
-        "abdomen"
+        "pelvis"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "urinary-bladder",
+      "name": "Urinary bladder",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Urinary bladder"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_fundus_of_urinary_bladder_dome"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_fundus_of_urinary_bladder_base"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_urinary_bladder_neck_smooth_muscle"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_trigone_of_urinary_bladder"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "urinary"
+      ],
+      "regions": [
+        "abdomen",
+        "pelvis",
+        "pelvis-female"
       ],
       "synonyms": [],
       "aliases": [],
@@ -47804,6 +49481,136 @@
       "latin": {
         "value": "Vesica urinaria",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "uterine-tube",
+      "name": "Uterine tube",
+      "source_ids": [
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_isthmus_of_fallopian_tube_R"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_ampulla_of_uterine_tube_R"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_uterine_tube_infundibulum_R"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_fibria_of_uterine_tube_R"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_isthmus_of_fallopian_tube_L"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_ampulla_of_uterine_tube_L"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_uterine_tube_infundibulum_L"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_fibria_of_uterine_tube_L"
+        }
+      ],
+      "kind": "duct",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis-female"
+      ],
+      "synonyms": [
+        "Fallopian tube",
+        "Oviduct",
+        "Salpinx"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "uterosacral-ligament",
+      "name": "Uterosacral ligament",
+      "source_ids": [
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_right_uterosacral_ligament"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_left_uterosacral_ligament"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis-female"
+      ],
+      "synonyms": [
+        "Recto-uterine ligament"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "uterus",
+      "name": "Uterus",
+      "source_ids": [
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_body_of_uterus"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_fundus_of_uterus"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_cornua"
+        },
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_lower_uterine_segment"
+        }
+      ],
+      "kind": "organ",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis-female"
+      ],
+      "synonyms": [
+        "Womb"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -47858,6 +49665,27 @@
       ],
       "regions": [
         "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "vagina",
+      "name": "Vagina",
+      "source_ids": [],
+      "kind": "organ",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis-female"
       ],
       "synonyms": [],
       "aliases": [],
@@ -48433,7 +50261,8 @@
       ],
       "regions": [
         "lumbar-spine",
-        "abdomen"
+        "abdomen",
+        "pelvis"
       ],
       "synonyms": [],
       "aliases": [],
@@ -48965,6 +50794,34 @@
       "latin": {
         "value": "Vena vertebralis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "vesico-uterine-pouch",
+      "name": "Vesico-uterine pouch",
+      "source_ids": [
+        {
+          "source": "src-hra-vh-female",
+          "id": "VH_F_uterovesical_pouch"
+        }
+      ],
+      "kind": "peritoneum",
+      "systems": [
+        "reproductive"
+      ],
+      "regions": [
+        "pelvis-female"
+      ],
+      "synonyms": [
+        "Uterovesical pouch"
+      ],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {

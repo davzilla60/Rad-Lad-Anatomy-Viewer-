@@ -10,7 +10,9 @@ import "../styles.css";
 import "./compare.css";
 import registry from "../../data/imaging/datasets.json";
 import { clear, h } from "../ui/dom";
-import { comparePair, lockBrandLink, modeSwitch } from "../ui/mode-switch";
+import regions from "../../data/regions/regions.json";
+import { compareHref, comparePair, lockBrandLink, modeSwitch, regionName } from "../ui/mode-switch";
+import { variantFamily, variantsOf, variantSwitch, type VariantOption, type VariantRegion } from "../ui/variant-switch";
 import { loadReviewedCase } from "./reviewed";
 
 type Case = (typeof registry.cases)[number] & { side?: string; title?: string };
@@ -36,11 +38,13 @@ async function main() {
   const bar = document.getElementById("compare-bar")!;
   const asked = registry.cases.find((c) => c.id === q.get("left") || c.id === q.get("right")) as Case | undefined;
   const region = q.get("region") ?? asked?.region ?? "";
-  const cases = (registry.cases as Case[]).filter((c) => c.region === region);
+  // Scans of every version of the region (male and female pelvis) can be put next to each other.
+  const family = variantFamily(regions.regions as VariantRegion[], region);
+  const cases = [region, ...family.filter((r) => r !== region)].flatMap((r) => (registry.cases as Case[]).filter((c) => c.region === r));
   const pair = comparePair(region, q.get("side"));
   if (!pair) {
     bar.textContent = region
-      ? `The ${words(region).toLowerCase()} has ${cases.length ? "only one scan" : "no scans"} so far; the compare view needs two.`
+      ? `The ${regionName(region)} has ${cases.length ? "only one scan" : "no scans"} so far; the compare view needs two.`
       : "Choose a region: compare.html?region=<region id>.";
     document.getElementById("compare-main")!.hidden = true;
     return;
@@ -93,9 +97,26 @@ async function main() {
   const ready: Record<Side, boolean> = { left: false, right: false };
   const send = (s: Side, p: Pick) => frame(s).contentWindow?.postMessage({ type: "radlad:compare-goto", concept: p.concept, side: p.side }, location.origin);
   const chips = h("div", { class: "structs" });
+  const versions = h("div", { class: "versions" });
   let shared: Pick[] = [];
 
+  /** Male, female, or one next to the other (the same kind of scan of each). */
+  function renderVersions() {
+    const list = variantsOf(regions.regions as VariantRegion[], region);
+    clear(versions);
+    if (!list.length) return;
+    const shown = new Set([chosen.left, chosen.right].map((id) => cases.find((c) => c.id === id)!.region));
+    const ctx = { structure: picked?.concept, side: picked?.side ?? null, learner, lock: locked };
+    const options = list.map((r): VariantOption => ({ label: r.variant!.label, active: shown.size === 1 && shown.has(r.id), href: compareHref(r.id, ctx) }));
+    const pairOf = list.slice(0, 2).map((r) => comparePair(r.id)?.[0]);
+    if (pairOf[0] && pairOf[1]) options.push({
+      label: `${list[0].variant!.label} next to ${list[1].variant!.label.toLowerCase()}`, active: shown.size > 1,
+      href: compareHref(list[0].id, { ...ctx, left: pairOf[0].id, right: pairOf[1].id }), title: "Show the same kind of scan of both, side by side",
+    });
+    versions.append(variantSwitch(options) ?? "");
+  }
   function writeUrl() {
+    renderVersions();
     const u = new URLSearchParams({ region, left: chosen.left, right: chosen.right });
     if (picked) { u.set("structure", picked.concept); if (picked.side) u.set("side", picked.side); }
     if (learner) u.set("learner", "1");
@@ -159,6 +180,7 @@ async function main() {
     load("left"); load("right"); writeUrl();
   } }, "⇄ Swap");
   bar.append(
+    versions,
     h("label", { class: "pick" }, "Left", pickers.left), swap, h("label", { class: "pick" }, "Right", pickers.right),
     h("span", { class: "small muted" }, "Each scan is a different patient: the sides are linked by structure, not by slice. Draft labels, not checked by a radiologist."),
     chips,

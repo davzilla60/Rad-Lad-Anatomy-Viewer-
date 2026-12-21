@@ -644,6 +644,165 @@
       "publication_status": "preview-only"
     },
     {
+      "id": "rl-model-pelvis",
+      "title": "Rad-Lad pelvis model: male pelvic organs, pelvic floor, sacro-iliac joints, iliac vessels, nerves and lymph nodes (GLB)",
+      "type": "derived-3d-model",
+      "role": "derived",
+      "distributed": true,
+      "author": "Rad-Lad (derived from Z-Anatomy / BodyParts3D)",
+      "copyright_holder": "Z-Anatomy contributors and DBCLS; Rad-Lad modifications",
+      "source_url": null,
+      "repository": "this repository",
+      "version": "0.1.0",
+      "doi": null,
+      "licence": "CC-BY-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "Derived from Z-Anatomy (CC BY-SA 4.0), BodyParts3D (DBCLS, CC BY-SA 2.1 JP) and BodyParts3D 4.0 (DBCLS, CC BY 4.0). Modified by Rad-Lad. Distributed under CC BY-SA 4.0.",
+      "required_attribution": "Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0; BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan; BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution 4.0 International; modified by Rad-Lad",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution",
+        "ShareAlike (this file and any adaptation stay CC BY-SA 4.0)",
+        "Indicate changes"
+      ],
+      "modifications": [
+        "Selected 165 structures from Z-Anatomy by name (scripts/blender/configs/pelvis.json)",
+        "Added the two ureters from BodyParts3D 4.0, stretched and moved to fit the Z-Anatomy body as in the abdomen model",
+        "Long structures (femurs, psoas, descending colon, sciatic and femoral nerves and vessels) cut to the region",
+        "Renamed two mislabelled Z-Anatomy objects in the concept records, as in the abdomen model: 'Sigmoid colon' is the rectum and 'Descending colon' also covers the sigmoid colon",
+        "Modifiers evaluated (subdivision capped at level 1) and world transforms baked",
+        "Original materials replaced with simple tissue colours",
+        "Exported to GLB (Y-up); no other geometric editing"
+      ],
+      "evidence": [
+        "provenance/derived/pelvis.json",
+        "scripts/blender/extract_region.py"
+      ],
+      "files": [
+        {
+          "path": "assets/models/regions/pelvis.glb",
+          "sha256": "SEE_SIDECAR"
+        }
+      ],
+      "derived_from": [
+        "src-zanatomy-template",
+        "src-bodyparts3d",
+        "src-bodyparts3d-4.0"
+      ],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-22",
+        "reviewer": null,
+        "notes": "The source bodies are male, so there is no uterus, ovary or vagina. Nothing named kidney or renal is taken from Z-Anatomy. There are no separate superficial perineal muscles, internal anal sphincter or prostate zones. Anatomy, laterality and naming review pending."
+      },
+      "publication_status": "preview-only"
+    },
+    {
+      "id": "src-hra-vh-female",
+      "title": "Human Reference Atlas 3D reference organs, Visible Human Female: pelvis, uterus, ovaries, uterine tubes, uterine and ovarian ligaments, bladder, ureters",
+      "type": "source-3d-atlas",
+      "role": "source",
+      "distributed": false,
+      "author": "Kristen Browne, Heidi Schlehlein and the HuBMAP Human Reference Atlas team",
+      "copyright_holder": "HuBMAP / the authors",
+      "source_url": "https://humanatlas.io/3d-reference-library",
+      "repository": "cdn.humanatlas.io/digital-objects/ref-organ (9 files) and github.com/hubmapconsortium/ccf-3d-reference-object-library (ligaments, VH_Female/v1.2)",
+      "version": "pelvis v1.3, uterus v1.2, ovaries v1.3, uterine tubes v1.2, bladder v1.2, ureters v1.2, ligaments v1.2",
+      "doi": "10.48539/HBM627.VTKD.892 (uterus)",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_notice": null,
+      "required_attribution": "Browne K, Schlehlein H, Herr II BW, Quardokus E, Bueckle A, Börner K. 2024. HuBMAP CCF 3D Reference Object Library. https://humanatlas.io/3d-reference-library (CC BY 4.0)",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution",
+        "Indicate changes",
+        "No additional restrictions on recipients"
+      ],
+      "additional_terms": "Licence read on 22 December 2026 in the library page ('All CCF 3D reference objects are released under Attribution 4.0 International'), the uterus file's metadata and the GitHub repository's licence file. The organs were modelled from the Visible Human Female, a donated body (US National Library of Medicine).",
+      "contents": "10 GLB files, metres, all in one body frame.",
+      "evidence": [
+        "provenance/derived/pelvis-female.json",
+        "scripts/blender/configs/pelvis-female.json"
+      ],
+      "files": [
+        {
+          "path": "(local, outside the repository) Rad-Lad-Phase2-local/sources/hra-vhf/",
+          "sha256": "SEE provenance/derived/pelvis-female.json",
+          "note": "Downloaded 22 December 2026 with the owner's approval."
+        }
+      ],
+      "derived_from": [],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-22",
+        "reviewer": null,
+        "notes": "Licence and citation read by Claude. Requires Rad-Lad reviewer sign-off."
+      },
+      "publication_status": "not-publishable"
+    },
+    {
+      "id": "rl-model-pelvis-female",
+      "title": "Rad-Lad female pelvis model: hip bones, sacrum, uterus, cervix, ovaries, uterine tubes, ligaments, bladder and ureters (GLB)",
+      "type": "derived-3d-model",
+      "role": "derived",
+      "distributed": true,
+      "author": "Rad-Lad (derived from the Human Reference Atlas, Visible Human Female)",
+      "copyright_holder": "The Human Reference Atlas authors; Rad-Lad modifications",
+      "source_url": null,
+      "repository": "this repository",
+      "version": "0.1.0",
+      "doi": null,
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "copyright_notice": "Derived from the HuBMAP Human Reference Atlas 3D Reference Object Library (CC BY 4.0). Modified by Rad-Lad. Distributed under CC BY 4.0.",
+      "required_attribution": "Derived from Browne K, Schlehlein H, Herr II BW, Quardokus E, Bueckle A, Börner K. 2024. HuBMAP CCF 3D Reference Object Library. https://humanatlas.io/3d-reference-library (CC BY 4.0). Modified by Rad-Lad: parts joined, moved to the midline, ureters cut to the region, tissue colours added.",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution and citation",
+        "Indicate changes"
+      ],
+      "modifications": [
+        "Took 48 of the source meshes and joined them into 30 structures (scripts/blender/configs/pelvis-female.json); ilium, ischium and pubis are joined into one hip bone",
+        "Left out: spongy bone, the uterine wall meshes (they repeat the outline of the uterus), the ostium mesh, the ureteral orifices and the kidney parts",
+        "Side of the two round ligaments corrected: the source names them the wrong way round",
+        "Moved 9 mm sideways so the midline is at x = 0; the ureters cut at the top of the region",
+        "Simple tissue colours; exported to GLB (Y-up). No turning, scaling or fitting to another body"
+      ],
+      "evidence": [
+        "provenance/derived/pelvis-female.json",
+        "scripts/blender/build_hra.py"
+      ],
+      "files": [
+        {
+          "path": "assets/models/regions/pelvis-female.glb",
+          "sha256": "SEE_SIDECAR"
+        }
+      ],
+      "derived_from": [
+        "src-hra-vh-female"
+      ],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-22",
+        "reviewer": null,
+        "notes": "The source has no female pelvic muscles, pelvic floor, vessels, nerves or lower vagina in these files, and none were borrowed from the male model. Anatomy, side and naming review pending."
+      },
+      "publication_status": "preview-only"
+    },
+    {
       "id": "rl-model-thorax",
       "title": "Rad-Lad chest model: lungs, airways, heart, vessels and chest wall (GLB)",
       "type": "derived-3d-model",

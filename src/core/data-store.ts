@@ -1,5 +1,6 @@
 // Runtime access to the central JSON data (served from ./data). Content can be edited in
 // data/ without touching viewer code.
+import { variantFamily } from "../ui/variant-switch";
 import type {
   BuildInfo, Concept, Education, Instance, LinkRecord, ManifestAsset, Preset, Reference,
   Region, Relationship, System,
@@ -121,13 +122,15 @@ export class DataStore {
   private imaging: Promise<ImagingRegistry | null> | null = null;
   /**
    * Imaging cases whose label map includes this concept (data/imaging/datasets.json), best side match first.
+   * With `region`, cases of its other version are left out (no male scans beside the female pelvis).
    * Draft cases are included: callers decide where they may be shown (currently the dev server only).
    */
-  async imagingCasesFor(conceptId: string, side?: string): Promise<{ caseId: string; label: string; side: string | null; reviewStatus: string; modality: string }[]> {
+  async imagingCasesFor(conceptId: string, side?: string, region?: string): Promise<{ caseId: string; label: string; side: string | null; reviewStatus: string; modality: string }[]> {
     this.imaging ??= this.json<ImagingRegistry>("imaging/datasets.json").catch(() => null);
     const reg = await this.imaging;
     if (!reg) return [];
     const out: { caseId: string; label: string; side: string | null; reviewStatus: string; modality: string }[] = [];
+    const otherVersion = new Set(region ? variantFamily(this.regions.values(), region).filter((r) => r !== region) : []);
     for (const ds of reg.datasets) {
       const labels = (ds.label_map?.labels ?? []).filter((l) => l.targets?.some((t) => t.concept === conceptId));
       if (!labels.length) continue;
@@ -135,7 +138,7 @@ export class DataStore {
       // A dataset's label map serves several regions (one TotalSegmentator map for shoulder, lumbar and hip scans), so
       // list only the cases from regions whose model holds this structure: no femur on a shoulder CT.
       const regions = this.concepts.get(conceptId)?.regions ?? [];
-      for (const c of reg.cases.filter((c) => c.dataset === ds.id && (!c.region || !regions.length || regions.includes(c.region)))) {
+      for (const c of reg.cases.filter((c) => c.dataset === ds.id && (!c.region || !regions.length || regions.includes(c.region)) && !otherVersion.has(c.region ?? ""))) {
         out.push({ caseId: c.id, label: best.label, side: best.side, reviewStatus: c.review_status, modality: ds.modality ?? "CT" });
       }
     }

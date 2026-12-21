@@ -423,6 +423,12 @@
             "concept_status": "extracted"
           },
           {
+            "label": "prostate",
+            "side": null,
+            "targets": [{ "za_object": "Prostate", "concept": "prostate", "ta2": null, "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
             "label": "portal_vein_and_splenic_vein",
             "side": null,
             "targets": [{ "za_object": "Hepatic portal vein", "concept": "hepatic-portal-vein", "ta2": "5092", "concept_in_model": true, "object_in_model": true }, { "za_object": "Splenic vein", "concept": "splenic-vein", "ta2": "5123", "concept_in_model": true, "object_in_model": true }],
@@ -1034,6 +1040,12 @@
             "label": "urinary_bladder",
             "side": null,
             "targets": [{ "za_object": "Urinary bladder", "concept": "urinary-bladder", "ta2": "3401", "concept_in_model": true, "object_in_model": true }],
+            "concept_status": "extracted"
+          },
+          {
+            "label": "prostate",
+            "side": null,
+            "targets": [{ "za_object": "Prostate", "concept": "prostate", "ta2": null, "concept_in_model": true, "object_in_model": true }],
             "concept_status": "extracted"
           },
           {
@@ -7509,6 +7521,471 @@
       "outstanding": [
         "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
         "No masks for the gland, sella or vessels: every label is hand-placed. The sella is only about 10 voxels across.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "pelvis-ct-ts-s0204",
+      "title": "Male pelvis CT: a 36-year-old man",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s0204",
+      "region": "pelvis",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the adult pelvis and abdomen-pelvis studies in TotalSegmentator CT v2.0.1 labelled 'no_pathology' (22 December 2026). s0204 chosen: 36-year-old man, the whole pelvis from the iliac crests to below the ischial tuberosities, a full bladder, no metalwork and clear fat planes. Not used: s1137 (hip replacement), s0443 (noisy), s0262 and s0258 (the bladder is not in view). All TotalSegmentator v2 CTs are resampled to 1.5 mm.",
+      "meta": {
+        "study_type": "ct abdomen-pelvis",
+        "age": 36,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "emotion 16",
+        "kvp": 130,
+        "contrast": "Not recorded. The iliac and femoral arteries are only slightly brighter than muscle, and the bladder holds no contrast.",
+        "pathology": "no_pathology (dataset label, not a radiologist review)",
+        "split": "train"
+      },
+      "exclude_labels": {
+        "spinal_cord": "The cord ends far above this level; the mask marks the nerve roots in the sacral canal."
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "edc4d5b9233023274b57edd9faf879f2656fb3647136b66957257bd2ac1e6d03",
+          "bytes": 25095022,
+          "shape": [290, 236, 321],
+          "spacing_mm": [1.5, 1.5, 1.5],
+          "affine": [[1.5, 0.0, 0.0, -211.4391], [0.0, 1.5, 0.0, 18.289], [0.0, 0.0, 1.5, 73.0801], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, no scaling)",
+          "start_window": {
+            "width": 400,
+            "centre": 40
+          },
+          "crop": {
+            "voxels": [[40, 250], [20, 175], [15, 130]],
+            "shape": [210, 155, 115],
+            "start_voxel": [102, 77, 44],
+            "start_note": "Opens with the crosshair in the bladder: the sagittal plane is the midline and the coronal plane runs through the hip joints.",
+            "note": "Cut to the pelvis: 315 mm side to side, 232 mm front to back, 172 mm top to bottom. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "34c57bd63f4aee958e02775acea23ce7bdf05e3b25b214682731718047fd440c",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (the RAS x of the right hip bone mask is larger than the left)",
+        "field_of_view": "Abdomen and pelvis; cut here to the pelvis.",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks (hand-placed from the CT numbers) and the masks (TotalSegmentator output, model-assisted)",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "pelvis-mri-male-sag-ts-s0227",
+      "title": "Male pelvis MRI: sagittal T2 of a 74-year-old man",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0227",
+      "region": "pelvis",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the adult 'mri pelvis' studies in the MRI dataset, the sharp sagittal T2 series of men were compared on the midline slice (22 December 2026). s0227 chosen: 74-year-old man, the bladder, prostate, rectum, sacrum and root of the penis all in one slice, with fine 0.6 mm pixels.",
+      "meta": {
+        "study_type": "mri pelvis",
+        "age": 74,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Avanto_fit",
+        "sequence": "2D T2-weighted turbo spin echo, sagittal slices (from the image appearance and the dataset field \"SE\").",
+        "field_strength_t": 1.5,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "exclude_labels": {
+        "spinal_cord": "The cord ends far above this level; the mask marks the fluid and nerve roots in the spinal canal."
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "sagittal",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "c9efee1b35b1d2ed01d5a418231c7c2d7ff63ebbe5cd67460ffb5322609e6de2",
+          "bytes": 3754712,
+          "shape": [24, 320, 370],
+          "spacing_mm": [3.0, 0.625, 0.625],
+          "affine": [[3.0, 0.0, 0.0, -62.1996], [0.0, 0.625, 0.0, -121.031], [0.0, -0.0, 0.625, -131.7342], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[0, 24], [10, 290], [0, 350]],
+            "shape": [24, 280, 350],
+            "start_voxel": [12, 155, 112],
+            "start_note": "Opens on the midline slice, through the bladder, prostate, rectum and sacrum.",
+            "note": "Cut to the pelvis: 175 mm front to back, 218 mm top to bottom, every slice kept. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "9a6664eb19bbdadcbc109042c6827f2f0891e9bc283a81889ca2129a4152c74c",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None recorded.",
+        "field_of_view": "L5 to the root of the penis, 24 slices centred near the midline."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The prostate bulges into the bladder base, which suggests age-related enlargement: a reviewer must confirm how to describe it.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "pelvis-mri-male-ax-ts-s0234",
+      "title": "Male pelvis MRI: axial T2 of a 76-year-old man",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0234",
+      "region": "pelvis",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the adult 'mri pelvis' studies in the MRI dataset, the axial T2 series of men were compared (22 December 2026). s0234 chosen: 76-year-old man, 3 T, 0.47 mm pixels, covering the root of the penis up to the seminal glands. There is a dark artefact at the left hip, probably from metal; it does not reach the prostate.",
+      "meta": {
+        "study_type": "mri pelvis",
+        "age": 76,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra_fit",
+        "sequence": "2D T2-weighted turbo spin echo, axial slices (from the image appearance and the dataset field \"SE\").",
+        "field_strength_t": 3,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "d73657478672363988a2f1b60a3a87e9f904d3e3989d0b88742939fbf31c043d",
+          "bytes": 5657207,
+          "shape": [384, 384, 30],
+          "spacing_mm": [0.4688, 0.4688, 3.0],
+          "affine": [[0.4687, -0.0, -0.0209, -72.0758], [0.0, 0.4688, 0.0, -96.8275], [0.0033, -0.0, 2.9999, -106.4751], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[30, 360], [40, 350], [0, 30]],
+            "shape": [330, 310, 30],
+            "start_voxel": [165, 145, 13],
+            "start_note": "Opens on a slice through the prostate, with the rectum behind it and the pubic symphysis in front.",
+            "note": "Cut to the pelvis: 155 mm side to side, 145 mm front to back, every slice kept. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "934239594967075be279dd4f682d9ef57aa14e066d59fd7413300fc1a5d58ccc",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None recorded.",
+        "field_of_view": "30 slices from the root of the penis to above the seminal glands."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "A dark artefact at the left hip, probably from metal, and a small bright cyst in the prostate: a reviewer must confirm how to describe them.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "pelvis-mri-female-sag-ts-s0179",
+      "title": "Female pelvis MRI: sagittal T2 of a 71-year-old woman",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0179",
+      "region": "pelvis-female",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the adult 'mri pelvis' studies in the MRI dataset, the sagittal T2 series of women were compared (22 December 2026). s0179 chosen: 71-year-old woman; the body of the uterus, its lining, the cervix, the vagina, bladder and rectum are all visible. Alternative: s0230 (49 F), whose uterus lies off the midline. Not used: s0206 (large cysts) and s0225 (pregnant).",
+      "meta": {
+        "study_type": "mri pelvis",
+        "age": 71,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "Avanto_fit",
+        "sequence": "2D T2-weighted turbo spin echo, sagittal slices (from the image appearance and the dataset field \"SE\").",
+        "field_strength_t": 1.5,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "exclude_labels": {
+        "spinal_cord": "The cord ends far above this level; the mask marks the fluid and nerve roots in the spinal canal.",
+        "urinary_bladder": "The mask covers only the back half of the bladder. The bladder is labelled by hand.",
+        "prostate": "Segmentation error: this is a woman. The mask covers the urethra and vagina."
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "sagittal",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "4841929053104d18404ca93ba844678721a6ec3208b104c19f38a8733a5af254",
+          "bytes": 2430428,
+          "shape": [42, 208, 256],
+          "spacing_mm": [6.5, 1.4844, 1.4844],
+          "affine": [[6.5, 0.0, 0.0, -101.9695], [0.0, 1.4844, 0.0, -152.8906], [0.0, 0.0, 1.4844, -144.3854], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[4, 38], [25, 185], [30, 235]],
+            "shape": [34, 160, 205],
+            "start_voxel": [14, 67, 100],
+            "start_note": "Opens on the slice through the uterus and cervix, with the bladder in front.",
+            "note": "Cut to the pelvis: 237 mm front to back, 303 mm top to bottom. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "60c0e46778d47139b5733b0ed6a0908ff8fb994f44436fcc72c8102a56f36976",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None recorded. The rectum and sigmoid colon hold bright material, probably gel given for the scan.",
+        "field_of_view": "Both sides of the pelvis in 42 slices; the outer slices are cut here."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Slices are 6.5 mm apart, so small structures fall between slices. Only the upper end of the vagina has a 3D piece.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "pelvis-ct-female-ts-s0139",
+      "title": "Female pelvis CT: a 30-year-old woman",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s0139",
+      "region": "pelvis-female",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the adult CTs of the pelvis in TotalSegmentator CT v2.0.1 labelled 'no_pathology' (22 December 2026). s0139 chosen: 30-year-old woman, contrast given, so the uterus stands out from the muscles; whole pelvis, no metalwork. Compared with s0242 (19-year-old woman, no contrast): the uterus is harder to see there. All TotalSegmentator v2 CTs are resampled to 1.5 mm.",
+      "meta": {
+        "study_type": "ct abdomen-pelvis",
+        "age": 30,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom definition flash",
+        "kvp": 100,
+        "contrast": "Not recorded. The vessels and uterus are brighter than muscle, so contrast was given; the bladder holds none yet.",
+        "pathology": "no_pathology (dataset label, not a radiologist review)",
+        "split": "train"
+      },
+      "exclude_labels": {
+        "spinal_cord": "The cord ends far above this level; the mask marks the nerve roots in the sacral canal."
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "a6a3f2802cac3cac77e9450bf9ee2a440e507920f3529d73e4666ab421104732",
+          "bytes": 27545620,
+          "shape": [280, 280, 285],
+          "spacing_mm": [1.5, 1.5, 1.5],
+          "affine": [[1.5, 0.0, 0.0, -223.5898], [0.0, 1.5, 0.0, -41.5898], [0.0, 0.0, 1.5, -0.8], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, no scaling)",
+          "start_window": {
+            "width": 400,
+            "centre": 40
+          },
+          "crop": {
+            "voxels": [[15, 265], [60, 190], [10, 150]],
+            "shape": [250, 130, 140],
+            "start_voxel": [127, 36, 67],
+            "start_note": "Opens with the crosshair in the uterus: the sagittal plane is the midline.",
+            "note": "Cut to the pelvis: 375 mm side to side, 195 mm front to back, 210 mm top to bottom. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "20fe575ab777851560d248ab68800708218cdd2ae5ecc83d81c1ffa848355e6c",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (the RAS x of the right hip bone mask is larger than the left)",
+        "field_of_view": "Abdomen and pelvis; cut here to the pelvis.",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks (hand-placed from the CT numbers) and the masks (TotalSegmentator output, model-assisted)",
+        "The vagina, urethra and anal canal cannot be separated well on this CT; the ovaries are not labelled.",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "pelvis-mri-female-ax-ts-s0208",
+      "title": "Female pelvis MRI: axial T2 of a 28-year-old woman",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0208",
+      "region": "pelvis-female",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the adult 'mri pelvis' studies in the MRI dataset, the axial T2 series of women were compared (22 December 2026). s0208 chosen: 28-year-old woman, 3 T, 0.6 mm pixels, 55 slices of 3 mm from the perineum to the sacrum. The same scan is used in Hip (hip-mri-ts-s0208).",
+      "meta": {
+        "study_type": "mri pelvis",
+        "age": 28,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "sequence": "2D T2-weighted turbo spin echo, axial slices (from the image appearance and the dataset field \"SE\").",
+        "field_strength_t": 3,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "exclude_labels": {
+        "spinal_cord": "The cord ends far above this level; the mask marks the fluid and nerve roots in the spinal canal.",
+        "colon": "The mask covers part of the uterus or cervix, so it is wrong here. The bowel is labelled by hand."
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "RAS, about 13 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "4f817a4a34c230dd36eb3a23d5d2e3bb363187f99e2c796fa955950c7ca43011",
+          "bytes": 9661113,
+          "shape": [384, 384, 55],
+          "spacing_mm": [0.625, 0.625, 3.0],
+          "affine": [[0.625, 0.0, 0.0, -131.3422], [0.0, 0.6097, -0.6595, -143.0805], [0.0, 0.1374, 2.9266, -223.9231], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[20, 364], [75, 330], [0, 55]],
+            "shape": [344, 255, 55],
+            "start_voxel": [180, 137, 36],
+            "start_note": "Opens on a slice through the body of the uterus and the right ovary.",
+            "note": "Cut to the pelvis: 215 mm side to side, 159 mm front to back, every slice kept. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "edc1c37fe155319009ba48f9100159b7b1bf78da9dc8878dce349edcb27a584f",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None recorded, but most of the urine is dark with a bright layer in front, as when contrast collects in the bladder.",
+        "field_of_view": "55 slices from the perineum to the mid sacrum."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The uterus lies to the right of the midline and is tilted backwards: a reviewer must confirm the parts of the uterus and both ovaries.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "pelvis-mri-female-cor-ts-s0169",
+      "title": "Female pelvis MRI: coronal T2 of a 51-year-old woman",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0169",
+      "region": "pelvis-female",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "From the adult 'mri pelvis' studies in the MRI dataset, the coronal T2 series of women were compared (22 December 2026). s0169 chosen: 51-year-old woman; the vagina, cervix, body of the uterus and bladder follow each other from back to front, with both hips in view.",
+      "meta": {
+        "study_type": "mri pelvis",
+        "age": 51,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "MAGNETOM Free.Max",
+        "sequence": "2D T2-weighted turbo spin echo, coronal slices (from the image appearance and the dataset field \"SE\").",
+        "field_strength_t": 0.55,
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "exclude_labels": {
+        "spinal_cord": "The cord ends far above this level; the mask marks the fluid and nerve roots in the spinal canal.",
+        "colon": "The mask covers part of the uterus or cervix, so it is wrong here. The bowel is labelled by hand."
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "coronal",
+          "orientation": "RAS, about 1 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "280dca35bbc56e6a977f6a9fdbbfbb17587df05332fe24eb6e842dbb9bd6a1ee",
+          "bytes": 4237369,
+          "shape": [384, 34, 288],
+          "spacing_mm": [0.9896, 6.0, 0.9896],
+          "affine": [[0.9895, 0.058, 0.0, -192.5905], [-0.0096, 5.9997, -0.0, -116.6667], [-0.0, 0.0, 0.9896, -244.6321], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[10, 374], [0, 34], [10, 280]],
+            "shape": [364, 34, 270],
+            "start_voxel": [177, 20, 120],
+            "start_note": "Opens on the slice through the cervix and both hip joints.",
+            "note": "Cut to the pelvis: 364 mm side to side, 270 mm top to bottom, every slice kept. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "ba55b4e796298ab59e13986b1fd6b1e3c57842dd1fbdb3edf40c1b58655e3a18",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None recorded.",
+        "field_of_view": "Both hips and the whole pelvis in 34 slices."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Slices are 6 mm apart and the scanner is a low-field one (0.55 T), so small structures are hard to see. The ovaries were not found with confidence and are not labelled.",
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
       ]
     }

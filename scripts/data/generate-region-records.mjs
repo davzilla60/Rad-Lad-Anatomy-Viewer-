@@ -75,6 +75,7 @@ export function classify(node) {
     if (/pleura/.test(name)) return { kind: "membrane", system: "respiratory" };
     if (/\bnodes?\b/.test(name)) return { kind: "lymph-node", system: "lymphatic" };
     if (cols.includes("Respiratory system")) return { kind: "organ", system: "respiratory" };
+    if (cols.includes("Genital systems'")) return { kind: /duct/.test(name) ? "duct" : "organ", system: "reproductive" };
     if (cols.includes("Urinary system")) return { kind, system: "urinary" };
     if (cols.includes("Endocrine glands")) return { kind, system: "endocrine" };
     if (cols.includes("Digestive system") || kind === "peritoneum") return { kind, system: "digestive" };

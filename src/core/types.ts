@@ -35,6 +35,8 @@ export interface Region {
   id: string;
   name: string;
   group?: string;
+  /** One of several versions of a body region (male and female pelvis): see ui/variant-switch.ts. */
+  variant?: { of: string; label: string };
   status: "available" | "planned";
   /** Used instead of `status` in non-release builds (see DataStore.load). */
   preview_status?: "available";
@@ -60,8 +62,11 @@ export interface Preset {
   opacity?: Record<string, number>;
   labels?: boolean;
   label_structures?: string[];
-  /** Named points on a structure (e.g. bony landmarks), on the subject's right side, in model metres. */
-  landmarks?: { name: string; structure: string; point: [number, number, number] }[];
+  /**
+   * Named points on a structure (e.g. bony landmarks), on the subject's right side, in model metres. The left is the
+   * mirror image unless `point_left` gives it (a model that is not symmetrical).
+   */
+  landmarks?: { name: string; structure: string; point: [number, number, number]; point_left?: [number, number, number] }[];
   selected?: string;
   view?: ViewName;
   focus?: string[];
