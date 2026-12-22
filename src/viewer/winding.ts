@@ -31,13 +31,14 @@ export function turnOutwards(pieces: BufferGeometry[]): boolean {
 }
 
 function flip(geometry: BufferGeometry) {
-  const ix = geometry.getIndex()!;
+  // The left and right of a structure can share one index buffer in the file, so turn a copy.
+  const ix = geometry.getIndex()!.clone();
   for (let i = 0; i + 2 < ix.count; i += 3) {
     const b = ix.getX(i + 1);
     ix.setX(i + 1, ix.getX(i + 2));
     ix.setX(i + 2, b);
   }
-  ix.needsUpdate = true;
+  geometry.setIndex(ix);
   const n = geometry.getAttribute("normal");
   if (n) {
     for (let i = 0; i < n.count; i++) n.setXYZ(i, -n.getX(i), -n.getY(i), -n.getZ(i));

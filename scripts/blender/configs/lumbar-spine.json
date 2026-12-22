@@ -1,6 +1,6 @@
 {
   "id": "lumbar-spine",
-  "description": "Lumbar spine regional asset (T12-L1 disc to the sacrum) for the Phase 2 lumbar spine module. Both sides. The midline structures (vertebrae L1-L5, sacrum, intervertebral discs, cauda equina, abdominal aorta and inferior vena cava) are taken by name so the TotalSegmentator CT and MRI labels have matching concepts. Paired muscles, ligaments, vessels and nerves come in when their centre lies in the lumbar box; the abdominal wall, ribs, viscera and their vessels are left out.",
+  "description": "Lumbar spine regional asset (T12-L1 disc to the sacrum) for the Phase 2 lumbar spine module. Both sides. The midline structures (vertebrae L1-L5, sacrum, intervertebral discs, cauda equina, abdominal aorta and inferior vena cava) are taken by name so the TotalSegmentator CT and MRI labels have matching concepts. Paired muscles, ligaments, vessels and nerves come in when their centre lies in the lumbar box; the abdominal wall, viscera and their vessels are left out. T12, the twelfth ribs, the hip bones, the spinal ligaments, the lower cord with its dura and roots, the erector spinae and the nerves of the lumbar plexus are taken by name; the long ones are trimmed to the region.",
   "side": "both",
   "bbox_min": [-0.09, -0.04, 0.88],
   "bbox_max": [0.09, 0.12, 1.15],
@@ -13,15 +13,16 @@
     "5: Cardiovascular system",
     "7: Nervous system & Sense organs"
   ],
-  "include_name_regex": "^(Vertebra L[1-5]|Sacrum|Intervertebral disc (T12-L1|L[1-4]-L[2-5]|L5-S1)|Cauda equina|Abdominal aorta|Inferior vena cava \\(abdominal part\\))$",
+  "include_name_regex": "^(Vertebra L[1-5]|Sacrum|Intervertebral disc (T12-L1|L[1-4]-L[2-5]|L5-S1)|Cauda equina|Abdominal aorta|Inferior vena cava \\(abdominal part\\))$|^(Vertebra T12|Twelfth rib|Hip bone|Nucleus pulposus (T12-L1|L[1-4]-L[2-5]|L5-S1)|Anterior longitudinal ligament|Posterior longitudinal ligament|Ligamenta flava|Interspinous ligaments|Intertransverse ligaments|Supraspinous ligament|White matter of spinal cord|Spinal dura|Spinal ganglion|Anterior root of spinal nerve|Posterior root of spinal nerve|Longissimus thoracis muscle|Spinalis thoracis muscle|Rotatores|Posterior layer of thoracolumbar fascia|Femoral nerve|Genitofemoral nerve|Ilio-inguinal nerve|Iliohypogastric nerve|Lateral femoral cutaneous nerve|Obturator nerve|Sciatic nerve|Common iliac (artery|vein))(\\.[lr])?$",
   "exclude_collections_any": [
     "Head",
     "Upper limb",
     "Left upper limb",
     "Right upper limb"
   ],
-  "exclude_name_regex": "(?i)(hairs|nail plate|perionyx|rib|abdominal oblique|transversus abdominis|diaphragm|renal|colic|mesenteric|epigastric|gastric|hepatic|pancrea|splenic|iliac (artery|vein)|internal iliac|gluteal|sigmoid|appendic|ileocolic|suprarenal|subcostal|marginal|testicular|ovarian|fascia|linea alba|sacro-iliac|ilio-inguinal|genitofemoral|femoral cutaneous|serratus posterior)",
+  "exclude_name_regex": "(?i)(hairs|nail plate|perionyx|(?<!twelfth )rib|abdominal oblique|transversus abdominis|diaphragm|renal|colic|mesenteric|epigastric|(?<!iliohypo)gastric|hepatic|pancrea|splenic|(?<!common )iliac (artery|vein)|internal iliac|gluteal|sigmoid|appendic|ileocolic|suprarenal|subcostal|marginal|testicular|ovarian|(?<!thoracolumbar )fascia|linea alba|sacro-iliac|(branch|region|triangle).*(genitofemoral)|serratus posterior)",
   "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "trim": {"name_regex": "^(Anterior longitudinal ligament|Posterior longitudinal ligament|Ligamenta flava|Interspinous ligaments|Intertransverse ligaments|Supraspinous ligament|White matter of spinal cord|Spinal dura|Spinal ganglion|(Anterior|Posterior) root of spinal nerve|Longissimus thoracis muscle|Iliocostalis lumborum muscle|Spinalis thoracis muscle|Rotatores|Posterior layer of thoracolumbar fascia|Femoral nerve|Ilio-inguinal nerve|Iliohypogastric nerve|Lateral femoral cutaneous nerve|Obturator nerve|Sciatic nerve)(\\.[lr])?$", "z_min": 0.88, "z_max": 1.17},
   "max_subsurf_level": 1,
   "output": "assets/models/regions/lumbar-spine.glb"
 }

@@ -1,6 +1,6 @@
 {
   "id": "knee-right",
-  "description": "Right knee regional asset (distal thigh to proximal leg) for the Phase 2 knee module. Right side, to match the right-knee MRI cases. The femur, tibia, fibula, patella, menisci, cruciate and collateral ligaments, and the muscles that cross the knee are taken by name, so the long bones and muscles come in whole although their centres lie outside the region; other ligaments, bursae, vessels and nerves come in when their centre lies in the knee box.",
+  "description": "Right knee regional asset (distal thigh to proximal leg) for the Phase 2 knee module. Right side, to match the right-knee MRI cases. The femur, tibia, fibula, patella, menisci, cruciate and collateral ligaments, and the muscles that cross the knee are taken by name, so the long bones and muscles come in whole although their centres lie outside the region; other ligaments, bursae, vessels and nerves come in when their centre lies in the knee box. Plantaris, soleus and the leg vessels and nerves that branch behind the knee are taken by name and trimmed.",
   "side": "r",
   "bbox_min": [-0.17, -0.07, 0.33],
   "bbox_max": [-0.02, 0.11, 0.58],
@@ -13,7 +13,7 @@
     "5: Cardiovascular system",
     "7: Nervous system & Sense organs"
   ],
-  "include_name_regex": "^(Femur|Tibia|Fibula|Patella|Medial meniscus|Lateral meniscus|Anterior cruciate ligament|Posterior cruciate ligament|Fibular collateral ligament|(Deep|Superficial) part of tibial collateral ligament|Articular capsule of knee joint|Popliteal (artery|vein)|Popliteus muscle|(Medial|Lateral) head of gastrocnemius|Vastus (medialis|lateralis|intermedius) muscle|Rectus femoris muscle|(Long|Short) head of biceps femoris|Semimembranosus muscle|Semitendinosus muscle|Sartorius muscle|Gracilis muscle|Iliotibial tract|Tibial nerve|Common fibular nerve|Infrapatellar fat pad|Suprapatellar bursa)\\.r$",
+  "include_name_regex": "^(Femur|Tibia|Fibula|Patella|Medial meniscus|Lateral meniscus|Anterior cruciate ligament|Posterior cruciate ligament|Fibular collateral ligament|(Deep|Superficial) part of tibial collateral ligament|Articular capsule of knee joint|Popliteal (artery|vein)|Popliteus muscle|(Medial|Lateral) head of gastrocnemius|Vastus (medialis|lateralis|intermedius) muscle|Rectus femoris muscle|(Long|Short) head of biceps femoris|Semimembranosus muscle|Semitendinosus muscle|Sartorius muscle|Gracilis muscle|Iliotibial tract|Tibial nerve|Common fibular nerve|Infrapatellar fat pad|Suprapatellar bursa)\\.r$|^(Plantaris muscle|Soleus muscle|(Anterior|Posterior) tibial artery|Fibular artery|(Deep|Superficial) fibular nerve)\\.r$",
   "exclude_collections_any": [
     "Left lower limb",
     "Upper limb",
@@ -23,6 +23,7 @@
   ],
   "exclude_name_regex": "(?i)(hairs|nail plate|perionyx|geniculate body)",
   "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "trim": {"name_regex": "^(Plantaris muscle|Soleus muscle|(Anterior|Posterior) tibial artery|Fibular artery|(Deep|Superficial) fibular nerve)\\.r$", "z_min": 0.2},
   "max_subsurf_level": 1,
   "output": "assets/models/regions/knee-right.glb"
 }

@@ -44,6 +44,7 @@ export class RegionPage {
     }
     this.region = region;
     this.app.info.region = region.id;
+    viewer.solidBones = region.group !== "head-neck";
     const sides = region.viewer.sides;
     this.side = state.side && sides.includes(state.side) ? state.side : sides[0];
     if (state.side && state.side !== this.side) toast(`The ${state.side} side is not available yet for this region; showing the ${this.side} side.`);

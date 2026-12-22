@@ -22,6 +22,8 @@ interface NodeEntry {
   meshes: THREE.Mesh[];
   baseColours: THREE.Color[][];
   caps: THREE.Mesh[];
+  /** Bones only: true cut surfaces (see addBoneCut). */
+  cuts: BoneCut[];
   opacity: number;
   visible: boolean;
 }
@@ -58,15 +60,19 @@ export class AnatomyViewer {
   private hover = new Set<string>();
   private clipPlane: THREE.Plane | null = null;
   private sectionFill = true;
+  /** Fill cut bones solid. Off for the head, where the air sinuses lie inside the bones and must stay in view. */
+  solidBones = true;
   private needsRender = true;
   private raf = 0;
   private resizeObs: ResizeObserver;
   private bounds = new THREE.Box3();
+  /** Flat faces of cut bones; kept out of the model so they never count towards its size. */
+  private cutFaces = new THREE.Group();
   highlightColour = new THREE.Color("#72da7a");
   hoverColour = new THREE.Color("#b8f0bc");
 
   constructor(private container: HTMLElement) {
-    this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+    this.renderer = new THREE.WebGLRenderer({ stencil: true, antialias: true, alpha: true, preserveDrawingBuffer: true });
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     this.renderer.localClippingEnabled = true;
     this.renderer.domElement.setAttribute("aria-hidden", "true");
@@ -87,8 +93,10 @@ export class AnatomyViewer {
     this.scene.add(new THREE.HemisphereLight(0xffffff, 0x8a8a80, 1.4));
     const key = new THREE.DirectionalLight(0xffffff, 1.6);
     key.position.set(0.4, 0.6, 1);
-    this.camera.add(key);
-    this.scene.add(this.camera);
+    // The target rides with the camera too; otherwise the light aims at the world
+    // origin (the feet) and close-ups higher up the body come out dark.
+    this.camera.add(key, key.target);
+    this.scene.add(this.camera, this.cutFaces);
 
     this.resizeObs = new ResizeObserver(() => this.resize());
     this.resizeObs.observe(container);
@@ -139,6 +147,8 @@ export class AnatomyViewer {
         }
       });
     }
+    for (const n of this.nodes.values()) for (const c of n.cuts) (c.face.material as THREE.Material).dispose();
+    this.cutFaces.clear();
     this.model = null;
     this.nodes.clear();
     this.highlight.clear();
@@ -156,6 +166,7 @@ export class AnatomyViewer {
       });
     this.model = gltf.scene;
     this.scene.add(this.model);
+    let cutOrder = 1;
     for (const child of [...this.model.children]) {
       // GLTFLoader sanitises node names; the exact source name is kept in glTF extras.
       const key = (child.userData.source_object as string | undefined) ?? child.name;
@@ -164,6 +175,7 @@ export class AnatomyViewer {
       turnOutwards(meshes.map((m) => m.geometry));
       const baseColours: THREE.Color[][] = [];
       const caps: THREE.Mesh[] = [];
+      const cuts: BoneCut[] = [];
       for (const m of meshes) {
         // Own material per mesh so highlight/opacity/clipping are independent.
         const mats = (Array.isArray(m.material) ? m.material : [m.material]).map((mat) => {
@@ -184,8 +196,13 @@ export class AnatomyViewer {
         cap.raycast = () => {};
         m.add(cap);
         caps.push(cap);
+        if (mats[0].name === BONE_MATERIAL) {
+          const cut = addBoneCut(m, mats[0].color, cutOrder++);
+          this.cutFaces.add(cut.face);
+          cuts.push(cut);
+        }
       }
-      this.nodes.set(key, { root: child, meshes, baseColours, caps, opacity: 1, visible: true });
+      this.nodes.set(key, { root: child, meshes, baseColours, caps, cuts, opacity: 1, visible: true });
     }
     this.model.updateMatrixWorld(true);
     this.bounds.setFromObject(this.model);
@@ -202,6 +219,7 @@ export class AnatomyViewer {
     if (!n || n.visible === visible) return;
     n.visible = visible;
     n.root.visible = visible;
+    this.placeCuts(n);
     this.invalidate();
   }
 
@@ -211,6 +229,7 @@ export class AnatomyViewer {
     const n = this.nodes.get(name);
     if (!n) return;
     n.opacity = opacity;
+    this.placeCuts(n);
     for (const m of n.meshes) {
       for (const mat of this.mats(m)) {
         mat.transparent = opacity < 0.999;
@@ -376,11 +395,26 @@ export class AnatomyViewer {
         mat.needsUpdate = true;
         c.visible = !!this.clipPlane && this.sectionFill;
       }
+      this.placeCuts(n);
     }
     // Label points depend on the cut; wait for a dragged slider to pause.
     clearTimeout(this.labelTimer);
     if (this.labelItems.length) this.labelTimer = window.setTimeout(() => this.buildLabels(), 80);
     this.invalidate();
+  }
+
+  /** Lay each bone's filled face on the cutting plane. See-through bones keep the plain back-face fill. */
+  private placeCuts(n: NodeEntry) {
+    const plane = this.clipPlane;
+    for (const c of n.cuts) {
+      const on = !!plane && this.sectionFill && this.solidBones && n.visible && n.opacity >= 0.999 && plane.intersectsBox(c.box);
+      for (const o of c.count) { o.visible = on; (o.material as THREE.Material).clippingPlanes = plane ? [plane] : []; }
+      c.face.visible = on;
+      if (!on || !plane) continue;
+      plane.projectPoint(c.box.getCenter(new THREE.Vector3()), c.face.position);
+      c.face.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), plane.normal);
+      c.face.scale.setScalar(c.box.getSize(new THREE.Vector3()).length() * 1.1);
+    }
   }
 
   /** Nodes whose surface actually crosses the cutting plane (vertices on both sides). */
@@ -543,6 +577,37 @@ export class AnatomyViewer {
   }
 
   screenshot(): string { this.renderer.render(this.scene, this.camera); return this.renderer.domElement.toDataURL("image/png"); }
+}
+
+/**
+ * A bone's cut surface. Muscle attachments are sunk into the bones in the source atlas, so with the back-face fill
+ * alone they show through a cut bone as patches. Here the bone's back and front faces are counted in the stencil
+ * buffer, and a flat face on the cutting plane is drawn only where the count says the plane is inside the bone.
+ */
+interface BoneCut { count: THREE.Mesh[]; face: THREE.Mesh; box: THREE.Box3 }
+
+const BONE_MATERIAL = "RL_Bone";
+
+function addBoneCut(m: THREE.Mesh, colour: THREE.Color, order: number): BoneCut {
+  const count = ([[THREE.BackSide, THREE.IncrementWrapStencilOp], [THREE.FrontSide, THREE.DecrementWrapStencilOp]] as const).map(([side, op]) => {
+    const o = new THREE.Mesh(m.geometry, new THREE.MeshBasicMaterial({
+      side, colorWrite: false, depthWrite: false, stencilWrite: true, stencilFunc: THREE.AlwaysStencilFunc,
+      stencilFail: op, stencilZFail: op, stencilZPass: op,
+    }));
+    o.renderOrder = order;
+    o.visible = false;
+    o.raycast = () => {};
+    m.add(o);
+    return o;
+  });
+  const face = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({
+    color: colour.clone().multiplyScalar(0.72), side: THREE.DoubleSide, stencilWrite: true, stencilRef: 0,
+    stencilFunc: THREE.NotEqualStencilFunc, stencilFail: THREE.ZeroStencilOp, stencilZFail: THREE.ZeroStencilOp, stencilZPass: THREE.ZeroStencilOp,
+  }));
+  face.renderOrder = order + 0.5;
+  face.visible = false;
+  face.onAfterRender = (renderer) => renderer.clearStencil();
+  return { count, face, box: new THREE.Box3().setFromObject(m) };
 }
 
 /** Hosts that cannot serve .glb receive the binary as {"glb_base64": "..."} JSON (see scripts/package-static.mjs). */

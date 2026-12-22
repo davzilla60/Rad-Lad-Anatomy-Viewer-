@@ -3,7 +3,7 @@
   "config_id": "ankle-left",
   "config": {
     "id": "ankle-left",
-    "description": "Left ankle and foot regional asset (distal leg to toes) for the Phase 2 ankle module. Left side to match the three left-ankle MRI cases. The tibia, fibula and the leg muscles whose tendons cross the ankle are taken by name, so they come in whole although their centres lie above the region. \"Right foot\" is not excluded: Z-Anatomy files the left foot bones in that collection too; the side rule keeps out right-sided objects.",
+    "description": "Left ankle and foot regional asset (distal leg to toes) for the Phase 2 ankle module. Left side to match the three left-ankle MRI cases. The tibia, fibula and the leg muscles whose tendons cross the ankle are taken by name, so they come in whole although their centres lie above the region. The leg vessels and nerves that reach the foot are taken by name and trimmed. \"Right foot\" is not excluded: Z-Anatomy files the left foot bones in that collection too; the side rule keeps out right-sided objects.",
     "side": "l",
     "bbox_min": [
       0.02,
@@ -33,7 +33,7 @@
       "7: Nervous system & Sense organs",
       "9: Regions of human body"
     ],
-    "include_name_regex": "^(Tibia|Fibula|Tibialis anterior muscle|Tibialis posterior muscle|Extensor hallucis longus|Extensor digitorum longus|Flexor hallucis longus|Flexor digitorum longus|Fibularis longus muscle|Fibularis brevis muscle|Fibularis tertius muscle)\\.l$",
+    "include_name_regex": "^(Tibia|Fibula|Tibialis anterior muscle|Tibialis posterior muscle|Extensor hallucis longus|Extensor digitorum longus|Flexor hallucis longus|Flexor digitorum longus|Fibularis longus muscle|Fibularis brevis muscle|Fibularis tertius muscle)\\.l$|^((Anterior|Posterior) tibial (artery|veins)|Fibular artery|Tibial nerve|(Deep|Superficial) fibular nerve|Sural nerve|Saphenous nerve|(Great|Small) saphenous vein)\\.l$",
     "exclude_collections_any": [
       "Right lower limb",
       "Upper limb",
@@ -44,18 +44,22 @@
     ],
     "exclude_name_regex": "(?i)(hairs|nail plate|perionyx)",
     "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+    "trim": {
+      "name_regex": "^((Anterior|Posterior) tibial (artery|veins)|Fibular artery|Tibial nerve|(Deep|Superficial) fibular nerve|Sural nerve|Saphenous nerve|(Great|Small) saphenous vein)\\.l$",
+      "z_max": 0.3
+    },
     "max_subsurf_level": 1,
     "output": "assets/models/regions/ankle-left.glb"
   },
   "source_file": "Startup.blend",
   "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
   "blender_version": "5.3.0",
-  "output_sha256": "f71cbe008e62a1854691dabc5839a7238901296cf6f07831b9b395820697a4b8",
-  "output_bytes": 3385140,
+  "output_sha256": "5115f9514d9f789122ca692d6b926e53701b59a6d86409d937783efc5caca649",
+  "output_bytes": 3559392,
   "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
   "excluded_restricted_matches": [],
-  "node_count": 177,
-  "triangles_total": 151942,
+  "node_count": 189,
+  "triangles_total": 158254,
   "nodes": [
     {
       "node": "(Opponens digiti minimi muscle of foot).l",
@@ -194,6 +198,51 @@
       "laterality": "left",
       "vertices": 18,
       "triangles": 32
+    },
+    {
+      "node": "Anterior tibial artery.l",
+      "source_object": "Anterior tibial artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left foot",
+        "Left lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 222,
+      "triangles": 432,
+      "trimmed_to_blender_z": {
+        "z_max": 0.3
+      }
+    },
+    {
+      "node": "Anterior tibial veins.l",
+      "source_object": "Anterior tibial veins.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 228,
+      "triangles": 444,
+      "trimmed_to_blender_z": {
+        "z_max": 0.3
+      }
     },
     {
       "node": "Anterior tibiofibular ligament.l",
@@ -653,6 +702,32 @@
       "laterality": "left",
       "vertices": 24,
       "triangles": 36
+    },
+    {
+      "node": "Deep fibular nerve.l",
+      "source_object": "Deep fibular nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Deep fibular nerve",
+        "Left lower limb",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 258,
+      "triangles": 504,
+      "trimmed_to_blender_z": {
+        "z_max": 0.3
+      }
     },
     {
       "node": "Deep plantar artery.l",
@@ -1338,6 +1413,28 @@
       "triangles": 1264
     },
     {
+      "node": "Fibular artery.l",
+      "source_object": "Fibular artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 510,
+      "triangles": 960,
+      "trimmed_to_blender_z": {
+        "z_max": 0.3
+      }
+    },
+    {
       "node": "Fibular veins.l",
       "source_object": "Fibular veins.l",
       "source_type": "CURVE",
@@ -1626,6 +1723,29 @@
       "laterality": "left",
       "vertices": 419,
       "triangles": 834
+    },
+    {
+      "node": "Great saphenous vein.l",
+      "source_object": "Great saphenous vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left foot",
+        "Left lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 258,
+      "triangles": 492,
+      "trimmed_to_blender_z": {
+        "z_max": 0.3
+      }
     },
     {
       "node": "Hallucial eminence.l",
@@ -3007,6 +3127,52 @@
       "triangles": 32
     },
     {
+      "node": "Posterior tibial artery.l",
+      "source_object": "Posterior tibial artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left foot",
+        "Left lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 294,
+      "triangles": 576,
+      "trimmed_to_blender_z": {
+        "z_max": 0.3
+      }
+    },
+    {
+      "node": "Posterior tibial veins.l",
+      "source_object": "Posterior tibial veins.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left foot",
+        "Left lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 348,
+      "triangles": 684,
+      "trimmed_to_blender_z": {
+        "z_max": 0.3
+      }
+    },
+    {
       "node": "Posterior tibiofibular ligament.l",
       "source_object": "Posterior tibiofibular ligament.l",
       "source_type": "MESH",
@@ -3284,6 +3450,32 @@
       "triangles": 1176
     },
     {
+      "node": "Saphenous nerve.l",
+      "source_object": "Saphenous nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left lower limb",
+        "Lumbar plexus",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Saphenous nerve"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 246,
+      "triangles": 456,
+      "trimmed_to_blender_z": {
+        "z_max": 0.3
+      }
+    },
+    {
       "node": "Second metatarsal bone.l",
       "source_object": "Second metatarsal bone.l",
       "source_type": "MESH",
@@ -3332,6 +3524,29 @@
       "laterality": "left",
       "vertices": 149,
       "triangles": 290
+    },
+    {
+      "node": "Small saphenous vein.l",
+      "source_object": "Small saphenous vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left foot",
+        "Left lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 318,
+      "triangles": 624,
+      "trimmed_to_blender_z": {
+        "z_max": 0.3
+      }
     },
     {
       "node": "Sole.l",
@@ -3469,6 +3684,32 @@
       "triangles": 336
     },
     {
+      "node": "Superficial fibular nerve.l",
+      "source_object": "Superficial fibular nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left lower limb",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Sciatic nerve",
+        "Superficial fibular nerve"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 174,
+      "triangles": 336,
+      "trimmed_to_blender_z": {
+        "z_max": 0.3
+      }
+    },
+    {
       "node": "Superficial transverse metatarsal ligament.l",
       "source_object": "Superficial transverse metatarsal ligament.l",
       "source_type": "MESH",
@@ -3528,6 +3769,32 @@
       "laterality": "left",
       "vertices": 328,
       "triangles": 652
+    },
+    {
+      "node": "Sural nerve.l",
+      "source_object": "Sural nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left lower limb",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Saphenous nerve",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-8"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 306,
+      "triangles": 576,
+      "trimmed_to_blender_z": {
+        "z_max": 0.3
+      }
     },
     {
       "node": "Talocalcaneal interosseous ligament.l",
@@ -3779,6 +4046,32 @@
       "laterality": "left",
       "vertices": 837,
       "triangles": 1670
+    },
+    {
+      "node": "Tibial nerve.l",
+      "source_object": "Tibial nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left lower limb",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Sciatic nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 120,
+      "triangles": 228,
+      "trimmed_to_blender_z": {
+        "z_max": 0.3
+      }
     },
     {
       "node": "Tibialis anterior muscle.l",

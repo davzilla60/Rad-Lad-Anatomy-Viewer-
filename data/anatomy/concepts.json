@@ -546,6 +546,84 @@
       }
     },
     {
+      "id": "adductor-brevis",
+      "name": "Adductor brevis",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Adductor brevis"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "hip"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "adductor-longus",
+      "name": "Adductor longus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Adductor longus"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "hip"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "adductor-magnus",
+      "name": "Adductor magnus",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Adductor magnus"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "hip"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "adductor-minimus",
       "name": "(Adductor minimus)",
       "source_ids": [
@@ -1722,6 +1800,32 @@
       }
     },
     {
+      "id": "anterior-layer-of-thoracolumbar-fascia",
+      "name": "Anterior layer of thoracolumbar fascia",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior layer of thoracolumbar fascia"
+        }
+      ],
+      "kind": "fascia",
+      "systems": [
+        "fascial"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "anterior-leaflet-of-left-atrioventricular-valve",
       "name": "Anterior leaflet of left atrioventricular valve",
       "source_ids": [
@@ -1840,7 +1944,8 @@
       ],
       "regions": [
         "cervical-spine",
-        "thoracic-spine"
+        "thoracic-spine",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -2209,7 +2314,8 @@
       "regions": [
         "shoulder",
         "cervical-spine",
-        "thoracic-spine"
+        "thoracic-spine",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -2632,6 +2738,61 @@
       ],
       "regions": [
         "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "anterior-tibial-artery",
+      "name": "Anterior tibial artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior tibial artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "ankle",
+        "foot",
+        "knee"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "anterior-tibial-veins",
+      "name": "Anterior tibial veins",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Anterior tibial veins"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "ankle",
+        "foot"
       ],
       "synonyms": [],
       "aliases": [],
@@ -6736,7 +6897,8 @@
       "regions": [
         "hip",
         "abdomen",
-        "pelvis"
+        "pelvis",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -6774,7 +6936,8 @@
       "regions": [
         "hip",
         "abdomen",
-        "pelvis"
+        "pelvis",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -8429,6 +8592,86 @@
       "latin": {
         "value": "Arteria cervicalis profunda",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "deep-femoral-artery",
+      "name": "Deep femoral artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Deep femoral artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "hip"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "deep-femoral-vein",
+      "name": "Deep femoral vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Deep femoral vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "hip"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "deep-fibular-nerve",
+      "name": "Deep fibular nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Deep fibular nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "ankle",
+        "foot",
+        "knee"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -12307,7 +12550,8 @@
       ],
       "regions": [
         "hip",
-        "pelvis"
+        "pelvis",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -12440,6 +12684,34 @@
       "latin": {
         "value": "Fibula",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "fibular-artery",
+      "name": "Fibular artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Fibular artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "ankle",
+        "foot",
+        "knee"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -13927,6 +14199,32 @@
       }
     },
     {
+      "id": "genitofemoral-nerve",
+      "name": "Genitofemoral nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Genitofemoral nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "gingiva",
       "name": "Gingiva",
       "source_ids": [
@@ -14236,7 +14534,8 @@
         "muscular"
       ],
       "regions": [
-        "knee"
+        "knee",
+        "hip"
       ],
       "synonyms": [],
       "aliases": [
@@ -14311,7 +14610,9 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "knee"
+        "knee",
+        "ankle",
+        "foot"
       ],
       "synonyms": [],
       "aliases": [],
@@ -14731,7 +15032,8 @@
         "hip",
         "abdomen",
         "pelvis",
-        "pelvis-female"
+        "pelvis-female",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [
@@ -15212,6 +15514,32 @@
       }
     },
     {
+      "id": "ilio-inguinal-nerve",
+      "name": "Ilio-inguinal nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Ilio-inguinal nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "iliococcygeus-muscle",
       "name": "Iliococcygeus muscle",
       "source_ids": [
@@ -15354,6 +15682,32 @@
       "latin": {
         "value": "Musculus iliocostalis thoracis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "iliohypogastric-nerve",
+      "name": "Iliohypogastric nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Iliohypogastric nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -17610,7 +17964,8 @@
         "fascial"
       ],
       "regions": [
-        "pelvis"
+        "pelvis",
+        "hip"
       ],
       "synonyms": [],
       "aliases": [],
@@ -18830,7 +19185,8 @@
       ],
       "regions": [
         "cervical-spine",
-        "thoracic-spine"
+        "thoracic-spine",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -18857,7 +19213,8 @@
       ],
       "regions": [
         "cervical-spine",
-        "thoracic-spine"
+        "thoracic-spine",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -20523,7 +20880,8 @@
       ],
       "regions": [
         "hip",
-        "pelvis"
+        "pelvis",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -23130,7 +23488,8 @@
       ],
       "regions": [
         "cervical-spine",
-        "thoracic-spine"
+        "thoracic-spine",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -23428,7 +23787,8 @@
         "muscular"
       ],
       "regions": [
-        "knee"
+        "knee",
+        "hip"
       ],
       "synonyms": [],
       "aliases": [],
@@ -23656,7 +24016,8 @@
         "muscular"
       ],
       "regions": [
-        "thoracic-spine"
+        "thoracic-spine",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [
@@ -27087,6 +27448,32 @@
       }
     },
     {
+      "id": "middle-layer-of-thoracolumbar-fascia",
+      "name": "Middle layer of thoracolumbar fascia",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Middle layer of thoracolumbar fascia"
+        }
+      ],
+      "kind": "fascia",
+      "systems": [
+        "fascial"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "middle-lobar-artery-of-right-lung",
       "name": "Middle lobar artery of right lung",
       "source_ids": [
@@ -28949,6 +29336,136 @@
       }
     },
     {
+      "id": "nucleus-pulposus-l1-l2",
+      "name": "Nucleus pulposus L1-L2",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nucleus pulposus L1-L2"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "nucleus-pulposus-l2-l3",
+      "name": "Nucleus pulposus L2-L3",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nucleus pulposus L2-L3"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "nucleus-pulposus-l3-l4",
+      "name": "Nucleus pulposus L3-L4",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nucleus pulposus L3-L4"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "nucleus-pulposus-l4-l5",
+      "name": "Nucleus pulposus L4-L5",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nucleus pulposus L4-L5"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "nucleus-pulposus-l5-s1",
+      "name": "Nucleus pulposus L5-S1",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nucleus pulposus L5-S1"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "nucleus-pulposus-t1-t2",
       "name": "Nucleus pulposus T1-T2",
       "source_ids": [
@@ -29040,7 +29557,8 @@
         "articular"
       ],
       "regions": [
-        "thoracic-spine"
+        "thoracic-spine",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -33152,6 +33670,34 @@
       }
     },
     {
+      "id": "plantaris-muscle",
+      "name": "Plantaris muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Plantaris muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "knee"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "plantaris"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "planum-temporale",
       "name": "Planum temporale",
       "source_ids": [
@@ -34650,6 +35196,32 @@
       }
     },
     {
+      "id": "posterior-layer-of-thoracolumbar-fascia",
+      "name": "Posterior layer of thoracolumbar fascia",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior layer of thoracolumbar fascia"
+        }
+      ],
+      "kind": "fascia",
+      "systems": [
+        "fascial"
+      ],
+      "regions": [
+        "lumbar-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "posterior-leaflet-of-left-atrioventricular-valve",
       "name": "Posterior leaflet of left atrioventricular valve",
       "source_ids": [
@@ -34739,7 +35311,8 @@
       ],
       "regions": [
         "cervical-spine",
-        "thoracic-spine"
+        "thoracic-spine",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -35134,7 +35707,8 @@
       "regions": [
         "shoulder",
         "cervical-spine",
-        "thoracic-spine"
+        "thoracic-spine",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -35504,6 +36078,61 @@
       ],
       "regions": [
         "head"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "posterior-tibial-artery",
+      "name": "Posterior tibial artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior tibial artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "ankle",
+        "foot",
+        "knee"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "posterior-tibial-veins",
+      "name": "Posterior tibial veins",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Posterior tibial veins"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "ankle",
+        "foot"
       ],
       "synonyms": [],
       "aliases": [],
@@ -37816,7 +38445,8 @@
         "muscular"
       ],
       "regions": [
-        "knee"
+        "knee",
+        "hip"
       ],
       "synonyms": [],
       "aliases": [
@@ -39011,7 +39641,8 @@
         "muscular"
       ],
       "regions": [
-        "thoracic-spine"
+        "thoracic-spine",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -39211,7 +39842,9 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "knee"
+        "knee",
+        "ankle",
+        "foot"
       ],
       "synonyms": [],
       "aliases": [],
@@ -39247,7 +39880,8 @@
         "muscular"
       ],
       "regions": [
-        "knee"
+        "knee",
+        "hip"
       ],
       "synonyms": [],
       "aliases": [
@@ -39797,7 +40431,8 @@
       ],
       "regions": [
         "hip",
-        "pelvis"
+        "pelvis",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -40052,7 +40687,8 @@
         "muscular"
       ],
       "regions": [
-        "knee"
+        "knee",
+        "hip"
       ],
       "synonyms": [],
       "aliases": [
@@ -40195,7 +40831,8 @@
         "muscular"
       ],
       "regions": [
-        "knee"
+        "knee",
+        "hip"
       ],
       "synonyms": [],
       "aliases": [
@@ -40796,6 +41433,33 @@
       }
     },
     {
+      "id": "small-saphenous-vein",
+      "name": "Small saphenous vein",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Small saphenous vein"
+        }
+      ],
+      "kind": "vein",
+      "systems": [
+        "cardiovascular-venous"
+      ],
+      "regions": [
+        "ankle",
+        "foot"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "soft-palate",
       "name": "Soft palate",
       "source_ids": [
@@ -40868,6 +41532,34 @@
       "latin": {
         "value": "Planta",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "soleus-muscle",
+      "name": "Soleus muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Soleus muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "knee"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "soleus"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -41027,7 +41719,8 @@
       ],
       "regions": [
         "cervical-spine",
-        "thoracic-spine"
+        "thoracic-spine",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -41055,7 +41748,8 @@
       "regions": [
         "shoulder",
         "cervical-spine",
-        "thoracic-spine"
+        "thoracic-spine",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -41158,7 +41852,8 @@
         "muscular"
       ],
       "regions": [
-        "thoracic-spine"
+        "thoracic-spine",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [
@@ -43326,6 +44021,34 @@
       }
     },
     {
+      "id": "superficial-fibular-nerve",
+      "name": "Superficial fibular nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superficial fibular nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "ankle",
+        "foot",
+        "knee"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "superficial-head-of-flexor-pollicis-brevis",
       "name": "Superficial head of flexor pollicis brevis",
       "source_ids": [
@@ -43825,6 +44548,34 @@
       "latin": {
         "value": "Vena basalis superior pulmonis dextri",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "superior-bursa-of-biceps-femoris-muscle",
+      "name": "Superior bursa of biceps femoris muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Superior bursa of biceps femoris muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "hip"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "superior-bursa-of-biceps-femoris"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -46026,7 +46777,8 @@
       ],
       "regions": [
         "cervical-spine",
-        "thoracic-spine"
+        "thoracic-spine",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -46109,6 +46861,33 @@
       "latin": {
         "value": "Ramus communicans suralis nervi fibularis communis",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "sural-nerve",
+      "name": "Sural nerve",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Sural nerve"
+        }
+      ],
+      "kind": "nerve",
+      "systems": [
+        "nervous-peripheral"
+      ],
+      "regions": [
+        "ankle",
+        "foot"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -47913,7 +48692,9 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "knee"
+        "knee",
+        "ankle",
+        "foot"
       ],
       "synonyms": [],
       "aliases": [],
@@ -49346,7 +50127,8 @@
       "regions": [
         "abdomen",
         "thorax",
-        "thoracic-spine"
+        "thoracic-spine",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -51205,7 +51987,8 @@
       "regions": [
         "abdomen",
         "thorax",
-        "thoracic-spine"
+        "thoracic-spine",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -51715,7 +52498,8 @@
       ],
       "regions": [
         "cervical-spine",
-        "thoracic-spine"
+        "thoracic-spine",
+        "lumbar-spine"
       ],
       "synonyms": [],
       "aliases": [],

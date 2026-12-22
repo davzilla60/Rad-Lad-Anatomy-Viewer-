@@ -432,6 +432,66 @@
       "triangles": 96
     },
     {
+      "id": "adductor-brevis.left@za-adult",
+      "concept": "adductor-brevis",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Adductor brevis.l",
+      "depth": 3,
+      "triangles": 2132
+    },
+    {
+      "id": "adductor-brevis.right@za-adult",
+      "concept": "adductor-brevis",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Adductor brevis.r",
+      "depth": 3,
+      "triangles": 2132
+    },
+    {
+      "id": "adductor-longus.left@za-adult",
+      "concept": "adductor-longus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Adductor longus.l",
+      "depth": 3,
+      "triangles": 3358
+    },
+    {
+      "id": "adductor-longus.right@za-adult",
+      "concept": "adductor-longus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Adductor longus.r",
+      "depth": 3,
+      "triangles": 3358
+    },
+    {
+      "id": "adductor-magnus.left@za-adult",
+      "concept": "adductor-magnus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Adductor magnus.l",
+      "depth": 3,
+      "triangles": 5266
+    },
+    {
+      "id": "adductor-magnus.right@za-adult",
+      "concept": "adductor-magnus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Adductor magnus.r",
+      "depth": 3,
+      "triangles": 5266
+    },
+    {
       "id": "adductor-minimus.left@za-adult",
       "concept": "adductor-minimus",
       "laterality": "left",
@@ -1292,6 +1352,26 @@
       "triangles": 3352
     },
     {
+      "id": "anterior-layer-of-thoracolumbar-fascia.left@za-adult",
+      "concept": "anterior-layer-of-thoracolumbar-fascia",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Anterior layer of thoracolumbar fascia.l",
+      "depth": 1,
+      "triangles": 176
+    },
+    {
+      "id": "anterior-layer-of-thoracolumbar-fascia.right@za-adult",
+      "concept": "anterior-layer-of-thoracolumbar-fascia",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Anterior layer of thoracolumbar fascia.r",
+      "depth": 1,
+      "triangles": 176
+    },
+    {
       "id": "anterior-leaflet-of-left-atrioventricular-valve.unsided@za-adult",
       "concept": "anterior-leaflet-of-left-atrioventricular-valve",
       "laterality": "unsided",
@@ -1350,6 +1430,16 @@
       "node": "Anterior longitudinal ligament",
       "depth": 5,
       "triangles": 1368
+    },
+    {
+      "id": "anterior-longitudinal-ligament.unsided@za-adult-lumbar-spine",
+      "concept": "anterior-longitudinal-ligament",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Anterior longitudinal ligament",
+      "depth": 5,
+      "triangles": 1616
     },
     {
       "id": "anterior-longitudinal-ligament.unsided@za-adult-thoracic-spine",
@@ -1532,6 +1622,16 @@
       "triangles": 528
     },
     {
+      "id": "anterior-root-of-spinal-nerve.left@za-adult-lumbar-spine",
+      "concept": "anterior-root-of-spinal-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Anterior root of spinal nerve.l",
+      "depth": 4,
+      "triangles": 156
+    },
+    {
       "id": "anterior-root-of-spinal-nerve.left@za-adult-thoracic-spine",
       "concept": "anterior-root-of-spinal-nerve",
       "laterality": "left",
@@ -1560,6 +1660,16 @@
       "node": "Anterior root of spinal nerve.r",
       "depth": 4,
       "triangles": 528
+    },
+    {
+      "id": "anterior-root-of-spinal-nerve.right@za-adult-lumbar-spine",
+      "concept": "anterior-root-of-spinal-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Anterior root of spinal nerve.r",
+      "depth": 4,
+      "triangles": 156
     },
     {
       "id": "anterior-root-of-spinal-nerve.right@za-adult-thoracic-spine",
@@ -1760,6 +1870,36 @@
       "node": "Anterior temporal branch.r",
       "depth": 4,
       "triangles": 1728
+    },
+    {
+      "id": "anterior-tibial-artery.left@za-adult",
+      "concept": "anterior-tibial-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-ankle-left",
+      "node": "Anterior tibial artery.l",
+      "depth": 4,
+      "triangles": 432
+    },
+    {
+      "id": "anterior-tibial-artery.right@za-adult",
+      "concept": "anterior-tibial-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-knee-right",
+      "node": "Anterior tibial artery.r",
+      "depth": 4,
+      "triangles": 540
+    },
+    {
+      "id": "anterior-tibial-veins.left@za-adult",
+      "concept": "anterior-tibial-veins",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-ankle-left",
+      "node": "Anterior tibial veins.l",
+      "depth": 2,
+      "triangles": 444
     },
     {
       "id": "anterior-tibiofibular-ligament.left@za-adult",
@@ -4512,6 +4652,16 @@
       "triangles": 48
     },
     {
+      "id": "common-iliac-artery.left@za-adult-lumbar-spine",
+      "concept": "common-iliac-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Common iliac artery.l",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
       "id": "common-iliac-artery.left@za-adult-pelvis",
       "concept": "common-iliac-artery",
       "laterality": "left",
@@ -4537,6 +4687,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-abdomen",
+      "node": "Common iliac artery.r",
+      "depth": 4,
+      "triangles": 96
+    },
+    {
+      "id": "common-iliac-artery.right@za-adult-lumbar-spine",
+      "concept": "common-iliac-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
       "node": "Common iliac artery.r",
       "depth": 4,
       "triangles": 96
@@ -4572,6 +4732,16 @@
       "triangles": 96
     },
     {
+      "id": "common-iliac-vein.left@za-adult-lumbar-spine",
+      "concept": "common-iliac-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Common iliac vein.l",
+      "depth": 2,
+      "triangles": 96
+    },
+    {
       "id": "common-iliac-vein.left@za-adult-pelvis",
       "concept": "common-iliac-vein",
       "laterality": "left",
@@ -4597,6 +4767,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-abdomen",
+      "node": "Common iliac vein.r",
+      "depth": 2,
+      "triangles": 48
+    },
+    {
+      "id": "common-iliac-vein.right@za-adult-lumbar-spine",
+      "concept": "common-iliac-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
       "node": "Common iliac vein.r",
       "depth": 2,
       "triangles": 48
@@ -5720,6 +5900,66 @@
       "node": "Deep cervical artery.r",
       "depth": 4,
       "triangles": 528
+    },
+    {
+      "id": "deep-femoral-artery.left@za-adult",
+      "concept": "deep-femoral-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Deep femoral artery.l",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
+      "id": "deep-femoral-artery.right@za-adult",
+      "concept": "deep-femoral-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Deep femoral artery.r",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
+      "id": "deep-femoral-vein.left@za-adult",
+      "concept": "deep-femoral-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Deep femoral vein.l",
+      "depth": 2,
+      "triangles": 444
+    },
+    {
+      "id": "deep-femoral-vein.right@za-adult",
+      "concept": "deep-femoral-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Deep femoral vein.r",
+      "depth": 2,
+      "triangles": 444
+    },
+    {
+      "id": "deep-fibular-nerve.left@za-adult",
+      "concept": "deep-fibular-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-ankle-left",
+      "node": "Deep fibular nerve.l",
+      "depth": 4,
+      "triangles": 504
+    },
+    {
+      "id": "deep-fibular-nerve.right@za-adult",
+      "concept": "deep-fibular-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-knee-right",
+      "node": "Deep fibular nerve.r",
+      "depth": 4,
+      "triangles": 312
     },
     {
       "id": "deep-head-of-flexor-pollicis-brevis.left@za-adult",
@@ -8472,6 +8712,16 @@
       "triangles": 672
     },
     {
+      "id": "femoral-nerve.left@za-adult-lumbar-spine",
+      "concept": "femoral-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Femoral nerve.l",
+      "depth": 4,
+      "triangles": 564
+    },
+    {
       "id": "femoral-nerve.left@za-adult-pelvis",
       "concept": "femoral-nerve",
       "laterality": "left",
@@ -8490,6 +8740,16 @@
       "node": "Femoral nerve.r",
       "depth": 4,
       "triangles": 672
+    },
+    {
+      "id": "femoral-nerve.right@za-adult-lumbar-spine",
+      "concept": "femoral-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Femoral nerve.r",
+      "depth": 4,
+      "triangles": 564
     },
     {
       "id": "femoral-nerve.right@za-adult-pelvis",
@@ -8610,6 +8870,26 @@
       "node": "Fibula.r",
       "depth": 6,
       "triangles": 1264
+    },
+    {
+      "id": "fibular-artery.left@za-adult",
+      "concept": "fibular-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-ankle-left",
+      "node": "Fibular artery.l",
+      "depth": 4,
+      "triangles": 960
+    },
+    {
+      "id": "fibular-artery.right@za-adult",
+      "concept": "fibular-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-knee-right",
+      "node": "Fibular artery.r",
+      "depth": 4,
+      "triangles": 252
     },
     {
       "id": "fibular-collateral-ligament.right@za-adult",
@@ -9762,6 +10042,26 @@
       "triangles": 530
     },
     {
+      "id": "genitofemoral-nerve.left@za-adult",
+      "concept": "genitofemoral-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Genitofemoral nerve.l",
+      "depth": 4,
+      "triangles": 144
+    },
+    {
+      "id": "genitofemoral-nerve.right@za-adult",
+      "concept": "genitofemoral-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Genitofemoral nerve.r",
+      "depth": 4,
+      "triangles": 144
+    },
+    {
       "id": "gingiva.unsided@za-adult",
       "concept": "gingiva",
       "laterality": "unsided",
@@ -10032,6 +10332,16 @@
       "triangles": 6961
     },
     {
+      "id": "gracilis-muscle.left@za-adult",
+      "concept": "gracilis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Gracilis muscle.l",
+      "depth": 3,
+      "triangles": 2704
+    },
+    {
       "id": "gracilis-muscle.right@za-adult",
       "concept": "gracilis-muscle",
       "laterality": "right",
@@ -10040,6 +10350,16 @@
       "node": "Gracilis muscle.r",
       "depth": 3,
       "triangles": 4812
+    },
+    {
+      "id": "gracilis-muscle.right@za-adult-hip",
+      "concept": "gracilis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Gracilis muscle.r",
+      "depth": 3,
+      "triangles": 2704
     },
     {
       "id": "great-cardiac-vein.unsided@za-adult",
@@ -10060,6 +10380,16 @@
       "node": "Great cardiac vein",
       "depth": 2,
       "triangles": 2448
+    },
+    {
+      "id": "great-saphenous-vein.left@za-adult",
+      "concept": "great-saphenous-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-ankle-left",
+      "node": "Great saphenous vein.l",
+      "depth": 2,
+      "triangles": 492
     },
     {
       "id": "great-saphenous-vein.right@za-adult",
@@ -10262,6 +10592,16 @@
       "triangles": 3788
     },
     {
+      "id": "hip-bone.left@za-adult-lumbar-spine",
+      "concept": "hip-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Hip bone.l",
+      "depth": 6,
+      "triangles": 3788
+    },
+    {
       "id": "hip-bone.left@za-adult-pelvis",
       "concept": "hip-bone",
       "laterality": "left",
@@ -10297,6 +10637,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-abdomen",
+      "node": "Hip bone.r",
+      "depth": 6,
+      "triangles": 3788
+    },
+    {
+      "id": "hip-bone.right@za-adult-lumbar-spine",
+      "concept": "hip-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
       "node": "Hip bone.r",
       "depth": 6,
       "triangles": 3788
@@ -10862,6 +11212,26 @@
       "triangles": 4354
     },
     {
+      "id": "ilio-inguinal-nerve.left@za-adult",
+      "concept": "ilio-inguinal-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Ilio-inguinal nerve.l",
+      "depth": 4,
+      "triangles": 492
+    },
+    {
+      "id": "ilio-inguinal-nerve.right@za-adult",
+      "concept": "ilio-inguinal-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Ilio-inguinal nerve.r",
+      "depth": 4,
+      "triangles": 492
+    },
+    {
       "id": "iliococcygeus-muscle.left@za-adult",
       "concept": "iliococcygeus-muscle",
       "laterality": "left",
@@ -10909,7 +11279,7 @@
       "asset": "rl-model-lumbar-spine",
       "node": "Iliocostalis lumborum muscle.l",
       "depth": 3,
-      "triangles": 10038
+      "triangles": 8379
     },
     {
       "id": "iliocostalis-lumborum-muscle.left@za-adult-thoracic-spine",
@@ -10929,7 +11299,7 @@
       "asset": "rl-model-lumbar-spine",
       "node": "Iliocostalis lumborum muscle.r",
       "depth": 3,
-      "triangles": 10038
+      "triangles": 8379
     },
     {
       "id": "iliocostalis-lumborum-muscle.right@za-adult-thoracic-spine",
@@ -10970,6 +11340,26 @@
       "node": "Iliocostalis thoracis muscle.r",
       "depth": 3,
       "triangles": 5772
+    },
+    {
+      "id": "iliohypogastric-nerve.left@za-adult",
+      "concept": "iliohypogastric-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Iliohypogastric nerve.l",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
+      "id": "iliohypogastric-nerve.right@za-adult",
+      "concept": "iliohypogastric-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Iliohypogastric nerve.r",
+      "depth": 4,
+      "triangles": 288
     },
     {
       "id": "iliolumbar-artery.left@za-adult",
@@ -12372,11 +12762,31 @@
       "triangles": 1056
     },
     {
+      "id": "inguinal-ligament.left@za-adult-hip",
+      "concept": "inguinal-ligament",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Inguinal ligament.l",
+      "depth": 1,
+      "triangles": 1056
+    },
+    {
       "id": "inguinal-ligament.right@za-adult",
       "concept": "inguinal-ligament",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-pelvis",
+      "node": "Inguinal ligament.r",
+      "depth": 1,
+      "triangles": 1056
+    },
+    {
+      "id": "inguinal-ligament.right@za-adult-hip",
+      "concept": "inguinal-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
       "node": "Inguinal ligament.r",
       "depth": 1,
       "triangles": 1056
@@ -13242,6 +13652,16 @@
       "triangles": 202
     },
     {
+      "id": "interspinous-ligaments.unsided@za-adult-lumbar-spine",
+      "concept": "interspinous-ligaments",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Interspinous ligaments",
+      "depth": 5,
+      "triangles": 194
+    },
+    {
       "id": "interspinous-ligaments.unsided@za-adult-thoracic-spine",
       "concept": "interspinous-ligaments",
       "laterality": "unsided",
@@ -13262,6 +13682,16 @@
       "triangles": 2962
     },
     {
+      "id": "intertransverse-ligaments.left@za-adult-lumbar-spine",
+      "concept": "intertransverse-ligaments",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Intertransverse ligaments.l",
+      "depth": 5,
+      "triangles": 3848
+    },
+    {
       "id": "intertransverse-ligaments.left@za-adult-thoracic-spine",
       "concept": "intertransverse-ligaments",
       "laterality": "left",
@@ -13280,6 +13710,16 @@
       "node": "Intertransverse ligaments.r",
       "depth": 5,
       "triangles": 2962
+    },
+    {
+      "id": "intertransverse-ligaments.right@za-adult-lumbar-spine",
+      "concept": "intertransverse-ligaments",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Intertransverse ligaments.r",
+      "depth": 5,
+      "triangles": 3848
     },
     {
       "id": "intertransverse-ligaments.right@za-adult-thoracic-spine",
@@ -14092,6 +14532,16 @@
       "triangles": 768
     },
     {
+      "id": "lateral-femoral-cutaneous-nerve.left@za-adult-lumbar-spine",
+      "concept": "lateral-femoral-cutaneous-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Lateral femoral cutaneous nerve.l",
+      "depth": 4,
+      "triangles": 180
+    },
+    {
       "id": "lateral-femoral-cutaneous-nerve.left@za-adult-pelvis",
       "concept": "lateral-femoral-cutaneous-nerve",
       "laterality": "left",
@@ -14110,6 +14560,16 @@
       "node": "Lateral femoral cutaneous nerve.r",
       "depth": 4,
       "triangles": 768
+    },
+    {
+      "id": "lateral-femoral-cutaneous-nerve.right@za-adult-lumbar-spine",
+      "concept": "lateral-femoral-cutaneous-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Lateral femoral cutaneous nerve.r",
+      "depth": 4,
+      "triangles": 180
     },
     {
       "id": "lateral-femoral-cutaneous-nerve.right@za-adult-pelvis",
@@ -15482,6 +15942,16 @@
       "triangles": 1532
     },
     {
+      "id": "ligamenta-flava.unsided@za-adult-lumbar-spine",
+      "concept": "ligamenta-flava",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Ligamenta flava",
+      "depth": 5,
+      "triangles": 1376
+    },
+    {
       "id": "ligamenta-flava.unsided@za-adult-thoracic-spine",
       "concept": "ligamenta-flava",
       "laterality": "unsided",
@@ -15682,6 +16152,16 @@
       "triangles": 3218
     },
     {
+      "id": "long-head-of-biceps-femoris.left@za-adult",
+      "concept": "long-head-of-biceps-femoris",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Long head of biceps femoris.l",
+      "depth": 3,
+      "triangles": 3824
+    },
+    {
       "id": "long-head-of-biceps-femoris.right@za-adult",
       "concept": "long-head-of-biceps-femoris",
       "laterality": "right",
@@ -15690,6 +16170,16 @@
       "node": "Long head of biceps femoris.r",
       "depth": 3,
       "triangles": 7258
+    },
+    {
+      "id": "long-head-of-biceps-femoris.right@za-adult-hip",
+      "concept": "long-head-of-biceps-femoris",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Long head of biceps femoris.r",
+      "depth": 3,
+      "triangles": 3824
     },
     {
       "id": "long-head-of-triceps-brachii.left@za-adult",
@@ -15892,6 +16382,16 @@
       "triangles": 7872
     },
     {
+      "id": "longissimus-thoracis-muscle.left@za-adult-lumbar-spine",
+      "concept": "longissimus-thoracis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Longissimus thoracis muscle.l",
+      "depth": 3,
+      "triangles": 4546
+    },
+    {
       "id": "longissimus-thoracis-muscle.right@za-adult",
       "concept": "longissimus-thoracis-muscle",
       "laterality": "right",
@@ -15900,6 +16400,16 @@
       "node": "Longissimus thoracis muscle.r",
       "depth": 3,
       "triangles": 7872
+    },
+    {
+      "id": "longissimus-thoracis-muscle.right@za-adult-lumbar-spine",
+      "concept": "longissimus-thoracis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Longissimus thoracis muscle.r",
+      "depth": 3,
+      "triangles": 4546
     },
     {
       "id": "longus-capitis-muscle.left@za-adult",
@@ -18232,6 +18742,26 @@
       "triangles": 280
     },
     {
+      "id": "middle-layer-of-thoracolumbar-fascia.left@za-adult",
+      "concept": "middle-layer-of-thoracolumbar-fascia",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Middle layer of thoracolumbar fascia.l",
+      "depth": 1,
+      "triangles": 160
+    },
+    {
+      "id": "middle-layer-of-thoracolumbar-fascia.right@za-adult",
+      "concept": "middle-layer-of-thoracolumbar-fascia",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Middle layer of thoracolumbar fascia.r",
+      "depth": 1,
+      "triangles": 160
+    },
+    {
       "id": "middle-lobar-artery-of-right-lung.unsided@za-adult",
       "concept": "middle-lobar-artery-of-right-lung",
       "laterality": "unsided",
@@ -19542,6 +20072,56 @@
       "triangles": 960
     },
     {
+      "id": "nucleus-pulposus-l1-l2.unsided@za-adult",
+      "concept": "nucleus-pulposus-l1-l2",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Nucleus pulposus L1-L2",
+      "depth": 5,
+      "triangles": 960
+    },
+    {
+      "id": "nucleus-pulposus-l2-l3.unsided@za-adult",
+      "concept": "nucleus-pulposus-l2-l3",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Nucleus pulposus L2-L3",
+      "depth": 5,
+      "triangles": 960
+    },
+    {
+      "id": "nucleus-pulposus-l3-l4.unsided@za-adult",
+      "concept": "nucleus-pulposus-l3-l4",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Nucleus pulposus L3-L4",
+      "depth": 5,
+      "triangles": 960
+    },
+    {
+      "id": "nucleus-pulposus-l4-l5.unsided@za-adult",
+      "concept": "nucleus-pulposus-l4-l5",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Nucleus pulposus L4-L5",
+      "depth": 5,
+      "triangles": 960
+    },
+    {
+      "id": "nucleus-pulposus-l5-s1.unsided@za-adult",
+      "concept": "nucleus-pulposus-l5-s1",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Nucleus pulposus L5-S1",
+      "depth": 5,
+      "triangles": 960
+    },
+    {
       "id": "nucleus-pulposus-t1-t2.unsided@za-adult",
       "concept": "nucleus-pulposus-t1-t2",
       "laterality": "unsided",
@@ -19577,6 +20157,16 @@
       "laterality": "unsided",
       "reference_body": "za-adult",
       "asset": "rl-model-thoracic-spine",
+      "node": "Nucleus pulposus T12-L1",
+      "depth": 5,
+      "triangles": 960
+    },
+    {
+      "id": "nucleus-pulposus-t12-l1.unsided@za-adult-lumbar-spine",
+      "concept": "nucleus-pulposus-t12-l1",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
       "node": "Nucleus pulposus T12-L1",
       "depth": 5,
       "triangles": 960
@@ -20019,7 +20609,7 @@
       "asset": "rl-model-lumbar-spine",
       "node": "Obturator nerve.l",
       "depth": 4,
-      "triangles": 576
+      "triangles": 516
     },
     {
       "id": "obturator-nerve.left@za-adult-hip",
@@ -20049,7 +20639,7 @@
       "asset": "rl-model-lumbar-spine",
       "node": "Obturator nerve.r",
       "depth": 4,
-      "triangles": 576
+      "triangles": 516
     },
     {
       "id": "obturator-nerve.right@za-adult-hip",
@@ -22742,6 +23332,16 @@
       "triangles": 288
     },
     {
+      "id": "plantaris-muscle.right@za-adult",
+      "concept": "plantaris-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-knee-right",
+      "node": "Plantaris muscle.r",
+      "depth": 3,
+      "triangles": 3345
+    },
+    {
       "id": "planum-temporale.left@za-adult",
       "concept": "planum-temporale",
       "laterality": "left",
@@ -23822,6 +24422,26 @@
       "triangles": 2388
     },
     {
+      "id": "posterior-layer-of-thoracolumbar-fascia.left@za-adult",
+      "concept": "posterior-layer-of-thoracolumbar-fascia",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Posterior layer of thoracolumbar fascia.l",
+      "depth": 1,
+      "triangles": 313
+    },
+    {
+      "id": "posterior-layer-of-thoracolumbar-fascia.right@za-adult",
+      "concept": "posterior-layer-of-thoracolumbar-fascia",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Posterior layer of thoracolumbar fascia.r",
+      "depth": 1,
+      "triangles": 313
+    },
+    {
       "id": "posterior-leaflet-of-left-atrioventricular-valve.unsided@za-adult",
       "concept": "posterior-leaflet-of-left-atrioventricular-valve",
       "laterality": "unsided",
@@ -23860,6 +24480,16 @@
       "node": "Posterior longitudinal ligament",
       "depth": 5,
       "triangles": 2260
+    },
+    {
+      "id": "posterior-longitudinal-ligament.unsided@za-adult-lumbar-spine",
+      "concept": "posterior-longitudinal-ligament",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Posterior longitudinal ligament",
+      "depth": 5,
+      "triangles": 2104
     },
     {
       "id": "posterior-longitudinal-ligament.unsided@za-adult-thoracic-spine",
@@ -24052,6 +24682,16 @@
       "triangles": 432
     },
     {
+      "id": "posterior-root-of-spinal-nerve.left@za-adult-lumbar-spine",
+      "concept": "posterior-root-of-spinal-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Posterior root of spinal nerve.l",
+      "depth": 4,
+      "triangles": 156
+    },
+    {
       "id": "posterior-root-of-spinal-nerve.left@za-adult-thoracic-spine",
       "concept": "posterior-root-of-spinal-nerve",
       "laterality": "left",
@@ -24080,6 +24720,16 @@
       "node": "Posterior root of spinal nerve.r",
       "depth": 4,
       "triangles": 432
+    },
+    {
+      "id": "posterior-root-of-spinal-nerve.right@za-adult-lumbar-spine",
+      "concept": "posterior-root-of-spinal-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Posterior root of spinal nerve.r",
+      "depth": 4,
+      "triangles": 156
     },
     {
       "id": "posterior-root-of-spinal-nerve.right@za-adult-thoracic-spine",
@@ -24250,6 +24900,36 @@
       "node": "Posterior temporal branch.r",
       "depth": 4,
       "triangles": 720
+    },
+    {
+      "id": "posterior-tibial-artery.left@za-adult",
+      "concept": "posterior-tibial-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-ankle-left",
+      "node": "Posterior tibial artery.l",
+      "depth": 4,
+      "triangles": 576
+    },
+    {
+      "id": "posterior-tibial-artery.right@za-adult",
+      "concept": "posterior-tibial-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-knee-right",
+      "node": "Posterior tibial artery.r",
+      "depth": 4,
+      "triangles": 216
+    },
+    {
+      "id": "posterior-tibial-veins.left@za-adult",
+      "concept": "posterior-tibial-veins",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-ankle-left",
+      "node": "Posterior tibial veins.l",
+      "depth": 2,
+      "triangles": 684
     },
     {
       "id": "posterior-tibiofibular-ligament.left@za-adult",
@@ -25962,6 +26642,16 @@
       "triangles": 396
     },
     {
+      "id": "rectus-femoris-muscle.left@za-adult",
+      "concept": "rectus-femoris-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Rectus femoris muscle.l",
+      "depth": 3,
+      "triangles": 4854
+    },
+    {
       "id": "rectus-femoris-muscle.right@za-adult",
       "concept": "rectus-femoris-muscle",
       "laterality": "right",
@@ -25970,6 +26660,16 @@
       "node": "Rectus femoris muscle.r",
       "depth": 3,
       "triangles": 8276
+    },
+    {
+      "id": "rectus-femoris-muscle.right@za-adult-hip",
+      "concept": "rectus-femoris-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Rectus femoris muscle.r",
+      "depth": 3,
+      "triangles": 4854
     },
     {
       "id": "rectus-lateralis-capitis-muscle.left@za-adult",
@@ -26732,6 +27432,16 @@
       "triangles": 4906
     },
     {
+      "id": "rotatores.left@za-adult-lumbar-spine",
+      "concept": "rotatores",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Rotatores.l",
+      "depth": 3,
+      "triangles": 2518
+    },
+    {
       "id": "rotatores.right@za-adult",
       "concept": "rotatores",
       "laterality": "right",
@@ -26740,6 +27450,16 @@
       "node": "Rotatores.r",
       "depth": 3,
       "triangles": 4906
+    },
+    {
+      "id": "rotatores.right@za-adult-lumbar-spine",
+      "concept": "rotatores",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Rotatores.r",
+      "depth": 3,
+      "triangles": 2518
     },
     {
       "id": "round-ligament-of-uterus.left@vh-female",
@@ -26902,6 +27622,16 @@
       "triangles": 11676
     },
     {
+      "id": "saphenous-nerve.left@za-adult",
+      "concept": "saphenous-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-ankle-left",
+      "node": "Saphenous nerve.l",
+      "depth": 4,
+      "triangles": 456
+    },
+    {
       "id": "saphenous-nerve.right@za-adult",
       "concept": "saphenous-nerve",
       "laterality": "right",
@@ -26912,6 +27642,16 @@
       "triangles": 1104
     },
     {
+      "id": "sartorius-muscle.left@za-adult",
+      "concept": "sartorius-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Sartorius muscle.l",
+      "depth": 3,
+      "triangles": 2853
+    },
+    {
       "id": "sartorius-muscle.right@za-adult",
       "concept": "sartorius-muscle",
       "laterality": "right",
@@ -26920,6 +27660,16 @@
       "node": "Sartorius muscle.r",
       "depth": 3,
       "triangles": 4966
+    },
+    {
+      "id": "sartorius-muscle.right@za-adult-hip",
+      "concept": "sartorius-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Sartorius muscle.r",
+      "depth": 3,
+      "triangles": 2853
     },
     {
       "id": "scala-tympani-of-cochlea.right@openear-zeta",
@@ -27392,6 +28142,16 @@
       "triangles": 816
     },
     {
+      "id": "sciatic-nerve.left@za-adult-lumbar-spine",
+      "concept": "sciatic-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Sciatic nerve.l",
+      "depth": 4,
+      "triangles": 546
+    },
+    {
       "id": "sciatic-nerve.left@za-adult-pelvis",
       "concept": "sciatic-nerve",
       "laterality": "left",
@@ -27410,6 +28170,16 @@
       "node": "Sciatic nerve.r",
       "depth": 4,
       "triangles": 816
+    },
+    {
+      "id": "sciatic-nerve.right@za-adult-lumbar-spine",
+      "concept": "sciatic-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Sciatic nerve.r",
+      "depth": 4,
+      "triangles": 546
     },
     {
       "id": "sciatic-nerve.right@za-adult-pelvis",
@@ -27652,6 +28422,16 @@
       "triangles": 992
     },
     {
+      "id": "semimembranosus-muscle.left@za-adult",
+      "concept": "semimembranosus-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Semimembranosus muscle.l",
+      "depth": 3,
+      "triangles": 2857
+    },
+    {
       "id": "semimembranosus-muscle.right@za-adult",
       "concept": "semimembranosus-muscle",
       "laterality": "right",
@@ -27660,6 +28440,16 @@
       "node": "Semimembranosus muscle.r",
       "depth": 3,
       "triangles": 7442
+    },
+    {
+      "id": "semimembranosus-muscle.right@za-adult-hip",
+      "concept": "semimembranosus-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Semimembranosus muscle.r",
+      "depth": 3,
+      "triangles": 2857
     },
     {
       "id": "seminal-gland.left@za-adult",
@@ -27762,6 +28552,16 @@
       "triangles": 4972
     },
     {
+      "id": "semitendinosus-muscle.left@za-adult",
+      "concept": "semitendinosus-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Semitendinosus muscle.l",
+      "depth": 3,
+      "triangles": 2234
+    },
+    {
       "id": "semitendinosus-muscle.right@za-adult",
       "concept": "semitendinosus-muscle",
       "laterality": "right",
@@ -27770,6 +28570,16 @@
       "node": "Semitendinosus muscle.r",
       "depth": 3,
       "triangles": 4316
+    },
+    {
+      "id": "semitendinosus-muscle.right@za-adult-hip",
+      "concept": "semitendinosus-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Semitendinosus muscle.r",
+      "depth": 3,
+      "triangles": 2234
     },
     {
       "id": "sensory-root-of-trigeminal-nerve.left@za-adult",
@@ -28242,6 +29052,16 @@
       "triangles": 10132
     },
     {
+      "id": "small-saphenous-vein.left@za-adult",
+      "concept": "small-saphenous-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-ankle-left",
+      "node": "Small saphenous vein.l",
+      "depth": 2,
+      "triangles": 624
+    },
+    {
       "id": "soft-palate.unsided@za-adult",
       "concept": "soft-palate",
       "laterality": "unsided",
@@ -28280,6 +29100,16 @@
       "node": "Sole.l",
       "depth": 0,
       "triangles": 176
+    },
+    {
+      "id": "soleus-muscle.right@za-adult",
+      "concept": "soleus-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-knee-right",
+      "node": "Soleus muscle.r",
+      "depth": 3,
+      "triangles": 5948
     },
     {
       "id": "sphenoid-bone.unsided@za-adult",
@@ -28412,6 +29242,16 @@
       "triangles": 13016
     },
     {
+      "id": "spinal-dura.unsided@za-adult-lumbar-spine",
+      "concept": "spinal-dura",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Spinal dura",
+      "depth": 4,
+      "triangles": 5760
+    },
+    {
       "id": "spinal-dura.unsided@za-adult-thoracic-spine",
       "concept": "spinal-dura",
       "laterality": "unsided",
@@ -28430,6 +29270,16 @@
       "node": "Spinal ganglion.l",
       "depth": 4,
       "triangles": 724
+    },
+    {
+      "id": "spinal-ganglion.left@za-adult-lumbar-spine",
+      "concept": "spinal-ganglion",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Spinal ganglion.l",
+      "depth": 4,
+      "triangles": 324
     },
     {
       "id": "spinal-ganglion.left@za-adult-thoracic-spine",
@@ -28460,6 +29310,16 @@
       "node": "Spinal ganglion.r",
       "depth": 4,
       "triangles": 724
+    },
+    {
+      "id": "spinal-ganglion.right@za-adult-lumbar-spine",
+      "concept": "spinal-ganglion",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Spinal ganglion.r",
+      "depth": 4,
+      "triangles": 324
     },
     {
       "id": "spinal-ganglion.right@za-adult-thoracic-spine",
@@ -28532,6 +29392,16 @@
       "triangles": 5359
     },
     {
+      "id": "spinalis-thoracis-muscle.left@za-adult-lumbar-spine",
+      "concept": "spinalis-thoracis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Spinalis thoracis muscle.l",
+      "depth": 3,
+      "triangles": 1455
+    },
+    {
       "id": "spinalis-thoracis-muscle.right@za-adult",
       "concept": "spinalis-thoracis-muscle",
       "laterality": "right",
@@ -28540,6 +29410,16 @@
       "node": "Spinalis thoracis muscle.r",
       "depth": 3,
       "triangles": 5359
+    },
+    {
+      "id": "spinalis-thoracis-muscle.right@za-adult-lumbar-spine",
+      "concept": "spinalis-thoracis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Spinalis thoracis muscle.r",
+      "depth": 3,
+      "triangles": 1455
     },
     {
       "id": "spleen.unsided@za-adult",
@@ -29902,6 +30782,26 @@
       "triangles": 144
     },
     {
+      "id": "superficial-fibular-nerve.left@za-adult",
+      "concept": "superficial-fibular-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-ankle-left",
+      "node": "Superficial fibular nerve.l",
+      "depth": 4,
+      "triangles": 336
+    },
+    {
+      "id": "superficial-fibular-nerve.right@za-adult",
+      "concept": "superficial-fibular-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-knee-right",
+      "node": "Superficial fibular nerve.r",
+      "depth": 4,
+      "triangles": 360
+    },
+    {
       "id": "superficial-head-of-flexor-pollicis-brevis.left@za-adult",
       "concept": "superficial-head-of-flexor-pollicis-brevis",
       "laterality": "left",
@@ -30220,6 +31120,26 @@
       "node": "Superior basal vein of right lung",
       "depth": 2,
       "triangles": 1152
+    },
+    {
+      "id": "superior-bursa-of-biceps-femoris-muscle.left@za-adult",
+      "concept": "superior-bursa-of-biceps-femoris-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Superior bursa of biceps femoris muscle.l",
+      "depth": 3,
+      "triangles": 1472
+    },
+    {
+      "id": "superior-bursa-of-biceps-femoris-muscle.right@za-adult",
+      "concept": "superior-bursa-of-biceps-femoris-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-hip",
+      "node": "Superior bursa of biceps femoris muscle.r",
+      "depth": 3,
+      "triangles": 1472
     },
     {
       "id": "superior-cerebellar-artery.left@za-adult",
@@ -31582,6 +32502,16 @@
       "triangles": 128
     },
     {
+      "id": "supraspinous-ligament.unsided@za-adult-lumbar-spine",
+      "concept": "supraspinous-ligament",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Supraspinous ligament",
+      "depth": 5,
+      "triangles": 216
+    },
+    {
       "id": "supraspinous-ligament.unsided@za-adult-thoracic-spine",
       "concept": "supraspinous-ligament",
       "laterality": "unsided",
@@ -31630,6 +32560,16 @@
       "node": "Sural communicating branch of common fibular nerve.r",
       "depth": 4,
       "triangles": 192
+    },
+    {
+      "id": "sural-nerve.left@za-adult",
+      "concept": "sural-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-ankle-left",
+      "node": "Sural nerve.l",
+      "depth": 4,
+      "triangles": 576
     },
     {
       "id": "suspensory-ligament-of-ovary.left@vh-female",
@@ -32842,6 +33782,16 @@
       "triangles": 1670
     },
     {
+      "id": "tibial-nerve.left@za-adult",
+      "concept": "tibial-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-ankle-left",
+      "node": "Tibial nerve.l",
+      "depth": 4,
+      "triangles": 228
+    },
+    {
       "id": "tibial-nerve.right@za-adult",
       "concept": "tibial-nerve",
       "laterality": "right",
@@ -33832,6 +34782,16 @@
       "triangles": 3002
     },
     {
+      "id": "twelfth-rib.left@za-adult-lumbar-spine",
+      "concept": "twelfth-rib",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Twelfth rib.l",
+      "depth": 6,
+      "triangles": 3002
+    },
+    {
       "id": "twelfth-rib.left@za-adult-thoracic-spine",
       "concept": "twelfth-rib",
       "laterality": "left",
@@ -33857,6 +34817,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-abdomen",
+      "node": "Twelfth rib.r",
+      "depth": 6,
+      "triangles": 3002
+    },
+    {
+      "id": "twelfth-rib.right@za-adult-lumbar-spine",
+      "concept": "twelfth-rib",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
       "node": "Twelfth rib.r",
       "depth": 6,
       "triangles": 3002
@@ -35612,6 +36582,16 @@
       "triangles": 2586
     },
     {
+      "id": "vertebra-t12.unsided@za-adult-lumbar-spine",
+      "concept": "vertebra-t12",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "Vertebra T12",
+      "depth": 6,
+      "triangles": 2586
+    },
+    {
       "id": "vertebra-t12.unsided@za-adult-thoracic-spine",
       "concept": "vertebra-t12",
       "laterality": "unsided",
@@ -36040,6 +37020,16 @@
       "node": "White matter of spinal cord",
       "depth": 4,
       "triangles": 4220
+    },
+    {
+      "id": "white-matter-of-spinal-cord.unsided@za-adult-lumbar-spine",
+      "concept": "white-matter-of-spinal-cord",
+      "laterality": "unsided",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lumbar-spine",
+      "node": "White matter of spinal cord",
+      "depth": 4,
+      "triangles": 3738
     },
     {
       "id": "white-matter-of-spinal-cord.unsided@za-adult-thoracic-spine",

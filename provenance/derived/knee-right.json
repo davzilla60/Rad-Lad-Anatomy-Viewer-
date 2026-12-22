@@ -3,7 +3,7 @@
   "config_id": "knee-right",
   "config": {
     "id": "knee-right",
-    "description": "Right knee regional asset (distal thigh to proximal leg) for the Phase 2 knee module. Right side, to match the right-knee MRI cases. The femur, tibia, fibula, patella, menisci, cruciate and collateral ligaments, and the muscles that cross the knee are taken by name, so the long bones and muscles come in whole although their centres lie outside the region; other ligaments, bursae, vessels and nerves come in when their centre lies in the knee box.",
+    "description": "Right knee regional asset (distal thigh to proximal leg) for the Phase 2 knee module. Right side, to match the right-knee MRI cases. The femur, tibia, fibula, patella, menisci, cruciate and collateral ligaments, and the muscles that cross the knee are taken by name, so the long bones and muscles come in whole although their centres lie outside the region; other ligaments, bursae, vessels and nerves come in when their centre lies in the knee box. Plantaris, soleus and the leg vessels and nerves that branch behind the knee are taken by name and trimmed.",
     "side": "r",
     "bbox_min": [
       -0.17,
@@ -32,7 +32,7 @@
       "5: Cardiovascular system",
       "7: Nervous system & Sense organs"
     ],
-    "include_name_regex": "^(Femur|Tibia|Fibula|Patella|Medial meniscus|Lateral meniscus|Anterior cruciate ligament|Posterior cruciate ligament|Fibular collateral ligament|(Deep|Superficial) part of tibial collateral ligament|Articular capsule of knee joint|Popliteal (artery|vein)|Popliteus muscle|(Medial|Lateral) head of gastrocnemius|Vastus (medialis|lateralis|intermedius) muscle|Rectus femoris muscle|(Long|Short) head of biceps femoris|Semimembranosus muscle|Semitendinosus muscle|Sartorius muscle|Gracilis muscle|Iliotibial tract|Tibial nerve|Common fibular nerve|Infrapatellar fat pad|Suprapatellar bursa)\\.r$",
+    "include_name_regex": "^(Femur|Tibia|Fibula|Patella|Medial meniscus|Lateral meniscus|Anterior cruciate ligament|Posterior cruciate ligament|Fibular collateral ligament|(Deep|Superficial) part of tibial collateral ligament|Articular capsule of knee joint|Popliteal (artery|vein)|Popliteus muscle|(Medial|Lateral) head of gastrocnemius|Vastus (medialis|lateralis|intermedius) muscle|Rectus femoris muscle|(Long|Short) head of biceps femoris|Semimembranosus muscle|Semitendinosus muscle|Sartorius muscle|Gracilis muscle|Iliotibial tract|Tibial nerve|Common fibular nerve|Infrapatellar fat pad|Suprapatellar bursa)\\.r$|^(Plantaris muscle|Soleus muscle|(Anterior|Posterior) tibial artery|Fibular artery|(Deep|Superficial) fibular nerve)\\.r$",
     "exclude_collections_any": [
       "Left lower limb",
       "Upper limb",
@@ -42,18 +42,22 @@
     ],
     "exclude_name_regex": "(?i)(hairs|nail plate|perionyx|geniculate body)",
     "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+    "trim": {
+      "name_regex": "^(Plantaris muscle|Soleus muscle|(Anterior|Posterior) tibial artery|Fibular artery|(Deep|Superficial) fibular nerve)\\.r$",
+      "z_min": 0.2
+    },
     "max_subsurf_level": 1,
     "output": "assets/models/regions/knee-right.glb"
   },
   "source_file": "Startup.blend",
   "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
   "blender_version": "5.3.0",
-  "output_sha256": "ee9dd29a842cc372f60bffb6437e6b8c534c52bfee502d36e05d049cf639fb68",
-  "output_bytes": 3246744,
+  "output_sha256": "1365f488c4e72213fa26038bb63c2dbc20c0560f4d7a2439411b73262c01ca4f",
+  "output_bytes": 3467520,
   "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
   "excluded_restricted_matches": [],
-  "node_count": 71,
-  "triangles_total": 165260,
+  "node_count": 78,
+  "triangles_total": 176233,
   "nodes": [
     {
       "node": "Anserine bursa.r",
@@ -151,6 +155,29 @@
       "triangles": 128
     },
     {
+      "node": "Anterior tibial artery.r",
+      "source_object": "Anterior tibial artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right foot",
+        "Right lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 276,
+      "triangles": 540,
+      "trimmed_to_blender_z": {
+        "z_min": 0.2
+      }
+    },
+    {
       "node": "Arcuate popliteal ligament.r",
       "source_object": "Arcuate popliteal ligament.r",
       "source_type": "MESH",
@@ -229,6 +256,32 @@
       "laterality": "right",
       "vertices": 174,
       "triangles": 336
+    },
+    {
+      "node": "Deep fibular nerve.r",
+      "source_object": "Deep fibular nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Deep fibular nerve",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 162,
+      "triangles": 312,
+      "trimmed_to_blender_z": {
+        "z_min": 0.2
+      }
     },
     {
       "node": "Deep infrapatellar bursa.r",
@@ -315,6 +368,28 @@
       "laterality": "right",
       "vertices": 653,
       "triangles": 1264
+    },
+    {
+      "node": "Fibular artery.r",
+      "source_object": "Fibular artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 132,
+      "triangles": 252,
+      "trimmed_to_blender_z": {
+        "z_min": 0.2
+      }
     },
     {
       "node": "Fibular collateral ligament.r",
@@ -848,6 +923,34 @@
       "triangles": 1584
     },
     {
+      "node": "Plantaris muscle.r",
+      "source_object": "Plantaris muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Biarticular",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1687,
+      "triangles": 3345,
+      "trimmed_to_blender_z": {
+        "z_min": 0.2
+      }
+    },
+    {
       "node": "Popliteal artery.r",
       "source_object": "Popliteal artery.r",
       "source_type": "CURVE",
@@ -1025,6 +1128,29 @@
       "triangles": 304
     },
     {
+      "node": "Posterior tibial artery.r",
+      "source_object": "Posterior tibial artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right foot",
+        "Right lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 114,
+      "triangles": 216,
+      "trimmed_to_blender_z": {
+        "z_min": 0.2
+      }
+    },
+    {
       "node": "Rectus femoris muscle.r",
       "source_object": "Rectus femoris muscle.r",
       "source_type": "MESH",
@@ -1194,6 +1320,34 @@
       "triangles": 2476
     },
     {
+      "node": "Soleus muscle.r",
+      "source_object": "Soleus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Extension hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 3056,
+      "triangles": 5948,
+      "trimmed_to_blender_z": {
+        "z_min": 0.2
+      }
+    },
+    {
       "node": "Subcutaneous bursa of tuberosity of tibia.r",
       "source_object": "Subcutaneous bursa of tuberosity of tibia.r",
       "source_type": "MESH",
@@ -1306,6 +1460,32 @@
       "laterality": "right",
       "vertices": 498,
       "triangles": 992
+    },
+    {
+      "node": "Superficial fibular nerve.r",
+      "source_object": "Superficial fibular nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Superficial fibular nerve"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 186,
+      "triangles": 360,
+      "trimmed_to_blender_z": {
+        "z_min": 0.2
+      }
     },
     {
       "node": "Superficial part of tibial collateral ligament.r",

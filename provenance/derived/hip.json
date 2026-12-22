@@ -3,7 +3,7 @@
   "config_id": "hip",
   "config": {
     "id": "hip",
-    "description": "Hip and gluteal regional asset (iliac crest to the lesser trochanter, whole femur) for the Phase 2 hip module. Both sides, like the TotalSegmentator pelvis CTs. The bones (hip bone, femur, sacrum, coccyx), gluteal muscles, iliacus, psoas major and the femoral and sciatic neurovascular structures are taken by name so the CT and MRI labels have matching concepts; other muscles, ligaments, vessels and nerves come in when their centre lies in the hip box. Pelvic viscera, the pelvic floor, the lumbar spine and the abdominal wall are left out. The common iliac vessels are taken by name to match TotalSegmentator's iliac artery and vein masks.",
+    "description": "Hip and gluteal regional asset (iliac crest to the lesser trochanter, whole femur) for the Phase 2 hip module. Both sides, like the TotalSegmentator pelvis CTs. The bones (hip bone, femur, sacrum, coccyx), gluteal muscles, iliacus, psoas major and the femoral and sciatic neurovascular structures are taken by name so the CT and MRI labels have matching concepts; other muscles, ligaments, vessels and nerves come in when their centre lies in the hip box. Pelvic viscera, the pelvic floor, the lumbar spine and the abdominal wall are left out. The common iliac vessels are taken by name to match TotalSegmentator's iliac artery and vein masks. The upper parts of the thigh muscles that start on the hip bone, the inguinal ligament and the deep femoral vessels are taken by name, trimmed below the lesser trochanter.",
     "side": "both",
     "bbox_min": [
       -0.17,
@@ -32,27 +32,31 @@
       "5: Cardiovascular system",
       "7: Nervous system & Sense organs"
     ],
-    "include_name_regex": "^(Hip bone|Femur|Gluteus (maximus|medius|minimus) muscle|Iliacus muscle|Psoas major|Femoral (artery|vein|nerve)|Sciatic nerve|Piriformis muscle|Obturator (internus|externus)|Quadratus femoris muscle|Tensor fasciae latae( muscle)?|Common iliac (artery|vein))(\\.[lr])?$|^(Sacrum|Coccyx|Pubic symphysis)$",
+    "include_name_regex": "^(Hip bone|Femur|Gluteus (maximus|medius|minimus) muscle|Iliacus muscle|Psoas major|Femoral (artery|vein|nerve)|Sciatic nerve|Piriformis muscle|Obturator (internus|externus)|Quadratus femoris muscle|Tensor fasciae latae( muscle)?|Common iliac (artery|vein))(\\.[lr])?$|^(Sacrum|Coccyx|Pubic symphysis)$|^(Sartorius muscle|Rectus femoris muscle|Adductor (longus|brevis|magnus)|Gracilis muscle|Long head of biceps femoris|Semitendinosus muscle|Semimembranosus muscle|Deep femoral (artery|vein)|Inguinal ligament)\\.[lr]$",
     "exclude_collections_any": [
       "Head",
       "Upper limb",
       "Left upper limb",
       "Right upper limb"
     ],
-    "exclude_name_regex": "(?i)(hairs|nail plate|perionyx|vertebra|intervertebral|cauda|rib|abdominal oblique|transversus abdominis|rectus abdominis|pyramidalis|quadratus lumborum|bladder|vesical|rect(um|al)|uter|ovar|prostat|vagin|penis|penile|clitor|scrot|testi|urethr|ureter|sigmoid|colon|colic|ile(um|al)|c(a)?ecum|append|mesenteric|levator ani|coccygeus|anal |anus|ischioanal|pudend|perine|bulbospongiosus|ischiocavernosus|sphincter|fascia(?!e latae)|aponeurosis|inguinal|spermatic|round ligament|epigastric|lumbar (artery|vein)|iliolumbar|renal|gonad|saphenous|pubo-analis|genital branch|triradiate|biceps femoris)",
+    "exclude_name_regex": "(?i)(hairs|nail plate|perionyx|vertebra|intervertebral|cauda|rib|abdominal oblique|transversus abdominis|rectus abdominis|pyramidalis|quadratus lumborum|bladder|vesical|rect(um|al)|uter|ovar|prostat|vagin|penis|penile|clitor|scrot|testi|urethr|ureter|sigmoid|colon|colic|ile(um|al)|c(a)?ecum|append|mesenteric|levator ani|coccygeus|anal |anus|ischioanal|pudend|perine|bulbospongiosus|ischiocavernosus|sphincter|fascia(?!e latae)|aponeurosis|(?<!^)inguinal|spermatic|round ligament|epigastric|lumbar (artery|vein)|iliolumbar|renal|gonad|saphenous|pubo-analis|genital branch|triradiate)",
     "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+    "trim": {
+      "name_regex": "^(Sartorius muscle|Rectus femoris muscle|Adductor (longus|brevis|magnus)|Gracilis muscle|Long head of biceps femoris|Semitendinosus muscle|Semimembranosus muscle|Deep femoral (artery|vein))\\.[lr]$",
+      "z_min": 0.62
+    },
     "max_subsurf_level": 1,
     "output": "assets/models/regions/hip.glb"
   },
   "source_file": "Startup.blend",
   "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
   "blender_version": "5.3.0",
-  "output_sha256": "60d2bcad8cf8fea3f7736c652685789babea864fd7dda34c36ec881b0738183d",
-  "output_bytes": 4174568,
+  "output_sha256": "ddde907450985a36a6775e5549d179f6ffa83819bbf5f82d90fb6a9012b920b2",
+  "output_bytes": 5936228,
   "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
   "excluded_restricted_matches": [],
-  "node_count": 157,
-  "triangles_total": 200296,
+  "node_count": 183,
+  "triangles_total": 266980,
   "nodes": [
     {
       "node": "(Adductor minimus).l",
@@ -179,6 +183,170 @@
       "laterality": "right",
       "vertices": 704,
       "triangles": 1408
+    },
+    {
+      "node": "Adductor brevis.l",
+      "source_object": "Adductor brevis.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Medial compartment of thigh",
+        "Muscles",
+        "Muscles of lower limb",
+        "Obturator nerve"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1064,
+      "triangles": 2132,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
+      "node": "Adductor brevis.r",
+      "source_object": "Adductor brevis.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Medial compartment of thigh",
+        "Muscles",
+        "Muscles of lower limb",
+        "Obturator nerve",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1064,
+      "triangles": 2132,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
+      "node": "Adductor longus.l",
+      "source_object": "Adductor longus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Medial compartment of thigh",
+        "Muscles",
+        "Muscles of lower limb",
+        "Obturator nerve"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1726,
+      "triangles": 3358,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
+      "node": "Adductor longus.r",
+      "source_object": "Adductor longus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Medial compartment of thigh",
+        "Muscles",
+        "Muscles of lower limb",
+        "Obturator nerve",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1726,
+      "triangles": 3358,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
+      "node": "Adductor magnus.l",
+      "source_object": "Adductor magnus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Medial compartment of thigh",
+        "Muscles",
+        "Muscles of lower limb",
+        "Obturator nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2726,
+      "triangles": 5266,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
+      "node": "Adductor magnus.r",
+      "source_object": "Adductor magnus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Medial compartment of thigh",
+        "Muscles",
+        "Muscles of lower limb",
+        "Obturator nerve",
+        "Right lower limb",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2726,
+      "triangles": 5266,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
     },
     {
       "node": "Anterior division of internal iliac artery.l",
@@ -483,6 +651,94 @@
       "laterality": "right",
       "vertices": 30,
       "triangles": 48
+    },
+    {
+      "node": "Deep femoral artery.l",
+      "source_object": "Deep femoral artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 150,
+      "triangles": 288,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
+      "node": "Deep femoral artery.r",
+      "source_object": "Deep femoral artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 150,
+      "triangles": 288,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
+      "node": "Deep femoral vein.l",
+      "source_object": "Deep femoral vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 228,
+      "triangles": 444,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
+      "node": "Deep femoral vein.r",
+      "source_object": "Deep femoral vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 228,
+      "triangles": 444,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
     },
     {
       "node": "Descending part of iliofemoral ligament.l",
@@ -1007,6 +1263,60 @@
       "triangles": 6250
     },
     {
+      "node": "Gracilis muscle.l",
+      "source_object": "Gracilis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Obturator nerve",
+        "Posterior compartment of thigh"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1418,
+      "triangles": 2704,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
+      "node": "Gracilis muscle.r",
+      "source_object": "Gracilis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Medial compartment of thigh",
+        "Muscles",
+        "Muscles of lower limb",
+        "Obturator nerve",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1418,
+      "triangles": 2704,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
       "node": "Hip bone.l",
       "source_object": "Hip bone.l",
       "source_type": "MESH",
@@ -1267,6 +1577,48 @@
       "laterality": "right",
       "vertices": 384,
       "triangles": 720
+    },
+    {
+      "node": "Inguinal ligament.l",
+      "source_object": "Inguinal ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Abdominal part of muscular system",
+        "Muscles",
+        "Muscles of abdomen",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 530,
+      "triangles": 1056
+    },
+    {
+      "node": "Inguinal ligament.r",
+      "source_object": "Inguinal ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Abdominal part of muscular system",
+        "Muscles",
+        "Muscles of abdomen",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 530,
+      "triangles": 1056
     },
     {
       "node": "Intercornual ligament.l",
@@ -1715,6 +2067,66 @@
       "laterality": "right",
       "vertices": 429,
       "triangles": 780
+    },
+    {
+      "node": "Long head of biceps femoris.l",
+      "source_object": "Long head of biceps femoris.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Common fibular nerve",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of thigh",
+        "Sciatic nerve",
+        "Superficial muscles",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2017,
+      "triangles": 3824,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
+      "node": "Long head of biceps femoris.r",
+      "source_object": "Long head of biceps femoris.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Common fibular nerve",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of thigh",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Superficial muscles",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2017,
+      "triangles": 3824,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
     },
     {
       "node": "Medial circumflex femoral artery.l",
@@ -2557,6 +2969,62 @@
       "triangles": 1646
     },
     {
+      "node": "Rectus femoris muscle.l",
+      "source_object": "Rectus femoris muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of thigh",
+        "Femoral nerve",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Biarticular",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2483,
+      "triangles": 4854,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
+      "node": "Rectus femoris muscle.r",
+      "source_object": "Rectus femoris muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of thigh",
+        "Femoral nerve",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Biarticular",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2483,
+      "triangles": 4854,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
       "node": "Sacrospinous ligament.l",
       "source_object": "Sacrospinous ligament.l",
       "source_type": "MESH",
@@ -2661,6 +3129,62 @@
       "laterality": "midline_or_unsided",
       "vertices": 5832,
       "triangles": 11676
+    },
+    {
+      "node": "Sartorius muscle.l",
+      "source_object": "Sartorius muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of thigh",
+        "Femoral nerve",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1483,
+      "triangles": 2853,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
+      "node": "Sartorius muscle.r",
+      "source_object": "Sartorius muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of thigh",
+        "Femoral nerve",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1483,
+      "triangles": 2853,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
     },
     {
       "node": "Sciatic bursa of gluteus maximus muscle.l",
@@ -2783,6 +3307,120 @@
       "triangles": 816
     },
     {
+      "node": "Semimembranosus muscle.l",
+      "source_object": "Semimembranosus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of thigh",
+        "Sciatic nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1543,
+      "triangles": 2857,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
+      "node": "Semimembranosus muscle.r",
+      "source_object": "Semimembranosus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of thigh",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1543,
+      "triangles": 2857,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
+      "node": "Semitendinosus muscle.l",
+      "source_object": "Semitendinosus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of thigh",
+        "Sciatic nerve",
+        "Superficial muscles",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1165,
+      "triangles": 2234,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
+      "node": "Semitendinosus muscle.r",
+      "source_object": "Semitendinosus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of thigh",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Superficial muscles",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1165,
+      "triangles": 2234,
+      "trimmed_to_blender_z": {
+        "z_min": 0.62
+      }
+    },
+    {
       "node": "Subcutaneous trochanteric bursa.l",
       "source_object": "Subcutaneous trochanteric bursa.l",
       "source_type": "MESH",
@@ -2880,6 +3518,44 @@
     {
       "node": "Subtendinous bursa of obturator internus.r",
       "source_object": "Subtendinous bursa of obturator internus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Bursae",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bursa"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "right",
+      "vertices": 738,
+      "triangles": 1472
+    },
+    {
+      "node": "Superior bursa of biceps femoris muscle.l",
+      "source_object": "Superior bursa of biceps femoris muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Bursae",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Bursa"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "left",
+      "vertices": 738,
+      "triangles": 1472
+    },
+    {
+      "node": "Superior bursa of biceps femoris muscle.r",
+      "source_object": "Superior bursa of biceps femoris muscle.r",
       "source_type": "MESH",
       "source_collections": [
         "4: Muscular system",

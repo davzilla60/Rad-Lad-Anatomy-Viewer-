@@ -758,6 +758,17 @@ limited to what a named reviewer approved.
 - **X-ray:** `tspine-xr-lateral-1` reuses the side view chest film from Thorax (CC0), with 11 draft labels for the spine. The levels are not numbered. No openly licensed, normal, dedicated thoracic spine film was found on Wikimedia Commons, so there is no front view.
 - All labels are AI drafts and have not been checked by a radiologist.
 
+## Step 43: guided views for the seven older regions (23 December 2026)
+
+The lumbar spine, shoulder, elbow, hip, knee, ankle and foot had models but no guided views. They now have 145 between them, with 854 labels.
+
+- **Views:** lumbar spine 19, shoulder 25, elbow 20, hip 23, knee 19, ankle 20, foot 19. Each set covers bones, ligaments, muscles, nerves and vessels, and ends with cuts like CT or MRI slices.
+- **Label points:** bony landmarks use the atlas's own label points, moved onto the bone surface. The rest are placed where the structure shows in that view.
+- **Models extended (nothing removed):** lumbar spine (43 to 97 objects: ligaments, cord, dura, lumbar plexus, iliac vessels, more muscles, T12 and the hip bones), hip (157 to 183: thigh muscle origins, deep femoral vessels, inguinal ligament), knee (71 to 78) and ankle/foot (177 to 189: leg vessels and nerves). Source: Z-Anatomy, as before.
+- **Limits of the atlas:** the lumbar dura stops with the cord instead of at S2, and the patellar tendon is part of rectus femoris. The view texts say so.
+- **Viewer fixes, all regions:** the main light now points where the camera looks (close-ups high on the body came out dark). Where the left and right of a structure share data in the file, turning one the right way round no longer spoils the other (this darkened the right elbow). Cut bones are filled solid, so muscle attachments sunk into them no longer show as red patches; this is off in the head and neck group, where the air sinuses lie inside the bones.
+- **Status:** draft. Labels and texts have not been checked by a radiologist.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

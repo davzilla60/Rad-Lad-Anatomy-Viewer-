@@ -3,7 +3,7 @@
   "config_id": "lumbar-spine",
   "config": {
     "id": "lumbar-spine",
-    "description": "Lumbar spine regional asset (T12-L1 disc to the sacrum) for the Phase 2 lumbar spine module. Both sides. The midline structures (vertebrae L1-L5, sacrum, intervertebral discs, cauda equina, abdominal aorta and inferior vena cava) are taken by name so the TotalSegmentator CT and MRI labels have matching concepts. Paired muscles, ligaments, vessels and nerves come in when their centre lies in the lumbar box; the abdominal wall, ribs, viscera and their vessels are left out.",
+    "description": "Lumbar spine regional asset (T12-L1 disc to the sacrum) for the Phase 2 lumbar spine module. Both sides. The midline structures (vertebrae L1-L5, sacrum, intervertebral discs, cauda equina, abdominal aorta and inferior vena cava) are taken by name so the TotalSegmentator CT and MRI labels have matching concepts. Paired muscles, ligaments, vessels and nerves come in when their centre lies in the lumbar box; the abdominal wall, viscera and their vessels are left out. T12, the twelfth ribs, the hip bones, the spinal ligaments, the lower cord with its dura and roots, the erector spinae and the nerves of the lumbar plexus are taken by name; the long ones are trimmed to the region.",
     "side": "both",
     "bbox_min": [
       -0.09,
@@ -32,27 +32,32 @@
       "5: Cardiovascular system",
       "7: Nervous system & Sense organs"
     ],
-    "include_name_regex": "^(Vertebra L[1-5]|Sacrum|Intervertebral disc (T12-L1|L[1-4]-L[2-5]|L5-S1)|Cauda equina|Abdominal aorta|Inferior vena cava \\(abdominal part\\))$",
+    "include_name_regex": "^(Vertebra L[1-5]|Sacrum|Intervertebral disc (T12-L1|L[1-4]-L[2-5]|L5-S1)|Cauda equina|Abdominal aorta|Inferior vena cava \\(abdominal part\\))$|^(Vertebra T12|Twelfth rib|Hip bone|Nucleus pulposus (T12-L1|L[1-4]-L[2-5]|L5-S1)|Anterior longitudinal ligament|Posterior longitudinal ligament|Ligamenta flava|Interspinous ligaments|Intertransverse ligaments|Supraspinous ligament|White matter of spinal cord|Spinal dura|Spinal ganglion|Anterior root of spinal nerve|Posterior root of spinal nerve|Longissimus thoracis muscle|Spinalis thoracis muscle|Rotatores|Posterior layer of thoracolumbar fascia|Femoral nerve|Genitofemoral nerve|Ilio-inguinal nerve|Iliohypogastric nerve|Lateral femoral cutaneous nerve|Obturator nerve|Sciatic nerve|Common iliac (artery|vein))(\\.[lr])?$",
     "exclude_collections_any": [
       "Head",
       "Upper limb",
       "Left upper limb",
       "Right upper limb"
     ],
-    "exclude_name_regex": "(?i)(hairs|nail plate|perionyx|rib|abdominal oblique|transversus abdominis|diaphragm|renal|colic|mesenteric|epigastric|gastric|hepatic|pancrea|splenic|iliac (artery|vein)|internal iliac|gluteal|sigmoid|appendic|ileocolic|suprarenal|subcostal|marginal|testicular|ovarian|fascia|linea alba|sacro-iliac|ilio-inguinal|genitofemoral|femoral cutaneous|serratus posterior)",
+    "exclude_name_regex": "(?i)(hairs|nail plate|perionyx|(?<!twelfth )rib|abdominal oblique|transversus abdominis|diaphragm|renal|colic|mesenteric|epigastric|(?<!iliohypo)gastric|hepatic|pancrea|splenic|(?<!common )iliac (artery|vein)|internal iliac|gluteal|sigmoid|appendic|ileocolic|suprarenal|subcostal|marginal|testicular|ovarian|(?<!thoracolumbar )fascia|linea alba|sacro-iliac|(branch|region|triangle).*(genitofemoral)|serratus posterior)",
     "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+    "trim": {
+      "name_regex": "^(Anterior longitudinal ligament|Posterior longitudinal ligament|Ligamenta flava|Interspinous ligaments|Intertransverse ligaments|Supraspinous ligament|White matter of spinal cord|Spinal dura|Spinal ganglion|(Anterior|Posterior) root of spinal nerve|Longissimus thoracis muscle|Iliocostalis lumborum muscle|Spinalis thoracis muscle|Rotatores|Posterior layer of thoracolumbar fascia|Femoral nerve|Ilio-inguinal nerve|Iliohypogastric nerve|Lateral femoral cutaneous nerve|Obturator nerve|Sciatic nerve)(\\.[lr])?$",
+      "z_min": 0.88,
+      "z_max": 1.17
+    },
     "max_subsurf_level": 1,
     "output": "assets/models/regions/lumbar-spine.glb"
   },
   "source_file": "Startup.blend",
   "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
   "blender_version": "5.3.0",
-  "output_sha256": "90abcc2b87c45370822974c5ac3b801dcdc6572c71a46a7fad9f377282e8d4ec",
-  "output_bytes": 2183976,
+  "output_sha256": "e8c77caff1f775bbab65d6c9211c3e57bc39aa3bdf3b21e3d019fbdccc2c30ea",
+  "output_bytes": 4084444,
   "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
   "excluded_restricted_matches": [],
-  "node_count": 43,
-  "triangles_total": 107658,
+  "node_count": 97,
+  "triangles_total": 173170,
   "nodes": [
     {
       "node": "Abdominal aorta",
@@ -75,6 +80,126 @@
       "triangles": 336
     },
     {
+      "node": "Anterior layer of thoracolumbar fascia.l",
+      "source_object": "Anterior layer of thoracolumbar fascia.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Fascia",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "left",
+      "vertices": 115,
+      "triangles": 176
+    },
+    {
+      "node": "Anterior layer of thoracolumbar fascia.r",
+      "source_object": "Anterior layer of thoracolumbar fascia.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Fascia",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "right",
+      "vertices": 115,
+      "triangles": 176
+    },
+    {
+      "node": "Anterior longitudinal ligament",
+      "source_object": "Anterior longitudinal ligament",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 824,
+      "triangles": 1616,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Anterior root of spinal nerve.l",
+      "source_object": "Anterior root of spinal nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Nerves",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 156,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Anterior root of spinal nerve.r",
+      "source_object": "Anterior root of spinal nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Nerves",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 156,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
       "node": "Cauda equina",
       "source_object": "Cauda equina",
       "source_type": "CURVE",
@@ -95,6 +220,84 @@
       "laterality": "midline_or_unsided",
       "vertices": 1260,
       "triangles": 2304
+    },
+    {
+      "node": "Common iliac artery.l",
+      "source_object": "Common iliac artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Common iliac artery.r",
+      "source_object": "Common iliac artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Common iliac vein.l",
+      "source_object": "Common iliac vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Common iliac vein.r",
+      "source_object": "Common iliac vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48
     },
     {
       "node": "Dorsal parts of lateral intertransversarii lumborum muscles.l",
@@ -143,6 +346,220 @@
       "triangles": 720
     },
     {
+      "node": "Femoral nerve.l",
+      "source_object": "Femoral nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Branches of posterior part of lumbar plexus",
+        "Femoral nerve",
+        "Left lower limb",
+        "Lumbar plexus",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 300,
+      "triangles": 564,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Femoral nerve.r",
+      "source_object": "Femoral nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Branches of posterior part of lumbar plexus",
+        "Femoral nerve",
+        "Lumbar plexus",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 300,
+      "triangles": 564,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Genitofemoral nerve.l",
+      "source_object": "Genitofemoral nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Branches of anterior part of lumbar plexus",
+        "Left lower limb",
+        "Lumbar plexus",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-8"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 84,
+      "triangles": 144
+    },
+    {
+      "node": "Genitofemoral nerve.r",
+      "source_object": "Genitofemoral nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Branches of anterior part of lumbar plexus",
+        "Lumbar plexus",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-8"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 84,
+      "triangles": 144
+    },
+    {
+      "node": "Hip bone.l",
+      "source_object": "Hip bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Bony pelvis",
+        "Left lower limb",
+        "Pelvis"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Bone-6",
+        "Bone-7",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 1894,
+      "triangles": 3788
+    },
+    {
+      "node": "Hip bone.r",
+      "source_object": "Hip bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Bony pelvis",
+        "Pelvis",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Bone-6",
+        "Bone-7",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 1894,
+      "triangles": 3788
+    },
+    {
+      "node": "Ilio-inguinal nerve.l",
+      "source_object": "Ilio-inguinal nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Abdomen",
+        "Ilio-inguinal nerve",
+        "Left lower limb",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 252,
+      "triangles": 492,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Ilio-inguinal nerve.r",
+      "source_object": "Ilio-inguinal nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Abdomen",
+        "Ilio-inguinal nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 252,
+      "triangles": 492,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
       "node": "Iliocostalis lumborum muscle.l",
       "source_object": "Iliocostalis lumborum muscle.l",
       "source_type": "MESH",
@@ -162,8 +579,12 @@
         "Tendon"
       ],
       "laterality": "left",
-      "vertices": 5019,
-      "triangles": 10038
+      "vertices": 4255,
+      "triangles": 8379,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
     },
     {
       "node": "Iliocostalis lumborum muscle.r",
@@ -185,8 +606,64 @@
         "Tendon"
       ],
       "laterality": "right",
-      "vertices": 5019,
-      "triangles": 10038
+      "vertices": 4255,
+      "triangles": 8379,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Iliohypogastric nerve.l",
+      "source_object": "Iliohypogastric nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Abdomen",
+        "Iliohypogastric nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 156,
+      "triangles": 288,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Iliohypogastric nerve.r",
+      "source_object": "Iliohypogastric nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Abdomen",
+        "Iliohypogastric nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 156,
+      "triangles": 288,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
     },
     {
       "node": "Iliolumbar artery.l",
@@ -334,6 +811,94 @@
       "triangles": 562
     },
     {
+      "node": "Interspinous ligaments",
+      "source_object": "Interspinous ligaments",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament",
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage",
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 102,
+      "triangles": 194,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Intertransverse ligaments.l",
+      "source_object": "Intertransverse ligaments.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 1929,
+      "triangles": 3848,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Intertransverse ligaments.r",
+      "source_object": "Intertransverse ligaments.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 1929,
+      "triangles": 3848,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
       "node": "Intervertebral disc L1-L2",
       "source_object": "Intervertebral disc L1-L2",
       "source_type": "MESH",
@@ -467,6 +1032,144 @@
       "triangles": 3328
     },
     {
+      "node": "Lateral femoral cutaneous nerve.l",
+      "source_object": "Lateral femoral cutaneous nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Branches of posterior part of lumbar plexus",
+        "Left lower limb",
+        "Lumbar plexus",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 96,
+      "triangles": 180,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Lateral femoral cutaneous nerve.r",
+      "source_object": "Lateral femoral cutaneous nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Branches of posterior part of lumbar plexus",
+        "Lumbar plexus",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 96,
+      "triangles": 180,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Ligamenta flava",
+      "source_object": "Ligamenta flava",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 702,
+      "triangles": 1376,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Longissimus thoracis muscle.l",
+      "source_object": "Longissimus thoracis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2343,
+      "triangles": 4546,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Longissimus thoracis muscle.r",
+      "source_object": "Longissimus thoracis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2343,
+      "triangles": 4546,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
       "node": "Lumbar arteries.l",
       "source_object": "Lumbar arteries.l",
       "source_type": "CURVE",
@@ -585,6 +1288,46 @@
       "triangles": 2448
     },
     {
+      "node": "Middle layer of thoracolumbar fascia.l",
+      "source_object": "Middle layer of thoracolumbar fascia.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Fascia",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "left",
+      "vertices": 99,
+      "triangles": 160
+    },
+    {
+      "node": "Middle layer of thoracolumbar fascia.r",
+      "source_object": "Middle layer of thoracolumbar fascia.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Fascia",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "right",
+      "vertices": 99,
+      "triangles": 160
+    },
+    {
       "node": "Multifidus lumborum muscle.l",
       "source_object": "Multifidus lumborum muscle.l",
       "source_type": "MESH",
@@ -631,6 +1374,139 @@
       "triangles": 2820
     },
     {
+      "node": "Nucleus pulposus L1-L2",
+      "source_object": "Nucleus pulposus L1-L2",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Intervertebral disc",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus L2-L3",
+      "source_object": "Nucleus pulposus L2-L3",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Intervertebral disc",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus L3-L4",
+      "source_object": "Nucleus pulposus L3-L4",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Intervertebral disc",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus L4-L5",
+      "source_object": "Nucleus pulposus L4-L5",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Intervertebral disc",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus L5-S1",
+      "source_object": "Nucleus pulposus L5-S1",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Intervertebral disc",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus T12-L1",
+      "source_object": "Nucleus pulposus T12-L1",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
       "node": "Obturator nerve.l",
       "source_object": "Obturator nerve.l",
       "source_type": "CURVE",
@@ -651,8 +1527,12 @@
         "Nerve"
       ],
       "laterality": "left",
-      "vertices": 306,
-      "triangles": 576
+      "vertices": 276,
+      "triangles": 516,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
     },
     {
       "node": "Obturator nerve.r",
@@ -675,8 +1555,140 @@
         "Nerve"
       ],
       "laterality": "right",
-      "vertices": 306,
-      "triangles": 576
+      "vertices": 276,
+      "triangles": 516,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Posterior layer of thoracolumbar fascia.l",
+      "source_object": "Posterior layer of thoracolumbar fascia.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Fascia",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "left",
+      "vertices": 184,
+      "triangles": 313,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Posterior layer of thoracolumbar fascia.r",
+      "source_object": "Posterior layer of thoracolumbar fascia.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Fascia",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "right",
+      "vertices": 184,
+      "triangles": 313,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Posterior longitudinal ligament",
+      "source_object": "Posterior longitudinal ligament",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1066,
+      "triangles": 2104,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Posterior root of spinal nerve.l",
+      "source_object": "Posterior root of spinal nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Nerves",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 156,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Posterior root of spinal nerve.r",
+      "source_object": "Posterior root of spinal nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Nerves",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 156,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
     },
     {
       "node": "Psoas major.l",
@@ -773,6 +1785,64 @@
       "triangles": 2832
     },
     {
+      "node": "Rotatores.l",
+      "source_object": "Rotatores.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Rotatores",
+        "Transversospinal muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1281,
+      "triangles": 2518,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Rotatores.r",
+      "source_object": "Rotatores.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Rotatores",
+        "Transversospinal muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1281,
+      "triangles": 2518,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
       "node": "Sacrum",
       "source_object": "Sacrum",
       "source_type": "MESH",
@@ -797,6 +1867,58 @@
       "laterality": "midline_or_unsided",
       "vertices": 5832,
       "triangles": 11676
+    },
+    {
+      "node": "Sciatic nerve.l",
+      "source_object": "Sciatic nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left lower limb",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 292,
+      "triangles": 546,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Sciatic nerve.r",
+      "source_object": "Sciatic nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 292,
+      "triangles": 546,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
     },
     {
       "node": "Spinal branch of iliolumbar artery.l",
@@ -837,6 +1959,207 @@
       "laterality": "right",
       "vertices": 30,
       "triangles": 48
+    },
+    {
+      "node": "Spinal dura",
+      "source_object": "Spinal dura",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3024,
+      "triangles": 5760,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Spinal ganglion.l",
+      "source_object": "Spinal ganglion.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 177,
+      "triangles": 324,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Spinal ganglion.r",
+      "source_object": "Spinal ganglion.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 177,
+      "triangles": 324,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Spinalis thoracis muscle.l",
+      "source_object": "Spinalis thoracis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 758,
+      "triangles": 1455,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Spinalis thoracis muscle.r",
+      "source_object": "Spinalis thoracis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 758,
+      "triangles": 1455,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Supraspinous ligament",
+      "source_object": "Supraspinous ligament",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 114,
+      "triangles": 216,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
+    },
+    {
+      "node": "Twelfth rib.l",
+      "source_object": "Twelfth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Floating ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 1503,
+      "triangles": 3002
+    },
+    {
+      "node": "Twelfth rib.r",
+      "source_object": "Twelfth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Floating ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 1503,
+      "triangles": 3002
     },
     {
       "node": "Ventral parts of lateral intertransversarii lumborum muscles.l",
@@ -1008,6 +2331,52 @@
       "laterality": "midline_or_unsided",
       "vertices": 2016,
       "triangles": 4032
+    },
+    {
+      "node": "Vertebra T12",
+      "source_object": "Vertebra T12",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1293,
+      "triangles": 2586
+    },
+    {
+      "node": "White matter of spinal cord",
+      "source_object": "White matter of spinal cord",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs"
+      ],
+      "source_materials": [
+        "White matter"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1947,
+      "triangles": 3738,
+      "trimmed_to_blender_z": {
+        "z_min": 0.88,
+        "z_max": 1.17
+      }
     }
   ]
 }

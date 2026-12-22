@@ -1,6 +1,6 @@
 {
   "id": "hip",
-  "description": "Hip and gluteal regional asset (iliac crest to the lesser trochanter, whole femur) for the Phase 2 hip module. Both sides, like the TotalSegmentator pelvis CTs. The bones (hip bone, femur, sacrum, coccyx), gluteal muscles, iliacus, psoas major and the femoral and sciatic neurovascular structures are taken by name so the CT and MRI labels have matching concepts; other muscles, ligaments, vessels and nerves come in when their centre lies in the hip box. Pelvic viscera, the pelvic floor, the lumbar spine and the abdominal wall are left out. The common iliac vessels are taken by name to match TotalSegmentator's iliac artery and vein masks.",
+  "description": "Hip and gluteal regional asset (iliac crest to the lesser trochanter, whole femur) for the Phase 2 hip module. Both sides, like the TotalSegmentator pelvis CTs. The bones (hip bone, femur, sacrum, coccyx), gluteal muscles, iliacus, psoas major and the femoral and sciatic neurovascular structures are taken by name so the CT and MRI labels have matching concepts; other muscles, ligaments, vessels and nerves come in when their centre lies in the hip box. Pelvic viscera, the pelvic floor, the lumbar spine and the abdominal wall are left out. The common iliac vessels are taken by name to match TotalSegmentator's iliac artery and vein masks. The upper parts of the thigh muscles that start on the hip bone, the inguinal ligament and the deep femoral vessels are taken by name, trimmed below the lesser trochanter.",
   "side": "both",
   "bbox_min": [
     -0.17,
@@ -29,15 +29,16 @@
     "5: Cardiovascular system",
     "7: Nervous system & Sense organs"
   ],
-  "include_name_regex": "^(Hip bone|Femur|Gluteus (maximus|medius|minimus) muscle|Iliacus muscle|Psoas major|Femoral (artery|vein|nerve)|Sciatic nerve|Piriformis muscle|Obturator (internus|externus)|Quadratus femoris muscle|Tensor fasciae latae( muscle)?|Common iliac (artery|vein))(\\.[lr])?$|^(Sacrum|Coccyx|Pubic symphysis)$",
+  "include_name_regex": "^(Hip bone|Femur|Gluteus (maximus|medius|minimus) muscle|Iliacus muscle|Psoas major|Femoral (artery|vein|nerve)|Sciatic nerve|Piriformis muscle|Obturator (internus|externus)|Quadratus femoris muscle|Tensor fasciae latae( muscle)?|Common iliac (artery|vein))(\\.[lr])?$|^(Sacrum|Coccyx|Pubic symphysis)$|^(Sartorius muscle|Rectus femoris muscle|Adductor (longus|brevis|magnus)|Gracilis muscle|Long head of biceps femoris|Semitendinosus muscle|Semimembranosus muscle|Deep femoral (artery|vein)|Inguinal ligament)\\.[lr]$",
   "exclude_collections_any": [
     "Head",
     "Upper limb",
     "Left upper limb",
     "Right upper limb"
   ],
-  "exclude_name_regex": "(?i)(hairs|nail plate|perionyx|vertebra|intervertebral|cauda|rib|abdominal oblique|transversus abdominis|rectus abdominis|pyramidalis|quadratus lumborum|bladder|vesical|rect(um|al)|uter|ovar|prostat|vagin|penis|penile|clitor|scrot|testi|urethr|ureter|sigmoid|colon|colic|ile(um|al)|c(a)?ecum|append|mesenteric|levator ani|coccygeus|anal |anus|ischioanal|pudend|perine|bulbospongiosus|ischiocavernosus|sphincter|fascia(?!e latae)|aponeurosis|inguinal|spermatic|round ligament|epigastric|lumbar (artery|vein)|iliolumbar|renal|gonad|saphenous|pubo-analis|genital branch|triradiate|biceps femoris)",
+  "exclude_name_regex": "(?i)(hairs|nail plate|perionyx|vertebra|intervertebral|cauda|rib|abdominal oblique|transversus abdominis|rectus abdominis|pyramidalis|quadratus lumborum|bladder|vesical|rect(um|al)|uter|ovar|prostat|vagin|penis|penile|clitor|scrot|testi|urethr|ureter|sigmoid|colon|colic|ile(um|al)|c(a)?ecum|append|mesenteric|levator ani|coccygeus|anal |anus|ischioanal|pudend|perine|bulbospongiosus|ischiocavernosus|sphincter|fascia(?!e latae)|aponeurosis|(?<!^)inguinal|spermatic|round ligament|epigastric|lumbar (artery|vein)|iliolumbar|renal|gonad|saphenous|pubo-analis|genital branch|triradiate)",
   "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "trim": {"name_regex": "^(Sartorius muscle|Rectus femoris muscle|Adductor (longus|brevis|magnus)|Gracilis muscle|Long head of biceps femoris|Semitendinosus muscle|Semimembranosus muscle|Deep femoral (artery|vein))\\.[lr]$", "z_min": 0.62},
   "max_subsurf_level": 1,
   "output": "assets/models/regions/hip.glb"
 }
