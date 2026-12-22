@@ -240,7 +240,7 @@
     {
       "id": "shoulder", "name": "Shoulder", "group": "upper-limb", "status": "planned", "preview_status": "available",
       "hub_collections": ["Regions of upper limb"], "hub_node_regex": "^Scapular region",
-      "viewer": { "asset": "rl-model-shoulder-right", "sides": ["right"], "focus": ["humerus", "scapula", "clavicle"], "view": "anterior", "default_systems": ["skeletal"] }
+      "viewer": { "asset": "rl-model-shoulder", "sides": ["right", "left"], "focus": ["humerus", "scapula", "clavicle"], "view": "anterior", "default_systems": ["skeletal"] }
     },
     {
       "id": "dental",
@@ -426,18 +426,18 @@
     { "id": "thigh", "name": "Femur and thigh", "group": "lower-limb", "status": "planned", "preview_status": "available", "hub_collections": ["Anterior region of thigh", "Femoral region"],
       "viewer": { "asset": "rl-model-thigh", "sides": ["right", "left"], "focus": ["femur"], "view": "anterior", "default_systems": ["skeletal"], "presets_title": "Views", "min_radius": 0.05 } },
     { "id": "knee", "name": "Knee", "group": "lower-limb", "status": "planned", "preview_status": "available", "hub_collections": ["Knee region", "Posterior region of knee"],
-      "viewer": { "asset": "rl-model-knee-right", "sides": ["right"], "focus": ["patella", "articular-capsule-of-knee-joint", "popliteus-muscle"], "view": "anterior", "default_systems": ["skeletal"] } },
+      "viewer": { "asset": "rl-model-knee", "sides": ["right", "left"], "focus": ["patella", "articular-capsule-of-knee-joint", "popliteus-muscle"], "view": "anterior", "default_systems": ["skeletal"] } },
     { "id": "lower-leg", "name": "Lower leg", "group": "lower-limb", "status": "planned", "preview_status": "available", "hub_collections": ["Leg region", "Posterior region of leg"],
       "viewer": { "asset": "rl-model-lower-leg", "sides": ["right", "left"], "focus": ["tibia", "fibula"], "view": "anterior", "default_systems": ["skeletal"], "presets_title": "Views", "min_radius": 0.05 } },
     {
       "id": "ankle", "name": "Ankle", "group": "lower-limb", "status": "planned", "preview_status": "available",
       "hub_collections": ["Talocrural region", "Posterior region of ankle"],
-      "viewer": { "asset": "rl-model-ankle-left", "sides": ["left"], "focus": ["talus", "calcaneus", "navicular-bone", "cuboid-bone", "fifth-metatarsal-bone"], "view": "left", "default_systems": ["skeletal"] }
+      "viewer": { "asset": "rl-model-ankle", "sides": ["right", "left"], "focus": ["talus", "calcaneus", "navicular-bone", "cuboid-bone", "fifth-metatarsal-bone"], "view": "right", "default_systems": ["skeletal"] }
     },
     {
       "id": "foot", "name": "Foot and toes", "group": "lower-limb", "status": "planned", "preview_status": "available",
       "hub_collections": ["Regions of foot", "Sole", "Metatarsal region", "Longitudinal arch of foot", "Region of digits of foot"],
-      "viewer": { "asset": "rl-model-ankle-left", "sides": ["left"], "focus": ["first-metatarsal-bone", "third-metatarsal-bone", "fifth-metatarsal-bone", "proximal-phalanx-of-first-finger-of-foot"], "view": "anterior", "default_systems": ["skeletal"] }
+      "viewer": { "asset": "rl-model-ankle", "sides": ["right", "left"], "focus": ["first-metatarsal-bone", "third-metatarsal-bone", "fifth-metatarsal-bone", "proximal-phalanx-of-first-finger-of-foot"], "view": "anterior", "default_systems": ["skeletal"] }
     }
   ]
 }

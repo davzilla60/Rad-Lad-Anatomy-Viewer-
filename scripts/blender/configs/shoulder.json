@@ -1,12 +1,11 @@
 {
-  "id": "shoulder-right",
-  "description": "Right shoulder regional asset (shoulder girdle, proximal arm, upper thoracic wall, root of neck) for the Phase 2 shoulder module. Midline sternum, brachiocephalic trunk and the right-named subclavian/brachiocephalic vessels and right upper lung lobe are taken by name so the TotalSegmentator CT labels have matching concepts.",
-  "side": "r",
+  "id": "shoulder",
+  "description": "Shoulder regional asset, both sides (shoulder girdle, proximal arm, upper thoracic wall, root of neck) for the Phase 2 shoulder module. Midline sternum, brachiocephalic trunk and the right- and left-named subclavian/brachiocephalic vessels and upper lung lobes are taken by name so the TotalSegmentator CT labels have matching concepts.",
+  "side": "both",
   "bbox_min": [-0.3, -0.16, 1.25],
-  "bbox_max": [0.03, 0.16, 1.47],
-  "require_center_x_max": 0.02,
+  "bbox_max": [0.3, 0.16, 1.47],
   "center_min": [-0.3, -0.16, 1.24],
-  "center_max": [0.03, 0.16, 1.5],
+  "center_max": [0.3, 0.16, 1.5],
   "include_collections": [
     "1: Skeletal system",
     "3: Joints",
@@ -15,9 +14,9 @@
     "7: Nervous system & Sense organs",
     "9: Regions of human body"
   ],
-  "include_name_regex": "^(Manubrium of sternum|Body of sternum|Xiphoid process|Brachiocephalic trunk|Right subclavian artery|Right subclavian vein|Right brachiocephalic vein|Superior lobe of right lung|Latissimus dorsi muscle\\.r|Long head of biceps brachii\\.r|Long head of triceps brachii\\.r)$",
+  "include_name_regex": "^(Manubrium of sternum|Body of sternum|Xiphoid process|Brachiocephalic trunk|(Right|Left) subclavian (artery|vein)|(Right|Left) brachiocephalic vein|Superior lobe of (right|left) lung|Latissimus dorsi muscle\\.[lr]|Long head of biceps brachii\\.[lr]|Long head of triceps brachii\\.[lr]|Iliocostalis colli muscle|Intra-articular ligament of head of rib)$",
   "exclude_collections_any": [
-    "Left upper limb",
+
     "Right lower limb",
     "Left lower limb",
     "Lower limb",
@@ -25,6 +24,7 @@
   ],
   "exclude_name_regex": "(?i)(hairs|nail plate|perionyx|intercostal muscles|intertransverse ligaments|crico|arytenoid|pharyn)",
   "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "side_in_name": {"right": "^(Right |Brachiocephalic trunk$|Superior lobe of right lung$)", "left": "^(Left |Superior lobe of left lung$|Iliocostalis colli muscle$|Intra-articular ligament of head of rib$)"},
   "max_subsurf_level": 1,
-  "output": "assets/models/regions/shoulder-right.glb"
+  "output": "assets/models/regions/shoulder.glb"
 }

@@ -11,7 +11,7 @@
       "coordinate_space": "NIfTI world space (RAS+, mm); masks share the CT grid",
       "review_status": "draft",
       "label_map": {
-        "note": "Shoulder module subset (Phase 2 first region). Each TotalSegmentator mask maps to one or more Z-Anatomy objects (targets). Concept id = slug(Z-Anatomy name without side suffix), the repo rule used by scripts/data/generate-region-records.mjs. TA2 ids use the same name matching as scripts/data/map-ta2.mjs against Z-Anatomy TA2.csv (commit 4b9e36c7). concept_in_model: a structure with that concept id is in assets/models/regions/shoulder-right.glb (provenance/derived/shoulder-right.json); object_in_model: this exact side-specific object is. concept_status: 'extracted' = every target concept is in the model; 'partly-extracted' = some are; 'proposed' = none. Concept and instance records for every target with concept_in_model were generated on 2026-12-06 (npm run data:generate, then map-ta2.mjs) and are in data/anatomy/; their TA2 ids match the ones listed here.",
+        "note": "Shoulder module subset (Phase 2 first region). Each TotalSegmentator mask maps to one or more Z-Anatomy objects (targets). Concept id = slug(Z-Anatomy name without side suffix), the repo rule used by scripts/data/generate-region-records.mjs. TA2 ids use the same name matching as scripts/data/map-ta2.mjs against Z-Anatomy TA2.csv (commit 4b9e36c7). concept_in_model: a structure with that concept id is in assets/models/regions/shoulder.glb (provenance/derived/shoulder.json); object_in_model: this exact side-specific object is. concept_status: 'extracted' = every target concept is in the model; 'partly-extracted' = some are; 'proposed' = none. Concept and instance records for every target with concept_in_model were generated on 2026-12-06 (npm run data:generate, then map-ta2.mjs) and are in data/anatomy/; their TA2 ids match the ones listed here.",
         "source_labels": "TotalSegmentator v2 'total' task, 117 classes",
         "labels": [
           {
@@ -8689,6 +8689,254 @@
         "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
         "No structure below the knee has a coloured mask in this dataset.",
         "The scan was joined from blocks; a brightness step shows in the upper calf.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "heart-mri-ax-ts-s0434",
+      "title": "Heart MRI: cross-sections, blood bright, 53-year-old woman",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0434",
+      "region": "heart",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The 39 adult studies marked \"mri heart\" were compared by grid and by eye (23 December 2026). s0434 is a bright-blood scan in true cross-sections with all four chambers clear. s0471 is similar with a larger aorta, s0453 shows fluid round the lungs and heart, and s0466 is a black-blood scan.",
+      "meta": {
+        "study_type": "mri heart",
+        "age": 53,
+        "sex": "f",
+        "manufacturer": "unkown",
+        "scanner_model": "unkown",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "b518279bfdd061afa84ad739fb8fcfb717052562900d49b9b50ef427bf9b6b6a",
+          "bytes": 990595,
+          "shape": [240, 240, 20],
+          "spacing_mm": [1.6667, 1.6667, 12.0],
+          "affine": [[1.6667, 0.0, 0.0, -198.3333], [0.0, 1.6667, 0.0, -200.2704], [0.0, 0.0, 12.0, -69.8644], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[48, 202], [72, 198], [2, 17]],
+            "shape": [154, 126, 15],
+            "start_voxel": [62, 73, 6],
+            "start_note": "Opens on the four chambers. Scroll up for the great vessels and down for the inferior vena cava.",
+            "note": "Cut to the heart and great vessels. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "fe6d074edecd75971b9b6341bb07c0c754a08c4c97a1f70eb43c373673b2b131",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None seen; blood is bright because of the type of scan.",
+        "field_of_view": "Heart and great vessels, cropped from a chest scan. Slices are 12 mm apart, so small structures can fall between them.",
+        "motion": "A single moment, not a moving (cine) scan."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The dataset's aorta mask spills into the pulmonary trunk on slices 3 and 4 from the top; the point labels there are right by eye. The slices follow the body, not the heart. Standard cardiac views (short axis, two- and four-chamber) are not included.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "heart-mri-cor-ts-s0505",
+      "title": "Heart MRI: three planes, vessels bright, 62-year-old woman",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0505",
+      "region": "heart",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "Among the adult \"mri heart\" studies, s0505 is the clearest fine-grained scan of the whole heart (1.1 x 1.1 x 1.2 mm), so it can be viewed in all three planes (23 December 2026). The other fine-grained scans are blurred by heart motion or cover mainly the vessels.",
+      "meta": {
+        "study_type": "mri heart",
+        "age": 62,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "test"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "start_layout": "three",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "f3e9ec09290020236e3d9068f41b7da408945be1adbc0c797eec6185386bb8c7",
+          "bytes": 3563199,
+          "shape": [208, 170, 153],
+          "spacing_mm": [1.1, 1.1, 1.2],
+          "affine": [[1.1, 0.0, 0.0, -145.2971], [0.0, 1.1, 0.0, -72.4], [0.0, 0.0, 1.2, -62.1155], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[20, 206], [0, 104], [0, 153]],
+            "shape": [186, 104, 153],
+            "start_voxel": [90, 85, 60],
+            "start_note": "Opens on the front of the heart in three planes. The coronal picture shows the aorta and pulmonary trunk leaving the heart.",
+            "note": "Cut to the heart and great vessels. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "1dd6b87088b250dee25edd51231f269cf53789a7612a903cbad4dbc08d24b32f",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "Probably given: the superior vena cava and pulmonary trunk are brighter than the rest of the blood (judged by eye).",
+        "field_of_view": "Heart and great vessels. The front of the chest is outside the scan, so part of the right ventricle is cut off.",
+        "motion": "Heart walls and valves are blurred by motion."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The front of the right ventricle is outside the scan.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "dental-mri-ax-ts-s0397",
+      "title": "Jaws and teeth MRI: cross-sections, fat bright, 54-year-old man",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0397",
+      "region": "dental",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The one study marked \"mri jaw\" (s0116) shows a mass behind the nose, so it was not used. The adult head and neck studies were compared (23 December 2026); s0397, already used for the neck, shows both rows of teeth with little artefact. s0135 is blurred by movement and s0129 shows a possible tongue mass.",
+      "meta": {
+        "study_type": "mri neck",
+        "age": 54,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Espree",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study). The right maxillary sinus holds fluid or a cyst.",
+        "split": "test"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "RAS, about 3 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "3fc4d9cc8cbdbad15038d2d72ca2b30952a731269cadfca5564fa83cd7fbd0f3",
+          "bytes": 4622018,
+          "shape": [384, 384, 28],
+          "spacing_mm": [0.5729, 0.5729, 4.8],
+          "affine": [[0.5724, -0.009, -0.1836, -106.0246], [0.0081, 0.5723, -0.2051, -127.7141], [0.0223, 0.0241, 4.7921, -25.8179], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[85, 305], [165, 362], [5, 21]],
+            "shape": [220, 197, 16],
+            "start_voxel": [95, 105, 8],
+            "start_note": "Opens at the tips of the lower teeth. Scroll up for the upper teeth and down for the floor of the mouth.",
+            "note": "Cut to the jaws. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "bb66962f9bb180e6e63c4e860e461c517d5692ffd5b7e3bdaea3386436095863",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None seen.",
+        "field_of_view": "Both jaws, cropped from a neck scan. The head is tilted, so the two sides of a slice are at slightly different levels.",
+        "signal": "Fat and bone marrow are bright. Teeth and the hard outer layer of bone give no signal and look black."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "MRI does not show enamel, dentine or small cavities. Use the CT for the teeth themselves.",
+        "Teeth were named by counting from the midline.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "pelvis-mri-male-cor-ts-s0210",
+      "title": "Male pelvis MRI: coronal, fat bright, 51-year-old man",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0210",
+      "region": "pelvis",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The adult male pelvis and hip studies in the coronal plane were compared (23 December 2026). s0210 covers the whole pelvis from side to side with both hips. s0269 and s0212 are finer but show only the middle of the pelvis, s0200 has an irregular lower rectum and prostate, and s0668 has a very full bladder.",
+      "meta": {
+        "study_type": "mri pelvis",
+        "age": 51,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "MAGNETOM Free.Max",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "coronal",
+          "orientation": "RAS, about 1 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "fc0e14ee34d6f41fdd3a02bc3f36964b1f716b7cc6b21718f3dc02741a5a6d2d",
+          "bytes": 4016533,
+          "shape": [384, 34, 288],
+          "spacing_mm": [0.9896, 6.0001, 0.9896],
+          "affine": [[0.9893, 0.133, -0.0, -200.3974], [-0.0219, 5.9986, 0.0, -144.0542], [0.0, 0.0, 0.9896, -141.5103], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[25, 360], [2, 31], [4, 284]],
+            "shape": [335, 29, 280],
+            "start_voxel": [140, 15, 136],
+            "start_note": "Opens on the bladder, prostate and hip joints. Scroll forward for the pubic bones and back for the sacrum.",
+            "note": "The empty border is cut away. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "9520a1ad061360dddda8695e943537ff7596d9ec0b46f4c273aef2e784c185da",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None seen.",
+        "field_of_view": "Whole pelvis, both hips and upper thighs. Slices are 6 mm apart."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The zones of the prostate are not visible on this scan. The axial and sagittal scans show the prostate better.",
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
       ]
     }

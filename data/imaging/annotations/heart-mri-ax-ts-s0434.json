@@ -1,0 +1,1780 @@
+{
+  "case": "heart-mri-ax-ts-s0434",
+  "grid": {
+    "shape": [
+      154,
+      126,
+      15
+    ],
+    "spacing_mm": [
+      1.6667,
+      1.6667,
+      12.0
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-2hxo5u4i7u",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "inferior-vena-cava-thoracic-part",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 12,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -33.33,
+          -8.06,
+          -21.86
+        ]
+      ],
+      "voxels": [
+        [
+          91.0,
+          53.0,
+          2.0
+        ]
+      ],
+      "text": "Inferior vena cava",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-n71aw1nhit",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "thoracic-aorta",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 12,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          6.67,
+          11.94,
+          -21.86
+        ]
+      ],
+      "voxels": [
+        [
+          67.0,
+          41.0,
+          2.0
+        ]
+      ],
+      "text": "Descending aorta",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-z69iap0xiv",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "right-ventricle",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 10,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          31.67,
+          -79.73,
+          2.14
+        ]
+      ],
+      "voxels": [
+        [
+          52.0,
+          96.0,
+          4.0
+        ]
+      ],
+      "text": "Right ventricle",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-myrga81edz",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "left-ventricle",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 10,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          55.0,
+          -44.73,
+          2.14
+        ]
+      ],
+      "voxels": [
+        [
+          38.0,
+          75.0,
+          4.0
+        ]
+      ],
+      "text": "Left ventricle, inferior wall",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-41sc3eavup",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "inferior-vena-cava-thoracic-part",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 10,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -23.33,
+          -16.4,
+          2.14
+        ]
+      ],
+      "voxels": [
+        [
+          85.0,
+          58.0,
+          4.0
+        ]
+      ],
+      "text": "Inferior vena cava",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-wzfxtp9vmb",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "thoracic-aorta",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 10,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          10.0,
+          20.27,
+          2.14
+        ]
+      ],
+      "voxels": [
+        [
+          65.0,
+          36.0,
+          4.0
+        ]
+      ],
+      "text": "Descending aorta",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-yc2n9n43b8",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "oesophagus",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 10,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -1.67,
+          5.27,
+          2.14
+        ]
+      ],
+      "voxels": [
+        [
+          72.0,
+          45.0,
+          4.0
+        ]
+      ],
+      "text": "Oesophagus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-78tg6ylsjj",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "right-ventricle",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          11.67,
+          -84.73,
+          14.14
+        ]
+      ],
+      "voxels": [
+        [
+          64.0,
+          99.0,
+          5.0
+        ]
+      ],
+      "text": "Right ventricle",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-nqnt0bzaof",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "left-ventricle",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          55.0,
+          -39.73,
+          14.14
+        ]
+      ],
+      "voxels": [
+        [
+          38.0,
+          72.0,
+          5.0
+        ]
+      ],
+      "text": "Left ventricle",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-i6kjf5tj6x",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "right-atrium",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -10.0,
+          -38.06,
+          14.14
+        ]
+      ],
+      "voxels": [
+        [
+          77.0,
+          71.0,
+          5.0
+        ]
+      ],
+      "text": "Right atrium",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-jv6xtl5paw",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "inferior-vena-cava-thoracic-part",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -20.0,
+          -18.06,
+          14.14
+        ]
+      ],
+      "voxels": [
+        [
+          83.0,
+          59.0,
+          5.0
+        ]
+      ],
+      "text": "Inferior vena cava entering the right atrium",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-ved0jyp836",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "thoracic-aorta",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          10.0,
+          23.6,
+          14.14
+        ]
+      ],
+      "voxels": [
+        [
+          65.0,
+          34.0,
+          5.0
+        ]
+      ],
+      "text": "Descending aorta",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-dhu8sjdobo",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "right-atrium",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 8,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -13.33,
+          -49.73,
+          26.14
+        ]
+      ],
+      "voxels": [
+        [
+          79.0,
+          78.0,
+          6.0
+        ]
+      ],
+      "text": "Right atrium",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-86bb44n6if",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "right-ventricle",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 8,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          28.33,
+          -79.73,
+          26.14
+        ]
+      ],
+      "voxels": [
+        [
+          54.0,
+          96.0,
+          6.0
+        ]
+      ],
+      "text": "Right ventricle",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-9jiop1zb6p",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "left-ventricle",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 8,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          48.33,
+          -61.4,
+          26.14
+        ]
+      ],
+      "voxels": [
+        [
+          42.0,
+          85.0,
+          6.0
+        ]
+      ],
+      "text": "Ventricular septum",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-8putfh39qa",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "left-ventricle",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 8,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          45.0,
+          -38.06,
+          26.14
+        ]
+      ],
+      "voxels": [
+        [
+          44.0,
+          71.0,
+          6.0
+        ]
+      ],
+      "text": "Left ventricle",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-m7cfbt1wxt",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "left-ventricle",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 8,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          78.33,
+          -43.06,
+          26.14
+        ]
+      ],
+      "voxels": [
+        [
+          24.0,
+          74.0,
+          6.0
+        ]
+      ],
+      "text": "Left ventricle, side wall",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-lirqw6nkyd",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "left-atrium",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 8,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          11.67,
+          -6.4,
+          26.14
+        ]
+      ],
+      "voxels": [
+        [
+          64.0,
+          52.0,
+          6.0
+        ]
+      ],
+      "text": "Left atrium",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-r1h9u8e3ts",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "right-inferior-pulmonary-vein",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 8,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -38.33,
+          5.27,
+          26.14
+        ]
+      ],
+      "voxels": [
+        [
+          94.0,
+          45.0,
+          6.0
+        ]
+      ],
+      "text": "Right inferior pulmonary vein",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-ds4un7zvr1",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "thoracic-aorta",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 8,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          10.0,
+          26.94,
+          26.14
+        ]
+      ],
+      "voxels": [
+        [
+          65.0,
+          32.0,
+          6.0
+        ]
+      ],
+      "text": "Descending aorta",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-4xkqucobc0",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "right-atrium",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -26.67,
+          -38.06,
+          38.14
+        ]
+      ],
+      "voxels": [
+        [
+          87.0,
+          71.0,
+          7.0
+        ]
+      ],
+      "text": "Right atrium",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-w077dkbez2",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "right-ventricle",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          15.0,
+          -74.73,
+          38.14
+        ]
+      ],
+      "voxels": [
+        [
+          62.0,
+          93.0,
+          7.0
+        ]
+      ],
+      "text": "Right ventricle",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-68etnsag82",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "left-ventricle",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          60.0,
+          -43.06,
+          38.14
+        ]
+      ],
+      "voxels": [
+        [
+          35.0,
+          74.0,
+          7.0
+        ]
+      ],
+      "text": "Left ventricle",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-yk4iilit58",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "left-atrium",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          8.33,
+          -6.4,
+          38.14
+        ]
+      ],
+      "voxels": [
+        [
+          66.0,
+          52.0,
+          7.0
+        ]
+      ],
+      "text": "Left atrium",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-34hdrxhjbr",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "thoracic-aorta",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          10.0,
+          28.6,
+          38.14
+        ]
+      ],
+      "voxels": [
+        [
+          65.0,
+          31.0,
+          7.0
+        ]
+      ],
+      "text": "Descending aorta",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-n86bdvoahs",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "right-atrium",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -33.33,
+          -49.73,
+          50.14
+        ]
+      ],
+      "voxels": [
+        [
+          91.0,
+          78.0,
+          8.0
+        ]
+      ],
+      "text": "Right atrium",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-e0amxnwced",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "ascending-aorta",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          3.33,
+          -44.73,
+          50.14
+        ]
+      ],
+      "voxels": [
+        [
+          69.0,
+          75.0,
+          8.0
+        ]
+      ],
+      "text": "Aortic root",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-q6lf1onk5v",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "right-ventricle",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          30.0,
+          -66.4,
+          50.14
+        ]
+      ],
+      "voxels": [
+        [
+          53.0,
+          88.0,
+          8.0
+        ]
+      ],
+      "text": "Right ventricular outflow",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-4z112285ur",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "left-atrium",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          10.0,
+          -1.4,
+          50.14
+        ]
+      ],
+      "voxels": [
+        [
+          65.0,
+          49.0,
+          8.0
+        ]
+      ],
+      "text": "Left atrium",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-9foq2llsat",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "thoracic-aorta",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          10.0,
+          28.6,
+          50.14
+        ]
+      ],
+      "voxels": [
+        [
+          65.0,
+          31.0,
+          8.0
+        ]
+      ],
+      "text": "Descending aorta",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-dbn0s1fkkc",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "ascending-aorta",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -15.0,
+          -38.06,
+          62.14
+        ]
+      ],
+      "voxels": [
+        [
+          80.0,
+          71.0,
+          9.0
+        ]
+      ],
+      "text": "Ascending aorta",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-6tophkiqsd",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "pulmonary-trunk",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          16.67,
+          -58.06,
+          62.14
+        ]
+      ],
+      "voxels": [
+        [
+          61.0,
+          83.0,
+          9.0
+        ]
+      ],
+      "text": "Pulmonary trunk",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-5b6dvjy4xc",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "right-superior-pulmonary-vein",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -51.67,
+          -8.06,
+          62.14
+        ]
+      ],
+      "voxels": [
+        [
+          102.0,
+          53.0,
+          9.0
+        ]
+      ],
+      "text": "Right superior pulmonary vein",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-zpaebsdahs",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "left-atrium",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -18.33,
+          -8.06,
+          62.14
+        ]
+      ],
+      "voxels": [
+        [
+          82.0,
+          53.0,
+          9.0
+        ]
+      ],
+      "text": "Left atrium",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-i31gqqzntj",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "superior-vena-cava",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -41.67,
+          -26.4,
+          62.14
+        ]
+      ],
+      "voxels": [
+        [
+          96.0,
+          64.0,
+          9.0
+        ]
+      ],
+      "text": "Superior vena cava",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-psr831xhq4",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "thoracic-aorta",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          8.33,
+          28.6,
+          62.14
+        ]
+      ],
+      "voxels": [
+        [
+          66.0,
+          31.0,
+          9.0
+        ]
+      ],
+      "text": "Descending aorta",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-6sz212wi8z",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "superior-vena-cava",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -40.0,
+          -29.73,
+          86.14
+        ]
+      ],
+      "voxels": [
+        [
+          95.0,
+          66.0,
+          11.0
+        ]
+      ],
+      "text": "Superior vena cava",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-j532zyg9fq",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "ascending-aorta",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -18.33,
+          -36.4,
+          86.14
+        ]
+      ],
+      "voxels": [
+        [
+          82.0,
+          70.0,
+          11.0
+        ]
+      ],
+      "text": "Ascending aorta",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-7adkxv2vmx",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "pulmonary-trunk",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          11.67,
+          -29.73,
+          86.14
+        ]
+      ],
+      "voxels": [
+        [
+          64.0,
+          66.0,
+          11.0
+        ]
+      ],
+      "text": "Pulmonary trunk",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-wzd5now1h8",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "left-pulmonary-artery",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          30.0,
+          11.94,
+          86.14
+        ]
+      ],
+      "voxels": [
+        [
+          53.0,
+          41.0,
+          11.0
+        ]
+      ],
+      "text": "Left pulmonary artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-djx7nfuhzk",
+      "case": "heart-mri-ax-ts-s0434",
+      "series": "mri",
+      "concept": "thoracic-aorta",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          6.67,
+          25.27,
+          86.14
+        ]
+      ],
+      "voxels": [
+        [
+          67.0,
+          33.0,
+          11.0
+        ]
+      ],
+      "text": "Descending aorta",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    }
+  ]
+}

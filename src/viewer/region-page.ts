@@ -5,6 +5,7 @@ import type { Concept, Instance, Preset, Region, ViewName } from "../core/types"
 import { AVAILABLE_MODES, type ClipState, type Mode, type UrlState } from "../core/url-state";
 import { VisibilityState, type LayerItem } from "../dissection/visibility";
 import { h, clear, toast } from "../ui/dom";
+import { mirrorClip, mirrorView, presetForSide } from "./side-view";
 import { variantsOf, variantSwitch } from "../ui/variant-switch";
 
 const MODE_LABELS: Record<string, string> = { explore: "Explore", dissection: "Dissection" };
@@ -82,7 +83,7 @@ export class RegionPage {
           this.vis.commit(() => others.forEach((s) => this.vis.systemsOff.add(s)));
         } else toast(`System "${state.system}" has no structures in this region.`);
       } else this.applyDefaultSystems();
-      viewer.frame(this.bothNodes(region.viewer.focus), state.view ?? region.viewer.view ?? "anterior", false, region.viewer.min_radius ?? 0.05);
+      viewer.frame(this.bothNodes(region.viewer.focus), state.view ?? this.ownView(region.viewer.view ?? "anterior"), false, region.viewer.min_radius ?? 0.05);
     }
     if (state.labels !== undefined) this.labels = state.labels;
     if (state.clip) this.setClip(state.clip);
@@ -126,6 +127,22 @@ export class RegionPage {
 
   private focusNodes(conceptIds: string[] = []) {
     return conceptIds.map((c) => this.byConcept.get(c)?.node).filter((n): n is string => !!n);
+  }
+
+  /** Left side of a model that shows one side at a time: guided views and the opening view are mirrored. */
+  private mirrored() { return this.side === "left" && !this.region.viewer?.both_sides; }
+  private ownView(v: ViewName) { return this.mirrored() ? mirrorView(v) : v; }
+  private ownPreset(id: string): Preset | undefined {
+    const p = this.app.data.presets.get(id);
+    return p && this.mirrored() ? presetForSide(p, "left", (c) => this.byConcept.has(c)) : p;
+  }
+
+  /** Same page for the other side, keeping the guided view, or the cut and the direction of view. */
+  private openSide(side: "left" | "right") {
+    if (side === this.side) return;
+    const s = this.state();
+    const own = s.preset ? { view: undefined, clip: undefined } : { view: s.view && mirrorView(s.view), clip: s.clip && mirrorClip(s.clip) };
+    this.app.navigate({ ...s, side, ...own });
   }
 
   /** Like focusNodes, with the other side's meshes when both sides are shown. */
@@ -174,7 +191,7 @@ export class RegionPage {
     const v = this.app.viewer;
     if (!this.labels) { v.setLabels([]); return; }
     const vis = this.vis.visibleItems();
-    const p = this.preset ? this.app.data.presets.get(this.preset) : undefined;
+    const p = this.preset ? this.ownPreset(this.preset) : undefined;
     let ids: string[];
     if (p?.landmarks?.length || p?.label_structures?.length || p?.focus?.length) ids = p.label_structures ?? (p.landmarks?.length ? [] : p.focus ?? []);
     else if (this.vis.isolated) ids = vis.map((i) => i.id);
@@ -231,7 +248,7 @@ export class RegionPage {
   searchScope() { return new Set(this.byConcept.keys()); }
 
   applyPreset(id: string, push = true) {
-    const p: Preset | undefined = this.app.data.presets.get(id);
+    const p = this.ownPreset(id);
     if (!p) return;
     const v = this.app.viewer;
     this.preset = p.id;
@@ -390,7 +407,12 @@ export class RegionPage {
       },
     })));
 
-    side.append(variants ?? "", modeTabs, ...(presetsTitle ? [presetPanel ?? "", layers] : [layers, presetPanel ?? ""]), this.els.dissection, clipPanel, display, listPanel);
+    // Right / left, for models that show one side at a time.
+    const { sides, both_sides } = this.region.viewer!;
+    const sideTabs = sides.length > 1 && !both_sides ? h("div", { class: "tabs", role: "group", "aria-label": "Side of the body" },
+      (["right", "left"] as const).map((s) => h("button", { type: "button", "data-side": s, "aria-pressed": String(s === this.side), onclick: () => this.openSide(s) }, s === "right" ? "Right side" : "Left side"))) : "";
+
+    side.append(variants ?? "", sideTabs, modeTabs, ...(presetsTitle ? [presetPanel ?? "", layers] : [layers, presetPanel ?? ""]), this.els.dissection, clipPanel, display, listPanel);
     this.renderStructureList();
   }
 

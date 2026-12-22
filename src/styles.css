@@ -120,7 +120,7 @@ main#app { flex: 1; display: grid; grid-template-columns: 290px 1fr 360px; min-h
 .variant-switch a:focus-visible { outline-offset: -3px; }
 .tabs { display: flex; gap: 4px; margin-bottom: 12px; }
 .tabs button { flex: 1; }
-.tabs button[aria-selected="true"] { background: var(--black); color: #fff; border-color: var(--black); }
+.tabs button[aria-selected="true"], .tabs button[aria-pressed="true"] { background: var(--black); color: #fff; border-color: var(--black); }
 .checks { list-style: none; padding: 0; margin: 0; }
 .checks li { padding: 3px 0; }
 .checks label { display: flex; align-items: center; gap: 6px; cursor: pointer; }

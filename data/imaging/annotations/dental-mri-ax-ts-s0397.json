@@ -1,0 +1,2210 @@
+{
+  "case": "dental-mri-ax-ts-s0397",
+  "grid": {
+    "shape": [
+      220,
+      197,
+      16
+    ],
+    "spacing_mm": [
+      0.5729,
+      0.5729,
+      4.8
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-u2dqwke2av",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "mandible",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -24.49,
+          -45.59,
+          20.26
+        ]
+      ],
+      "voxels": [
+        [
+          150.0,
+          137.0,
+          2.0
+        ]
+      ],
+      "text": "Mandible",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-hiv3h792c0",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "mylohyoid-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -9.16,
+          -37.36,
+          19.32
+        ]
+      ],
+      "voxels": [
+        [
+          123.0,
+          123.0,
+          2.0
+        ]
+      ],
+      "text": "Mylohyoid",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-m8boq7y1zv",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "geniohyoid-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          7.08,
+          -50.87,
+          19.27
+        ]
+      ],
+      "voxels": [
+        [
+          95.0,
+          147.0,
+          2.0
+        ]
+      ],
+      "text": "Geniohyoid",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-boovjm05ym",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "submandibular-gland",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -31.97,
+          -7.34,
+          18.9
+        ]
+      ],
+      "voxels": [
+        [
+          162.0,
+          70.0,
+          2.0
+        ]
+      ],
+      "text": "Submandibular gland",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-d64ansvc98",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "submandibular-gland",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          40.75,
+          -7.46,
+          16.12
+        ]
+      ],
+      "voxels": [
+        [
+          35.0,
+          72.0,
+          2.0
+        ]
+      ],
+      "text": "Submandibular gland",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-so7f6iu31d",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "tongue",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          6.57,
+          -18.25,
+          17.9
+        ]
+      ],
+      "voxels": [
+        [
+          95.0,
+          90.0,
+          2.0
+        ]
+      ],
+      "text": "Base of tongue",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-tbo7qwgnx2",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "genioglossus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 11,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          3.8,
+          -36.77,
+          28.41
+        ]
+      ],
+      "voxels": [
+        [
+          101.0,
+          123.0,
+          4.0
+        ]
+      ],
+      "text": "Genioglossus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-o00scfz71s",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "superficial-part-of-masseter",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 11,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -39.94,
+          -22.5,
+          29.48
+        ]
+      ],
+      "voxels": [
+        [
+          177.0,
+          97.0,
+          4.0
+        ]
+      ],
+      "text": "Masseter",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-sp1cn2x2jr",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "mandible",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 11,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          41.7,
+          -44.25,
+          27.28
+        ]
+      ],
+      "voxels": [
+        [
+          35.0,
+          137.0,
+          4.0
+        ]
+      ],
+      "text": "Body of mandible",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-nfn9bfunyb",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "inferior-alveolar-nerve",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 11,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          35.26,
+          -35.18,
+          27.14
+        ]
+      ],
+      "voxels": [
+        [
+          46.0,
+          121.0,
+          4.0
+        ]
+      ],
+      "text": "Mandibular canal (inferior alveolar nerve)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-jxi60m2nq2",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "genioglossus-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 11,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          15.82,
+          -36.6,
+          27.94
+        ]
+      ],
+      "voxels": [
+        [
+          80.0,
+          123.0,
+          4.0
+        ]
+      ],
+      "text": "Genioglossus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-gh5pipll2f",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "oropharynx",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 11,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          4.86,
+          5.03,
+          26.58
+        ]
+      ],
+      "voxels": [
+        [
+          98.0,
+          50.0,
+          4.0
+        ]
+      ],
+      "text": "Oropharynx",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-zt9c3hnz5y",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "superficial-part-of-masseter",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 9,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -43.06,
+          -18.71,
+          39.05
+        ]
+      ],
+      "voxels": [
+        [
+          183.0,
+          91.0,
+          6.0
+        ]
+      ],
+      "text": "Masseter",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-8lvimqxt78",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "medial-pterygoid-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 9,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -28.9,
+          -9.35,
+          38.1
+        ]
+      ],
+      "voxels": [
+        [
+          158.0,
+          75.0,
+          6.0
+        ]
+      ],
+      "text": "Medial pterygoid",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-pd1d0wzy5v",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "mandible",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 9,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -35.19,
+          -9.44,
+          38.35
+        ]
+      ],
+      "voxels": [
+        [
+          169.0,
+          75.0,
+          6.0
+        ]
+      ],
+      "text": "Ramus of mandible",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-d3kg1p36o8",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "lower-first-molar-tooth",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 9,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          35.68,
+          -38.21,
+          36.87
+        ]
+      ],
+      "voxels": [
+        [
+          46.0,
+          127.0,
+          6.0
+        ]
+      ],
+      "text": "Lower first molar, roots",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-zanaeli5ed",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "tongue",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 9,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          7.35,
+          -20.29,
+          37.18
+        ]
+      ],
+      "voxels": [
+        [
+          95.0,
+          95.0,
+          6.0
+        ]
+      ],
+      "text": "Tongue",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-zsmou62p6t",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "medial-pterygoid-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -28.55,
+          -7.79,
+          47.64
+        ]
+      ],
+      "voxels": [
+        [
+          158.0,
+          73.0,
+          8.0
+        ]
+      ],
+      "text": "Medial pterygoid",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-hir8zskcvd",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "superficial-part-of-masseter",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -42.75,
+          -14.86,
+          48.49
+        ]
+      ],
+      "voxels": [
+        [
+          183.0,
+          85.0,
+          8.0
+        ]
+      ],
+      "text": "Masseter",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-9okbumltvo",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "lower-medial-incisor",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          13.53,
+          -62.16,
+          48.35
+        ]
+      ],
+      "voxels": [
+        [
+          86.0,
+          169.0,
+          8.0
+        ]
+      ],
+      "text": "Lower central incisor",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-2u014fz8jk",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "lower-lateral-incisor",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          18.1,
+          -61.52,
+          48.15
+        ]
+      ],
+      "voxels": [
+        [
+          78.0,
+          168.0,
+          8.0
+        ]
+      ],
+      "text": "Lower lateral incisor",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-jmeloc58no",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "lower-canine",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          23.2,
+          -58.01,
+          47.81
+        ]
+      ],
+      "voxels": [
+        [
+          69.0,
+          162.0,
+          8.0
+        ]
+      ],
+      "text": "Lower canine",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-33opivaxog",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "lower-first-premolar",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          28.27,
+          -52.79,
+          47.39
+        ]
+      ],
+      "voxels": [
+        [
+          60.0,
+          153.0,
+          8.0
+        ]
+      ],
+      "text": "Lower first premolar",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-bxkfwfmjcc",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "lower-second-premolar",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          31.6,
+          -45.87,
+          46.97
+        ]
+      ],
+      "voxels": [
+        [
+          54.0,
+          141.0,
+          8.0
+        ]
+      ],
+      "text": "Lower second premolar",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-btufj5i7pu",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "lower-first-molar-tooth",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          34.9,
+          -37.24,
+          46.47
+        ]
+      ],
+      "voxels": [
+        [
+          48.0,
+          126.0,
+          8.0
+        ]
+      ],
+      "text": "Lower first molar",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-tjf7sj5tp4",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "lower-second-molar-tooth",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          37.01,
+          -26.33,
+          45.92
+        ]
+      ],
+      "voxels": [
+        [
+          44.0,
+          107.0,
+          8.0
+        ]
+      ],
+      "text": "Lower second molar",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-9qs1n0ox5y",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "uvula-of-palate",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 7,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          5.59,
+          5.85,
+          45.75
+        ]
+      ],
+      "voxels": [
+        [
+          98.0,
+          50.0,
+          8.0
+        ]
+      ],
+      "text": "Uvula",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-lx632wx33x",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "upper-first-premolar",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -8.5,
+          -57.48,
+          58.61
+        ]
+      ],
+      "voxels": [
+        [
+          125.0,
+          161.0,
+          10.0
+        ]
+      ],
+      "text": "Upper first premolar",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-x43mskul3p",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "upper-second-premolar",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -12.03,
+          -51.24,
+          58.48
+        ]
+      ],
+      "voxels": [
+        [
+          131.0,
+          150.0,
+          10.0
+        ]
+      ],
+      "text": "Upper second premolar",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-l3x87be2md",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "upper-first-molar-tooth",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -14.44,
+          -43.83,
+          58.26
+        ]
+      ],
+      "voxels": [
+        [
+          135.0,
+          137.0,
+          10.0
+        ]
+      ],
+      "text": "Upper first molar",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-60rqzkpnxy",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "upper-second-molar-tooth",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -18.6,
+          -34.15,
+          58.0
+        ]
+      ],
+      "voxels": [
+        [
+          142.0,
+          120.0,
+          10.0
+        ]
+      ],
+      "text": "Upper second molar",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-5gewfyaozl",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "superficial-part-of-masseter",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -39.99,
+          -21.29,
+          58.27
+        ]
+      ],
+      "voxels": [
+        [
+          179.0,
+          97.0,
+          10.0
+        ]
+      ],
+      "text": "Masseter",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-oeq75rhx6u",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "medial-pterygoid-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -26.49,
+          -5.64,
+          57.09
+        ]
+      ],
+      "voxels": [
+        [
+          155.0,
+          70.0,
+          10.0
+        ]
+      ],
+      "text": "Medial pterygoid",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-tcd2gnn2kx",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "parotid-gland",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -53.57,
+          5.43,
+          57.65
+        ]
+      ],
+      "voxels": [
+        [
+          202.0,
+          50.0,
+          10.0
+        ]
+      ],
+      "text": "Parotid gland",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-4in9s918vg",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "mandible",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          51.3,
+          -0.54,
+          53.89
+        ]
+      ],
+      "voxels": [
+        [
+          19.0,
+          63.0,
+          10.0
+        ]
+      ],
+      "text": "Ramus of mandible",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-0up2588oa7",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "tongue",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          8.35,
+          -36.64,
+          57.08
+        ]
+      ],
+      "voxels": [
+        [
+          95.0,
+          125.0,
+          10.0
+        ]
+      ],
+      "text": "Tongue",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-0jtqu760yj",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "soft-palate",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          5.95,
+          6.84,
+          55.31
+        ]
+      ],
+      "voxels": [
+        [
+          98.0,
+          49.0,
+          10.0
+        ]
+      ],
+      "text": "Soft palate",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-3atgkwxxiu",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "upper-medial-incisor",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          8.06,
+          -67.15,
+          68.01
+        ]
+      ],
+      "voxels": [
+        [
+          97.0,
+          179.0,
+          12.0
+        ]
+      ],
+      "text": "Upper central incisor",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-33nxyoutex",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "maxilla",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -16.67,
+          -23.99,
+          67.11
+        ]
+      ],
+      "voxels": [
+        [
+          139.0,
+          103.0,
+          12.0
+        ]
+      ],
+      "text": "Maxilla",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-huspxrnb72",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "upper-medial-incisor",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          17.2,
+          -65.88,
+          67.61
+        ]
+      ],
+      "voxels": [
+        [
+          81.0,
+          177.0,
+          12.0
+        ]
+      ],
+      "text": "Upper central incisor",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-oh4djv6tm0",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "upper-lateral-incisor",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          22.89,
+          -63.51,
+          67.29
+        ]
+      ],
+      "voxels": [
+        [
+          71.0,
+          173.0,
+          12.0
+        ]
+      ],
+      "text": "Upper lateral incisor",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-p4phuxcoj1",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "upper-canine",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          27.97,
+          -58.85,
+          66.89
+        ]
+      ],
+      "voxels": [
+        [
+          62.0,
+          165.0,
+          12.0
+        ]
+      ],
+      "text": "Upper canine",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-hhpess9i18",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "upper-first-premolar",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          30.14,
+          -51.38,
+          66.49
+        ]
+      ],
+      "voxels": [
+        [
+          58.0,
+          152.0,
+          12.0
+        ]
+      ],
+      "text": "Upper first premolar",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-bbgay5n7qj",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "upper-second-premolar",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          32.32,
+          -44.48,
+          66.11
+        ]
+      ],
+      "voxels": [
+        [
+          54.0,
+          140.0,
+          12.0
+        ]
+      ],
+      "text": "Upper second premolar",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-nqm2d51pov",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "upper-first-molar-tooth",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          32.2,
+          -36.47,
+          65.77
+        ]
+      ],
+      "voxels": [
+        [
+          54.0,
+          126.0,
+          12.0
+        ]
+      ],
+      "text": "Upper first molar",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-ob9or6qrbi",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "upper-second-molar-tooth",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          33.18,
+          -26.15,
+          65.29
+        ]
+      ],
+      "voxels": [
+        [
+          52.0,
+          108.0,
+          12.0
+        ]
+      ],
+      "text": "Upper second molar",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-4uakmnrxtp",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "medial-pterygoid-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          37.93,
+          -0.32,
+          64.01
+        ]
+      ],
+      "voxels": [
+        [
+          43.0,
+          63.0,
+          12.0
+        ]
+      ],
+      "text": "Medial pterygoid",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-u7m5q4gfy1",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "soft-palate",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          6.55,
+          -7.63,
+          65.52
+        ]
+      ],
+      "voxels": [
+        [
+          98.0,
+          75.0,
+          12.0
+        ]
+      ],
+      "text": "Soft palate",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-5stk4q0vn9",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "maxillary-sinus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 1,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -14.84,
+          -43.6,
+          77.5
+        ]
+      ],
+      "voxels": [
+        [
+          137.0,
+          138.0,
+          14.0
+        ]
+      ],
+      "text": "Maxillary sinus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-2imc8ofigb",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "maxillary-sinus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 1,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          -17.95,
+          -27.61,
+          76.93
+        ]
+      ],
+      "voxels": [
+        [
+          142.0,
+          110.0,
+          14.0
+        ]
+      ],
+      "text": "Fluid or a cyst in the maxillary sinus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-h4ukzdwpyn",
+      "case": "dental-mri-ax-ts-s0397",
+      "series": "mri",
+      "concept": "maxillary-sinus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 1,
+      "view": {
+        "normal": [
+          -0.0383,
+          -0.0427,
+          -0.9984
+        ],
+        "up": [
+          0.0157,
+          -0.999,
+          0.0422
+        ]
+      },
+      "points": [
+        [
+          33.54,
+          -25.17,
+          74.85
+        ]
+      ],
+      "voxels": [
+        [
+          52.0,
+          107.0,
+          14.0
+        ]
+      ],
+      "text": "Maxillary sinus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    }
+  ]
+}

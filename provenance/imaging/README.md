@@ -598,6 +598,15 @@ and the three places labelled as calcium outside the coronary arteries (s0532): 
 **Limits:** on s0532 the far circumflex and the last part of the right coronary cannot be followed. s0877 stops just above the left
 main origin. Scoring scans use 3 mm slices, so these are for learning the anatomy, not for working out a score.
 
+### Heart MRI (23 December 2026)
+
+| Case | Source | Scan |
+| --- | --- | --- |
+| `heart-mri-ax-ts-s0434` | TotalSegmentator MRI v3.0.0 | axial, blood bright, 53 F, 1.67 x 1.67 x 12 mm |
+| `heart-mri-cor-ts-s0505` | TotalSegmentator MRI v3.0.0 | three planes, vessels bright, 62 F, 1.1 x 1.1 x 1.2 mm |
+
+The 39 adult "mri heart" studies were compared. Not used: s0453 (fluid round the lungs and heart), s0466 (black-blood), s0471 (larger aorta).
+
 ## Dental imaging (15 December 2026)
 
 The owner approved these downloads on 15 December 2026. Originals are in `local/sources/dental/` (outside Git). No MRI, by request.
@@ -636,6 +645,11 @@ the two sets are not independent.
 - The CT is 8 cm wide: teeth 47 and 48 touch the edge, and the lowest root tips and the jaw's lower border are cut off.
 - Cone-beam CT values are not true Hounsfield units.
 - The CT came from a Hugging Face mirror and was not compared with the Zenodo copy.
+
+### Dental MRI (23 December 2026)
+
+`dental-mri-ax-ts-s0397` (TotalSegmentator MRI v3.0.0): axial, fat bright, 54 M, cropped to the jaws from the neck scan of the same person. Not used: s0116
+("mri jaw", mass behind the nose), s0135 (movement), s0129 (possible tongue mass).
 
 ## Neck imaging
 
@@ -731,6 +745,11 @@ On s1407 the right maxillary sinus and part of the nose are filled; the cause is
 | `pelvis-xr-ap-female-1` | Wikimedia Commons, Nevit Dilmen (CC BY-SA 3.0, attribution required) | [Medical X-Ray imaging SAL07 nevit.jpg](https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_SAL07_nevit.jpg). Commons lists it as a female pelvis; the page gives no age or sex |
 
 The image files stay in the git-ignored `local/` folder.
+
+### Male pelvis, coronal MRI (23 December 2026)
+
+`pelvis-mri-male-cor-ts-s0210` (TotalSegmentator MRI v3.0.0): coronal, fat bright, 51 M, whole pelvis and both hips, 0.99 x 0.99 x 6 mm. Not used: s0212 and s0269
+(middle of the pelvis only), s0200 (irregular lower rectum and prostate), s0668 (very full bladder).
 
 ## Pituitary fossa imaging
 

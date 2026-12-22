@@ -227,8 +227,8 @@
       "publication_status": "preview-only"
     },
     {
-      "id": "rl-model-shoulder-right",
-      "title": "Rad-Lad right shoulder regional model (GLB)",
+      "id": "rl-model-shoulder",
+      "title": "Rad-Lad shoulder regional model (GLB)",
       "type": "derived-3d-model",
       "role": "derived",
       "distributed": true,
@@ -245,26 +245,26 @@
       "permissions": { "commercial": "yes", "redistribution": "yes", "adaptation": "yes" },
       "obligations": ["Attribution", "ShareAlike (this file and any adaptation stay CC BY-SA 4.0)", "Indicate changes"],
       "modifications": [
-        "Selected 191 structures for the right shoulder (scripts/blender/configs/shoulder.json): right-sided structures intersecting the shoulder box whose centre also lies in the shoulder zone, plus named midline/side-named structures (sternum, brachiocephalic trunk, right subclavian and brachiocephalic vessels, superior lobe of right lung) and latissimus dorsi and the long heads of biceps and triceps",
+        "Selected 379 structures (both sides) for the shoulder (scripts/blender/configs/shoulder.json): structures intersecting the shoulder box whose centre also lies in the shoulder zone, plus named midline/side-named structures (sternum, brachiocephalic trunk, subclavian and brachiocephalic vessels, superior lobes of the lungs) and latissimus dorsi and the long heads of biceps and triceps",
         "Excluded intercostal muscles, intertransverse ligaments and laryngeal/pharyngeal structures to keep the model to the shoulder and its size down",
         "Modifiers evaluated (subdivision capped at level 1; curve resolution reduced) and world transforms baked",
         "Original materials replaced with simple tissue colours",
         "Exported to GLB (Y-up); no geometric editing"
       ],
-      "evidence": ["provenance/derived/shoulder-right.json", "scripts/blender/extract_region.py"],
-      "files": [{ "path": "assets/models/regions/shoulder-right.glb", "sha256": "SEE_SIDECAR" }],
+      "evidence": ["provenance/derived/shoulder.json", "scripts/blender/extract_region.py"],
+      "files": [{ "path": "assets/models/regions/shoulder.glb", "sha256": "SEE_SIDECAR" }],
       "derived_from": ["src-zanatomy-template", "src-bodyparts3d"],
       "verification": {
         "status": "Under review",
         "date": "2026-12-06",
         "reviewer": null,
-        "notes": "No restricted (Dundee inner ear / Cowley kidney) structures in selection. Anatomy, laterality and naming review pending. Concept and instance records generated 2026-12-06 (191, unreviewed)."
+        "notes": "No restricted (Dundee inner ear / Cowley kidney) structures in selection. Anatomy, laterality and naming review pending. Concept and instance records generated 2026-12-06 for the right side and 2026-12-23 for the left (379, unreviewed)."
       },
       "publication_status": "preview-only"
     },
     {
-      "id": "rl-model-ankle-left",
-      "title": "Rad-Lad left ankle and foot regional model (GLB)",
+      "id": "rl-model-ankle",
+      "title": "Rad-Lad ankle and foot regional model (GLB)",
       "type": "derived-3d-model",
       "role": "derived",
       "distributed": true,
@@ -289,18 +289,18 @@
         "Indicate changes"
       ],
       "modifications": [
-        "Selected 177 structures for the left ankle and foot (scripts/blender/configs/ankle.json): left-sided structures whose centre lies in the ankle-and-foot box (distal leg to toes), plus the tibia, fibula and the leg muscles whose tendons cross the ankle, taken whole by name",
+        "Selected 378 structures (both sides) for the ankle and foot (scripts/blender/configs/ankle.json): structures whose centre lies in the ankle-and-foot box (distal leg to toes), plus the tibia, fibula and the leg muscles whose tendons cross the ankle, taken whole by name",
         "Modifiers evaluated (subdivision capped at level 1; curve resolution reduced) and world transforms baked",
         "Original materials replaced with simple tissue colours",
         "Exported to GLB (Y-up); no geometric editing"
       ],
       "evidence": [
-        "provenance/derived/ankle-left.json",
+        "provenance/derived/ankle.json",
         "scripts/blender/extract_region.py"
       ],
       "files": [
         {
-          "path": "assets/models/regions/ankle-left.glb",
+          "path": "assets/models/regions/ankle.glb",
           "sha256": "SEE_SIDECAR"
         }
       ],
@@ -312,7 +312,7 @@
         "status": "Under review",
         "date": "2026-12-09",
         "reviewer": null,
-        "notes": "No restricted (Dundee inner ear / Cowley kidney) structures in selection. Anatomy, laterality and naming review pending. Left side chosen to match the left-ankle MRI cases."
+        "notes": "No restricted (Dundee inner ear / Cowley kidney) structures in selection. Anatomy, laterality and naming review pending. Right side added 2026-12-23."
       },
       "publication_status": "preview-only"
     },
@@ -643,8 +643,8 @@
       "publication_status": "preview-only"
     },
     {
-      "id": "rl-model-knee-right",
-      "title": "Rad-Lad right knee regional model (GLB)",
+      "id": "rl-model-knee",
+      "title": "Rad-Lad knee regional model (GLB)",
       "type": "derived-3d-model",
       "role": "derived",
       "distributed": true,
@@ -669,18 +669,18 @@
         "Indicate changes"
       ],
       "modifications": [
-        "Selected 71 structures for the right knee (scripts/blender/configs/knee.json): femur, tibia, fibula, patella, menisci, cruciate and collateral ligaments, knee capsule, popliteal vessels, popliteus, gastrocnemius heads and the thigh muscles that cross the knee taken by name, plus right-sided ligaments, bursae, vessels and nerves whose centre lies in the knee box",
+        "Selected 156 structures (both sides) for the knee (scripts/blender/configs/knee.json): femur, tibia, fibula, patella, menisci, cruciate and collateral ligaments, knee capsule, popliteal vessels, popliteus, gastrocnemius heads and the thigh muscles that cross the knee taken by name, plus ligaments, bursae, vessels and nerves whose centre lies in the knee box",
         "Modifiers evaluated (subdivision capped at level 1; curve resolution reduced) and world transforms baked",
         "Original materials replaced with simple tissue colours",
         "Exported to GLB (Y-up); no geometric editing"
       ],
       "evidence": [
-        "provenance/derived/knee-right.json",
+        "provenance/derived/knee.json",
         "scripts/blender/extract_region.py"
       ],
       "files": [
         {
-          "path": "assets/models/regions/knee-right.glb",
+          "path": "assets/models/regions/knee.glb",
           "sha256": "SEE_SIDECAR"
         }
       ],
@@ -692,7 +692,7 @@
         "status": "Under review",
         "date": "2026-12-12",
         "reviewer": null,
-        "notes": "No restricted (Dundee inner ear / Cowley kidney) structures in selection. Anatomy, laterality and naming review pending. Right side only, to match the right-knee MRI cases."
+        "notes": "No restricted (Dundee inner ear / Cowley kidney) structures in selection. Anatomy, laterality and naming review pending. Left side added 2026-12-23."
       },
       "publication_status": "preview-only"
     },

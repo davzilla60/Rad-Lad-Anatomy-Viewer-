@@ -789,6 +789,19 @@ The lumbar spine, shoulder, elbow, hip, knee, ankle and foot had models but no g
 - **Gaps:** no X-ray. The source has almost no coloured outlines below the knee, so these scans rely on point labels.
 - All labels are AI drafts and have not been checked by a radiologist.
 
+## Step 46: solid cuts, missing scans, both sides (23 December 2026)
+
+- **Solid cuts:** cut muscles, bones and vessels now show a filled face with a thin dark edge, instead of a hollow or speckled one. `src/viewer/cut-outline.ts` traces the outline where the plane meets each structure and closes small gaps in the mesh. Tendon sheaths, bursae and joint capsules stay open, since they are hollow. Head and neck bones keep the earlier fill.
+- **Heart MRI:** `heart-mri-ax-ts-s0434` (cross-sections, blood bright, 53 F, 41 labels) and `heart-mri-cor-ts-s0505` (three planes, vessels bright, 62 F, 37 labels). Neither is a moving scan and the standard cardiac views are not included.
+- **Dental MRI:** `dental-mri-ax-ts-s0397` (54 M, 51 labels), the same person as the neck MRI, cut to the jaws. The right maxillary sinus holds fluid or a cyst.
+- **Male pelvis coronal MRI:** `pelvis-mri-male-cor-ts-s0210` (51 M, 66 labels), so the male pelvis now has MRI in three planes.
+- **Both sides:** the shoulder (379 structures), knee (156) and ankle/foot (378) models now have a right and a left. They replace the one-sided `shoulder-right`, `knee-right` and `ankle-left` files. The ankle and foot now open on the right side.
+- **Right / Left switch:** at the top of the side panel, in every region that shows one side at a time.
+- **Fixed:** on the left side of the hip, elbow, thigh, lower leg and similar regions, views named "outer side" showed the inner side, and front-to-back cuts missed the limb. The left now mirrors the right (`src/viewer/side-view.ts`).
+- **Atlas naming:** three structures have no side letter in the atlas (right common plantar digital branches of the medial plantar nerve; left iliocostalis colli; left intra-articular ligament of the head of the rib). The `side_in_name` config option gives them, and the left- and right-named great vessels, their side.
+- **Still missing:** X-rays for the heart, cervical spine, thigh and lower leg.
+- All labels are AI drafts and have not been checked by a radiologist.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

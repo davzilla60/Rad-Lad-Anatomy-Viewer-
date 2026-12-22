@@ -442,6 +442,10 @@ def main():
         new["source_object"] = src_name
         new["source_type"] = obj.type
         new["laterality"] = {"l": "left", "r": "right"}.get(side.group(1)) if side else "midline_or_unsided"
+        # "side_in_name": structures whose side is in the name, not a suffix ("Left subclavian artery"), shown with that side only.
+        for want, pattern in cfg.get("side_in_name", {}).items():
+            if not side and re.search(pattern, src_name):
+                new["laterality"] = want
         new["tissue"] = tissues[0]
         tris = sum(len(p.vertices) - 2 for p in mesh.polygons)
         records.append({

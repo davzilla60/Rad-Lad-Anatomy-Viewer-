@@ -3,6 +3,7 @@
 import * as THREE from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { turnOutwards } from "./winding";
+import { buildCutMesh, cutOutline, outlineFan, type CutMesh } from "./cut-outline";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { placeLabels } from "../ui/label-layout";
 import type { PlaneName, ViewName } from "../core/types";
@@ -22,8 +23,10 @@ interface NodeEntry {
   meshes: THREE.Mesh[];
   baseColours: THREE.Color[][];
   caps: THREE.Mesh[];
-  /** Bones only: true cut surfaces (see addBoneCut). */
-  cuts: BoneCut[];
+  /** Order of the solid cut fill (see SolidCut); 0 for hollow structures and sheets, which are not filled. */
+  solid: number;
+  /** Made the first time the structure is cut. */
+  cut: SolidCut | null;
   opacity: number;
   visible: boolean;
 }
@@ -66,7 +69,7 @@ export class AnatomyViewer {
   private raf = 0;
   private resizeObs: ResizeObserver;
   private bounds = new THREE.Box3();
-  /** Flat faces of cut bones; kept out of the model so they never count towards its size. */
+  /** Flat faces of cut structures; kept out of the model so they never count towards its size. */
   private cutFaces = new THREE.Group();
   highlightColour = new THREE.Color("#72da7a");
   hoverColour = new THREE.Color("#b8f0bc");
@@ -147,7 +150,7 @@ export class AnatomyViewer {
         }
       });
     }
-    for (const n of this.nodes.values()) for (const c of n.cuts) (c.face.material as THREE.Material).dispose();
+    for (const n of this.nodes.values()) n.cut?.dispose();
     this.cutFaces.clear();
     this.model = null;
     this.nodes.clear();
@@ -175,7 +178,6 @@ export class AnatomyViewer {
       turnOutwards(meshes.map((m) => m.geometry));
       const baseColours: THREE.Color[][] = [];
       const caps: THREE.Mesh[] = [];
-      const cuts: BoneCut[] = [];
       for (const m of meshes) {
         // Own material per mesh so highlight/opacity/clipping are independent.
         const mats = (Array.isArray(m.material) ? m.material : [m.material]).map((mat) => {
@@ -196,13 +198,8 @@ export class AnatomyViewer {
         cap.raycast = () => {};
         m.add(cap);
         caps.push(cap);
-        if (mats[0].name === BONE_MATERIAL) {
-          const cut = addBoneCut(m, mats[0].color, cutOrder++);
-          this.cutFaces.add(cut.face);
-          cuts.push(cut);
-        }
       }
-      this.nodes.set(key, { root: child, meshes, baseColours, caps, cuts, opacity: 1, visible: true });
+      this.nodes.set(key, { root: child, meshes, baseColours, caps, solid: solidOrder(this.mats(meshes[0])[0]?.name, key, cutOrder++), cut: null, opacity: 1, visible: true });
     }
     this.model.updateMatrixWorld(true);
     this.bounds.setFromObject(this.model);
@@ -270,6 +267,7 @@ export class AnatomyViewer {
         mat.color.copy(tint ? base.clone().lerp(tint, this.highlight.has(name) ? 0.75 : 0.45) : base);
         mat.emissive.set(tint && this.highlight.has(name) ? 0x1d4a20 : 0x000000);
       }));
+      this.colourCut(n);
     }
     this.invalidate();
   }
@@ -403,18 +401,22 @@ export class AnatomyViewer {
     this.invalidate();
   }
 
-  /** Lay each bone's filled face on the cutting plane. See-through bones keep the plain back-face fill. */
+  /** Fill the cut face of each solid structure. See-through structures keep the plain back-face fill. */
   private placeCuts(n: NodeEntry) {
     const plane = this.clipPlane;
-    for (const c of n.cuts) {
-      const on = !!plane && this.sectionFill && this.solidBones && n.visible && n.opacity >= 0.999 && plane.intersectsBox(c.box);
-      for (const o of c.count) { o.visible = on; (o.material as THREE.Material).clippingPlanes = plane ? [plane] : []; }
-      c.face.visible = on;
-      if (!on || !plane) continue;
-      plane.projectPoint(c.box.getCenter(new THREE.Vector3()), c.face.position);
-      c.face.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), plane.normal);
-      c.face.scale.setScalar(c.box.getSize(new THREE.Vector3()).length() * 1.1);
+    const kept = this.solidBones || this.mats(n.meshes[0])[0]?.name !== BONE_MATERIAL;
+    const on = !!plane && this.sectionFill && n.solid > 0 && kept && n.visible && n.opacity >= 0.999;
+    if (on && !n.cut) {
+      n.cut = new SolidCut(n.meshes, n.solid);
+      this.cutFaces.add(n.cut.group);
     }
+    if (!n.cut) return;
+    n.cut.place(on ? plane : null, this.bounds);
+    this.colourCut(n);
+  }
+
+  private colourCut(n: NodeEntry) {
+    if (n.cut?.group.visible) n.cut.setColour(this.mats(n.meshes[n.cut.part])[0].color);
   }
 
   /** Nodes whose surface actually crosses the cutting plane (vertices on both sides). */
@@ -579,35 +581,99 @@ export class AnatomyViewer {
   screenshot(): string { this.renderer.render(this.scene, this.camera); return this.renderer.domElement.toDataURL("image/png"); }
 }
 
-/**
- * A bone's cut surface. Muscle attachments are sunk into the bones in the source atlas, so with the back-face fill
- * alone they show through a cut bone as patches. Here the bone's back and front faces are counted in the stencil
- * buffer, and a flat face on the cutting plane is drawn only where the count says the plane is inside the bone.
- */
-interface BoneCut { count: THREE.Mesh[]; face: THREE.Mesh; box: THREE.Box3 }
-
 const BONE_MATERIAL = "RL_Bone";
+/** Solid tissue, filled where it is cut. Hollow organs, air spaces, heart chambers, lungs, brain parts and sheets are not. */
+const SOLID = /^RL_(Bone|Muscle|Tendon|Ligament|Cartilage|Artery|Vein|Nerve\w*|Tooth|Tongue|Prostate|SeminalGland|Testis|Erectile2?|SalivaryGland|LymphNode|Liver|Spleen|Pancreas|Suprarenal|Thymus)$/;
 
-function addBoneCut(m: THREE.Mesh, colour: THREE.Color, order: number): BoneCut {
-  const count = ([[THREE.BackSide, THREE.IncrementWrapStencilOp], [THREE.FrontSide, THREE.DecrementWrapStencilOp]] as const).map(([side, op]) => {
-    const o = new THREE.Mesh(m.geometry, new THREE.MeshBasicMaterial({
-      side, colorWrite: false, depthWrite: false, stencilWrite: true, stencilFunc: THREE.AlwaysStencilFunc,
-      stencilFail: op, stencilZFail: op, stencilZPass: op,
+/** Hollow structures that share a material with solid ones. */
+const HOLLOW = /sheath|bursa|capsule/i;
+
+/**
+ * Drawing order of the fills, which all lie on the same plane. The atlas sinks muscle attachments into the bones and
+ * runs vessels and nerves through muscles, so bone goes over muscle, and vessels and nerves go over both.
+ */
+function solidOrder(material: string | undefined, name: string, index: number): number {
+  if (!material || !SOLID.test(material) || HOLLOW.test(name)) return 0;
+  const layer = /Nerve/.test(material) ? 6 : /Artery/.test(material) ? 5 : /Vein/.test(material) ? 4 : /Bone|Tooth/.test(material) ? 3 : /Cartilage/.test(material) ? 2 : 1;
+  return layer * 10000 + index;
+}
+
+/**
+ * A structure's cut surface. The outline of the cut is traced on the plane, turned into a fan of triangles, and the
+ * fan's back and front faces are counted in the stencil buffer; a flat face is then drawn only where the count says
+ * the plane is inside the structure.
+ */
+class SolidCut {
+  readonly group = new THREE.Group();
+  /** The structure's piece that makes up most of the cut. */
+  part = 0;
+  private mesh: CutMesh;
+  private box = new THREE.Box3();
+  private fan = new THREE.BufferGeometry();
+  private face: THREE.Mesh<THREE.PlaneGeometry, THREE.MeshBasicMaterial>;
+  /** Thin dark edge, so that neighbouring muscles can be told apart. */
+  private edge = new THREE.LineSegments(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ depthWrite: false }));
+
+  constructor(meshes: THREE.Mesh[], order: number) {
+    const v = new THREE.Vector3();
+    this.mesh = buildCutMesh(meshes.map((m) => {
+      const p = m.geometry.getAttribute("position");
+      const positions = new Float32Array(p.count * 3);
+      for (let i = 0; i < p.count; i++) v.fromBufferAttribute(p, i).applyMatrix4(m.matrixWorld).toArray(positions, i * 3);
+      const ix = m.geometry.getIndex();
+      return { positions, index: ix ? ix.array : Uint32Array.from({ length: p.count }, (_, i) => i) };
     }));
-    o.renderOrder = order;
-    o.visible = false;
-    o.raycast = () => {};
-    m.add(o);
-    return o;
-  });
-  const face = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({
-    color: colour.clone().multiplyScalar(0.72), side: THREE.DoubleSide, stencilWrite: true, stencilRef: 0,
-    stencilFunc: THREE.NotEqualStencilFunc, stencilFail: THREE.ZeroStencilOp, stencilZFail: THREE.ZeroStencilOp, stencilZPass: THREE.ZeroStencilOp,
-  }));
-  face.renderOrder = order + 0.5;
-  face.visible = false;
-  face.onAfterRender = (renderer) => renderer.clearStencil();
-  return { count, face, box: new THREE.Box3().setFromObject(m) };
+    this.box.setFromArray(this.mesh.pos);
+    for (const [side, op] of [[THREE.BackSide, THREE.IncrementWrapStencilOp], [THREE.FrontSide, THREE.DecrementWrapStencilOp]] as const) {
+      const o = new THREE.Mesh(this.fan, new THREE.MeshBasicMaterial({
+        side, colorWrite: false, depthWrite: false, stencilWrite: true, stencilFunc: THREE.AlwaysStencilFunc,
+        stencilFail: op, stencilZFail: op, stencilZPass: op,
+      }));
+      o.renderOrder = order;
+      o.frustumCulled = false;
+      this.group.add(o);
+    }
+    // Every face is laid out the same way over the whole model, so overlapping fills get equal depths and the
+    // drawing order decides, without flicker. It also sets the stencil back to zero for the next structure.
+    this.face = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({
+      side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1, stencilWrite: true, stencilRef: 0, stencilFunc: THREE.NotEqualStencilFunc,
+      stencilFail: THREE.ZeroStencilOp, stencilZFail: THREE.ZeroStencilOp, stencilZPass: THREE.ZeroStencilOp,
+    }));
+    this.face.renderOrder = order + 0.5;
+    this.face.frustumCulled = false;
+    // Drawn straight after its own face and without depth, so a later fill lying over this one also covers its edge.
+    this.edge.renderOrder = order + 0.6;
+    this.edge.frustumCulled = false;
+    this.group.add(this.face, this.edge);
+    this.group.visible = false;
+  }
+
+  place(plane: THREE.Plane | null, model: THREE.Box3) {
+    const { x, y, z } = plane?.normal ?? new THREE.Vector3();
+    const cut = plane && plane.intersectsBox(this.box) ? cutOutline(this.mesh, [x, y, z], plane.constant) : null;
+    this.group.visible = !!cut;
+    if (!cut || !plane) return;
+    this.part = cut.part;
+    this.fan.dispose();
+    this.fan.setAttribute("position", new THREE.BufferAttribute(outlineFan(cut.segments), 3));
+    this.edge.geometry.dispose();
+    this.edge.geometry.setAttribute("position", new THREE.BufferAttribute(cut.segments.subarray(0, cut.traced), 3));
+    plane.projectPoint(model.getCenter(new THREE.Vector3()), this.face.position);
+    this.face.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), plane.normal);
+    this.face.scale.setScalar(model.getSize(new THREE.Vector3()).length() * 1.1);
+  }
+
+  setColour(c: THREE.Color) {
+    this.face.material.color.copy(c).multiplyScalar(0.72);
+    this.edge.material.color.copy(c).multiplyScalar(0.3);
+  }
+
+  dispose() {
+    this.fan.dispose();
+    this.face.geometry.dispose();
+    this.edge.geometry.dispose();
+    for (const o of this.group.children) ((o as THREE.Mesh).material as THREE.Material).dispose();
+  }
 }
 
 /** Hosts that cannot serve .glb receive the binary as {"glb_base64": "..."} JSON (see scripts/package-static.mjs). */
