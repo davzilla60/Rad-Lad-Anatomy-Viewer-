@@ -1,0 +1,3413 @@
+{
+  "asset_output": "assets/models/regions/lower-leg.glb",
+  "config_id": "lower-leg",
+  "config": {
+    "id": "lower-leg",
+    "description": "Lower leg (tibia and fibula) regional asset, both sides. Everything is taken by name: the tibia and fibula with the bones they meet, the muscles of the front, outer and back compartments, the interosseous membrane, septa and deep fascia, the ligaments of the knee and ankle that attach to the two bones, and the leg's arteries, veins, nerves and lymph nodes. Structures that run on into the thigh are cut above the knee.",
+    "side": "both",
+    "bbox_min": [
+      -0.25,
+      -0.15,
+      0
+    ],
+    "bbox_max": [
+      0.25,
+      0.2,
+      0.6
+    ],
+    "center_min": [
+      9,
+      9,
+      9
+    ],
+    "center_max": [
+      9.1,
+      9.1,
+      9.1
+    ],
+    "include_collections": [
+      "1: Skeletal system",
+      "3: Joints",
+      "4: Muscular system",
+      "5: Cardiovascular system",
+      "7: Nervous system & Sense organs"
+    ],
+    "include_name_regex": "^(Tibia|Fibula|Femur|Patella|Talus|Calcaneus|Navicular bone|Cuboid bone|(Medial|Intermediate|Lateral) cuneiform bone|(First|Second|Third|Fourth|Fifth) metatarsal bone|(Tibialis (anterior|posterior)|Fibularis (longus|brevis|tertius)|Soleus|Plantaris|Popliteus) muscle|(Extensor|Flexor) (digitorum|hallucis) longus|(Medial|Lateral) head of gastrocnemius|Calcaneal tendon|Interosseous membrane of leg|(Anterior|Posterior|Transverse) intermuscular septum of leg|Crural fascia|Superior extensor retinaculum of ankle|Articular capsule of superior tibiofibular joint|(Anterior|Posterior) tibiofibular ligament|(Anterior|Posterior) talofibular ligament|Calcaneofibular ligament|Fibular collateral ligament|(Superficial|Deep) part of tibial collateral ligament|(Medial|Lateral) meniscus|Anserine bursa|\\((Anterior tibial|Fibular|Posterior tibial) node\\)|(Popliteal|Anterior tibial|Posterior tibial|Fibular) artery|(Popliteal|Great saphenous|Small saphenous) vein|(Anterior tibial|Posterior tibial|Fibular) veins|(Tibial|Common fibular|Deep fibular|Superficial fibular|Saphenous|Sural) nerve|(Medial|Lateral) sural cutaneous nerve|Sural communicating branch of common fibular nerve|(Sartorius|Gracilis|Semitendinosus) muscle)\\.[lr]$",
+    "exclude_collections_any": [
+      "Upper limb"
+    ],
+    "exclude_name_regex": "(?i)(hairs|nail plate)",
+    "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+    "max_subsurf_level": 1,
+    "output": "assets/models/regions/lower-leg.glb",
+    "trim": {
+      "name_regex": "^(Femur|Popliteal (artery|vein)|(Great|Small) saphenous vein|Saphenous nerve|Tibial nerve|Common fibular nerve|Medial sural cutaneous nerve|(Sartorius|Gracilis|Semitendinosus) muscle)\\.[lr]$",
+      "z_max": 0.52
+    }
+  },
+  "source_file": "Startup.blend",
+  "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+  "blender_version": "5.3.0",
+  "output_sha256": "c642352943eef5b41ef8fec4021469527511f0bbf3b4753c136aabc74c60e3c9",
+  "output_bytes": 4854672,
+  "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
+  "excluded_restricted_matches": [],
+  "node_count": 146,
+  "triangles_total": 248362,
+  "nodes": [
+    {
+      "node": "(Anterior tibial node).l",
+      "source_object": "(Anterior tibial node).l",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Left lower limb",
+        "Lymphoid system"
+      ],
+      "source_materials": [
+        "Lymph-4"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "left",
+      "vertices": 86,
+      "triangles": 168
+    },
+    {
+      "node": "(Anterior tibial node).r",
+      "source_object": "(Anterior tibial node).r",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Lymphoid system",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Lymph-4"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "right",
+      "vertices": 86,
+      "triangles": 168
+    },
+    {
+      "node": "(Fibular node).l",
+      "source_object": "(Fibular node).l",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Lymph-7"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "left",
+      "vertices": 86,
+      "triangles": 168
+    },
+    {
+      "node": "(Fibular node).r",
+      "source_object": "(Fibular node).r",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Lymph-7"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "right",
+      "vertices": 86,
+      "triangles": 168
+    },
+    {
+      "node": "(Posterior tibial node).l",
+      "source_object": "(Posterior tibial node).l",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Left lower limb",
+        "Lymphoid system"
+      ],
+      "source_materials": [
+        "Lymph-1"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "left",
+      "vertices": 86,
+      "triangles": 168
+    },
+    {
+      "node": "(Posterior tibial node).r",
+      "source_object": "(Posterior tibial node).r",
+      "source_type": "MESH",
+      "source_collections": [
+        "6: Lymphoid organs",
+        "Lymphoid system",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Lymph-1"
+      ],
+      "tissues": [
+        "LymphNode"
+      ],
+      "laterality": "right",
+      "vertices": 86,
+      "triangles": 168
+    },
+    {
+      "node": "Anserine bursa.l",
+      "source_object": "Anserine bursa.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Bursae",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Bursa"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "left",
+      "vertices": 610,
+      "triangles": 1216
+    },
+    {
+      "node": "Anserine bursa.r",
+      "source_object": "Anserine bursa.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Bursae",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bursa"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "right",
+      "vertices": 610,
+      "triangles": 1216
+    },
+    {
+      "node": "Anterior intermuscular septum of leg.l",
+      "source_object": "Anterior intermuscular septum of leg.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Fascia",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "left",
+      "vertices": 147,
+      "triangles": 208
+    },
+    {
+      "node": "Anterior intermuscular septum of leg.r",
+      "source_object": "Anterior intermuscular septum of leg.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Fascia",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "right",
+      "vertices": 147,
+      "triangles": 208
+    },
+    {
+      "node": "Anterior talofibular ligament.l",
+      "source_object": "Anterior talofibular ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Lateral collateral ligament",
+        "Left foot",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 18,
+      "triangles": 32
+    },
+    {
+      "node": "Anterior talofibular ligament.r",
+      "source_object": "Anterior talofibular ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Lateral collateral ligament",
+        "Right foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 18,
+      "triangles": 32
+    },
+    {
+      "node": "Anterior tibial artery.l",
+      "source_object": "Anterior tibial artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left foot",
+        "Left lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 366,
+      "triangles": 720
+    },
+    {
+      "node": "Anterior tibial artery.r",
+      "source_object": "Anterior tibial artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right foot",
+        "Right lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 366,
+      "triangles": 720
+    },
+    {
+      "node": "Anterior tibial veins.l",
+      "source_object": "Anterior tibial veins.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 390,
+      "triangles": 768
+    },
+    {
+      "node": "Anterior tibial veins.r",
+      "source_object": "Anterior tibial veins.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 390,
+      "triangles": 768
+    },
+    {
+      "node": "Anterior tibiofibular ligament.l",
+      "source_object": "Anterior tibiofibular ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Left foot",
+        "Left lower limb",
+        "Tibiofibular syndesmosis"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 126,
+      "triangles": 248
+    },
+    {
+      "node": "Anterior tibiofibular ligament.r",
+      "source_object": "Anterior tibiofibular ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Right foot",
+        "Right lower limb",
+        "Tibiofibular syndesmosis"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 126,
+      "triangles": 248
+    },
+    {
+      "node": "Articular capsule of superior tibiofibular joint.l",
+      "source_object": "Articular capsule of superior tibiofibular joint.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Left lower limb",
+        "Superior tibiofibular joint"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 280,
+      "triangles": 560
+    },
+    {
+      "node": "Articular capsule of superior tibiofibular joint.r",
+      "source_object": "Articular capsule of superior tibiofibular joint.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Right lower limb",
+        "Superior tibiofibular joint"
+      ],
+      "source_materials": [
+        "Articular capsule"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 280,
+      "triangles": 560
+    },
+    {
+      "node": "Calcaneal tendon.l",
+      "source_object": "Calcaneal tendon.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Sciatic nerve",
+        "Superficial muscles",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Tendon"
+      ],
+      "tissues": [
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2191,
+      "triangles": 4377
+    },
+    {
+      "node": "Calcaneal tendon.r",
+      "source_object": "Calcaneal tendon.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Superficial muscles",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Tendon"
+      ],
+      "tissues": [
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2191,
+      "triangles": 4377
+    },
+    {
+      "node": "Calcaneofibular ligament.l",
+      "source_object": "Calcaneofibular ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Lateral collateral ligament",
+        "Left foot",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 18,
+      "triangles": 32
+    },
+    {
+      "node": "Calcaneofibular ligament.r",
+      "source_object": "Calcaneofibular ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Lateral collateral ligament",
+        "Right foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 18,
+      "triangles": 32
+    },
+    {
+      "node": "Calcaneus.l",
+      "source_object": "Calcaneus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Left lower limb",
+        "Right foot"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 726,
+      "triangles": 1448
+    },
+    {
+      "node": "Calcaneus.r",
+      "source_object": "Calcaneus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Right foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 726,
+      "triangles": 1448
+    },
+    {
+      "node": "Common fibular nerve.l",
+      "source_object": "Common fibular nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Common fibular nerve",
+        "Left lower limb",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 156,
+      "triangles": 300,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Common fibular nerve.r",
+      "source_object": "Common fibular nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Common fibular nerve",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 156,
+      "triangles": 300,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Crural fascia.l",
+      "source_object": "Crural fascia.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Fascia",
+        "Left lower limb",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "left",
+      "vertices": 5607,
+      "triangles": 10875
+    },
+    {
+      "node": "Crural fascia.r",
+      "source_object": "Crural fascia.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Fascia",
+        "Right lower limb",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "right",
+      "vertices": 5607,
+      "triangles": 10875
+    },
+    {
+      "node": "Cuboid bone.l",
+      "source_object": "Cuboid bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Left lower limb",
+        "Right foot"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 501,
+      "triangles": 998
+    },
+    {
+      "node": "Cuboid bone.r",
+      "source_object": "Cuboid bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Right foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 501,
+      "triangles": 998
+    },
+    {
+      "node": "Deep fibular nerve.l",
+      "source_object": "Deep fibular nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Deep fibular nerve",
+        "Left lower limb",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 366,
+      "triangles": 720
+    },
+    {
+      "node": "Deep fibular nerve.r",
+      "source_object": "Deep fibular nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Deep fibular nerve",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 366,
+      "triangles": 720
+    },
+    {
+      "node": "Deep part of tibial collateral ligament.l",
+      "source_object": "Deep part of tibial collateral ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Left lower limb",
+        "Tibial collateral ligament"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 132,
+      "triangles": 256
+    },
+    {
+      "node": "Deep part of tibial collateral ligament.r",
+      "source_object": "Deep part of tibial collateral ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Right lower limb",
+        "Tibial collateral ligament"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 132,
+      "triangles": 256
+    },
+    {
+      "node": "Extensor digitorum longus.l",
+      "source_object": "Extensor digitorum longus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of leg",
+        "Deep fibular nerve",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Extensor extremities",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1597,
+      "triangles": 3176
+    },
+    {
+      "node": "Extensor digitorum longus.r",
+      "source_object": "Extensor digitorum longus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of leg",
+        "Deep fibular nerve",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Extensor extremities",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1597,
+      "triangles": 3176
+    },
+    {
+      "node": "Extensor hallucis longus.l",
+      "source_object": "Extensor hallucis longus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of leg",
+        "Deep fibular nerve",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Extensor extremities",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1183,
+      "triangles": 2362
+    },
+    {
+      "node": "Extensor hallucis longus.r",
+      "source_object": "Extensor hallucis longus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of leg",
+        "Deep fibular nerve",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Extensor extremities",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1183,
+      "triangles": 2362
+    },
+    {
+      "node": "Femur.l",
+      "source_object": "Femur.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 812,
+      "triangles": 1565,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Femur.r",
+      "source_object": "Femur.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 812,
+      "triangles": 1565,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Fibula.l",
+      "source_object": "Fibula.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 653,
+      "triangles": 1264
+    },
+    {
+      "node": "Fibula.r",
+      "source_object": "Fibula.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 653,
+      "triangles": 1264
+    },
+    {
+      "node": "Fibular artery.l",
+      "source_object": "Fibular artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 558,
+      "triangles": 1056
+    },
+    {
+      "node": "Fibular artery.r",
+      "source_object": "Fibular artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 558,
+      "triangles": 1056
+    },
+    {
+      "node": "Fibular collateral ligament.l",
+      "source_object": "Fibular collateral ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Knee joint",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 42,
+      "triangles": 80
+    },
+    {
+      "node": "Fibular collateral ligament.r",
+      "source_object": "Fibular collateral ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Knee joint",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 42,
+      "triangles": 80
+    },
+    {
+      "node": "Fibular veins.l",
+      "source_object": "Fibular veins.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left foot",
+        "Left lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 246,
+      "triangles": 480
+    },
+    {
+      "node": "Fibular veins.r",
+      "source_object": "Fibular veins.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right foot",
+        "Right lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 246,
+      "triangles": 480
+    },
+    {
+      "node": "Fibularis brevis muscle.l",
+      "source_object": "Fibularis brevis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Lateral compartment of leg",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Sciatic nerve",
+        "Superficial fibular nerve"
+      ],
+      "source_materials": [
+        "Extension hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1723,
+      "triangles": 3446
+    },
+    {
+      "node": "Fibularis brevis muscle.r",
+      "source_object": "Fibularis brevis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Lateral compartment of leg",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Superficial fibular nerve"
+      ],
+      "source_materials": [
+        "Extension hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1723,
+      "triangles": 3446
+    },
+    {
+      "node": "Fibularis longus muscle.l",
+      "source_object": "Fibularis longus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Lateral compartment of leg",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Sciatic nerve",
+        "Superficial fibular nerve",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2739,
+      "triangles": 5522
+    },
+    {
+      "node": "Fibularis longus muscle.r",
+      "source_object": "Fibularis longus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Lateral compartment of leg",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Superficial fibular nerve",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2739,
+      "triangles": 5522
+    },
+    {
+      "node": "Fibularis tertius muscle.l",
+      "source_object": "Fibularis tertius muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of leg",
+        "Deep fibular nerve",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Extension hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 294,
+      "triangles": 586
+    },
+    {
+      "node": "Fibularis tertius muscle.r",
+      "source_object": "Fibularis tertius muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of leg",
+        "Deep fibular nerve",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Extension hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 294,
+      "triangles": 586
+    },
+    {
+      "node": "Fifth metatarsal bone.l",
+      "source_object": "Fifth metatarsal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Left lower limb",
+        "Right foot"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 449,
+      "triangles": 894
+    },
+    {
+      "node": "Fifth metatarsal bone.r",
+      "source_object": "Fifth metatarsal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Right foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 449,
+      "triangles": 894
+    },
+    {
+      "node": "First metatarsal bone.l",
+      "source_object": "First metatarsal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Left lower limb",
+        "Right foot"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 546,
+      "triangles": 1088
+    },
+    {
+      "node": "First metatarsal bone.r",
+      "source_object": "First metatarsal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Right foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 546,
+      "triangles": 1088
+    },
+    {
+      "node": "Flexor digitorum longus.l",
+      "source_object": "Flexor digitorum longus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Sciatic nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Flexion fingers",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 3420,
+      "triangles": 6836
+    },
+    {
+      "node": "Flexor digitorum longus.r",
+      "source_object": "Flexor digitorum longus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Flexion fingers",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 3420,
+      "triangles": 6836
+    },
+    {
+      "node": "Flexor hallucis longus.l",
+      "source_object": "Flexor hallucis longus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Sciatic nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Flexion fingers",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2941,
+      "triangles": 5878
+    },
+    {
+      "node": "Flexor hallucis longus.r",
+      "source_object": "Flexor hallucis longus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Flexion fingers",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2941,
+      "triangles": 5878
+    },
+    {
+      "node": "Fourth metatarsal bone.l",
+      "source_object": "Fourth metatarsal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Left lower limb",
+        "Right foot"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 419,
+      "triangles": 834
+    },
+    {
+      "node": "Fourth metatarsal bone.r",
+      "source_object": "Fourth metatarsal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Right foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 419,
+      "triangles": 834
+    },
+    {
+      "node": "Gracilis muscle.l",
+      "source_object": "Gracilis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Obturator nerve",
+        "Posterior compartment of thigh"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 576,
+      "triangles": 1072,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Gracilis muscle.r",
+      "source_object": "Gracilis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Medial compartment of thigh",
+        "Muscles",
+        "Muscles of lower limb",
+        "Obturator nerve",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 576,
+      "triangles": 1072,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Great saphenous vein.l",
+      "source_object": "Great saphenous vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left foot",
+        "Left lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 510,
+      "triangles": 994,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Great saphenous vein.r",
+      "source_object": "Great saphenous vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right foot",
+        "Right lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 510,
+      "triangles": 994,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Intermediate cuneiform bone.l",
+      "source_object": "Intermediate cuneiform bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Left lower limb",
+        "Right foot"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 224,
+      "triangles": 444
+    },
+    {
+      "node": "Intermediate cuneiform bone.r",
+      "source_object": "Intermediate cuneiform bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Right foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 224,
+      "triangles": 444
+    },
+    {
+      "node": "Interosseous membrane of leg.l",
+      "source_object": "Interosseous membrane of leg.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Fibrous joints of free lower limb",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 6321,
+      "triangles": 12642
+    },
+    {
+      "node": "Interosseous membrane of leg.r",
+      "source_object": "Interosseous membrane of leg.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Fibrous joints of free lower limb",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 6321,
+      "triangles": 12642
+    },
+    {
+      "node": "Lateral cuneiform bone.l",
+      "source_object": "Lateral cuneiform bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Left lower limb",
+        "Right foot"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 321,
+      "triangles": 638
+    },
+    {
+      "node": "Lateral cuneiform bone.r",
+      "source_object": "Lateral cuneiform bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Right foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 321,
+      "triangles": 638
+    },
+    {
+      "node": "Lateral head of gastrocnemius.l",
+      "source_object": "Lateral head of gastrocnemius.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Sciatic nerve",
+        "Superficial muscles",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Biarticular",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2454,
+      "triangles": 4908
+    },
+    {
+      "node": "Lateral head of gastrocnemius.r",
+      "source_object": "Lateral head of gastrocnemius.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Superficial muscles",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Biarticular",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2454,
+      "triangles": 4908
+    },
+    {
+      "node": "Lateral meniscus.l",
+      "source_object": "Lateral meniscus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Knee joint",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 236,
+      "triangles": 468
+    },
+    {
+      "node": "Lateral meniscus.r",
+      "source_object": "Lateral meniscus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Knee joint",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 236,
+      "triangles": 468
+    },
+    {
+      "node": "Medial cuneiform bone.l",
+      "source_object": "Medial cuneiform bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Left lower limb",
+        "Right foot"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 498,
+      "triangles": 992
+    },
+    {
+      "node": "Medial cuneiform bone.r",
+      "source_object": "Medial cuneiform bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Right foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 498,
+      "triangles": 992
+    },
+    {
+      "node": "Medial head of gastrocnemius.l",
+      "source_object": "Medial head of gastrocnemius.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Sciatic nerve",
+        "Superficial muscles",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Biarticular",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 3233,
+      "triangles": 6462
+    },
+    {
+      "node": "Medial head of gastrocnemius.r",
+      "source_object": "Medial head of gastrocnemius.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Superficial muscles",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Biarticular",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 3233,
+      "triangles": 6462
+    },
+    {
+      "node": "Medial meniscus.l",
+      "source_object": "Medial meniscus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Lateral meniscus",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 144,
+      "triangles": 284
+    },
+    {
+      "node": "Medial meniscus.r",
+      "source_object": "Medial meniscus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Lateral meniscus",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 144,
+      "triangles": 284
+    },
+    {
+      "node": "Medial sural cutaneous nerve.l",
+      "source_object": "Medial sural cutaneous nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left lower limb",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Saphenous nerve",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 48,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Medial sural cutaneous nerve.r",
+      "source_object": "Medial sural cutaneous nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Saphenous nerve",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Navicular bone.l",
+      "source_object": "Navicular bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Left lower limb",
+        "Right foot"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 368,
+      "triangles": 732
+    },
+    {
+      "node": "Navicular bone.r",
+      "source_object": "Navicular bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Right foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 368,
+      "triangles": 732
+    },
+    {
+      "node": "Patella.l",
+      "source_object": "Patella.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage",
+        "Bone-2",
+        "Bone-3",
+        "Bone-4",
+        "Bone-5",
+        "Bone-6",
+        "Bone-7",
+        "Bone-8"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 140,
+      "triangles": 276
+    },
+    {
+      "node": "Patella.r",
+      "source_object": "Patella.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage",
+        "Bone-2",
+        "Bone-3",
+        "Bone-4",
+        "Bone-5",
+        "Bone-6",
+        "Bone-7",
+        "Bone-8"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 140,
+      "triangles": 276
+    },
+    {
+      "node": "Plantaris muscle.l",
+      "source_object": "Plantaris muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Sciatic nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Biarticular",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2351,
+      "triangles": 4698
+    },
+    {
+      "node": "Plantaris muscle.r",
+      "source_object": "Plantaris muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Biarticular",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2351,
+      "triangles": 4698
+    },
+    {
+      "node": "Popliteal artery.l",
+      "source_object": "Popliteal artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 150,
+      "triangles": 288,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Popliteal artery.r",
+      "source_object": "Popliteal artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 150,
+      "triangles": 288,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Popliteal vein.l",
+      "source_object": "Popliteal vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 120,
+      "triangles": 228,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Popliteal vein.r",
+      "source_object": "Popliteal vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 120,
+      "triangles": 228,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Popliteus muscle.l",
+      "source_object": "Popliteus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 566,
+      "triangles": 1132
+    },
+    {
+      "node": "Popliteus muscle.r",
+      "source_object": "Popliteus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Right lower limb",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 566,
+      "triangles": 1132
+    },
+    {
+      "node": "Posterior intermuscular septum of leg.l",
+      "source_object": "Posterior intermuscular septum of leg.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Fascia",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "left",
+      "vertices": 179,
+      "triangles": 265
+    },
+    {
+      "node": "Posterior intermuscular septum of leg.r",
+      "source_object": "Posterior intermuscular septum of leg.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Fascia",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "right",
+      "vertices": 179,
+      "triangles": 265
+    },
+    {
+      "node": "Posterior talofibular ligament.l",
+      "source_object": "Posterior talofibular ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Lateral collateral ligament",
+        "Left foot",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 18,
+      "triangles": 32
+    },
+    {
+      "node": "Posterior talofibular ligament.r",
+      "source_object": "Posterior talofibular ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Lateral collateral ligament",
+        "Right foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 18,
+      "triangles": 32
+    },
+    {
+      "node": "Posterior tibial artery.l",
+      "source_object": "Posterior tibial artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left foot",
+        "Left lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 342,
+      "triangles": 672
+    },
+    {
+      "node": "Posterior tibial artery.r",
+      "source_object": "Posterior tibial artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right foot",
+        "Right lower limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 342,
+      "triangles": 672
+    },
+    {
+      "node": "Posterior tibial veins.l",
+      "source_object": "Posterior tibial veins.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left foot",
+        "Left lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 414,
+      "triangles": 816
+    },
+    {
+      "node": "Posterior tibial veins.r",
+      "source_object": "Posterior tibial veins.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right foot",
+        "Right lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 414,
+      "triangles": 816
+    },
+    {
+      "node": "Posterior tibiofibular ligament.l",
+      "source_object": "Posterior tibiofibular ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Left foot",
+        "Left lower limb",
+        "Tibiofibular syndesmosis"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 126,
+      "triangles": 248
+    },
+    {
+      "node": "Posterior tibiofibular ligament.r",
+      "source_object": "Posterior tibiofibular ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Right foot",
+        "Right lower limb",
+        "Tibiofibular syndesmosis"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 126,
+      "triangles": 248
+    },
+    {
+      "node": "Saphenous nerve.l",
+      "source_object": "Saphenous nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left lower limb",
+        "Lumbar plexus",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Saphenous nerve"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 456,
+      "triangles": 864,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Saphenous nerve.r",
+      "source_object": "Saphenous nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Lumbar plexus",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Saphenous nerve"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 456,
+      "triangles": 864,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Sartorius muscle.l",
+      "source_object": "Sartorius muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of thigh",
+        "Femoral nerve",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 625,
+      "triangles": 1198,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Sartorius muscle.r",
+      "source_object": "Sartorius muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of thigh",
+        "Femoral nerve",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 625,
+      "triangles": 1198,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Second metatarsal bone.l",
+      "source_object": "Second metatarsal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Left lower limb",
+        "Right foot"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 347,
+      "triangles": 690
+    },
+    {
+      "node": "Second metatarsal bone.r",
+      "source_object": "Second metatarsal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Right foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 347,
+      "triangles": 690
+    },
+    {
+      "node": "Semitendinosus muscle.l",
+      "source_object": "Semitendinosus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of thigh",
+        "Sciatic nerve",
+        "Superficial muscles",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 747,
+      "triangles": 1434,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Semitendinosus muscle.r",
+      "source_object": "Semitendinosus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of thigh",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Superficial muscles",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 747,
+      "triangles": 1434,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Small saphenous vein.l",
+      "source_object": "Small saphenous vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left foot",
+        "Left lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 486,
+      "triangles": 960,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Small saphenous vein.r",
+      "source_object": "Small saphenous vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right foot",
+        "Right lower limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 486,
+      "triangles": 960,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Soleus muscle.l",
+      "source_object": "Soleus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Sciatic nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Extension hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 3379,
+      "triangles": 6774
+    },
+    {
+      "node": "Soleus muscle.r",
+      "source_object": "Soleus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Extension hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 3379,
+      "triangles": 6774
+    },
+    {
+      "node": "Superficial fibular nerve.l",
+      "source_object": "Superficial fibular nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left lower limb",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Sciatic nerve",
+        "Superficial fibular nerve"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 270,
+      "triangles": 528
+    },
+    {
+      "node": "Superficial fibular nerve.r",
+      "source_object": "Superficial fibular nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Superficial fibular nerve"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 270,
+      "triangles": 528
+    },
+    {
+      "node": "Superficial part of tibial collateral ligament.l",
+      "source_object": "Superficial part of tibial collateral ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Knee joint",
+        "Left lower limb",
+        "Tibial collateral ligament"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 78,
+      "triangles": 152
+    },
+    {
+      "node": "Superficial part of tibial collateral ligament.r",
+      "source_object": "Superficial part of tibial collateral ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Knee joint",
+        "Right lower limb",
+        "Tibial collateral ligament"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 78,
+      "triangles": 152
+    },
+    {
+      "node": "Superior extensor retinaculum of ankle.l",
+      "source_object": "Superior extensor retinaculum of ankle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 132,
+      "triangles": 260
+    },
+    {
+      "node": "Superior extensor retinaculum of ankle.r",
+      "source_object": "Superior extensor retinaculum of ankle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 132,
+      "triangles": 260
+    },
+    {
+      "node": "Sural communicating branch of common fibular nerve.l",
+      "source_object": "Sural communicating branch of common fibular nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left lower limb",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Saphenous nerve",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Sural communicating branch of common fibular nerve.r",
+      "source_object": "Sural communicating branch of common fibular nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Saphenous nerve",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Sural nerve.l",
+      "source_object": "Sural nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left lower limb",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Saphenous nerve",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-8"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 354,
+      "triangles": 672
+    },
+    {
+      "node": "Sural nerve.r",
+      "source_object": "Sural nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Saphenous nerve",
+        "Sciatic nerve"
+      ],
+      "source_materials": [
+        "Nerve-8"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 354,
+      "triangles": 672
+    },
+    {
+      "node": "Talus.l",
+      "source_object": "Talus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Left lower limb",
+        "Right foot"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 677,
+      "triangles": 1350
+    },
+    {
+      "node": "Talus.r",
+      "source_object": "Talus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Right foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 677,
+      "triangles": 1350
+    },
+    {
+      "node": "Third metatarsal bone.l",
+      "source_object": "Third metatarsal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Left lower limb",
+        "Right foot"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 409,
+      "triangles": 814
+    },
+    {
+      "node": "Third metatarsal bone.r",
+      "source_object": "Third metatarsal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Right foot",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 409,
+      "triangles": 814
+    },
+    {
+      "node": "Tibia.l",
+      "source_object": "Tibia.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 837,
+      "triangles": 1670
+    },
+    {
+      "node": "Tibia.r",
+      "source_object": "Tibia.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of free lower limb",
+        "Bones of lower limb",
+        "Bonus collection",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 837,
+      "triangles": 1670
+    },
+    {
+      "node": "Tibial nerve.l",
+      "source_object": "Tibial nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left lower limb",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Sciatic nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 210,
+      "triangles": 408,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Tibial nerve.r",
+      "source_object": "Tibial nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Lumbosacral plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 210,
+      "triangles": 408,
+      "trimmed_to_blender_z": {
+        "z_max": 0.52
+      }
+    },
+    {
+      "node": "Tibialis anterior muscle.l",
+      "source_object": "Tibialis anterior muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of leg",
+        "Deep fibular nerve",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Sciatic nerve",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Flexion hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1761,
+      "triangles": 3526
+    },
+    {
+      "node": "Tibialis anterior muscle.r",
+      "source_object": "Tibialis anterior muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of leg",
+        "Deep fibular nerve",
+        "Muscles",
+        "Muscles of lower limb",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Flexion hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1761,
+      "triangles": 3526
+    },
+    {
+      "node": "Tibialis posterior muscle.l",
+      "source_object": "Tibialis posterior muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left lower limb",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Sciatic nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Extension hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2741,
+      "triangles": 5526
+    },
+    {
+      "node": "Tibialis posterior muscle.r",
+      "source_object": "Tibialis posterior muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of lower limb",
+        "Posterior compartment of leg",
+        "Right lower limb",
+        "Sciatic nerve",
+        "Tibial nerve"
+      ],
+      "source_materials": [
+        "Extension hand/foot",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2741,
+      "triangles": 5526
+    },
+    {
+      "node": "Transverse intermuscular septum of leg.l",
+      "source_object": "Transverse intermuscular septum of leg.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Fascia",
+        "Left lower limb"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "left",
+      "vertices": 301,
+      "triangles": 495
+    },
+    {
+      "node": "Transverse intermuscular septum of leg.r",
+      "source_object": "Transverse intermuscular septum of leg.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Fascia",
+        "Right lower limb"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "right",
+      "vertices": 301,
+      "triangles": 495
+    }
+  ]
+}

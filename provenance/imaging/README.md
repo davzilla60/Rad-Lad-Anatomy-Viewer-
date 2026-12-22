@@ -746,6 +746,18 @@ The image files stay in the git-ignored `local/` folder.
 
 The image files stay in the git-ignored `local/` folder.
 
+## Lower leg imaging
+
+| Case | Source | What it is |
+|---|---|---|
+| `lower-leg-ct-ts-s0468` | TotalSegmentator CT v2.0.1 (CC BY 4.0) | Leg CT angiogram, 76 M, cropped to the left leg |
+| `lower-leg-mri-ax-ts-s1067` | TotalSegmentator MRI v3.0.0 | Whole-body MRI, fat-suppressed, 61 M, cropped to the right leg |
+| `lower-leg-mri-cor-ts-s1230` | TotalSegmentator MRI v3.0.0 | Leg MRI, fat bright, adult (age and sex not recorded), cropped to the right leg; same scan as `thigh-mri-cor-ts-s1230` |
+
+- The right popliteal artery of s0468 does not fill with contrast, so the right leg is left out.
+
+The image files stay in the git-ignored `local/` folder.
+
 ## Thigh imaging
 
 | Case | Source | What it is |

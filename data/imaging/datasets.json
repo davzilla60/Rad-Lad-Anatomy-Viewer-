@@ -8501,6 +8501,196 @@
         "The scan was joined from blocks; a brightness step shows above the knee.",
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
       ]
+    },
+    {
+      "id": "lower-leg-ct-ts-s0468",
+      "title": "Lower leg CT: arteries with contrast, left leg, 76-year-old man",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s0468",
+      "region": "lower-leg",
+      "side": "left",
+      "review_status": "draft",
+      "selection": "Three CTs run from the knee to the ankle (23 December 2026). s0468 shows all three leg arteries filled with contrast; s1103 has no contrast in the leg arteries, and s0287 shows swelling and stops above the ankle. On s0468 the right popliteal artery does not fill below the knee and may be blocked, so only the left leg is used.",
+      "meta": {
+        "study_type": "ct angiography pelvis-leg",
+        "age": 76,
+        "sex": "m",
+        "manufacturer": "philips",
+        "scanner_model": "ingenuity core 128",
+        "pathology": "unclear (dataset label). The right popliteal artery, which is not shown, does not fill with contrast.",
+        "split": "test"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "6d62ca506fc425ba14f76a1cdd3acaa8d669e8602fa195c79cb3c937856aebad",
+          "bytes": 49358426,
+          "shape": [233, 233, 838],
+          "spacing_mm": [1.5, 1.5, 1.5],
+          "affine": [[1.5, 0.0, 0.0, -174.3164], [0.0, 1.5, 0.0, -303.9164], [0.0, 0.0, 1.5, -1503.3], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, no scaling)",
+          "start_window": {
+            "width": 400,
+            "centre": 80
+          },
+          "crop": {
+            "voxels": [[5, 98], [45, 126], [30, 306]],
+            "shape": [93, 81, 276],
+            "start_voxel": [57, 46, 138],
+            "start_note": "Opens across the middle of the leg. Scroll up for the knee and down for the ankle.",
+            "note": "Cut to the left leg. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "ed22f216af4648995c8c6794ad925edfc6b4cca7b8914ae5e7e7257d3a5d7210",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "field_of_view": "Left leg from the knee to the ankle, cropped from a pelvis and leg CT angiogram.",
+        "contrast": "Arterial phase: the arteries are bright and the veins are not.",
+        "metal": "not checked by a threshold; none seen in the crop",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks and any pathology, including the right popliteal artery",
+        "No structure below the knee has a coloured mask in this dataset.",
+        "The borders between neighbouring muscles are hard to see on this CT; use the MRI for them.",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "lower-leg-mri-ax-ts-s1067",
+      "title": "Lower leg MRI: cross-sections, fat dark, 61-year-old man",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s1067",
+      "region": "lower-leg",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "Twelve MRI series running from the knee well into the lower leg were compared (23 December 2026). s1067 has the same fat-dark signal all the way down and shows the planes between the muscles clearly. s1038 and s1100 change signal within the leg, s1104 is grainy, and s0647, s0927, s0969 and s1050 have thick slices.",
+      "meta": {
+        "study_type": "mri whole body",
+        "age": 61,
+        "sex": "m",
+        "manufacturer": "unkown",
+        "scanner_model": "unkown",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "6cc63d09909508f013394bb1d2e6cbd95701471ff925adf47ef1cd8b3c2a66ae",
+          "bytes": 27323101,
+          "shape": [320, 240, 546],
+          "spacing_mm": [1.4063, 1.4063, 3.0],
+          "affine": [[1.4063, 0.0, 0.0052, -233.9187], [0.0, 1.4063, 0.0, -132.259], [-0.0025, 0.0, 3.0, -1535.6636], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[184, 290], [45, 135], [3, 136]],
+            "shape": [106, 90, 133],
+            "start_voxel": [59, 47, 80],
+            "start_note": "Opens across the middle of the leg. Scroll up for the knee and down for the ankle.",
+            "note": "Cut to the right leg. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "8da0386e03b89076cf8a6168c8971f3a6c940958cf445ddb6679a785d9e4c838",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "Some arteries are bright; the dataset does not say whether contrast was given.",
+        "field_of_view": "Right leg from the knee to above the ankle, cropped from a whole-body scan.",
+        "signal": "Fat and marrow are dark and muscle is bright: a fat-suppressed picture."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "No structure below the knee has a coloured mask in this dataset.",
+        "The scan was joined from blocks; faint bands and a brightness step show at the joins.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "lower-leg-mri-cor-ts-s1230",
+      "title": "Lower leg MRI: three planes, fat bright, adult",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s1230",
+      "region": "lower-leg",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "The same person as the three-plane thigh MRI, continued down to the ankle. s1230 has bright fat and is fine enough in all three planes (1.05 x 1.5 x 1.05 mm) to follow each muscle along its length. Age and sex are not recorded; the tibia is adult length (about 34 cm) and its growth plates are closed.",
+      "meta": {
+        "study_type": "unkown",
+        "age": null,
+        "sex": null,
+        "manufacturer": "unkown",
+        "scanner_model": "unkown",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "start_layout": "three",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "0efb7107b5a4f6df191a81db1740545a60a415b4d989f5de6dfa1022312dbba3",
+          "bytes": 125471113,
+          "shape": [528, 230, 1568],
+          "spacing_mm": [1.0484, 1.5, 1.0484],
+          "affine": [[1.0484, 0.0, 0.0, -267.9723], [0.0, 1.5, 0.0, -156.1882], [0.0, 0.0, 1.0484, -1696.895], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[258, 396], [14, 128], [0, 372]],
+            "shape": [138, 114, 372],
+            "start_voxel": [79, 61, 216],
+            "start_note": "Opens at the middle of the leg. The coronal picture shows the length of the calf; the cross-section shows the compartments.",
+            "note": "Cut to the right leg. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "ce09697212c2ff0a2c569dd59387bfc58869089878bcb4adc9f8dcfb1f4f79df",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None seen.",
+        "field_of_view": "Right leg from the knee to the ankle, cropped from a leg scan.",
+        "signal": "Fat and marrow are bright and muscle is dark."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "No structure below the knee has a coloured mask in this dataset.",
+        "The scan was joined from blocks; a brightness step shows in the upper calf.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
     }
   ],
   "annotations": []

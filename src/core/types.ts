@@ -70,6 +70,8 @@ export interface Preset {
   selected?: string;
   view?: ViewName;
   focus?: string[];
+  /** Smallest radius (m) to frame around `focus`; overrides the region setting. */
+  min_radius?: number;
   clipping?: { plane: PlaneName; position: number; flip?: boolean; tilt?: number };
   review_status: ReviewStatus;
 }

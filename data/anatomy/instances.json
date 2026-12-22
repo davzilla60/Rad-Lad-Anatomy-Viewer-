@@ -752,11 +752,31 @@
       "triangles": 376
     },
     {
+      "id": "anserine-bursa.left@za-adult",
+      "concept": "anserine-bursa",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Anserine bursa.l",
+      "depth": 3,
+      "triangles": 1216
+    },
+    {
       "id": "anserine-bursa.right@za-adult",
       "concept": "anserine-bursa",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-knee-right",
+      "node": "Anserine bursa.r",
+      "depth": 3,
+      "triangles": 1216
+    },
+    {
+      "id": "anserine-bursa.right@za-adult-lower-leg",
+      "concept": "anserine-bursa",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
       "node": "Anserine bursa.r",
       "depth": 3,
       "triangles": 1216
@@ -1412,6 +1432,26 @@
       "triangles": 96
     },
     {
+      "id": "anterior-intermuscular-septum-of-leg.left@za-adult",
+      "concept": "anterior-intermuscular-septum-of-leg",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Anterior intermuscular septum of leg.l",
+      "depth": 1,
+      "triangles": 208
+    },
+    {
+      "id": "anterior-intermuscular-septum-of-leg.right@za-adult",
+      "concept": "anterior-intermuscular-septum-of-leg",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Anterior intermuscular septum of leg.r",
+      "depth": 1,
+      "triangles": 208
+    },
+    {
       "id": "anterior-interosseous-nerve-of-forearm.left@za-adult",
       "concept": "anterior-interosseous-nerve-of-forearm",
       "laterality": "left",
@@ -1992,6 +2032,26 @@
       "triangles": 32
     },
     {
+      "id": "anterior-talofibular-ligament.left@za-adult-lower-leg",
+      "concept": "anterior-talofibular-ligament",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Anterior talofibular ligament.l",
+      "depth": 5,
+      "triangles": 32
+    },
+    {
+      "id": "anterior-talofibular-ligament.right@za-adult",
+      "concept": "anterior-talofibular-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Anterior talofibular ligament.r",
+      "depth": 5,
+      "triangles": 32
+    },
+    {
       "id": "anterior-temporal-branch.left@za-adult",
       "concept": "anterior-temporal-branch",
       "laterality": "left",
@@ -2022,6 +2082,16 @@
       "triangles": 432
     },
     {
+      "id": "anterior-tibial-artery.left@za-adult-lower-leg",
+      "concept": "anterior-tibial-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Anterior tibial artery.l",
+      "depth": 4,
+      "triangles": 720
+    },
+    {
       "id": "anterior-tibial-artery.right@za-adult",
       "concept": "anterior-tibial-artery",
       "laterality": "right",
@@ -2030,6 +2100,36 @@
       "node": "Anterior tibial artery.r",
       "depth": 4,
       "triangles": 540
+    },
+    {
+      "id": "anterior-tibial-artery.right@za-adult-lower-leg",
+      "concept": "anterior-tibial-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Anterior tibial artery.r",
+      "depth": 4,
+      "triangles": 720
+    },
+    {
+      "id": "anterior-tibial-node.left@za-adult",
+      "concept": "anterior-tibial-node",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "(Anterior tibial node).l",
+      "depth": 5,
+      "triangles": 168
+    },
+    {
+      "id": "anterior-tibial-node.right@za-adult",
+      "concept": "anterior-tibial-node",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "(Anterior tibial node).r",
+      "depth": 5,
+      "triangles": 168
     },
     {
       "id": "anterior-tibial-veins.left@za-adult",
@@ -2042,12 +2142,52 @@
       "triangles": 444
     },
     {
+      "id": "anterior-tibial-veins.left@za-adult-lower-leg",
+      "concept": "anterior-tibial-veins",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Anterior tibial veins.l",
+      "depth": 2,
+      "triangles": 768
+    },
+    {
+      "id": "anterior-tibial-veins.right@za-adult",
+      "concept": "anterior-tibial-veins",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Anterior tibial veins.r",
+      "depth": 2,
+      "triangles": 768
+    },
+    {
       "id": "anterior-tibiofibular-ligament.left@za-adult",
       "concept": "anterior-tibiofibular-ligament",
       "laterality": "left",
       "reference_body": "za-adult",
       "asset": "rl-model-ankle-left",
       "node": "Anterior tibiofibular ligament.l",
+      "depth": 5,
+      "triangles": 248
+    },
+    {
+      "id": "anterior-tibiofibular-ligament.left@za-adult-lower-leg",
+      "concept": "anterior-tibiofibular-ligament",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Anterior tibiofibular ligament.l",
+      "depth": 5,
+      "triangles": 248
+    },
+    {
+      "id": "anterior-tibiofibular-ligament.right@za-adult",
+      "concept": "anterior-tibiofibular-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Anterior tibiofibular ligament.r",
       "depth": 5,
       "triangles": 248
     },
@@ -2472,11 +2612,31 @@
       "triangles": 280
     },
     {
+      "id": "articular-capsule-of-superior-tibiofibular-joint.left@za-adult",
+      "concept": "articular-capsule-of-superior-tibiofibular-joint",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Articular capsule of superior tibiofibular joint.l",
+      "depth": 5,
+      "triangles": 560
+    },
+    {
       "id": "articular-capsule-of-superior-tibiofibular-joint.right@za-adult",
       "concept": "articular-capsule-of-superior-tibiofibular-joint",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-knee-right",
+      "node": "Articular capsule of superior tibiofibular joint.r",
+      "depth": 5,
+      "triangles": 560
+    },
+    {
+      "id": "articular-capsule-of-superior-tibiofibular-joint.right@za-adult-lower-leg",
+      "concept": "articular-capsule-of-superior-tibiofibular-joint",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
       "node": "Articular capsule of superior tibiofibular joint.r",
       "depth": 5,
       "triangles": 560
@@ -3752,6 +3912,26 @@
       "triangles": 4377
     },
     {
+      "id": "calcaneal-tendon.left@za-adult-lower-leg",
+      "concept": "calcaneal-tendon",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Calcaneal tendon.l",
+      "depth": 3,
+      "triangles": 4377
+    },
+    {
+      "id": "calcaneal-tendon.right@za-adult",
+      "concept": "calcaneal-tendon",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Calcaneal tendon.r",
+      "depth": 3,
+      "triangles": 4377
+    },
+    {
       "id": "calcaneocuboid-ligament.left@za-adult",
       "concept": "calcaneocuboid-ligament",
       "laterality": "left",
@@ -3772,6 +3952,26 @@
       "triangles": 32
     },
     {
+      "id": "calcaneofibular-ligament.left@za-adult-lower-leg",
+      "concept": "calcaneofibular-ligament",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Calcaneofibular ligament.l",
+      "depth": 5,
+      "triangles": 32
+    },
+    {
+      "id": "calcaneofibular-ligament.right@za-adult",
+      "concept": "calcaneofibular-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Calcaneofibular ligament.r",
+      "depth": 5,
+      "triangles": 32
+    },
+    {
       "id": "calcaneonavicular-ligament.left@za-adult",
       "concept": "calcaneonavicular-ligament",
       "laterality": "left",
@@ -3788,6 +3988,26 @@
       "reference_body": "za-adult",
       "asset": "rl-model-ankle-left",
       "node": "Calcaneus.l",
+      "depth": 6,
+      "triangles": 1448
+    },
+    {
+      "id": "calcaneus.left@za-adult-lower-leg",
+      "concept": "calcaneus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Calcaneus.l",
+      "depth": 6,
+      "triangles": 1448
+    },
+    {
+      "id": "calcaneus.right@za-adult",
+      "concept": "calcaneus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Calcaneus.r",
       "depth": 6,
       "triangles": 1448
     },
@@ -4782,6 +5002,16 @@
       "triangles": 336
     },
     {
+      "id": "common-fibular-nerve.left@za-adult-lower-leg",
+      "concept": "common-fibular-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Common fibular nerve.l",
+      "depth": 4,
+      "triangles": 300
+    },
+    {
       "id": "common-fibular-nerve.right@za-adult",
       "concept": "common-fibular-nerve",
       "laterality": "right",
@@ -4790,6 +5020,16 @@
       "node": "Common fibular nerve.r",
       "depth": 4,
       "triangles": 336
+    },
+    {
+      "id": "common-fibular-nerve.right@za-adult-lower-leg",
+      "concept": "common-fibular-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Common fibular nerve.r",
+      "depth": 4,
+      "triangles": 300
     },
     {
       "id": "common-fibular-nerve.right@za-adult-thigh",
@@ -5842,12 +6082,52 @@
       "triangles": 4728
     },
     {
+      "id": "crural-fascia.left@za-adult",
+      "concept": "crural-fascia",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Crural fascia.l",
+      "depth": 1,
+      "triangles": 10875
+    },
+    {
+      "id": "crural-fascia.right@za-adult",
+      "concept": "crural-fascia",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Crural fascia.r",
+      "depth": 1,
+      "triangles": 10875
+    },
+    {
       "id": "cuboid-bone.left@za-adult",
       "concept": "cuboid-bone",
       "laterality": "left",
       "reference_body": "za-adult",
       "asset": "rl-model-ankle-left",
       "node": "Cuboid bone.l",
+      "depth": 6,
+      "triangles": 998
+    },
+    {
+      "id": "cuboid-bone.left@za-adult-lower-leg",
+      "concept": "cuboid-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Cuboid bone.l",
+      "depth": 6,
+      "triangles": 998
+    },
+    {
+      "id": "cuboid-bone.right@za-adult",
+      "concept": "cuboid-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Cuboid bone.r",
       "depth": 6,
       "triangles": 998
     },
@@ -6202,6 +6482,16 @@
       "triangles": 504
     },
     {
+      "id": "deep-fibular-nerve.left@za-adult-lower-leg",
+      "concept": "deep-fibular-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Deep fibular nerve.l",
+      "depth": 4,
+      "triangles": 720
+    },
+    {
       "id": "deep-fibular-nerve.right@za-adult",
       "concept": "deep-fibular-nerve",
       "laterality": "right",
@@ -6210,6 +6500,16 @@
       "node": "Deep fibular nerve.r",
       "depth": 4,
       "triangles": 312
+    },
+    {
+      "id": "deep-fibular-nerve.right@za-adult-lower-leg",
+      "concept": "deep-fibular-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Deep fibular nerve.r",
+      "depth": 4,
+      "triangles": 720
     },
     {
       "id": "deep-head-of-flexor-pollicis-brevis.left@za-adult",
@@ -6372,11 +6672,31 @@
       "triangles": 256
     },
     {
+      "id": "deep-part-of-tibial-collateral-ligament.left@za-adult-lower-leg",
+      "concept": "deep-part-of-tibial-collateral-ligament",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Deep part of tibial collateral ligament.l",
+      "depth": 5,
+      "triangles": 256
+    },
+    {
       "id": "deep-part-of-tibial-collateral-ligament.right@za-adult",
       "concept": "deep-part-of-tibial-collateral-ligament",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-knee-right",
+      "node": "Deep part of tibial collateral ligament.r",
+      "depth": 5,
+      "triangles": 256
+    },
+    {
+      "id": "deep-part-of-tibial-collateral-ligament.right@za-adult-lower-leg",
+      "concept": "deep-part-of-tibial-collateral-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
       "node": "Deep part of tibial collateral ligament.r",
       "depth": 5,
       "triangles": 256
@@ -8292,6 +8612,26 @@
       "triangles": 3176
     },
     {
+      "id": "extensor-digitorum-longus.left@za-adult-lower-leg",
+      "concept": "extensor-digitorum-longus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Extensor digitorum longus.l",
+      "depth": 3,
+      "triangles": 3176
+    },
+    {
+      "id": "extensor-digitorum-longus.right@za-adult",
+      "concept": "extensor-digitorum-longus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Extensor digitorum longus.r",
+      "depth": 3,
+      "triangles": 3176
+    },
+    {
       "id": "extensor-digitorum.left@za-adult",
       "concept": "extensor-digitorum",
       "laterality": "left",
@@ -8378,6 +8718,26 @@
       "reference_body": "za-adult",
       "asset": "rl-model-ankle-left",
       "node": "Extensor hallucis longus.l",
+      "depth": 3,
+      "triangles": 2362
+    },
+    {
+      "id": "extensor-hallucis-longus.left@za-adult-lower-leg",
+      "concept": "extensor-hallucis-longus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Extensor hallucis longus.l",
+      "depth": 3,
+      "triangles": 2362
+    },
+    {
+      "id": "extensor-hallucis-longus.right@za-adult",
+      "concept": "extensor-hallucis-longus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Extensor hallucis longus.r",
       "depth": 3,
       "triangles": 2362
     },
@@ -9262,6 +9622,16 @@
       "triangles": 3794
     },
     {
+      "id": "femur.left@za-adult-lower-leg",
+      "concept": "femur",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Femur.l",
+      "depth": 6,
+      "triangles": 1565
+    },
+    {
       "id": "femur.left@za-adult-pelvis",
       "concept": "femur",
       "laterality": "left",
@@ -9302,6 +9672,16 @@
       "triangles": 3794
     },
     {
+      "id": "femur.right@za-adult-lower-leg",
+      "concept": "femur",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Femur.r",
+      "depth": 6,
+      "triangles": 1565
+    },
+    {
       "id": "femur.right@za-adult-pelvis",
       "concept": "femur",
       "laterality": "right",
@@ -9332,6 +9712,16 @@
       "triangles": 1264
     },
     {
+      "id": "fibula.left@za-adult-lower-leg",
+      "concept": "fibula",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Fibula.l",
+      "depth": 6,
+      "triangles": 1264
+    },
+    {
       "id": "fibula.left@za-adult-thigh",
       "concept": "fibula",
       "laterality": "left",
@@ -9347,6 +9737,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-knee-right",
+      "node": "Fibula.r",
+      "depth": 6,
+      "triangles": 1264
+    },
+    {
+      "id": "fibula.right@za-adult-lower-leg",
+      "concept": "fibula",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
       "node": "Fibula.r",
       "depth": 6,
       "triangles": 1264
@@ -9372,6 +9772,16 @@
       "triangles": 960
     },
     {
+      "id": "fibular-artery.left@za-adult-lower-leg",
+      "concept": "fibular-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Fibular artery.l",
+      "depth": 4,
+      "triangles": 1056
+    },
+    {
       "id": "fibular-artery.right@za-adult",
       "concept": "fibular-artery",
       "laterality": "right",
@@ -9382,11 +9792,31 @@
       "triangles": 252
     },
     {
+      "id": "fibular-artery.right@za-adult-lower-leg",
+      "concept": "fibular-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Fibular artery.r",
+      "depth": 4,
+      "triangles": 1056
+    },
+    {
       "id": "fibular-collateral-ligament.left@za-adult",
       "concept": "fibular-collateral-ligament",
       "laterality": "left",
       "reference_body": "za-adult",
       "asset": "rl-model-thigh",
+      "node": "Fibular collateral ligament.l",
+      "depth": 5,
+      "triangles": 80
+    },
+    {
+      "id": "fibular-collateral-ligament.left@za-adult-lower-leg",
+      "concept": "fibular-collateral-ligament",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
       "node": "Fibular collateral ligament.l",
       "depth": 5,
       "triangles": 80
@@ -9402,6 +9832,16 @@
       "triangles": 80
     },
     {
+      "id": "fibular-collateral-ligament.right@za-adult-lower-leg",
+      "concept": "fibular-collateral-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Fibular collateral ligament.r",
+      "depth": 5,
+      "triangles": 80
+    },
+    {
       "id": "fibular-collateral-ligament.right@za-adult-thigh",
       "concept": "fibular-collateral-ligament",
       "laterality": "right",
@@ -9412,12 +9852,52 @@
       "triangles": 80
     },
     {
+      "id": "fibular-node.left@za-adult",
+      "concept": "fibular-node",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "(Fibular node).l",
+      "depth": 5,
+      "triangles": 168
+    },
+    {
+      "id": "fibular-node.right@za-adult",
+      "concept": "fibular-node",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "(Fibular node).r",
+      "depth": 5,
+      "triangles": 168
+    },
+    {
       "id": "fibular-veins.left@za-adult",
       "concept": "fibular-veins",
       "laterality": "left",
       "reference_body": "za-adult",
       "asset": "rl-model-ankle-left",
       "node": "Fibular veins.l",
+      "depth": 2,
+      "triangles": 480
+    },
+    {
+      "id": "fibular-veins.left@za-adult-lower-leg",
+      "concept": "fibular-veins",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Fibular veins.l",
+      "depth": 2,
+      "triangles": 480
+    },
+    {
+      "id": "fibular-veins.right@za-adult",
+      "concept": "fibular-veins",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Fibular veins.r",
       "depth": 2,
       "triangles": 480
     },
@@ -9432,6 +9912,26 @@
       "triangles": 3446
     },
     {
+      "id": "fibularis-brevis-muscle.left@za-adult-lower-leg",
+      "concept": "fibularis-brevis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Fibularis brevis muscle.l",
+      "depth": 3,
+      "triangles": 3446
+    },
+    {
+      "id": "fibularis-brevis-muscle.right@za-adult",
+      "concept": "fibularis-brevis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Fibularis brevis muscle.r",
+      "depth": 3,
+      "triangles": 3446
+    },
+    {
       "id": "fibularis-longus-muscle.left@za-adult",
       "concept": "fibularis-longus-muscle",
       "laterality": "left",
@@ -9442,12 +9942,52 @@
       "triangles": 5522
     },
     {
+      "id": "fibularis-longus-muscle.left@za-adult-lower-leg",
+      "concept": "fibularis-longus-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Fibularis longus muscle.l",
+      "depth": 3,
+      "triangles": 5522
+    },
+    {
+      "id": "fibularis-longus-muscle.right@za-adult",
+      "concept": "fibularis-longus-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Fibularis longus muscle.r",
+      "depth": 3,
+      "triangles": 5522
+    },
+    {
       "id": "fibularis-tertius-muscle.left@za-adult",
       "concept": "fibularis-tertius-muscle",
       "laterality": "left",
       "reference_body": "za-adult",
       "asset": "rl-model-ankle-left",
       "node": "Fibularis tertius muscle.l",
+      "depth": 3,
+      "triangles": 586
+    },
+    {
+      "id": "fibularis-tertius-muscle.left@za-adult-lower-leg",
+      "concept": "fibularis-tertius-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Fibularis tertius muscle.l",
+      "depth": 3,
+      "triangles": 586
+    },
+    {
+      "id": "fibularis-tertius-muscle.right@za-adult",
+      "concept": "fibularis-tertius-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Fibularis tertius muscle.r",
       "depth": 3,
       "triangles": 586
     },
@@ -9508,6 +10048,26 @@
       "reference_body": "za-adult",
       "asset": "rl-model-ankle-left",
       "node": "Fifth metatarsal bone.l",
+      "depth": 6,
+      "triangles": 894
+    },
+    {
+      "id": "fifth-metatarsal-bone.left@za-adult-lower-leg",
+      "concept": "fifth-metatarsal-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Fifth metatarsal bone.l",
+      "depth": 6,
+      "triangles": 894
+    },
+    {
+      "id": "fifth-metatarsal-bone.right@za-adult",
+      "concept": "fifth-metatarsal-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Fifth metatarsal bone.r",
       "depth": 6,
       "triangles": 894
     },
@@ -9618,6 +10178,26 @@
       "reference_body": "za-adult",
       "asset": "rl-model-ankle-left",
       "node": "First metatarsal bone.l",
+      "depth": 6,
+      "triangles": 1088
+    },
+    {
+      "id": "first-metatarsal-bone.left@za-adult-lower-leg",
+      "concept": "first-metatarsal-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "First metatarsal bone.l",
+      "depth": 6,
+      "triangles": 1088
+    },
+    {
+      "id": "first-metatarsal-bone.right@za-adult",
+      "concept": "first-metatarsal-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "First metatarsal bone.r",
       "depth": 6,
       "triangles": 1088
     },
@@ -9872,6 +10452,26 @@
       "triangles": 6836
     },
     {
+      "id": "flexor-digitorum-longus.left@za-adult-lower-leg",
+      "concept": "flexor-digitorum-longus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Flexor digitorum longus.l",
+      "depth": 3,
+      "triangles": 6836
+    },
+    {
+      "id": "flexor-digitorum-longus.right@za-adult",
+      "concept": "flexor-digitorum-longus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Flexor digitorum longus.r",
+      "depth": 3,
+      "triangles": 6836
+    },
+    {
       "id": "flexor-digitorum-profundus.left@za-adult",
       "concept": "flexor-digitorum-profundus",
       "laterality": "left",
@@ -9948,6 +10548,26 @@
       "reference_body": "za-adult",
       "asset": "rl-model-ankle-left",
       "node": "Flexor hallucis longus.l",
+      "depth": 3,
+      "triangles": 5878
+    },
+    {
+      "id": "flexor-hallucis-longus.left@za-adult-lower-leg",
+      "concept": "flexor-hallucis-longus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Flexor hallucis longus.l",
+      "depth": 3,
+      "triangles": 5878
+    },
+    {
+      "id": "flexor-hallucis-longus.right@za-adult",
+      "concept": "flexor-hallucis-longus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Flexor hallucis longus.r",
       "depth": 3,
       "triangles": 5878
     },
@@ -10168,6 +10788,26 @@
       "reference_body": "za-adult",
       "asset": "rl-model-ankle-left",
       "node": "Fourth metatarsal bone.l",
+      "depth": 6,
+      "triangles": 834
+    },
+    {
+      "id": "fourth-metatarsal-bone.left@za-adult-lower-leg",
+      "concept": "fourth-metatarsal-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Fourth metatarsal bone.l",
+      "depth": 6,
+      "triangles": 834
+    },
+    {
+      "id": "fourth-metatarsal-bone.right@za-adult",
+      "concept": "fourth-metatarsal-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Fourth metatarsal bone.r",
       "depth": 6,
       "triangles": 834
     },
@@ -10912,6 +11552,16 @@
       "triangles": 2704
     },
     {
+      "id": "gracilis-muscle.left@za-adult-lower-leg",
+      "concept": "gracilis-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Gracilis muscle.l",
+      "depth": 3,
+      "triangles": 1072
+    },
+    {
       "id": "gracilis-muscle.left@za-adult-thigh",
       "concept": "gracilis-muscle",
       "laterality": "left",
@@ -10940,6 +11590,16 @@
       "node": "Gracilis muscle.r",
       "depth": 3,
       "triangles": 2704
+    },
+    {
+      "id": "gracilis-muscle.right@za-adult-lower-leg",
+      "concept": "gracilis-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Gracilis muscle.r",
+      "depth": 3,
+      "triangles": 1072
     },
     {
       "id": "gracilis-muscle.right@za-adult-thigh",
@@ -10982,6 +11642,16 @@
       "triangles": 492
     },
     {
+      "id": "great-saphenous-vein.left@za-adult-lower-leg",
+      "concept": "great-saphenous-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Great saphenous vein.l",
+      "depth": 2,
+      "triangles": 994
+    },
+    {
       "id": "great-saphenous-vein.left@za-adult-thigh",
       "concept": "great-saphenous-vein",
       "laterality": "left",
@@ -11000,6 +11670,16 @@
       "node": "Great saphenous vein.r",
       "depth": 2,
       "triangles": 1392
+    },
+    {
+      "id": "great-saphenous-vein.right@za-adult-lower-leg",
+      "concept": "great-saphenous-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Great saphenous vein.r",
+      "depth": 2,
+      "triangles": 994
     },
     {
       "id": "great-saphenous-vein.right@za-adult-thigh",
@@ -13702,6 +14382,26 @@
       "triangles": 444
     },
     {
+      "id": "intermediate-cuneiform-bone.left@za-adult-lower-leg",
+      "concept": "intermediate-cuneiform-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Intermediate cuneiform bone.l",
+      "depth": 6,
+      "triangles": 444
+    },
+    {
+      "id": "intermediate-cuneiform-bone.right@za-adult",
+      "concept": "intermediate-cuneiform-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Intermediate cuneiform bone.r",
+      "depth": 6,
+      "triangles": 444
+    },
+    {
       "id": "intermediate-deep-inguinal-node.left@za-adult",
       "concept": "intermediate-deep-inguinal-node",
       "laterality": "left",
@@ -14250,6 +14950,26 @@
       "node": "Interosseous membrane of forearm.r",
       "depth": 5,
       "triangles": 2766
+    },
+    {
+      "id": "interosseous-membrane-of-leg.left@za-adult",
+      "concept": "interosseous-membrane-of-leg",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Interosseous membrane of leg.l",
+      "depth": 5,
+      "triangles": 12642
+    },
+    {
+      "id": "interosseous-membrane-of-leg.right@za-adult",
+      "concept": "interosseous-membrane-of-leg",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Interosseous membrane of leg.r",
+      "depth": 5,
+      "triangles": 12642
     },
     {
       "id": "interosseous-metacarpal-ligaments.left@za-adult",
@@ -15372,6 +16092,26 @@
       "triangles": 638
     },
     {
+      "id": "lateral-cuneiform-bone.left@za-adult-lower-leg",
+      "concept": "lateral-cuneiform-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Lateral cuneiform bone.l",
+      "depth": 6,
+      "triangles": 638
+    },
+    {
+      "id": "lateral-cuneiform-bone.right@za-adult",
+      "concept": "lateral-cuneiform-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Lateral cuneiform bone.r",
+      "depth": 6,
+      "triangles": 638
+    },
+    {
       "id": "lateral-femoral-cutaneous-nerve.left@za-adult",
       "concept": "lateral-femoral-cutaneous-nerve",
       "laterality": "left",
@@ -15532,11 +16272,31 @@
       "triangles": 3342
     },
     {
+      "id": "lateral-head-of-gastrocnemius.left@za-adult-lower-leg",
+      "concept": "lateral-head-of-gastrocnemius",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Lateral head of gastrocnemius.l",
+      "depth": 3,
+      "triangles": 4908
+    },
+    {
       "id": "lateral-head-of-gastrocnemius.right@za-adult",
       "concept": "lateral-head-of-gastrocnemius",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-knee-right",
+      "node": "Lateral head of gastrocnemius.r",
+      "depth": 3,
+      "triangles": 4908
+    },
+    {
+      "id": "lateral-head-of-gastrocnemius.right@za-adult-lower-leg",
+      "concept": "lateral-head-of-gastrocnemius",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
       "node": "Lateral head of gastrocnemius.r",
       "depth": 3,
       "triangles": 4908
@@ -15672,11 +16432,31 @@
       "triangles": 468
     },
     {
+      "id": "lateral-meniscus.left@za-adult-lower-leg",
+      "concept": "lateral-meniscus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Lateral meniscus.l",
+      "depth": 5,
+      "triangles": 468
+    },
+    {
       "id": "lateral-meniscus.right@za-adult",
       "concept": "lateral-meniscus",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-knee-right",
+      "node": "Lateral meniscus.r",
+      "depth": 5,
+      "triangles": 468
+    },
+    {
+      "id": "lateral-meniscus.right@za-adult-lower-leg",
+      "concept": "lateral-meniscus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
       "node": "Lateral meniscus.r",
       "depth": 5,
       "triangles": 468
@@ -18582,6 +19362,26 @@
       "triangles": 992
     },
     {
+      "id": "medial-cuneiform-bone.left@za-adult-lower-leg",
+      "concept": "medial-cuneiform-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Medial cuneiform bone.l",
+      "depth": 6,
+      "triangles": 992
+    },
+    {
+      "id": "medial-cuneiform-bone.right@za-adult",
+      "concept": "medial-cuneiform-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Medial cuneiform bone.r",
+      "depth": 6,
+      "triangles": 992
+    },
+    {
       "id": "medial-dorsal-cutaneous-nerve-of-foot.left@za-adult",
       "concept": "medial-dorsal-cutaneous-nerve-of-foot",
       "laterality": "left",
@@ -18672,11 +19472,31 @@
       "triangles": 4364
     },
     {
+      "id": "medial-head-of-gastrocnemius.left@za-adult-lower-leg",
+      "concept": "medial-head-of-gastrocnemius",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Medial head of gastrocnemius.l",
+      "depth": 3,
+      "triangles": 6462
+    },
+    {
       "id": "medial-head-of-gastrocnemius.right@za-adult",
       "concept": "medial-head-of-gastrocnemius",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-knee-right",
+      "node": "Medial head of gastrocnemius.r",
+      "depth": 3,
+      "triangles": 6462
+    },
+    {
+      "id": "medial-head-of-gastrocnemius.right@za-adult-lower-leg",
+      "concept": "medial-head-of-gastrocnemius",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
       "node": "Medial head of gastrocnemius.r",
       "depth": 3,
       "triangles": 6462
@@ -18772,11 +19592,31 @@
       "triangles": 284
     },
     {
+      "id": "medial-meniscus.left@za-adult-lower-leg",
+      "concept": "medial-meniscus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Medial meniscus.l",
+      "depth": 5,
+      "triangles": 284
+    },
+    {
       "id": "medial-meniscus.right@za-adult",
       "concept": "medial-meniscus",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-knee-right",
+      "node": "Medial meniscus.r",
+      "depth": 5,
+      "triangles": 284
+    },
+    {
+      "id": "medial-meniscus.right@za-adult-lower-leg",
+      "concept": "medial-meniscus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
       "node": "Medial meniscus.r",
       "depth": 5,
       "triangles": 284
@@ -18982,11 +19822,31 @@
       "triangles": 864
     },
     {
+      "id": "medial-sural-cutaneous-nerve.left@za-adult",
+      "concept": "medial-sural-cutaneous-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Medial sural cutaneous nerve.l",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
       "id": "medial-sural-cutaneous-nerve.right@za-adult",
       "concept": "medial-sural-cutaneous-nerve",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-knee-right",
+      "node": "Medial sural cutaneous nerve.r",
+      "depth": 4,
+      "triangles": 48
+    },
+    {
+      "id": "medial-sural-cutaneous-nerve.right@za-adult-lower-leg",
+      "concept": "medial-sural-cutaneous-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
       "node": "Medial sural cutaneous nerve.r",
       "depth": 4,
       "triangles": 48
@@ -20718,6 +21578,26 @@
       "reference_body": "za-adult",
       "asset": "rl-model-ankle-left",
       "node": "Navicular bone.l",
+      "depth": 6,
+      "triangles": 732
+    },
+    {
+      "id": "navicular-bone.left@za-adult-lower-leg",
+      "concept": "navicular-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Navicular bone.l",
+      "depth": 6,
+      "triangles": 732
+    },
+    {
+      "id": "navicular-bone.right@za-adult",
+      "concept": "navicular-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Navicular bone.r",
       "depth": 6,
       "triangles": 732
     },
@@ -23952,11 +24832,31 @@
       "triangles": 276
     },
     {
+      "id": "patella.left@za-adult-lower-leg",
+      "concept": "patella",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Patella.l",
+      "depth": 6,
+      "triangles": 276
+    },
+    {
       "id": "patella.right@za-adult",
       "concept": "patella",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-knee-right",
+      "node": "Patella.r",
+      "depth": 6,
+      "triangles": 276
+    },
+    {
+      "id": "patella.right@za-adult-lower-leg",
+      "concept": "patella",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
       "node": "Patella.r",
       "depth": 6,
       "triangles": 276
@@ -24582,6 +25482,16 @@
       "triangles": 288
     },
     {
+      "id": "plantaris-muscle.left@za-adult",
+      "concept": "plantaris-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Plantaris muscle.l",
+      "depth": 3,
+      "triangles": 4698
+    },
+    {
       "id": "plantaris-muscle.right@za-adult",
       "concept": "plantaris-muscle",
       "laterality": "right",
@@ -24590,6 +25500,16 @@
       "node": "Plantaris muscle.r",
       "depth": 3,
       "triangles": 3345
+    },
+    {
+      "id": "plantaris-muscle.right@za-adult-lower-leg",
+      "concept": "plantaris-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Plantaris muscle.r",
+      "depth": 3,
+      "triangles": 4698
     },
     {
       "id": "planum-temporale.left@za-adult",
@@ -24722,6 +25642,16 @@
       "triangles": 336
     },
     {
+      "id": "popliteal-artery.left@za-adult-lower-leg",
+      "concept": "popliteal-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Popliteal artery.l",
+      "depth": 4,
+      "triangles": 288
+    },
+    {
       "id": "popliteal-artery.right@za-adult",
       "concept": "popliteal-artery",
       "laterality": "right",
@@ -24730,6 +25660,16 @@
       "node": "Popliteal artery.r",
       "depth": 4,
       "triangles": 336
+    },
+    {
+      "id": "popliteal-artery.right@za-adult-lower-leg",
+      "concept": "popliteal-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Popliteal artery.r",
+      "depth": 4,
+      "triangles": 288
     },
     {
       "id": "popliteal-artery.right@za-adult-thigh",
@@ -24762,6 +25702,16 @@
       "triangles": 336
     },
     {
+      "id": "popliteal-vein.left@za-adult-lower-leg",
+      "concept": "popliteal-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Popliteal vein.l",
+      "depth": 2,
+      "triangles": 228
+    },
+    {
       "id": "popliteal-vein.right@za-adult",
       "concept": "popliteal-vein",
       "laterality": "right",
@@ -24770,6 +25720,16 @@
       "node": "Popliteal vein.r",
       "depth": 2,
       "triangles": 336
+    },
+    {
+      "id": "popliteal-vein.right@za-adult-lower-leg",
+      "concept": "popliteal-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Popliteal vein.r",
+      "depth": 2,
+      "triangles": 228
     },
     {
       "id": "popliteal-vein.right@za-adult-thigh",
@@ -24802,11 +25762,31 @@
       "triangles": 1132
     },
     {
+      "id": "popliteus-muscle.left@za-adult-lower-leg",
+      "concept": "popliteus-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Popliteus muscle.l",
+      "depth": 3,
+      "triangles": 1132
+    },
+    {
       "id": "popliteus-muscle.right@za-adult",
       "concept": "popliteus-muscle",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-knee-right",
+      "node": "Popliteus muscle.r",
+      "depth": 3,
+      "triangles": 1132
+    },
+    {
+      "id": "popliteus-muscle.right@za-adult-lower-leg",
+      "concept": "popliteus-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
       "node": "Popliteus muscle.r",
       "depth": 3,
       "triangles": 1132
@@ -25732,6 +26712,26 @@
       "triangles": 8304
     },
     {
+      "id": "posterior-intermuscular-septum-of-leg.left@za-adult",
+      "concept": "posterior-intermuscular-septum-of-leg",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Posterior intermuscular septum of leg.l",
+      "depth": 1,
+      "triangles": 265
+    },
+    {
+      "id": "posterior-intermuscular-septum-of-leg.right@za-adult",
+      "concept": "posterior-intermuscular-septum-of-leg",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Posterior intermuscular septum of leg.r",
+      "depth": 1,
+      "triangles": 265
+    },
+    {
       "id": "posterior-interosseous-artery.left@za-adult",
       "concept": "posterior-interosseous-artery",
       "laterality": "left",
@@ -26252,6 +27252,26 @@
       "triangles": 32
     },
     {
+      "id": "posterior-talofibular-ligament.left@za-adult-lower-leg",
+      "concept": "posterior-talofibular-ligament",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Posterior talofibular ligament.l",
+      "depth": 5,
+      "triangles": 32
+    },
+    {
+      "id": "posterior-talofibular-ligament.right@za-adult",
+      "concept": "posterior-talofibular-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Posterior talofibular ligament.r",
+      "depth": 5,
+      "triangles": 32
+    },
+    {
       "id": "posterior-temporal-branch.left@za-adult",
       "concept": "posterior-temporal-branch",
       "laterality": "left",
@@ -26282,6 +27302,16 @@
       "triangles": 576
     },
     {
+      "id": "posterior-tibial-artery.left@za-adult-lower-leg",
+      "concept": "posterior-tibial-artery",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Posterior tibial artery.l",
+      "depth": 4,
+      "triangles": 672
+    },
+    {
       "id": "posterior-tibial-artery.right@za-adult",
       "concept": "posterior-tibial-artery",
       "laterality": "right",
@@ -26290,6 +27320,36 @@
       "node": "Posterior tibial artery.r",
       "depth": 4,
       "triangles": 216
+    },
+    {
+      "id": "posterior-tibial-artery.right@za-adult-lower-leg",
+      "concept": "posterior-tibial-artery",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Posterior tibial artery.r",
+      "depth": 4,
+      "triangles": 672
+    },
+    {
+      "id": "posterior-tibial-node.left@za-adult",
+      "concept": "posterior-tibial-node",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "(Posterior tibial node).l",
+      "depth": 5,
+      "triangles": 168
+    },
+    {
+      "id": "posterior-tibial-node.right@za-adult",
+      "concept": "posterior-tibial-node",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "(Posterior tibial node).r",
+      "depth": 5,
+      "triangles": 168
     },
     {
       "id": "posterior-tibial-veins.left@za-adult",
@@ -26302,12 +27362,52 @@
       "triangles": 684
     },
     {
+      "id": "posterior-tibial-veins.left@za-adult-lower-leg",
+      "concept": "posterior-tibial-veins",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Posterior tibial veins.l",
+      "depth": 2,
+      "triangles": 816
+    },
+    {
+      "id": "posterior-tibial-veins.right@za-adult",
+      "concept": "posterior-tibial-veins",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Posterior tibial veins.r",
+      "depth": 2,
+      "triangles": 816
+    },
+    {
       "id": "posterior-tibiofibular-ligament.left@za-adult",
       "concept": "posterior-tibiofibular-ligament",
       "laterality": "left",
       "reference_body": "za-adult",
       "asset": "rl-model-ankle-left",
       "node": "Posterior tibiofibular ligament.l",
+      "depth": 5,
+      "triangles": 248
+    },
+    {
+      "id": "posterior-tibiofibular-ligament.left@za-adult-lower-leg",
+      "concept": "posterior-tibiofibular-ligament",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Posterior tibiofibular ligament.l",
+      "depth": 5,
+      "triangles": 248
+    },
+    {
+      "id": "posterior-tibiofibular-ligament.right@za-adult",
+      "concept": "posterior-tibiofibular-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Posterior tibiofibular ligament.r",
       "depth": 5,
       "triangles": 248
     },
@@ -29122,6 +30222,16 @@
       "triangles": 456
     },
     {
+      "id": "saphenous-nerve.left@za-adult-lower-leg",
+      "concept": "saphenous-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Saphenous nerve.l",
+      "depth": 4,
+      "triangles": 864
+    },
+    {
       "id": "saphenous-nerve.left@za-adult-thigh",
       "concept": "saphenous-nerve",
       "laterality": "left",
@@ -29142,6 +30252,16 @@
       "triangles": 1104
     },
     {
+      "id": "saphenous-nerve.right@za-adult-lower-leg",
+      "concept": "saphenous-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Saphenous nerve.r",
+      "depth": 4,
+      "triangles": 864
+    },
+    {
       "id": "saphenous-nerve.right@za-adult-thigh",
       "concept": "saphenous-nerve",
       "laterality": "right",
@@ -29160,6 +30280,16 @@
       "node": "Sartorius muscle.l",
       "depth": 3,
       "triangles": 2853
+    },
+    {
+      "id": "sartorius-muscle.left@za-adult-lower-leg",
+      "concept": "sartorius-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Sartorius muscle.l",
+      "depth": 3,
+      "triangles": 1198
     },
     {
       "id": "sartorius-muscle.left@za-adult-thigh",
@@ -29190,6 +30320,16 @@
       "node": "Sartorius muscle.r",
       "depth": 3,
       "triangles": 2853
+    },
+    {
+      "id": "sartorius-muscle.right@za-adult-lower-leg",
+      "concept": "sartorius-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Sartorius muscle.r",
+      "depth": 3,
+      "triangles": 1198
     },
     {
       "id": "sartorius-muscle.right@za-adult-thigh",
@@ -29882,6 +31022,26 @@
       "triangles": 690
     },
     {
+      "id": "second-metatarsal-bone.left@za-adult-lower-leg",
+      "concept": "second-metatarsal-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Second metatarsal bone.l",
+      "depth": 6,
+      "triangles": 690
+    },
+    {
+      "id": "second-metatarsal-bone.right@za-adult",
+      "concept": "second-metatarsal-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Second metatarsal bone.r",
+      "depth": 6,
+      "triangles": 690
+    },
+    {
       "id": "second-posterior-intercostal-artery.left@za-adult",
       "concept": "second-posterior-intercostal-artery",
       "laterality": "left",
@@ -30152,6 +31312,16 @@
       "triangles": 2234
     },
     {
+      "id": "semitendinosus-muscle.left@za-adult-lower-leg",
+      "concept": "semitendinosus-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Semitendinosus muscle.l",
+      "depth": 3,
+      "triangles": 1434
+    },
+    {
       "id": "semitendinosus-muscle.left@za-adult-thigh",
       "concept": "semitendinosus-muscle",
       "laterality": "left",
@@ -30180,6 +31350,16 @@
       "node": "Semitendinosus muscle.r",
       "depth": 3,
       "triangles": 2234
+    },
+    {
+      "id": "semitendinosus-muscle.right@za-adult-lower-leg",
+      "concept": "semitendinosus-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Semitendinosus muscle.r",
+      "depth": 3,
+      "triangles": 1434
     },
     {
       "id": "semitendinosus-muscle.right@za-adult-thigh",
@@ -30692,6 +31872,16 @@
       "triangles": 624
     },
     {
+      "id": "small-saphenous-vein.left@za-adult-lower-leg",
+      "concept": "small-saphenous-vein",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Small saphenous vein.l",
+      "depth": 2,
+      "triangles": 960
+    },
+    {
       "id": "small-saphenous-vein.left@za-adult-thigh",
       "concept": "small-saphenous-vein",
       "laterality": "left",
@@ -30710,6 +31900,16 @@
       "node": "Small saphenous vein.r",
       "depth": 2,
       "triangles": 300
+    },
+    {
+      "id": "small-saphenous-vein.right@za-adult-lower-leg",
+      "concept": "small-saphenous-vein",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Small saphenous vein.r",
+      "depth": 2,
+      "triangles": 960
     },
     {
       "id": "soft-palate.unsided@za-adult",
@@ -30752,6 +31952,16 @@
       "triangles": 176
     },
     {
+      "id": "soleus-muscle.left@za-adult",
+      "concept": "soleus-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Soleus muscle.l",
+      "depth": 3,
+      "triangles": 6774
+    },
+    {
       "id": "soleus-muscle.right@za-adult",
       "concept": "soleus-muscle",
       "laterality": "right",
@@ -30760,6 +31970,16 @@
       "node": "Soleus muscle.r",
       "depth": 3,
       "triangles": 5948
+    },
+    {
+      "id": "soleus-muscle.right@za-adult-lower-leg",
+      "concept": "soleus-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Soleus muscle.r",
+      "depth": 3,
+      "triangles": 6774
     },
     {
       "id": "sphenoid-bone.unsided@za-adult",
@@ -32442,6 +33662,16 @@
       "triangles": 336
     },
     {
+      "id": "superficial-fibular-nerve.left@za-adult-lower-leg",
+      "concept": "superficial-fibular-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Superficial fibular nerve.l",
+      "depth": 4,
+      "triangles": 528
+    },
+    {
       "id": "superficial-fibular-nerve.right@za-adult",
       "concept": "superficial-fibular-nerve",
       "laterality": "right",
@@ -32450,6 +33680,16 @@
       "node": "Superficial fibular nerve.r",
       "depth": 4,
       "triangles": 360
+    },
+    {
+      "id": "superficial-fibular-nerve.right@za-adult-lower-leg",
+      "concept": "superficial-fibular-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Superficial fibular nerve.r",
+      "depth": 4,
+      "triangles": 528
     },
     {
       "id": "superficial-head-of-flexor-pollicis-brevis.left@za-adult",
@@ -32672,11 +33912,31 @@
       "triangles": 152
     },
     {
+      "id": "superficial-part-of-tibial-collateral-ligament.left@za-adult-lower-leg",
+      "concept": "superficial-part-of-tibial-collateral-ligament",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Superficial part of tibial collateral ligament.l",
+      "depth": 5,
+      "triangles": 152
+    },
+    {
       "id": "superficial-part-of-tibial-collateral-ligament.right@za-adult",
       "concept": "superficial-part-of-tibial-collateral-ligament",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-knee-right",
+      "node": "Superficial part of tibial collateral ligament.r",
+      "depth": 5,
+      "triangles": 152
+    },
+    {
+      "id": "superficial-part-of-tibial-collateral-ligament.right@za-adult-lower-leg",
+      "concept": "superficial-part-of-tibial-collateral-ligament",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
       "node": "Superficial part of tibial collateral ligament.r",
       "depth": 5,
       "triangles": 152
@@ -32948,6 +34208,26 @@
       "reference_body": "za-adult",
       "asset": "rl-model-ankle-left",
       "node": "Superior extensor retinaculum of ankle.l",
+      "depth": 1,
+      "triangles": 260
+    },
+    {
+      "id": "superior-extensor-retinaculum-of-ankle.left@za-adult-lower-leg",
+      "concept": "superior-extensor-retinaculum-of-ankle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Superior extensor retinaculum of ankle.l",
+      "depth": 1,
+      "triangles": 260
+    },
+    {
+      "id": "superior-extensor-retinaculum-of-ankle.right@za-adult",
+      "concept": "superior-extensor-retinaculum-of-ankle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Superior extensor retinaculum of ankle.r",
       "depth": 1,
       "triangles": 260
     },
@@ -34342,11 +35622,31 @@
       "triangles": 96
     },
     {
+      "id": "sural-communicating-branch-of-common-fibular-nerve.left@za-adult",
+      "concept": "sural-communicating-branch-of-common-fibular-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Sural communicating branch of common fibular nerve.l",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
       "id": "sural-communicating-branch-of-common-fibular-nerve.right@za-adult",
       "concept": "sural-communicating-branch-of-common-fibular-nerve",
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-knee-right",
+      "node": "Sural communicating branch of common fibular nerve.r",
+      "depth": 4,
+      "triangles": 192
+    },
+    {
+      "id": "sural-communicating-branch-of-common-fibular-nerve.right@za-adult-lower-leg",
+      "concept": "sural-communicating-branch-of-common-fibular-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
       "node": "Sural communicating branch of common fibular nerve.r",
       "depth": 4,
       "triangles": 192
@@ -34360,6 +35660,26 @@
       "node": "Sural nerve.l",
       "depth": 4,
       "triangles": 576
+    },
+    {
+      "id": "sural-nerve.left@za-adult-lower-leg",
+      "concept": "sural-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Sural nerve.l",
+      "depth": 4,
+      "triangles": 672
+    },
+    {
+      "id": "sural-nerve.right@za-adult",
+      "concept": "sural-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Sural nerve.r",
+      "depth": 4,
+      "triangles": 672
     },
     {
       "id": "suspensory-ligament-of-ovary.left@vh-female",
@@ -34498,6 +35818,26 @@
       "reference_body": "za-adult",
       "asset": "rl-model-ankle-left",
       "node": "Talus.l",
+      "depth": 6,
+      "triangles": 1350
+    },
+    {
+      "id": "talus.left@za-adult-lower-leg",
+      "concept": "talus",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Talus.l",
+      "depth": 6,
+      "triangles": 1350
+    },
+    {
+      "id": "talus.right@za-adult",
+      "concept": "talus",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Talus.r",
       "depth": 6,
       "triangles": 1350
     },
@@ -35322,6 +36662,26 @@
       "triangles": 814
     },
     {
+      "id": "third-metatarsal-bone.left@za-adult-lower-leg",
+      "concept": "third-metatarsal-bone",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Third metatarsal bone.l",
+      "depth": 6,
+      "triangles": 814
+    },
+    {
+      "id": "third-metatarsal-bone.right@za-adult",
+      "concept": "third-metatarsal-bone",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Third metatarsal bone.r",
+      "depth": 6,
+      "triangles": 814
+    },
+    {
       "id": "third-rib.left@za-adult",
       "concept": "third-rib",
       "laterality": "left",
@@ -35582,6 +36942,16 @@
       "triangles": 1670
     },
     {
+      "id": "tibia.left@za-adult-lower-leg",
+      "concept": "tibia",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Tibia.l",
+      "depth": 6,
+      "triangles": 1670
+    },
+    {
       "id": "tibia.left@za-adult-thigh",
       "concept": "tibia",
       "laterality": "left",
@@ -35597,6 +36967,16 @@
       "laterality": "right",
       "reference_body": "za-adult",
       "asset": "rl-model-knee-right",
+      "node": "Tibia.r",
+      "depth": 6,
+      "triangles": 1670
+    },
+    {
+      "id": "tibia.right@za-adult-lower-leg",
+      "concept": "tibia",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
       "node": "Tibia.r",
       "depth": 6,
       "triangles": 1670
@@ -35622,6 +37002,16 @@
       "triangles": 228
     },
     {
+      "id": "tibial-nerve.left@za-adult-lower-leg",
+      "concept": "tibial-nerve",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Tibial nerve.l",
+      "depth": 4,
+      "triangles": 408
+    },
+    {
       "id": "tibial-nerve.left@za-adult-thigh",
       "concept": "tibial-nerve",
       "laterality": "left",
@@ -35640,6 +37030,16 @@
       "node": "Tibial nerve.r",
       "depth": 4,
       "triangles": 432
+    },
+    {
+      "id": "tibial-nerve.right@za-adult-lower-leg",
+      "concept": "tibial-nerve",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Tibial nerve.r",
+      "depth": 4,
+      "triangles": 408
     },
     {
       "id": "tibial-nerve.right@za-adult-thigh",
@@ -35662,12 +37062,52 @@
       "triangles": 3526
     },
     {
+      "id": "tibialis-anterior-muscle.left@za-adult-lower-leg",
+      "concept": "tibialis-anterior-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Tibialis anterior muscle.l",
+      "depth": 3,
+      "triangles": 3526
+    },
+    {
+      "id": "tibialis-anterior-muscle.right@za-adult",
+      "concept": "tibialis-anterior-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Tibialis anterior muscle.r",
+      "depth": 3,
+      "triangles": 3526
+    },
+    {
       "id": "tibialis-posterior-muscle.left@za-adult",
       "concept": "tibialis-posterior-muscle",
       "laterality": "left",
       "reference_body": "za-adult",
       "asset": "rl-model-ankle-left",
       "node": "Tibialis posterior muscle.l",
+      "depth": 3,
+      "triangles": 5526
+    },
+    {
+      "id": "tibialis-posterior-muscle.left@za-adult-lower-leg",
+      "concept": "tibialis-posterior-muscle",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Tibialis posterior muscle.l",
+      "depth": 3,
+      "triangles": 5526
+    },
+    {
+      "id": "tibialis-posterior-muscle.right@za-adult",
+      "concept": "tibialis-posterior-muscle",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Tibialis posterior muscle.r",
       "depth": 3,
       "triangles": 5526
     },
@@ -35900,6 +37340,26 @@
       "node": "Transverse humeral ligament.r",
       "depth": 5,
       "triangles": 136
+    },
+    {
+      "id": "transverse-intermuscular-septum-of-leg.left@za-adult",
+      "concept": "transverse-intermuscular-septum-of-leg",
+      "laterality": "left",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Transverse intermuscular septum of leg.l",
+      "depth": 1,
+      "triangles": 495
+    },
+    {
+      "id": "transverse-intermuscular-septum-of-leg.right@za-adult",
+      "concept": "transverse-intermuscular-septum-of-leg",
+      "laterality": "right",
+      "reference_body": "za-adult",
+      "asset": "rl-model-lower-leg",
+      "node": "Transverse intermuscular septum of leg.r",
+      "depth": 1,
+      "triangles": 495
     },
     {
       "id": "transverse-ligament-of-knee.right@za-adult",

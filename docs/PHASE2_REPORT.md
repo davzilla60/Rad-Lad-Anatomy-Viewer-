@@ -779,6 +779,16 @@ The lumbar spine, shoulder, elbow, hip, knee, ankle and foot had models but no g
 - **Gaps:** no X-ray. The sciatic nerve is not labelled on the CT and is marked probable on the MRI.
 - All labels are AI drafts and have not been checked by a radiologist.
 
+## Step 45: lower leg (23 December 2026)
+
+- **3D:** `lower-leg.glb` (146 objects, about 248,000 triangles, 4.9 MB), both sides, all taken by name: the tibia and fibula with the bones they meet, the interosseous membrane, the muscles of all four compartments, the Achilles tendon, the crural fascia and septa, the retinacula, and the leg's arteries, veins and nerves.
+- **Views:** 26 views (179 labels): the bones (front, back, outer side, two close-ups), the membrane, the muscles in layers from the front, outer, back and inner sides, the Achilles tendon, the fascia and septa, arteries, veins, nerves, and cross-sections of the upper, middle and lower leg.
+- **New view option:** a view can set `min_radius`, the smallest area to frame. The middle and lower cuts use it, because no single structure there gives the right zoom.
+- **CT:** `lower-leg-ct-ts-s0468`, left leg with contrast in the arteries, a 76-year-old man (69 draft labels). The right popliteal artery does not fill with contrast on this scan, possibly a blockage, so only the left leg is shown.
+- **MRI:** `lower-leg-mri-ax-ts-s1067`, right leg in cross-section, fat dark, a 61-year-old man (56 labels), and `lower-leg-mri-cor-ts-s1230`, right leg in three planes, fat bright (83 labels). The second is the same person as the thigh three-plane MRI; age and sex are not recorded, but the tibia is adult length and the growth plates are closed.
+- **Gaps:** no X-ray. The source has almost no coloured outlines below the knee, so these scans rely on point labels.
+- All labels are AI drafts and have not been checked by a radiologist.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

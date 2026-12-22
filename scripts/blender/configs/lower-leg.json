@@ -1,0 +1,44 @@
+{
+  "id": "lower-leg",
+  "description": "Lower leg (tibia and fibula) regional asset, both sides. Everything is taken by name: the tibia and fibula with the bones they meet, the muscles of the front, outer and back compartments, the interosseous membrane, septa and deep fascia, the ligaments of the knee and ankle that attach to the two bones, and the leg's arteries, veins, nerves and lymph nodes. Structures that run on into the thigh are cut above the knee.",
+  "side": "both",
+  "bbox_min": [
+    -0.25,
+    -0.15,
+    0
+  ],
+  "bbox_max": [
+    0.25,
+    0.2,
+    0.6
+  ],
+  "center_min": [
+    9,
+    9,
+    9
+  ],
+  "center_max": [
+    9.1,
+    9.1,
+    9.1
+  ],
+  "include_collections": [
+    "1: Skeletal system",
+    "3: Joints",
+    "4: Muscular system",
+    "5: Cardiovascular system",
+    "7: Nervous system & Sense organs"
+  ],
+  "include_name_regex": "^(Tibia|Fibula|Femur|Patella|Talus|Calcaneus|Navicular bone|Cuboid bone|(Medial|Intermediate|Lateral) cuneiform bone|(First|Second|Third|Fourth|Fifth) metatarsal bone|(Tibialis (anterior|posterior)|Fibularis (longus|brevis|tertius)|Soleus|Plantaris|Popliteus) muscle|(Extensor|Flexor) (digitorum|hallucis) longus|(Medial|Lateral) head of gastrocnemius|Calcaneal tendon|Interosseous membrane of leg|(Anterior|Posterior|Transverse) intermuscular septum of leg|Crural fascia|Superior extensor retinaculum of ankle|Articular capsule of superior tibiofibular joint|(Anterior|Posterior) tibiofibular ligament|(Anterior|Posterior) talofibular ligament|Calcaneofibular ligament|Fibular collateral ligament|(Superficial|Deep) part of tibial collateral ligament|(Medial|Lateral) meniscus|Anserine bursa|\\((Anterior tibial|Fibular|Posterior tibial) node\\)|(Popliteal|Anterior tibial|Posterior tibial|Fibular) artery|(Popliteal|Great saphenous|Small saphenous) vein|(Anterior tibial|Posterior tibial|Fibular) veins|(Tibial|Common fibular|Deep fibular|Superficial fibular|Saphenous|Sural) nerve|(Medial|Lateral) sural cutaneous nerve|Sural communicating branch of common fibular nerve|(Sartorius|Gracilis|Semitendinosus) muscle)\\.[lr]$",
+  "exclude_collections_any": [
+    "Upper limb"
+  ],
+  "exclude_name_regex": "(?i)(hairs|nail plate)",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "max_subsurf_level": 1,
+  "output": "assets/models/regions/lower-leg.glb",
+  "trim": {
+    "name_regex": "^(Femur|Popliteal (artery|vein)|(Great|Small) saphenous vein|Saphenous nerve|Tibial nerve|Common fibular nerve|Medial sural cutaneous nerve|(Sartorius|Gracilis|Semitendinosus) muscle)\\.[lr]$",
+    "z_max": 0.52
+  }
+}

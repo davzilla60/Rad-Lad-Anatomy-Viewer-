@@ -427,7 +427,8 @@
       "viewer": { "asset": "rl-model-thigh", "sides": ["right", "left"], "focus": ["femur"], "view": "anterior", "default_systems": ["skeletal"], "presets_title": "Views", "min_radius": 0.05 } },
     { "id": "knee", "name": "Knee", "group": "lower-limb", "status": "planned", "preview_status": "available", "hub_collections": ["Knee region", "Posterior region of knee"],
       "viewer": { "asset": "rl-model-knee-right", "sides": ["right"], "focus": ["patella", "articular-capsule-of-knee-joint", "popliteus-muscle"], "view": "anterior", "default_systems": ["skeletal"] } },
-    { "id": "lower-leg", "name": "Lower leg", "group": "lower-limb", "status": "planned", "hub_collections": ["Leg region", "Posterior region of leg"] },
+    { "id": "lower-leg", "name": "Lower leg", "group": "lower-limb", "status": "planned", "preview_status": "available", "hub_collections": ["Leg region", "Posterior region of leg"],
+      "viewer": { "asset": "rl-model-lower-leg", "sides": ["right", "left"], "focus": ["tibia", "fibula"], "view": "anterior", "default_systems": ["skeletal"], "presets_title": "Views", "min_radius": 0.05 } },
     {
       "id": "ankle", "name": "Ankle", "group": "lower-limb", "status": "planned", "preview_status": "available",
       "hub_collections": ["Talocrural region", "Posterior region of ankle"],

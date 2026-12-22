@@ -247,7 +247,7 @@ export class RegionPage {
     for (const [cid, op] of Object.entries(p.opacity ?? {})) for (const n of this.bothNodes([cid])) v.setOpacity(n, op);
     this.labels = p.labels ?? this.labels;
     this.setClip(p.clipping ? { plane: p.clipping.plane, position: p.clipping.position, flip: !!p.clipping.flip, tilt: p.clipping.tilt ?? 0 } : null);
-    v.frame(this.bothNodes(p.focus ?? p.isolate ?? []), p.view ?? "anterior", push, this.region.viewer?.min_radius ?? 0.05);
+    v.frame(this.bothNodes(p.focus ?? p.isolate ?? []), p.view ?? "anterior", push, p.min_radius ?? this.region.viewer?.min_radius ?? 0.05);
     if (p.selected) this.select(p.selected, false); else this.select(null, false);
     this.applyVisibility();
     if (push) this.app.pushUrl();

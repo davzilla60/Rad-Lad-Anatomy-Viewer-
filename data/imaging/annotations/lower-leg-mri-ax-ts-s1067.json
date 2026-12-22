@@ -1,0 +1,2425 @@
+{
+  "case": "lower-leg-mri-ax-ts-s1067",
+  "grid": {
+    "shape": [
+      106,
+      90,
+      133
+    ],
+    "spacing_mm": [
+      1.4063,
+      1.4063,
+      3.0
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-zziuhf3meu",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "tibia",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 12,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -111.27,
+          -22.43,
+          -1167.27
+        ]
+      ],
+      "voxels": [
+        [
+          61.0,
+          65.0,
+          120.0
+        ]
+      ],
+      "text": "Upper end of tibia",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-wlqg0zs814",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "fibula",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 12,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -140.8,
+          9.91,
+          -1167.32
+        ]
+      ],
+      "voxels": [
+        [
+          82.0,
+          42.0,
+          120.0
+        ]
+      ],
+      "text": "Head of fibula",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-tk3ktugqlk",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "popliteus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 12,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -104.24,
+          7.1,
+          -1167.25
+        ]
+      ],
+      "voxels": [
+        [
+          56.0,
+          44.0,
+          120.0
+        ]
+      ],
+      "text": "Popliteus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-6s41ap8qhp",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "popliteal-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 12,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -111.27,
+          16.94,
+          -1167.27
+        ]
+      ],
+      "voxels": [
+        [
+          61.0,
+          37.0,
+          120.0
+        ]
+      ],
+      "text": "Popliteal vessels",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-ru20j7ewwr",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "medial-head-of-gastrocnemius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 12,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -70.49,
+          19.75,
+          -1167.19
+        ]
+      ],
+      "voxels": [
+        [
+          32.0,
+          35.0,
+          120.0
+        ]
+      ],
+      "text": "Gastrocnemius, medial head",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-3g0ji13krx",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "lateral-head-of-gastrocnemius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 12,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -111.27,
+          39.44,
+          -1167.27
+        ]
+      ],
+      "voxels": [
+        [
+          61.0,
+          21.0,
+          120.0
+        ]
+      ],
+      "text": "Gastrocnemius, lateral head",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-3um8zw1mvg",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "tibia",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 23,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -114.02,
+          -22.43,
+          -1200.27
+        ]
+      ],
+      "voxels": [
+        [
+          63.0,
+          65.0,
+          109.0
+        ]
+      ],
+      "text": "Tibia",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-fps4bbr0q4",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "fibula",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 23,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -139.34,
+          12.72,
+          -1200.31
+        ]
+      ],
+      "voxels": [
+        [
+          81.0,
+          40.0,
+          109.0
+        ]
+      ],
+      "text": "Neck of fibula",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-127u5el5o0",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "tibialis-anterior-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 23,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -146.37,
+          -19.62,
+          -1200.33
+        ]
+      ],
+      "voxels": [
+        [
+          86.0,
+          63.0,
+          109.0
+        ]
+      ],
+      "text": "Tibialis anterior",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-p29f2vz4pn",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "fibularis-longus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 23,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -154.81,
+          23.97,
+          -1200.34
+        ]
+      ],
+      "voxels": [
+        [
+          92.0,
+          32.0,
+          109.0
+        ]
+      ],
+      "text": "Fibularis longus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-3gy8x49glx",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "soleus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 23,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -101.37,
+          15.54,
+          -1200.25
+        ]
+      ],
+      "voxels": [
+        [
+          54.0,
+          38.0,
+          109.0
+        ]
+      ],
+      "text": "Soleus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-t7wcocvmdq",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "medial-head-of-gastrocnemius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 23,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -63.4,
+          11.32,
+          -1200.18
+        ]
+      ],
+      "voxels": [
+        [
+          27.0,
+          41.0,
+          109.0
+        ]
+      ],
+      "text": "Gastrocnemius, medial head",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-4a64r4lurs",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "lateral-head-of-gastrocnemius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 23,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -118.24,
+          47.88,
+          -1200.28
+        ]
+      ],
+      "voxels": [
+        [
+          66.0,
+          15.0,
+          109.0
+        ]
+      ],
+      "text": "Gastrocnemius, lateral head",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-ntk66r2fvm",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "fibula",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 37,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -129.42,
+          25.38,
+          -1242.3
+        ]
+      ],
+      "voxels": [
+        [
+          74.0,
+          31.0,
+          95.0
+        ]
+      ],
+      "text": "Fibula",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-k9mrfxfgal",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "tibialis-anterior-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 37,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -137.86,
+          -22.43,
+          -1242.31
+        ]
+      ],
+      "voxels": [
+        [
+          80.0,
+          65.0,
+          95.0
+        ]
+      ],
+      "text": "Tibialis anterior",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-f02qqwwo7d",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "extensor-digitorum-longus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 37,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -154.73,
+          -4.15,
+          -1242.34
+        ]
+      ],
+      "voxels": [
+        [
+          92.0,
+          52.0,
+          95.0
+        ]
+      ],
+      "text": "Extensor digitorum longus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-cs9aat9mds",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "fibularis-longus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 37,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -150.51,
+          22.57,
+          -1242.33
+        ]
+      ],
+      "voxels": [
+        [
+          89.0,
+          33.0,
+          95.0
+        ]
+      ],
+      "text": "Fibularis longus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-cgnozbu7gp",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "tibialis-posterior-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 37,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -120.98,
+          2.88,
+          -1242.28
+        ]
+      ],
+      "voxels": [
+        [
+          68.0,
+          47.0,
+          95.0
+        ]
+      ],
+      "text": "Tibialis posterior",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-x8gzrjidwn",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "soleus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 37,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -90.04,
+          12.72,
+          -1242.23
+        ]
+      ],
+      "voxels": [
+        [
+          46.0,
+          40.0,
+          95.0
+        ]
+      ],
+      "text": "Soleus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-iq74bdghcp",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "medial-head-of-gastrocnemius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 37,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -47.85,
+          5.69,
+          -1242.15
+        ]
+      ],
+      "voxels": [
+        [
+          16.0,
+          45.0,
+          95.0
+        ]
+      ],
+      "text": "Gastrocnemius, medial head",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-69fczd7mco",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "lateral-head-of-gastrocnemius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 37,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -104.11,
+          40.85,
+          -1242.25
+        ]
+      ],
+      "voxels": [
+        [
+          56.0,
+          20.0,
+          95.0
+        ]
+      ],
+      "text": "Gastrocnemius, lateral head",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-hyrltj9bp8",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "tibia",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 52,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -108.25,
+          -18.22,
+          -1287.26
+        ]
+      ],
+      "voxels": [
+        [
+          59.0,
+          62.0,
+          80.0
+        ]
+      ],
+      "text": "Shaft of tibia",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-h0h07rb6be",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "fibula",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 52,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -120.9,
+          26.79,
+          -1287.28
+        ]
+      ],
+      "voxels": [
+        [
+          68.0,
+          30.0,
+          80.0
+        ]
+      ],
+      "text": "Shaft of fibula",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-73aptfdfar",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "tibialis-anterior-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 52,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -134.97,
+          -19.62,
+          -1287.31
+        ]
+      ],
+      "voxels": [
+        [
+          78.0,
+          63.0,
+          80.0
+        ]
+      ],
+      "text": "Tibialis anterior",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-3z4mcv87yv",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "extensor-digitorum-longus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 52,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -150.44,
+          1.47,
+          -1287.33
+        ]
+      ],
+      "voxels": [
+        [
+          89.0,
+          48.0,
+          80.0
+        ]
+      ],
+      "text": "Extensor digitorum longus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-sagxt4vh0e",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "fibularis-longus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 52,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -143.4,
+          31.01,
+          -1287.32
+        ]
+      ],
+      "voxels": [
+        [
+          84.0,
+          27.0,
+          80.0
+        ]
+      ],
+      "text": "Fibularis longus and brevis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-qbfhpigmg8",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "tibialis-posterior-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 52,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -113.87,
+          4.29,
+          -1287.27
+        ]
+      ],
+      "voxels": [
+        [
+          63.0,
+          46.0,
+          80.0
+        ]
+      ],
+      "text": "Tibialis posterior",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-5cjt00ntg3",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "soleus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 52,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -82.93,
+          12.72,
+          -1287.22
+        ]
+      ],
+      "voxels": [
+        [
+          41.0,
+          40.0,
+          80.0
+        ]
+      ],
+      "text": "Soleus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-dq4jpaezrx",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "medial-head-of-gastrocnemius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 52,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -40.74,
+          21.16,
+          -1287.14
+        ]
+      ],
+      "voxels": [
+        [
+          11.0,
+          34.0,
+          80.0
+        ]
+      ],
+      "text": "Gastrocnemius, medial head",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-d6jd3dpdnq",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "lateral-head-of-gastrocnemius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 52,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -92.78,
+          45.07,
+          -1287.23
+        ]
+      ],
+      "voxels": [
+        [
+          48.0,
+          17.0,
+          80.0
+        ]
+      ],
+      "text": "Gastrocnemius, lateral head",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-ueh7ts00zl",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "tibialis-anterior-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 67,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -123.64,
+          -15.4,
+          -1332.29
+        ]
+      ],
+      "voxels": [
+        [
+          70.0,
+          60.0,
+          65.0
+        ]
+      ],
+      "text": "Tibialis anterior",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-g5woloy5qo",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "extensor-digitorum-longus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 67,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -139.11,
+          0.07,
+          -1332.31
+        ]
+      ],
+      "voxels": [
+        [
+          81.0,
+          49.0,
+          65.0
+        ]
+      ],
+      "text": "Extensor digitorum longus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-rrp0zeukvm",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "fibularis-longus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 67,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -139.11,
+          28.19,
+          -1332.31
+        ]
+      ],
+      "voxels": [
+        [
+          81.0,
+          29.0,
+          65.0
+        ]
+      ],
+      "text": "Fibularis longus and brevis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-n4d664al9d",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "anterior-tibial-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 67,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -122.23,
+          2.88,
+          -1332.28
+        ]
+      ],
+      "voxels": [
+        [
+          69.0,
+          47.0,
+          65.0
+        ]
+      ],
+      "text": "Anterior tibial artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-71gllpgs8a",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "fibular-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 67,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -108.17,
+          9.91,
+          -1332.26
+        ]
+      ],
+      "voxels": [
+        [
+          59.0,
+          42.0,
+          65.0
+        ]
+      ],
+      "text": "Fibular artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-pq1i2y3p4q",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "posterior-tibial-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 67,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -85.67,
+          -4.15,
+          -1332.22
+        ]
+      ],
+      "voxels": [
+        [
+          43.0,
+          52.0,
+          65.0
+        ]
+      ],
+      "text": "Posterior tibial vessels",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-plbl5576ct",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "soleus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 67,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -82.85,
+          16.94,
+          -1332.22
+        ]
+      ],
+      "voxels": [
+        [
+          41.0,
+          37.0,
+          65.0
+        ]
+      ],
+      "text": "Soleus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-uka4rgciu4",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "medial-head-of-gastrocnemius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 67,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -42.07,
+          12.72,
+          -1332.14
+        ]
+      ],
+      "voxels": [
+        [
+          12.0,
+          40.0,
+          65.0
+        ]
+      ],
+      "text": "Gastrocnemius, medial head",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-55b97ydnzy",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "tibialis-anterior-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 83,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -117.93,
+          -9.78,
+          -1380.28
+        ]
+      ],
+      "voxels": [
+        [
+          66.0,
+          56.0,
+          49.0
+        ]
+      ],
+      "text": "Tibialis anterior",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-tudzhy5t95",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "extensor-digitorum-longus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 83,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -131.99,
+          0.07,
+          -1380.3
+        ]
+      ],
+      "voxels": [
+        [
+          76.0,
+          49.0,
+          49.0
+        ]
+      ],
+      "text": "Extensor digitorum longus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-hrgz963cnl",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "fibularis-longus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 83,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -124.96,
+          29.6,
+          -1380.29
+        ]
+      ],
+      "voxels": [
+        [
+          71.0,
+          28.0,
+          49.0
+        ]
+      ],
+      "text": "Fibularis longus and brevis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-83dmatoe16",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "anterior-tibial-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 83,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -112.3,
+          2.88,
+          -1380.27
+        ]
+      ],
+      "voxels": [
+        [
+          62.0,
+          47.0,
+          49.0
+        ]
+      ],
+      "text": "Anterior tibial artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-g077dk61x7",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "fibular-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 83,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -99.65,
+          13.43,
+          -1380.25
+        ]
+      ],
+      "voxels": [
+        [
+          53.0,
+          39.5,
+          49.0
+        ]
+      ],
+      "text": "Fibular artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-mypk6k4ett",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "soleus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 83,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -72.93,
+          19.75,
+          -1380.2
+        ]
+      ],
+      "voxels": [
+        [
+          34.0,
+          35.0,
+          49.0
+        ]
+      ],
+      "text": "Soleus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-19g3c1hohp",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "tibia",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 83,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -103.87,
+          -16.81,
+          -1380.25
+        ]
+      ],
+      "voxels": [
+        [
+          56.0,
+          61.0,
+          49.0
+        ]
+      ],
+      "text": "Tibia",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-qj2dr1vpju",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "fibula",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 83,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -116.52,
+          18.35,
+          -1380.27
+        ]
+      ],
+      "voxels": [
+        [
+          65.0,
+          36.0,
+          49.0
+        ]
+      ],
+      "text": "Fibula",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-ugkh2n1k30",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "tibia",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 102,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -99.55,
+          -11.18,
+          -1437.25
+        ]
+      ],
+      "voxels": [
+        [
+          53.0,
+          57.0,
+          30.0
+        ]
+      ],
+      "text": "Tibia",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-6nsqvah09a",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "fibula",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 102,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -107.98,
+          19.75,
+          -1437.26
+        ]
+      ],
+      "voxels": [
+        [
+          59.0,
+          35.0,
+          30.0
+        ]
+      ],
+      "text": "Fibula",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-t4hr73wjzf",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "tibialis-anterior-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 102,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -122.05,
+          -11.18,
+          -1437.28
+        ]
+      ],
+      "voxels": [
+        [
+          69.0,
+          57.0,
+          30.0
+        ]
+      ],
+      "text": "Tibialis anterior",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-uvbq8rmik5",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "fibularis-brevis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 102,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -107.98,
+          35.22,
+          -1437.26
+        ]
+      ],
+      "voxels": [
+        [
+          59.0,
+          24.0,
+          30.0
+        ]
+      ],
+      "text": "Fibularis brevis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-2uhxr4m5nx",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "flexor-hallucis-longus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 102,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -93.92,
+          15.54,
+          -1437.24
+        ]
+      ],
+      "voxels": [
+        [
+          49.0,
+          38.0,
+          30.0
+        ]
+      ],
+      "text": "Flexor hallucis longus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-vpmnm9yfkh",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "tibia",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 118,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -95.24,
+          -11.18,
+          -1485.24
+        ]
+      ],
+      "voxels": [
+        [
+          50.0,
+          57.0,
+          14.0
+        ]
+      ],
+      "text": "Lower end of tibia",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-z0m2icgdzb",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "fibula",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 118,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -107.9,
+          16.94,
+          -1485.26
+        ]
+      ],
+      "voxels": [
+        [
+          59.0,
+          37.0,
+          14.0
+        ]
+      ],
+      "text": "Fibula",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-tuca0s1b6q",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "extensor-digitorum-longus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 118,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -116.34,
+          -1.34,
+          -1485.27
+        ]
+      ],
+      "voxels": [
+        [
+          65.0,
+          50.0,
+          14.0
+        ]
+      ],
+      "text": "Extensor digitorum longus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-9qq6wr2sib",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "fibularis-brevis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 118,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -102.28,
+          29.6,
+          -1485.25
+        ]
+      ],
+      "voxels": [
+        [
+          55.0,
+          28.0,
+          14.0
+        ]
+      ],
+      "text": "Fibularis brevis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-1o49rn135k",
+      "case": "lower-leg-mri-ax-ts-s1067",
+      "series": "mri",
+      "concept": "flexor-hallucis-longus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 118,
+      "view": {
+        "normal": [
+          0.0017,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -89.62,
+          16.94,
+          -1485.23
+        ]
+      ],
+      "voxels": [
+        [
+          46.0,
+          37.0,
+          14.0
+        ]
+      ],
+      "text": "Flexor hallucis longus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    }
+  ]
+}

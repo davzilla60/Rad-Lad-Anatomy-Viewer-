@@ -86,6 +86,11 @@
               "pattern": "^[a-z0-9][a-z0-9-]*$"
             }
           },
+          "min_radius": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "description": "Smallest radius (m) to frame around focus; overrides the region setting."
+          },
           "clipping": {
             "type": "object",
             "required": [

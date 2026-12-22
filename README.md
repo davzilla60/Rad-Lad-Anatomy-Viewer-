@@ -88,6 +88,7 @@ python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startu
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/cervical-spine.json
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/thoracic-spine.json
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/thigh.json
+python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/lower-leg.json
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/pituitary-fossa.json
 python scripts/blender/extract_region.py --source ../sources/za/Z-Anatomy/Startup.blend --config scripts/blender/configs/pelvis.json --bodyparts3d ../sources/bp3d/obj
 # female pelvis (Human Reference Atlas, Visible Human Female, CC BY 4.0): the 10 GLB files listed in the config, in one folder
