@@ -7988,6 +7988,331 @@
         "Slices are 6 mm apart and the scanner is a low-field one (0.55 T), so small structures are hard to see. The ovaries were not found with confidence and are not labelled.",
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
       ]
+    },
+    {
+      "id": "tspine-ct-ts-s1338",
+      "title": "T-spine CT: an 82-year-old man",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s1338",
+      "region": "thoracic-spine",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The 41 TotalSegmentator CT studies labelled 'ct spine' were listed and twelve compared on the midline slice (22 December 2026). s1338 was the only one of the twelve with every level from C7 to L1 in view and no implants. Rejected: s0579 and s0068 (screws or metal), s0009 (contrast in the canal), the rest (neck or lower back, with only part of the thoracic spine). All TotalSegmentator v2 CTs are resampled to 1.5 mm, so fine bone detail is soft.",
+      "meta": {
+        "study_type": "ct spine",
+        "age": 82,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom definition as+",
+        "kvp": 120,
+        "pathology": "no_pathology (dataset label, not a radiologist review)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "6c1aad0f50ae45bd5784182e75e12b8f1322741ba8967884e4d36058f32cd464",
+          "bytes": 6424970,
+          "shape": [135, 135, 249],
+          "spacing_mm": [1.5, 1.5, 1.5],
+          "affine": [[1.5, 0.0, 0.0, -90.8027], [0.0, 1.5, 0.0, 9.6973], [0.0, 0.0, 1.5, 330.5], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, no scaling)",
+          "start_window": {
+            "width": 2000,
+            "centre": 400
+          },
+          "crop": {
+            "voxels": [[10, 125], [15, 115], [5, 249]],
+            "shape": [115, 100, 244],
+            "start_voxel": [58, 43, 150],
+            "start_note": "Opens at T6, where the ribs meet the spine: the sagittal plane runs down the vertebral bodies and the spinal canal, and the coronal plane runs through the mid thoracic bodies.",
+            "note": "Cut to the thoracic spine: 366 mm from C6 to L1, 173 mm across and 150 mm front to back. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "c661a9e8bef2fb6f8939493da126b7f870884e91ffc65e34dbc5f019a5c58aa4",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (the aorta and the left ribs are at smaller RAS x than the right ribs)",
+        "field_of_view": "C6 to L1; every thoracic vertebra complete. The front ends of most ribs are outside the field.",
+        "alignment": "The spine is within about 9 mm of straight from side to side, so one sagittal slice runs through every body.",
+        "levels": "Taken from the dataset masks, one mask for each vertebra.",
+        "metal": "none seen",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the vertebra and rib masks (TotalSegmentator output, model-assisted), and the age-related wear in this 82-year-old spine",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "tspine-mri-sag-ts-s0484",
+      "title": "T-spine MRI: sagittal T2 of a 42-year-old woman",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0484",
+      "region": "thoracic-spine",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The 17 'mri thoracic spine' studies in the MRI dataset were compared on their middle slices (22 December 2026). s0484 chosen: a 42-year-old woman, 3 T, with the cord and every level from C7 to L1 on one slice, bright fluid and little motion blur. Alternatives: s0142 (58 M, 1.5 T), s0399 (66 M, 3 T, a changed upper vertebra). Not used: s0573 (marked lower thoracic change), s0448 (T1).",
+      "meta": {
+        "study_type": "mri thoracic spine",
+        "age": 42,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "slice_thickness_mm": 3.0,
+        "field_strength_t": 3.0,
+        "sequence": "T2-weighted (fluid bright), judged from the image.",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "sagittal",
+          "orientation": "RAS, about 1 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "2b32f6f4bc74436a6de8bad454f7cd19299698832408c1b3770f3713fb12d5a8",
+          "bytes": 3775060,
+          "shape": [18, 448, 448],
+          "spacing_mm": [3.9, 0.7143, 0.7143],
+          "affine": [[3.8988, -0.0, 0.0175, -35.1278], [0.0, 0.7143, 0.0, -234.3662], [-0.0953, -0.0, 0.7141, -305.8297], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[0, 18], [130, 330], [0, 448]],
+            "shape": [18, 200, 448],
+            "start_voxel": [8, 105, 261],
+            "start_note": "Opens on the midline slice, through the vertebral bodies and the spinal cord. The other slices step out to each side (18 slices, 3.9 mm apart).",
+            "note": "Cut to the spine and back: all 18 slices kept, from C6 to L1. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "5f4d700948224824e0f279bfc2e71366eb95cff97b87bd986c1869a4ee988f9f",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Midline structures. The slices run from one side to the other; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None.",
+        "levels": "Counted from the 14 disc masks. The lowest is taken as T12-L1: the psoas masks start just below it and the lung tops lie near T1."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The vertebra levels were counted from the lowest disc; confirm the count.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "tspine-mri-cor-ts-s0593",
+      "title": "T-spine MRI: coronal T2 of a 45-year-old woman",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0593",
+      "region": "thoracic-spine",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The three coronal spine scans that reach the thoracic levels were compared (23 December 2026): s0593, s0131 and s0495. s0593 chosen: a 45-year-old woman with every level from T1 to T12 in view, 1 mm in-plane detail and little motion blur. s0131 (40 F) is softer and tilted off the spine; s0495 (65 F) is centred on the neck.",
+      "meta": {
+        "study_type": "mri thoracic spine",
+        "age": 45,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "slice_thickness_mm": 4.0,
+        "field_strength_t": 3.0,
+        "sequence": "T2-weighted (fluid bright), judged from the image.",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "coronal",
+          "orientation": "RAS, about 3 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "613058a2700c28a9d97bbcd3cdbba36d2675f55835b21be58d4da9a116b66794",
+          "bytes": 2121482,
+          "shape": [320, 18, 350],
+          "spacing_mm": [1.0, 4.8, 1.0],
+          "affine": [[1.0, -0.0109, -0.0001, -163.0561], [0.0023, 4.7951, 0.0453, -113.7171], [-0.0, -0.2176, 0.999, -373.4601], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[10, 310], [0, 18], [0, 350]],
+            "shape": [300, 18, 350],
+            "start_voxel": [147, 11, 187],
+            "start_note": "Opens on the slice through most of the thoracic vertebral bodies. The slices step backwards to the spinal canal and the back muscles, and forwards to T1 (18 slices, 4.8 mm apart).",
+            "note": "Cut to the trunk; all 18 slices kept. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "8b962bd13a70997a96194e706c8c04597e2d1db45bc08f243a4d8ef2d8043548",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None.",
+        "field_of_view": "C7 to L1. The back is curved, so no single coronal slice shows every level: step through the slices.",
+        "levels": "Counted from the 14 disc masks. The lung apex and first ribs are at T1 and the last ribs at T12, so the count agrees from both ends."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The vertebra levels were counted; confirm the count.",
+        "Small bright spots in some vertebral bodies (T7 and T9 on the opening slices) have the look of harmless fat or haemangioma, but were not reported by anyone.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "tspine-mri-ax-lower-ts-s0586",
+      "title": "T-spine MRI: axial T2, lower half (T4 to L2), 27-year-old woman",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0586",
+      "region": "thoracic-spine",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "All 1,296 MRI series were searched by scan header for an axial scan covering T1 to T12 (23 December 2026). None covers the whole length at spine-study detail. s0586 (27 F, 0.51 mm in-plane) runs from L2 to T4 and is sharp throughout; with s0125 (T6 to T1) it completes the thoracic spine. Not used: s1286 and s0732, 3D chest scans with every level but about 1 mm detail and no recorded age.",
+      "meta": {
+        "study_type": "mri spine",
+        "age": 27,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "MAGNETOM Sola",
+        "slice_thickness_mm": 5.0,
+        "field_strength_t": 1.5,
+        "sequence": "T2-weighted (fluid bright), judged from the image.",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "RAS, about 3 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "a0fe5ed01f3bc68dc1c33f36f31fbf7625a773946db8bbdfcd733fe8586c455c",
+          "bytes": 4710848,
+          "shape": [352, 350, 40],
+          "spacing_mm": [0.5114, 0.5114, 5.9996],
+          "affine": [[0.5113, -0.0, 0.1174, -100.0157], [-0.0006, 0.5106, 0.337, -169.6358], [-0.01, -0.0287, 5.989, -283.1938], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[10, 342], [60, 300], [0, 40]],
+            "shape": [332, 240, 40],
+            "start_voxel": [133, 65, 19],
+            "start_note": "Opens at T10, with the crosshair on the spinal cord. The slices run from L2 up to T4 (40 slices, 6 mm apart).",
+            "note": "Cut to the spine and back muscles; all 40 slices kept. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "beb699d0513f51b7a0a03d2197e0f4b66fe083051038e76cf882e53629039225",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None.",
+        "field_of_view": "L2 up to T4. For T1 to T6 see tspine-mri-ax-ts-s0125.",
+        "levels": "Counted from T12, the lowest vertebra carrying ribs. The cord ends at about T12-L1, which fits."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The vertebra levels were counted up from T12; confirm the count.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "tspine-mri-ax-ts-s0125",
+      "title": "T-spine MRI: axial T2, upper half (T1 to T6), 64-year-old woman",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0125",
+      "region": "thoracic-spine",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The axial scans among the 17 'mri thoracic spine' studies were compared (22 December 2026): s0125, s0157, s0483, s0500 and s0585. s0125 chosen: a 64-year-old woman, 1.5 T, 0.31 mm in-plane detail, with the cord, the rib joints and the back muscle layers all clear. s0585 (78 M) is as sharp but covers only the lower levels.",
+      "meta": {
+        "study_type": "mri thoracic spine",
+        "age": 64,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "Avanto_fit",
+        "slice_thickness_mm": 3.1,
+        "field_strength_t": 1.5,
+        "sequence": "T2-weighted (fluid bright), judged from the image.",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "RAS, about 21 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "5ac5de2ea5208757b8f69e6b45414994a99cf1f57005555755abd881d54aa3ce",
+          "bytes": 12016120,
+          "shape": [640, 640, 32],
+          "spacing_mm": [0.3125, 0.3125, 3.72],
+          "affine": [[0.3125, -0.0, 0.0001, -115.6561], [-0.0, 0.2924, 1.3128, -137.0816], [-0.0, -0.1103, 3.4807, -225.4507], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[95, 545], [130, 450], [0, 32]],
+            "shape": [450, 320, 32],
+            "start_voxel": [230, 182, 5],
+            "start_note": "Opens at about T6, with the crosshair on the spinal cord. The slices run from T6 up to T1 (32 slices, 3.7 mm apart).",
+            "note": "Cut to the spine and back muscles; all 32 slices kept. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "801d79596496cddcf28e5866f030684d98219a82a6be0e3be6440a52f78cfb54",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None.",
+        "field_of_view": "About T6 up to T1. For T4 down to L2 see tspine-mri-ax-lower-ts-s0586.",
+        "levels": "Counted down from T1, the vertebra that carries the first ribs; the top of the aortic arch is level with T4."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The vertebra levels were counted down from T1; confirm the count.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
     }
   ],
   "annotations": []

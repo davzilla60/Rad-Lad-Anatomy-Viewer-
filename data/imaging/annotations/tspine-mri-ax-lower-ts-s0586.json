@@ -1,0 +1,1823 @@
+{
+  "case": "tspine-mri-ax-lower-ts-s0586",
+  "grid": {
+    "shape": [
+      332,
+      240,
+      40
+    ],
+    "spacing_mm": [
+      0.5114,
+      0.5114,
+      5.9996
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-mgfu9ub1ro",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "vertebra-l1",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 32,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          19.95,
+          67.81,
+          -248.42
+        ]
+      ],
+      "voxels": [
+        [
+          145.0,
+          135.0,
+          7.0
+        ]
+      ],
+      "text": "Body of L1",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted up from L1 (no ribs) and T12 (the last pair of ribs); confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-iun79pfxe9",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "cauda-equina",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 32,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          22.5,
+          88.23,
+          -247.22
+        ]
+      ],
+      "voxels": [
+        [
+          140.0,
+          95.0,
+          7.0
+        ]
+      ],
+      "text": "Cauda equina",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Fine dark nerve roots in the bright fluid, below the end of the cord.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-jepn0rpk43",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "vertebra-l1",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 32,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          -5.62,
+          92.34,
+          -247.54
+        ]
+      ],
+      "voxels": [
+        [
+          195.0,
+          87.0,
+          7.0
+        ]
+      ],
+      "text": "Transverse process of L1",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-uskvczbhx4",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "vertebra-l1",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 32,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          22.5,
+          112.22,
+          -245.87
+        ]
+      ],
+      "voxels": [
+        [
+          140.0,
+          48.0,
+          7.0
+        ]
+      ],
+      "text": "Spinous process of L1",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-0c7fjwbkvz",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "longissimus-thoracis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 32,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          -13.28,
+          106.13,
+          -246.92
+        ]
+      ],
+      "voxels": [
+        [
+          210.0,
+          60.0,
+          7.0
+        ]
+      ],
+      "text": "Erector spinae",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the single muscles cannot be told apart here.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-n3sep2dib0",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "longissimus-thoracis-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 32,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          58.29,
+          107.08,
+          -245.46
+        ]
+      ],
+      "voxels": [
+        [
+          70.0,
+          58.0,
+          7.0
+        ]
+      ],
+      "text": "Erector spinae",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the single muscles cannot be told apart here.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-0kpg74tld3",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "white-matter-of-spinal-cord",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 30,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          22.27,
+          92.15,
+          -234.99
+        ]
+      ],
+      "voxels": [
+        [
+          140.0,
+          86.0,
+          9.0
+        ]
+      ],
+      "text": "Conus medullaris",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the tapering end of the cord, at about T12-L1.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-iesjlzodpd",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "intervertebral-disc-t12-l1",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 30,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          23.8,
+          68.15,
+          -236.31
+        ]
+      ],
+      "voxels": [
+        [
+          137.0,
+          133.0,
+          9.0
+        ]
+      ],
+      "text": "T12-L1 disc",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted up from L1 (no ribs) and T12 (the last pair of ribs); confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-93qj09xxzu",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "vertebra-t12",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 28,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          24.59,
+          71.56,
+          -224.08
+        ]
+      ],
+      "voxels": [
+        [
+          135.0,
+          125.0,
+          11.0
+        ]
+      ],
+      "text": "Body of T12",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted up from L1 (no ribs) and T12 (the last pair of ribs); confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-ngs123wrhi",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "white-matter-of-spinal-cord",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 28,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          23.06,
+          93.0,
+          -222.9
+        ]
+      ],
+      "voxels": [
+        [
+          138.0,
+          83.0,
+          11.0
+        ]
+      ],
+      "text": "Spinal cord",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-cwvwqo94ja",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "spinal-dura",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 28,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          23.57,
+          86.37,
+          -223.27
+        ]
+      ],
+      "voxels": [
+        [
+          137.0,
+          96.0,
+          11.0
+        ]
+      ],
+      "text": "CSF in the thecal sac",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Bright fluid around the cord. The link opens the dura, which holds it.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-b0its8tgwb",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "twelfth-rib",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 28,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          -0.46,
+          91.5,
+          -223.45
+        ]
+      ],
+      "voxels": [
+        [
+          184.0,
+          86.0,
+          11.0
+        ]
+      ],
+      "text": "Rib 12",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-eeu220nm5p",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "twelfth-rib",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 28,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          48.62,
+          88.89,
+          -222.63
+        ]
+      ],
+      "voxels": [
+        [
+          88.0,
+          91.0,
+          11.0
+        ]
+      ],
+      "text": "Rib 12",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-2uwrxekv8m",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "vertebra-t12",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 28,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          26.12,
+          112.91,
+          -221.72
+        ]
+      ],
+      "voxels": [
+        [
+          132.0,
+          44.0,
+          11.0
+        ]
+      ],
+      "text": "Spinous process of T12",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-hj6n28fo7o",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "longissimus-thoracis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 28,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          -16.31,
+          110.92,
+          -222.67
+        ]
+      ],
+      "voxels": [
+        [
+          215.0,
+          48.0,
+          11.0
+        ]
+      ],
+      "text": "Erector spinae",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the single muscles cannot be told apart here.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-87yfs97wez",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "longissimus-thoracis-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 28,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          62.94,
+          109.81,
+          -221.17
+        ]
+      ],
+      "voxels": [
+        [
+          60.0,
+          50.0,
+          11.0
+        ]
+      ],
+      "text": "Erector spinae",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the single muscles cannot be told apart here.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-w1tj7lal72",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "vertebra-t11",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 24,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          25.14,
+          75.31,
+          -199.81
+        ]
+      ],
+      "voxels": [
+        [
+          133.0,
+          115.0,
+          15.0
+        ]
+      ],
+      "text": "Body of T11",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted up from L1 (no ribs) and T12 (the last pair of ribs); confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-v81p3t1p3i",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "vertebra-t10",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 20,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          24.67,
+          80.09,
+          -175.51
+        ]
+      ],
+      "voxels": [
+        [
+          133.0,
+          103.0,
+          19.0
+        ]
+      ],
+      "text": "Body of T10",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted up from L1 (no ribs) and T12 (the last pair of ribs); confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-v406352cty",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "white-matter-of-spinal-cord",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 20,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          24.67,
+          99.49,
+          -174.42
+        ]
+      ],
+      "voxels": [
+        [
+          133.0,
+          65.0,
+          19.0
+        ]
+      ],
+      "text": "Spinal cord",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-4qft5t37kb",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "spinal-dura",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 20,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          26.21,
+          104.6,
+          -174.11
+        ]
+      ],
+      "voxels": [
+        [
+          130.0,
+          55.0,
+          19.0
+        ]
+      ],
+      "text": "CSF in the thecal sac",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Bright fluid around the cord. The link opens the dura, which holds it.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-xf78hxeyls",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "vertebra-t10",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 20,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          2.18,
+          112.79,
+          -174.12
+        ]
+      ],
+      "voxels": [
+        [
+          177.0,
+          39.0,
+          19.0
+        ]
+      ],
+      "text": "Transverse process of T10",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-x4f3ku09qb",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "vertebra-t10",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 20,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          48.19,
+          110.19,
+          -173.36
+        ]
+      ],
+      "voxels": [
+        [
+          87.0,
+          44.0,
+          19.0
+        ]
+      ],
+      "text": "Transverse process of T10",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-4ndrviytm1",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "thoracic-aorta",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 20,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          32.34,
+          58.64,
+          -176.57
+        ]
+      ],
+      "voxels": [
+        [
+          118.0,
+          145.0,
+          19.0
+        ]
+      ],
+      "text": "Descending aorta",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Black because the blood is moving fast (flow void).",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-1wepxwfnyj",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "azygos-vein",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 20,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          20.07,
+          63.25,
+          -176.55
+        ]
+      ],
+      "voxels": [
+        [
+          142.0,
+          136.0,
+          19.0
+        ]
+      ],
+      "text": "Azygos vein",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable. Black because the blood is moving fast (flow void).",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-gkmqffj6kv",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "longissimus-thoracis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 20,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          0.64,
+          121.47,
+          -173.66
+        ]
+      ],
+      "voxels": [
+        [
+          180.0,
+          22.0,
+          19.0
+        ]
+      ],
+      "text": "Erector spinae",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the single muscles cannot be told apart here.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-li9q6czt9j",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "longissimus-thoracis-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 20,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          51.77,
+          118.36,
+          -172.83
+        ]
+      ],
+      "voxels": [
+        [
+          80.0,
+          28.0,
+          19.0
+        ]
+      ],
+      "text": "Erector spinae",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the single muscles cannot be told apart here.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-hetlytzjtl",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "vertebra-t9",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 16,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          24.72,
+          85.38,
+          -151.17
+        ]
+      ],
+      "voxels": [
+        [
+          132.0,
+          90.0,
+          23.0
+        ]
+      ],
+      "text": "Body of T9",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted up from L1 (no ribs) and T12 (the last pair of ribs); confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-1mklbdg0g5",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "vertebra-t8",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          23.85,
+          85.9,
+          -133.13
+        ]
+      ],
+      "voxels": [
+        [
+          133.0,
+          87.0,
+          26.0
+        ]
+      ],
+      "text": "Body of T8",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted up from L1 (no ribs) and T12 (the last pair of ribs); confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-gzf113vfzi",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "white-matter-of-spinal-cord",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          24.87,
+          103.26,
+          -132.14
+        ]
+      ],
+      "voxels": [
+        [
+          131.0,
+          53.0,
+          26.0
+        ]
+      ],
+      "text": "Spinal cord",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-d7emd65e4e",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "spinal-dura",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          24.87,
+          109.9,
+          -131.76
+        ]
+      ],
+      "voxels": [
+        [
+          131.0,
+          40.0,
+          26.0
+        ]
+      ],
+      "text": "CSF in the thecal sac",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Bright fluid around the cord. The link opens the dura, which holds it.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-xkzbonz0vj",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "thoracic-aorta",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          32.54,
+          65.47,
+          -134.11
+        ]
+      ],
+      "voxels": [
+        [
+          116.0,
+          127.0,
+          26.0
+        ]
+      ],
+      "text": "Descending aorta",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Black because the blood is moving fast (flow void).",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-ii1f81ks1q",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "azygos-vein",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          19.25,
+          71.61,
+          -134.03
+        ]
+      ],
+      "voxels": [
+        [
+          142.0,
+          115.0,
+          26.0
+        ]
+      ],
+      "text": "Azygos vein",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable. Black because the blood is moving fast (flow void).",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-bwtzow4r9n",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "longissimus-thoracis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          10.05,
+          122.17,
+          -131.36
+        ]
+      ],
+      "voxels": [
+        [
+          160.0,
+          16.0,
+          26.0
+        ]
+      ],
+      "text": "Erector spinae",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the single muscles cannot be told apart here.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-ev9ex3q6jw",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "longissimus-thoracis-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 13,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          40.72,
+          121.11,
+          -130.82
+        ]
+      ],
+      "voxels": [
+        [
+          100.0,
+          18.0,
+          26.0
+        ]
+      ],
+      "text": "Erector spinae",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: the single muscles cannot be told apart here.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-yvrld5rq48",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "vertebra-t7",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          24.41,
+          87.62,
+          -108.98
+        ]
+      ],
+      "voxels": [
+        [
+          131.0,
+          81.0,
+          30.0
+        ]
+      ],
+      "text": "Body of T7",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted up from L1 (no ribs) and T12 (the last pair of ribs); confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-niz7r0bpoq",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "vertebra-t6",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          23.03,
+          84.06,
+          -91.18
+        ]
+      ],
+      "voxels": [
+        [
+          133.0,
+          86.0,
+          33.0
+        ]
+      ],
+      "text": "Body of T6",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted up from L1 (no ribs) and T12 (the last pair of ribs); confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-cmeocyr3ix",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "white-matter-of-spinal-cord",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          23.54,
+          98.35,
+          -90.37
+        ]
+      ],
+      "voxels": [
+        [
+          132.0,
+          58.0,
+          33.0
+        ]
+      ],
+      "text": "Spinal cord",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-ery54uutzv",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "spinal-dura",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          23.54,
+          105.5,
+          -89.96
+        ]
+      ],
+      "voxels": [
+        [
+          132.0,
+          44.0,
+          33.0
+        ]
+      ],
+      "text": "CSF in the thecal sac",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Bright fluid around the cord. The link opens the dura, which holds it.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-ykzu570u1b",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "thoracic-aorta",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          34.79,
+          63.62,
+          -92.1
+        ]
+      ],
+      "voxels": [
+        [
+          110.0,
+          126.0,
+          33.0
+        ]
+      ],
+      "text": "Descending aorta",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Black because the blood is moving fast (flow void).",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-e19np4k5i5",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "azygos-vein",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          16.38,
+          69.26,
+          -92.14
+        ]
+      ],
+      "voxels": [
+        [
+          146.0,
+          115.0,
+          33.0
+        ]
+      ],
+      "text": "Azygos vein",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable. Black because the blood is moving fast (flow void).",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-9nwbcz7hyx",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "vertebra-t5",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 4,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          22.8,
+          79.81,
+          -79.4
+        ]
+      ],
+      "voxels": [
+        [
+          133.0,
+          93.0,
+          35.0
+        ]
+      ],
+      "text": "Body of T5",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted up from L1 (no ribs) and T12 (the last pair of ribs); confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-mt1a484ksi",
+      "case": "tspine-mri-ax-lower-ts-s0586",
+      "series": "mri",
+      "concept": "vertebra-t4",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 1,
+      "view": {
+        "normal": [
+          0.0196,
+          0.0562,
+          -0.9982
+        ],
+        "up": [
+          0.0,
+          -0.9984,
+          -0.0562
+        ]
+      },
+      "points": [
+        [
+          22.95,
+          71.14,
+          -61.86
+        ]
+      ],
+      "voxels": [
+        [
+          132.0,
+          108.0,
+          38.0
+        ]
+      ],
+      "text": "Body of T4",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted up from L1 (no ribs) and T12 (the last pair of ribs); confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    }
+  ]
+}

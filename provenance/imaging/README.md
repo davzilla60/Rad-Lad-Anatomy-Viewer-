@@ -746,6 +746,20 @@ The image files stay in the git-ignored `local/` folder.
 
 The image files stay in the git-ignored `local/` folder.
 
+## Thoracic spine imaging
+
+| Case | Source | What it is |
+|---|---|---|
+| `tspine-ct-ts-s1338` | TotalSegmentator CT v2.0.1 (CC BY 4.0) | Spine CT, 82 M, "no pathology", 1.5 mm grid, C6 to L1 |
+| `tspine-mri-sag-ts-s0484` | TotalSegmentator MRI v3.0.0 | Thoracic spine MRI, sagittal T2, 3 T, 42 F |
+| `tspine-mri-ax-ts-s0125` | TotalSegmentator MRI v3.0.0 | Thoracic spine MRI, axial T2, 1.5 T, 64 F, about T6 to T1 |
+| `tspine-mri-cor-ts-s0593` | TotalSegmentator MRI v3.0.0 | Thoracic spine MRI, coronal T2, 45 F, C7 to L1 |
+| `tspine-mri-ax-lower-ts-s0586` | TotalSegmentator MRI v3.0.0 | Spine MRI, axial T2, 27 F, L2 to T4 |
+| `tspine-xr-lateral-1` | Wikimedia Commons, Mikael Häggström (CC0) | The same X-ray as `chest-xr-lateral-1`, labelled for the spine |
+
+- All 1,296 MRI series were searched by scan header for a full-length axial scan (23 December 2026). s1286 and s0732 are 3D chest scans that show every level, but at about 1 mm detail and with no recorded age, so they were not used.
+- Wikimedia Commons was searched for a dedicated thoracic spine X-ray (22 December 2026). Those found show disease, surgery or low detail, or are of the lower back. Nothing was downloaded.
+
 ## Cervical spine imaging
 
 | Case | Source | Study |

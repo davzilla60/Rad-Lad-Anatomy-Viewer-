@@ -1,0 +1,877 @@
+{
+  "case": "tspine-mri-sag-ts-s0484",
+  "grid": {
+    "shape": [
+      18,
+      200,
+      448
+    ],
+    "spacing_mm": [
+      3.9,
+      0.7143,
+      0.7143
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-8uymx3mco2",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "vertebra-c7",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          -3.38,
+          51.51,
+          -7.4
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          126.0,
+          419.0
+        ]
+      ],
+      "text": "C7",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted from the discs; confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-zo35bi0ktu",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "vertebra-t1",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          -2.96,
+          57.22,
+          -24.53
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          118.0,
+          395.0
+        ]
+      ],
+      "text": "T1",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted from the discs; confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-c3sakopzni",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "vertebra-t2",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          -2.54,
+          61.51,
+          -41.67
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          112.0,
+          371.0
+        ]
+      ],
+      "text": "T2",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted from the discs; confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-nf37got4vj",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "vertebra-t3",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          -2.08,
+          64.37,
+          -60.24
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          108.0,
+          345.0
+        ]
+      ],
+      "text": "T3",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted from the discs; confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-ofwri76tjn",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "vertebra-t4",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          -1.61,
+          66.51,
+          -79.52
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          105.0,
+          318.0
+        ]
+      ],
+      "text": "T4",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted from the discs; confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-bkus8iztuf",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "vertebra-t5",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          -1.12,
+          67.94,
+          -99.51
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          103.0,
+          290.0
+        ]
+      ],
+      "text": "T5",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted from the discs; confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-6srtg19m7y",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "vertebra-t6",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          -0.62,
+          66.51,
+          -120.22
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          105.0,
+          261.0
+        ]
+      ],
+      "text": "T6",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted from the discs; confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-yu3p5mooaj",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "vertebra-t7",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          -0.09,
+          64.37,
+          -141.64
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          108.0,
+          231.0
+        ]
+      ],
+      "text": "T7",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted from the discs; confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-yyadjaw909",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "vertebra-t8",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          0.43,
+          61.51,
+          -163.06
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          112.0,
+          201.0
+        ]
+      ],
+      "text": "T8",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted from the discs; confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-fnp2l2qx4g",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "vertebra-t9",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          0.99,
+          58.65,
+          -185.91
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          116.0,
+          169.0
+        ]
+      ],
+      "text": "T9",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted from the discs; confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-vllynfsw05",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "vertebra-t10",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          1.58,
+          55.79,
+          -210.19
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          120.0,
+          135.0
+        ]
+      ],
+      "text": "T10",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted from the discs; confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-ak3th5awbv",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "vertebra-t11",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          2.24,
+          54.37,
+          -237.33
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          122.0,
+          97.0
+        ]
+      ],
+      "text": "T11",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted from the discs; confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-n6ydgkv8q3",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "vertebra-t12",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          2.98,
+          50.79,
+          -267.32
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          127.0,
+          55.0
+        ]
+      ],
+      "text": "T12",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted from the discs; confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-z9sr81nmo1",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "vertebra-l1",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          3.69,
+          47.22,
+          -296.59
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          132.0,
+          14.0
+        ]
+      ],
+      "text": "L1",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted from the discs; confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-b4v97vdmgb",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "intervertebral-disc-t6-t7",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          -0.36,
+          67.22,
+          -130.93
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          104.0,
+          246.0
+        ]
+      ],
+      "text": "T6-T7 disc",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted from the discs; confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-kvuypal39d",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "intervertebral-disc-t11-t12",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          2.59,
+          52.22,
+          -251.61
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          125.0,
+          77.0
+        ]
+      ],
+      "text": "T11-T12 disc",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted from the discs; confirm the count.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-qn2utjqald",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "intervertebral-disc-t12-l1",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          3.34,
+          49.37,
+          -282.31
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          129.0,
+          34.0
+        ]
+      ],
+      "text": "T12-L1 disc",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Level counted from the discs; confirm the count. The bright centre is the water-rich nucleus.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-mgzxswza5p",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "white-matter-of-spinal-cord",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          -0.74,
+          84.37,
+          -115.22
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          80.0,
+          268.0
+        ]
+      ],
+      "text": "Spinal cord",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-lhq06xqmu6",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "spinal-dura",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          -1.04,
+          90.08,
+          -103.08
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          72.0,
+          285.0
+        ]
+      ],
+      "text": "CSF in the thecal sac",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Bright fluid around the cord. The link opens the dura, which holds it.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "a-2kt7hbs7fi",
+      "case": "tspine-mri-sag-ts-s0484",
+      "series": "mri",
+      "concept": "white-matter-of-spinal-cord",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.9997,
+          0.0,
+          0.0244
+        ],
+        "up": [
+          -0.0244,
+          0.0,
+          0.9997
+        ]
+      },
+      "points": [
+        [
+          2.65,
+          75.79,
+          -253.75
+        ]
+      ],
+      "voxels": [
+        [
+          8.0,
+          92.0,
+          74.0
+        ]
+      ],
+      "text": "Conus medullaris",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: where the cord starts to taper. The tip may lie lower or on the next slice.",
+      "created": "2026-12-22T00:00:00Z",
+      "modified": "2026-12-22T00:00:00Z"
+    }
+  ]
+}

@@ -747,6 +747,17 @@ limited to what a named reviewer approved.
 - **Masks:** TotalSegmentator's prostate mask is now linked to the prostate. Left out as wrong: the "prostate" and half-complete bladder masks on the female sagittal MRI, the "colon" masks on the female axial and coronal MRI (they cover part of the uterus), and the spinal cord masks (the cord ends above the pelvis).
 - All labels are AI drafts and have not been checked by a radiologist.
 
+## Step 42: thoracic spine (22 December 2026)
+
+- **3D:** `thoracic-spine.glb` (143 objects, about 650,000 triangles, 14.4 MB), the first model for the Thoracic spine and back section, with both sides. It holds C7 to L1, the discs, the twelve pairs of ribs, the spinal and rib-joint ligaments, the spinal cord with its roots, ganglia, dura and the top of the cauda equina, the intercostal nerves, the sympathetic trunk, the thoracic aorta, azygos veins and intercostal arteries, the back muscles in layers and the scapulae. The long ligaments, the cord and the long back muscles are cut to the region with the `trim` option.
+- **Gaps in the source model:** no thoracic duct, splanchnic nerves or artery of Adamkiewicz. The top of trapezius and the bottom of latissimus dorsi are cut off at the edges of the model.
+- **Trapezius names:** as in the other regions, the atlas has the upper and lower parts swapped; the records show the correct names.
+- **Views:** 23 views: the bones (side, front, back), a typical vertebra (T8) from above and from the side, the thoracolumbar junction, the parts of a rib, the rib joints, the ribs from behind, finding the level on the back, the discs, a midline cut, ligaments (front, back), the spinal cord, intercostal nerves and vessels, the aorta and azygos veins, the sympathetic trunk, the back muscles in four layers, and a cross-section at T8.
+- **CT:** `tspine-ct-ts-s1338`, an 82-year-old man from TotalSegmentator CT v2.0.1 (45 draft labels). Every level from C7 to L1 is in view and numbered from its own mask. The spine shows wear in keeping with age, including gas in the L1-L2 disc.
+- **MRI:** four T2 series from TotalSegmentator MRI v3.0.0, each a different woman: `tspine-mri-sag-ts-s0484` (42, sagittal, 3 T, 20 draft labels), `tspine-mri-cor-ts-s0593` (45, coronal, 28 labels), `tspine-mri-ax-ts-s0125` (64, axial, about T6 up to T1, 25 labels) and `tspine-mri-ax-lower-ts-s0586` (27, axial, L2 up to T4, 42 labels). The two axial scans overlap at T4 to T6 and together cover T1 to T12. No single axial scan in the dataset covers the whole length at this detail. The levels were counted from the first ribs, the last ribs and the discs, and need confirming.
+- **X-ray:** `tspine-xr-lateral-1` reuses the side view chest film from Thorax (CC0), with 11 draft labels for the spine. The levels are not numbered. No openly licensed, normal, dedicated thoracic spine film was found on Wikimedia Commons, so there is no front view.
+- All labels are AI drafts and have not been checked by a radiologist.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

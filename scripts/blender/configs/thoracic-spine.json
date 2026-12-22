@@ -1,0 +1,16 @@
+{
+  "id": "thoracic-spine",
+  "description": "Thoracic spine regional asset (C7 to L1) for the Phase 2 T-spine module. Both sides. Everything is taken by name: C7, T1-T12 and L1, the C7-T1 to T12-L1 discs, the twelve pairs of ribs with their joint ligaments, the spinal ligaments, the spinal cord with its roots, coverings and the top of the cauda equina, the intercostal nerves, the sympathetic trunk, the thoracic aorta, the azygos veins and intercostal arteries, the back muscles and the scapulae. The atlas has one mesh for each long spinal ligament, for the spinal cord and for the long back muscles, so these are trimmed to the region. The atlas has no thoracic duct, splanchnic nerves or artery of Adamkiewicz.",
+  "side": "both",
+  "include_collections": [],
+  "include_name_regex": "^(Vertebra C7|Vertebra T([1-9]|1[0-2])|Vertebra L1|Intervertebral disc (C7-T1|T[0-9]+-(T[0-9]+|L1))|Nucleus pulposus (C7-T1|T[0-9]+-(T[0-9]+|L1))|(First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth) rib|Radiate ligament of head of rib|Intra-articular ligament of head of rib|Costotransverse ligament|Anterior longitudinal ligament|Posterior longitudinal ligament|Ligamenta flava|Interspinous ligaments|Intertransverse ligaments|Supraspinous ligament|White matter of spinal cord|Anterior horn of spinal cord|Posterior horn of spinal cord|Spinal dura|Cauda equina|Spinal ganglion|Anterior root of spinal nerve|Posterior root of spinal nerve|Sympathetic trunk|Ganglia of sympathetic trunk|Rotatores|Longissimus thoracis muscle|Iliocostalis (thoracis|lumborum) muscle|Spinalis thoracis muscle|Latissimus dorsi muscle|(Ascending|Transverse|Descending) part of trapezius muscle|Intercostal nerves|Thoracic aorta|Azygos vein|Hemi-azygos vein|Accessory hemi-azygos vein|Posterior intercostal arteries|(First|Second) posterior intercostal artery|Subcostal artery|Semispinalis thoracis muscle|Multifidus thoracis muscle|Interspinales thoracis muscles|Levatores (breves|longi) costarum|Serratus posterior (superior|inferior) muscle|Rhomboid (major|minor) muscle|Scapula)(\\.[lr])?$",
+  "exclude_name_regex": "(?i)(hairs|nail plate)|^Intra-articular ligament of head of rib$",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "trim": {
+    "name_regex": "^(Anterior longitudinal ligament|Posterior longitudinal ligament|Ligamenta flava|Interspinous ligaments|Intertransverse ligaments|Supraspinous ligament|White matter of spinal cord|Anterior horn of spinal cord|Posterior horn of spinal cord|Spinal dura|Cauda equina|Spinal ganglion|Anterior root of spinal nerve|Posterior root of spinal nerve|Sympathetic trunk|Ganglia of sympathetic trunk|Rotatores|Longissimus thoracis muscle|Iliocostalis (thoracis|lumborum) muscle|Spinalis thoracis muscle|Latissimus dorsi muscle|(Ascending|Transverse|Descending) part of trapezius muscle)(\\.[lr])?$",
+    "z_min": 1.05,
+    "z_max": 1.468
+  },
+  "max_subsurf_level": 1,
+  "output": "assets/models/regions/thoracic-spine.glb"
+}

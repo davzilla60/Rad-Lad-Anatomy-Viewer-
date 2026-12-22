@@ -293,7 +293,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -1478,7 +1479,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "cervical-spine"
+        "cervical-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -1837,7 +1839,8 @@
         "articular"
       ],
       "regions": [
-        "cervical-spine"
+        "cervical-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -2205,7 +2208,8 @@
       ],
       "regions": [
         "shoulder",
-        "cervical-spine"
+        "cervical-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -4083,7 +4087,8 @@
       "regions": [
         "shoulder",
         "neck",
-        "cranial-nerves"
+        "cranial-nerves",
+        "thoracic-spine"
       ],
       "synonyms": [
         "Upper trapezius"
@@ -4328,7 +4333,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -5477,7 +5483,8 @@
       ],
       "regions": [
         "lumbar-spine",
-        "pelvis"
+        "pelvis",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -7944,7 +7951,8 @@
         "articular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -9089,7 +9097,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thoracic-spine"
       ],
       "synonyms": [
         "Lower trapezius"
@@ -11118,7 +11127,8 @@
       ],
       "regions": [
         "abdomen",
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -11181,7 +11191,8 @@
       ],
       "regions": [
         "abdomen",
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -12715,7 +12726,8 @@
       ],
       "regions": [
         "shoulder",
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -12831,7 +12843,8 @@
       ],
       "regions": [
         "shoulder",
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -12869,7 +12882,8 @@
       "regions": [
         "shoulder",
         "thorax",
-        "neck"
+        "neck",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -13439,7 +13453,8 @@
       ],
       "regions": [
         "shoulder",
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -13738,7 +13753,8 @@
       ],
       "regions": [
         "shoulder",
-        "neck"
+        "neck",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -14579,7 +14595,8 @@
         "cardiovascular-venous"
       ],
       "regions": [
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -15275,7 +15292,8 @@
         "muscular"
       ],
       "regions": [
-        "lumbar-spine"
+        "lumbar-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [
@@ -15313,7 +15331,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [
@@ -17756,7 +17775,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -18772,7 +18792,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -18808,7 +18829,8 @@
         "articular"
       ],
       "regions": [
-        "cervical-spine"
+        "cervical-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -18834,7 +18856,8 @@
         "articular"
       ],
       "regions": [
-        "cervical-spine"
+        "cervical-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -19083,7 +19106,8 @@
       ],
       "regions": [
         "neck",
-        "cervical-spine"
+        "cervical-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -19287,6 +19311,84 @@
       }
     },
     {
+      "id": "intervertebral-disc-t1-t2",
+      "name": "Intervertebral disc T1-T2",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intervertebral disc T1-T2"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "intervertebral-disc-t10-t11",
+      "name": "Intervertebral disc T10-T11",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intervertebral disc T10-T11"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "intervertebral-disc-t11-t12",
+      "name": "Intervertebral disc T11-T12",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intervertebral disc T11-T12"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "intervertebral-disc-t12-l1",
       "name": "Intervertebral disc T12-L1",
       "source_ids": [
@@ -19300,7 +19402,8 @@
         "articular"
       ],
       "regions": [
-        "lumbar-spine"
+        "lumbar-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -19323,6 +19426,214 @@
       }
     },
     {
+      "id": "intervertebral-disc-t2-t3",
+      "name": "Intervertebral disc T2-T3",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intervertebral disc T2-T3"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "intervertebral-disc-t3-t4",
+      "name": "Intervertebral disc T3-T4",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intervertebral disc T3-T4"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "intervertebral-disc-t4-t5",
+      "name": "Intervertebral disc T4-T5",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intervertebral disc T4-T5"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "intervertebral-disc-t5-t6",
+      "name": "Intervertebral disc T5-T6",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intervertebral disc T5-T6"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "intervertebral-disc-t6-t7",
+      "name": "Intervertebral disc T6-T7",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intervertebral disc T6-T7"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "intervertebral-disc-t7-t8",
+      "name": "Intervertebral disc T7-T8",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intervertebral disc T7-T8"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "intervertebral-disc-t8-t9",
+      "name": "Intervertebral disc T8-T9",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intervertebral disc T8-T9"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "intervertebral-disc-t9-t10",
+      "name": "Intervertebral disc T9-T10",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Intervertebral disc T9-T10"
+        }
+      ],
+      "kind": "articular-disc",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "intra-articular-ligament-of-head-of-rib",
       "name": "Intra-articular ligament of head of rib",
       "source_ids": [
@@ -19336,7 +19647,8 @@
         "articular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -21605,7 +21917,8 @@
       ],
       "regions": [
         "shoulder",
-        "upper-arm"
+        "upper-arm",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [
@@ -22673,7 +22986,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -22709,7 +23023,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -22814,7 +23129,8 @@
         "articular"
       ],
       "regions": [
-        "cervical-spine"
+        "cervical-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -23324,6 +23640,34 @@
       "latin": {
         "value": "Musculus longissimus colli",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "longissimus-thoracis-muscle",
+      "name": "Longissimus thoracis muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Longissimus thoracis muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "longissimus-thoracis"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -27475,7 +27819,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [
@@ -28122,7 +28467,8 @@
       ],
       "regions": [
         "abdomen",
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -28589,7 +28935,320 @@
         "articular"
       ],
       "regions": [
-        "cervical-spine"
+        "cervical-spine",
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "nucleus-pulposus-t1-t2",
+      "name": "Nucleus pulposus T1-T2",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nucleus pulposus T1-T2"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "nucleus-pulposus-t10-t11",
+      "name": "Nucleus pulposus T10-T11",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nucleus pulposus T10-T11"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "nucleus-pulposus-t11-t12",
+      "name": "Nucleus pulposus T11-T12",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nucleus pulposus T11-T12"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "nucleus-pulposus-t12-l1",
+      "name": "Nucleus pulposus T12-L1",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nucleus pulposus T12-L1"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "nucleus-pulposus-t2-t3",
+      "name": "Nucleus pulposus T2-T3",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nucleus pulposus T2-T3"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "nucleus-pulposus-t3-t4",
+      "name": "Nucleus pulposus T3-T4",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nucleus pulposus T3-T4"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "nucleus-pulposus-t4-t5",
+      "name": "Nucleus pulposus T4-T5",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nucleus pulposus T4-T5"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "nucleus-pulposus-t5-t6",
+      "name": "Nucleus pulposus T5-T6",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nucleus pulposus T5-T6"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "nucleus-pulposus-t6-t7",
+      "name": "Nucleus pulposus T6-T7",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nucleus pulposus T6-T7"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "nucleus-pulposus-t7-t8",
+      "name": "Nucleus pulposus T7-T8",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nucleus pulposus T7-T8"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "nucleus-pulposus-t8-t9",
+      "name": "Nucleus pulposus T8-T9",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nucleus pulposus T8-T9"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
+      "id": "nucleus-pulposus-t9-t10",
+      "name": "Nucleus pulposus T9-T10",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Nucleus pulposus T9-T10"
+        }
+      ],
+      "kind": "ligament",
+      "systems": [
+        "articular"
+      ],
+      "regions": [
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -33797,7 +34456,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "cervical-spine"
+        "cervical-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -33876,7 +34536,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -34077,7 +34738,8 @@
         "articular"
       ],
       "regions": [
-        "cervical-spine"
+        "cervical-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -34471,7 +35133,8 @@
       ],
       "regions": [
         "shoulder",
-        "cervical-spine"
+        "cervical-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -36888,7 +37551,8 @@
         "articular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -37483,7 +38147,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [
@@ -37521,7 +38186,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [
@@ -38332,6 +38998,32 @@
       }
     },
     {
+      "id": "rotatores",
+      "name": "Rotatores",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Rotatores"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "round-ligament-of-uterus",
       "name": "Round ligament of uterus",
       "source_ids": [
@@ -38918,7 +39610,8 @@
       "regions": [
         "shoulder",
         "thorax",
-        "upper-arm"
+        "upper-arm",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -39248,7 +39941,8 @@
       ],
       "regions": [
         "shoulder",
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -39285,7 +39979,8 @@
       ],
       "regions": [
         "shoulder",
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -39461,7 +40156,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [
@@ -39756,6 +40452,34 @@
       }
     },
     {
+      "id": "serratus-posterior-inferior-muscle",
+      "name": "Serratus posterior inferior muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Serratus posterior inferior muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "serratus-posterior-inferior"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
+      }
+    },
+    {
       "id": "serratus-posterior-superior-muscle",
       "name": "Serratus posterior superior muscle",
       "source_ids": [
@@ -39769,7 +40493,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [
@@ -39846,7 +40571,8 @@
       "regions": [
         "shoulder",
         "abdomen",
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -40046,7 +40772,8 @@
       ],
       "regions": [
         "shoulder",
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -40299,7 +41026,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "cervical-spine"
+        "cervical-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -40326,7 +41054,8 @@
       ],
       "regions": [
         "shoulder",
-        "cervical-spine"
+        "cervical-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -40413,6 +41142,34 @@
       "latin": {
         "value": "Musculus spinalis colli",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "spinalis-thoracis-muscle",
+      "name": "Spinalis thoracis muscle",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Spinalis thoracis muscle"
+        }
+      ],
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [
+        "spinalis-thoracis"
+      ],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -41251,6 +42008,32 @@
       "latin": {
         "value": "Musculus subclavius",
         "source": "src-zanatomy-ta2"
+      }
+    },
+    {
+      "id": "subcostal-artery",
+      "name": "Subcostal artery",
+      "source_ids": [
+        {
+          "source": "z-anatomy",
+          "id": "Subcostal artery"
+        }
+      ],
+      "kind": "artery",
+      "systems": [
+        "cardiovascular-arterial"
+      ],
+      "regions": [
+        "thoracic-spine"
+      ],
+      "synonyms": [],
+      "aliases": [],
+      "review": {
+        "anatomy": "unreviewed",
+        "education": "unreviewed",
+        "imaging": "unreviewed",
+        "rights": "unreviewed",
+        "publication": "unpublished"
       }
     },
     {
@@ -45242,7 +46025,8 @@
         "articular"
       ],
       "regions": [
-        "cervical-spine"
+        "cervical-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -45410,7 +46194,8 @@
       ],
       "regions": [
         "shoulder",
-        "neck"
+        "neck",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -46348,7 +47133,8 @@
       ],
       "regions": [
         "abdomen",
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -46620,7 +47406,8 @@
       ],
       "regions": [
         "shoulder",
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -46683,7 +47470,8 @@
         "cardiovascular-arterial"
       ],
       "regions": [
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [
         "Descending thoracic aorta"
@@ -47770,7 +48558,8 @@
         "muscular"
       ],
       "regions": [
-        "shoulder"
+        "shoulder",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [
@@ -48556,7 +49345,8 @@
       ],
       "regions": [
         "abdomen",
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -50076,7 +50866,8 @@
       ],
       "regions": [
         "neck",
-        "cervical-spine"
+        "cervical-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -50113,7 +50904,8 @@
       ],
       "regions": [
         "lumbar-spine",
-        "abdomen"
+        "abdomen",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -50300,7 +51092,8 @@
       "regions": [
         "thorax",
         "neck",
-        "cervical-spine"
+        "cervical-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -50336,7 +51129,8 @@
         "skeletal"
       ],
       "regions": [
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -50372,7 +51166,8 @@
         "skeletal"
       ],
       "regions": [
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -50409,7 +51204,8 @@
       ],
       "regions": [
         "abdomen",
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -50445,7 +51241,8 @@
         "skeletal"
       ],
       "regions": [
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -50481,7 +51278,8 @@
         "skeletal"
       ],
       "regions": [
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -50517,7 +51315,8 @@
         "skeletal"
       ],
       "regions": [
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -50553,7 +51352,8 @@
         "skeletal"
       ],
       "regions": [
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -50589,7 +51389,8 @@
         "skeletal"
       ],
       "regions": [
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -50625,7 +51426,8 @@
         "skeletal"
       ],
       "regions": [
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -50661,7 +51463,8 @@
         "skeletal"
       ],
       "regions": [
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -50697,7 +51500,8 @@
         "skeletal"
       ],
       "regions": [
-        "thorax"
+        "thorax",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],
@@ -50910,7 +51714,8 @@
         "nervous-peripheral"
       ],
       "regions": [
-        "cervical-spine"
+        "cervical-spine",
+        "thoracic-spine"
       ],
       "synonyms": [],
       "aliases": [],

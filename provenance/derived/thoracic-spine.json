@@ -1,0 +1,3477 @@
+{
+  "asset_output": "assets/models/regions/thoracic-spine.glb",
+  "config_id": "thoracic-spine",
+  "config": {
+    "id": "thoracic-spine",
+    "description": "Thoracic spine regional asset (C7 to L1) for the Phase 2 T-spine module. Both sides. Everything is taken by name: C7, T1-T12 and L1, the C7-T1 to T12-L1 discs, the twelve pairs of ribs with their joint ligaments, the spinal ligaments, the spinal cord with its roots, coverings and the top of the cauda equina, the intercostal nerves, the sympathetic trunk, the thoracic aorta, the azygos veins and intercostal arteries, the back muscles and the scapulae. The atlas has one mesh for each long spinal ligament, for the spinal cord and for the long back muscles, so these are trimmed to the region. The atlas has no thoracic duct, splanchnic nerves or artery of Adamkiewicz.",
+    "side": "both",
+    "include_collections": [],
+    "include_name_regex": "^(Vertebra C7|Vertebra T([1-9]|1[0-2])|Vertebra L1|Intervertebral disc (C7-T1|T[0-9]+-(T[0-9]+|L1))|Nucleus pulposus (C7-T1|T[0-9]+-(T[0-9]+|L1))|(First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth) rib|Radiate ligament of head of rib|Intra-articular ligament of head of rib|Costotransverse ligament|Anterior longitudinal ligament|Posterior longitudinal ligament|Ligamenta flava|Interspinous ligaments|Intertransverse ligaments|Supraspinous ligament|White matter of spinal cord|Anterior horn of spinal cord|Posterior horn of spinal cord|Spinal dura|Cauda equina|Spinal ganglion|Anterior root of spinal nerve|Posterior root of spinal nerve|Sympathetic trunk|Ganglia of sympathetic trunk|Rotatores|Longissimus thoracis muscle|Iliocostalis (thoracis|lumborum) muscle|Spinalis thoracis muscle|Latissimus dorsi muscle|(Ascending|Transverse|Descending) part of trapezius muscle|Intercostal nerves|Thoracic aorta|Azygos vein|Hemi-azygos vein|Accessory hemi-azygos vein|Posterior intercostal arteries|(First|Second) posterior intercostal artery|Subcostal artery|Semispinalis thoracis muscle|Multifidus thoracis muscle|Interspinales thoracis muscles|Levatores (breves|longi) costarum|Serratus posterior (superior|inferior) muscle|Rhomboid (major|minor) muscle|Scapula)(\\.[lr])?$",
+    "exclude_name_regex": "(?i)(hairs|nail plate)|^Intra-articular ligament of head of rib$",
+    "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+    "trim": {
+      "name_regex": "^(Anterior longitudinal ligament|Posterior longitudinal ligament|Ligamenta flava|Interspinous ligaments|Intertransverse ligaments|Supraspinous ligament|White matter of spinal cord|Anterior horn of spinal cord|Posterior horn of spinal cord|Spinal dura|Cauda equina|Spinal ganglion|Anterior root of spinal nerve|Posterior root of spinal nerve|Sympathetic trunk|Ganglia of sympathetic trunk|Rotatores|Longissimus thoracis muscle|Iliocostalis (thoracis|lumborum) muscle|Spinalis thoracis muscle|Latissimus dorsi muscle|(Ascending|Transverse|Descending) part of trapezius muscle)(\\.[lr])?$",
+      "z_min": 1.05,
+      "z_max": 1.468
+    },
+    "max_subsurf_level": 1,
+    "output": "assets/models/regions/thoracic-spine.glb"
+  },
+  "source_file": "Startup.blend",
+  "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+  "blender_version": "5.3.0",
+  "output_sha256": "e2506553f585138d07c0782abeda5f5efaa38e0bd4b64935e1c1042e1674042c",
+  "output_bytes": 14408324,
+  "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
+  "excluded_restricted_matches": [],
+  "node_count": 143,
+  "triangles_total": 649685,
+  "nodes": [
+    {
+      "node": "Accessory hemi-azygos vein",
+      "source_object": "Accessory hemi-azygos vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 462,
+      "triangles": 912
+    },
+    {
+      "node": "Anterior horn of spinal cord",
+      "source_object": "Anterior horn of spinal cord",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs"
+      ],
+      "source_materials": [
+        "Brain-Inner"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3828,
+      "triangles": 7568,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Anterior longitudinal ligament",
+      "source_object": "Anterior longitudinal ligament",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1744,
+      "triangles": 3444,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Anterior root of spinal nerve.l",
+      "source_object": "Anterior root of spinal nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Nerves",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 480,
+      "triangles": 768,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Anterior root of spinal nerve.r",
+      "source_object": "Anterior root of spinal nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Nerves",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 480,
+      "triangles": 768,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Ascending part of trapezius muscle.l",
+      "source_object": "Ascending part of trapezius muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Accessory nerve (XI)",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Neck",
+        "Superficial muscles",
+        "Trapezius muscle",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1336,
+      "triangles": 2509,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Ascending part of trapezius muscle.r",
+      "source_object": "Ascending part of trapezius muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Accessory nerve (XI)",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Neck",
+        "Superficial muscles",
+        "Trapezius muscle",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1336,
+      "triangles": 2509,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Azygos vein",
+      "source_object": "Azygos vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 462,
+      "triangles": 912
+    },
+    {
+      "node": "Cauda equina",
+      "source_object": "Cauda equina",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Nerves",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 156,
+      "triangles": 288,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Costotransverse ligament.l",
+      "source_object": "Costotransverse ligament.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Costotransverse joint",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 220,
+      "triangles": 396
+    },
+    {
+      "node": "Costotransverse ligament.r",
+      "source_object": "Costotransverse ligament.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Costotransverse joint",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 220,
+      "triangles": 396
+    },
+    {
+      "node": "Descending part of trapezius muscle.l",
+      "source_object": "Descending part of trapezius muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Accessory nerve (XI)",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Superficial muscles",
+        "Trapezius muscle",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 3376,
+      "triangles": 6760,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Descending part of trapezius muscle.r",
+      "source_object": "Descending part of trapezius muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Accessory nerve (XI)",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Superficial muscles",
+        "Trapezius muscle",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 3376,
+      "triangles": 6760,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Eighth rib.l",
+      "source_object": "Eighth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 4137,
+      "triangles": 8270
+    },
+    {
+      "node": "Eighth rib.r",
+      "source_object": "Eighth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 4137,
+      "triangles": 8270
+    },
+    {
+      "node": "Eleventh rib.l",
+      "source_object": "Eleventh rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Floating ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 2519,
+      "triangles": 5034
+    },
+    {
+      "node": "Eleventh rib.r",
+      "source_object": "Eleventh rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Floating ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 2519,
+      "triangles": 5034
+    },
+    {
+      "node": "Fifth rib.l",
+      "source_object": "Fifth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 4690,
+      "triangles": 9376
+    },
+    {
+      "node": "Fifth rib.r",
+      "source_object": "Fifth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 4690,
+      "triangles": 9376
+    },
+    {
+      "node": "First posterior intercostal artery.l",
+      "source_object": "First posterior intercostal artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 222,
+      "triangles": 432
+    },
+    {
+      "node": "First posterior intercostal artery.r",
+      "source_object": "First posterior intercostal artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 270,
+      "triangles": 528
+    },
+    {
+      "node": "First rib.l",
+      "source_object": "First rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 1607,
+      "triangles": 3210
+    },
+    {
+      "node": "First rib.r",
+      "source_object": "First rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 1607,
+      "triangles": 3210
+    },
+    {
+      "node": "Fourth rib.l",
+      "source_object": "Fourth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 4325,
+      "triangles": 8646
+    },
+    {
+      "node": "Fourth rib.r",
+      "source_object": "Fourth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 4325,
+      "triangles": 8646
+    },
+    {
+      "node": "Ganglia of sympathetic trunk.l",
+      "source_object": "Ganglia of sympathetic trunk.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Sympathetic trunk"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 2670,
+      "triangles": 5280,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Ganglia of sympathetic trunk.r",
+      "source_object": "Ganglia of sympathetic trunk.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Sympathetic trunk"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 2670,
+      "triangles": 5280,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Hemi-azygos vein",
+      "source_object": "Hemi-azygos vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 294,
+      "triangles": 576
+    },
+    {
+      "node": "Iliocostalis lumborum muscle.l",
+      "source_object": "Iliocostalis lumborum muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 3103,
+      "triangles": 6019,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Iliocostalis lumborum muscle.r",
+      "source_object": "Iliocostalis lumborum muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 3103,
+      "triangles": 6019,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Iliocostalis thoracis muscle.l",
+      "source_object": "Iliocostalis thoracis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2888,
+      "triangles": 5772,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Iliocostalis thoracis muscle.r",
+      "source_object": "Iliocostalis thoracis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2888,
+      "triangles": 5772,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Intercostal nerves.l",
+      "source_object": "Intercostal nerves.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Intercostal nerves",
+        "Nerves",
+        "Peripheral nervous system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-8"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 4362,
+      "triangles": 8592
+    },
+    {
+      "node": "Intercostal nerves.r",
+      "source_object": "Intercostal nerves.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Intercostal nerves",
+        "Nerves",
+        "Peripheral nervous system",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-8"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 4362,
+      "triangles": 8592
+    },
+    {
+      "node": "Interspinales thoracis muscles.l",
+      "source_object": "Interspinales thoracis muscles.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 103,
+      "triangles": 198
+    },
+    {
+      "node": "Interspinales thoracis muscles.r",
+      "source_object": "Interspinales thoracis muscles.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 103,
+      "triangles": 198
+    },
+    {
+      "node": "Interspinous ligaments",
+      "source_object": "Interspinous ligaments",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament",
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage",
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 208,
+      "triangles": 400,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Intertransverse ligaments.l",
+      "source_object": "Intertransverse ligaments.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 4220,
+      "triangles": 8422,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Intertransverse ligaments.r",
+      "source_object": "Intertransverse ligaments.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 4220,
+      "triangles": 8422,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Intervertebral disc C7-T1",
+      "source_object": "Intervertebral disc C7-T1",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 586,
+      "triangles": 1168
+    },
+    {
+      "node": "Intervertebral disc T1-T2",
+      "source_object": "Intervertebral disc T1-T2",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 628,
+      "triangles": 1252
+    },
+    {
+      "node": "Intervertebral disc T10-T11",
+      "source_object": "Intervertebral disc T10-T11",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1437,
+      "triangles": 2870
+    },
+    {
+      "node": "Intervertebral disc T11-T12",
+      "source_object": "Intervertebral disc T11-T12",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1698,
+      "triangles": 3392
+    },
+    {
+      "node": "Intervertebral disc T12-L1",
+      "source_object": "Intervertebral disc T12-L1",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1666,
+      "triangles": 3328
+    },
+    {
+      "node": "Intervertebral disc T2-T3",
+      "source_object": "Intervertebral disc T2-T3",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 664,
+      "triangles": 1324
+    },
+    {
+      "node": "Intervertebral disc T3-T4",
+      "source_object": "Intervertebral disc T3-T4",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 682,
+      "triangles": 1360
+    },
+    {
+      "node": "Intervertebral disc T4-T5",
+      "source_object": "Intervertebral disc T4-T5",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 817,
+      "triangles": 1630
+    },
+    {
+      "node": "Intervertebral disc T5-T6",
+      "source_object": "Intervertebral disc T5-T6",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 871,
+      "triangles": 1738
+    },
+    {
+      "node": "Intervertebral disc T6-T7",
+      "source_object": "Intervertebral disc T6-T7",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1196,
+      "triangles": 2388
+    },
+    {
+      "node": "Intervertebral disc T7-T8",
+      "source_object": "Intervertebral disc T7-T8",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1331,
+      "triangles": 2658
+    },
+    {
+      "node": "Intervertebral disc T8-T9",
+      "source_object": "Intervertebral disc T8-T9",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1447,
+      "triangles": 2890
+    },
+    {
+      "node": "Intervertebral disc T9-T10",
+      "source_object": "Intervertebral disc T9-T10",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 626,
+      "triangles": 1248
+    },
+    {
+      "node": "Intra-articular ligament of head of rib.r",
+      "source_object": "Intra-articular ligament of head of rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Joint of head of rib",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 72,
+      "triangles": 108
+    },
+    {
+      "node": "Latissimus dorsi muscle.l",
+      "source_object": "Latissimus dorsi muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Superficial muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 8887,
+      "triangles": 17599,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Latissimus dorsi muscle.r",
+      "source_object": "Latissimus dorsi muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Superficial muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 8887,
+      "triangles": 17599,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Levatores breves costarum.l",
+      "source_object": "Levatores breves costarum.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1360,
+      "triangles": 2690
+    },
+    {
+      "node": "Levatores breves costarum.r",
+      "source_object": "Levatores breves costarum.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1360,
+      "triangles": 2690
+    },
+    {
+      "node": "Levatores longi costarum.l",
+      "source_object": "Levatores longi costarum.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2993,
+      "triangles": 5930
+    },
+    {
+      "node": "Levatores longi costarum.r",
+      "source_object": "Levatores longi costarum.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2993,
+      "triangles": 5930
+    },
+    {
+      "node": "Ligamenta flava",
+      "source_object": "Ligamenta flava",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1768,
+      "triangles": 3484,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Longissimus thoracis muscle.l",
+      "source_object": "Longissimus thoracis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 3988,
+      "triangles": 7872,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Longissimus thoracis muscle.r",
+      "source_object": "Longissimus thoracis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 3988,
+      "triangles": 7872,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Multifidus thoracis muscle.l",
+      "source_object": "Multifidus thoracis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Transversospinal muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1987,
+      "triangles": 3902
+    },
+    {
+      "node": "Multifidus thoracis muscle.r",
+      "source_object": "Multifidus thoracis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Transversospinal muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1987,
+      "triangles": 3902
+    },
+    {
+      "node": "Ninth rib.l",
+      "source_object": "Ninth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 3891,
+      "triangles": 7778
+    },
+    {
+      "node": "Ninth rib.r",
+      "source_object": "Ninth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 3891,
+      "triangles": 7778
+    },
+    {
+      "node": "Nucleus pulposus C7-T1",
+      "source_object": "Nucleus pulposus C7-T1",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus T1-T2",
+      "source_object": "Nucleus pulposus T1-T2",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus T10-T11",
+      "source_object": "Nucleus pulposus T10-T11",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus T11-T12",
+      "source_object": "Nucleus pulposus T11-T12",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus T12-L1",
+      "source_object": "Nucleus pulposus T12-L1",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus T2-T3",
+      "source_object": "Nucleus pulposus T2-T3",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus T3-T4",
+      "source_object": "Nucleus pulposus T3-T4",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus T4-T5",
+      "source_object": "Nucleus pulposus T4-T5",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus T5-T6",
+      "source_object": "Nucleus pulposus T5-T6",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus T6-T7",
+      "source_object": "Nucleus pulposus T6-T7",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus T7-T8",
+      "source_object": "Nucleus pulposus T7-T8",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus T8-T9",
+      "source_object": "Nucleus pulposus T8-T9",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Nucleus pulposus T9-T10",
+      "source_object": "Nucleus pulposus T9-T10",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 482,
+      "triangles": 960
+    },
+    {
+      "node": "Posterior horn of spinal cord",
+      "source_object": "Posterior horn of spinal cord",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs"
+      ],
+      "source_materials": [
+        "Brain-Inner"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 5568,
+      "triangles": 11008,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Posterior intercostal arteries.l",
+      "source_object": "Posterior intercostal arteries.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 3678,
+      "triangles": 7248
+    },
+    {
+      "node": "Posterior intercostal arteries.r",
+      "source_object": "Posterior intercostal arteries.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 4206,
+      "triangles": 8304
+    },
+    {
+      "node": "Posterior longitudinal ligament",
+      "source_object": "Posterior longitudinal ligament",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Neck",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2680,
+      "triangles": 5304,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Posterior root of spinal nerve.l",
+      "source_object": "Posterior root of spinal nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Nerves",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 480,
+      "triangles": 768,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Posterior root of spinal nerve.r",
+      "source_object": "Posterior root of spinal nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Nerves",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 480,
+      "triangles": 768,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Radiate ligament of head of rib.l",
+      "source_object": "Radiate ligament of head of rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Joint of head of rib",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 1752,
+      "triangles": 3456
+    },
+    {
+      "node": "Radiate ligament of head of rib.r",
+      "source_object": "Radiate ligament of head of rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Joint of head of rib",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 1752,
+      "triangles": 3456
+    },
+    {
+      "node": "Rhomboid major muscle.l",
+      "source_object": "Rhomboid major muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Dorsal scapular nerve",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2402,
+      "triangles": 4800
+    },
+    {
+      "node": "Rhomboid major muscle.r",
+      "source_object": "Rhomboid major muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Dorsal scapular nerve",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2402,
+      "triangles": 4800
+    },
+    {
+      "node": "Rhomboid minor muscle.l",
+      "source_object": "Rhomboid minor muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Dorsal scapular nerve",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 747,
+      "triangles": 1494
+    },
+    {
+      "node": "Rhomboid minor muscle.r",
+      "source_object": "Rhomboid minor muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Dorsal scapular nerve",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 747,
+      "triangles": 1494
+    },
+    {
+      "node": "Rotatores.l",
+      "source_object": "Rotatores.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Rotatores",
+        "Transversospinal muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2535,
+      "triangles": 4906,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Rotatores.r",
+      "source_object": "Rotatores.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Neck",
+        "Rotatores",
+        "Transversospinal muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2535,
+      "triangles": 4906,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Scapula.l",
+      "source_object": "Scapula.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of pectoral girdle",
+        "Bones of upper limb",
+        "Bonus collection",
+        "Left upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 12690,
+      "triangles": 25326
+    },
+    {
+      "node": "Scapula.r",
+      "source_object": "Scapula.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of pectoral girdle",
+        "Bones of upper limb",
+        "Bonus collection",
+        "Right upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 12690,
+      "triangles": 25326
+    },
+    {
+      "node": "Second posterior intercostal artery.l",
+      "source_object": "Second posterior intercostal artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 414,
+      "triangles": 816
+    },
+    {
+      "node": "Second posterior intercostal artery.r",
+      "source_object": "Second posterior intercostal artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 414,
+      "triangles": 816
+    },
+    {
+      "node": "Second rib.l",
+      "source_object": "Second rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 2684,
+      "triangles": 5364
+    },
+    {
+      "node": "Second rib.r",
+      "source_object": "Second rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 2684,
+      "triangles": 5364
+    },
+    {
+      "node": "Semispinalis thoracis muscle.l",
+      "source_object": "Semispinalis thoracis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Transversospinal muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2475,
+      "triangles": 4972
+    },
+    {
+      "node": "Semispinalis thoracis muscle.r",
+      "source_object": "Semispinalis thoracis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Muscles",
+        "Transversospinal muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2475,
+      "triangles": 4972
+    },
+    {
+      "node": "Serratus posterior inferior muscle.l",
+      "source_object": "Serratus posterior inferior muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 4471,
+      "triangles": 8958
+    },
+    {
+      "node": "Serratus posterior inferior muscle.r",
+      "source_object": "Serratus posterior inferior muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 4471,
+      "triangles": 8958
+    },
+    {
+      "node": "Serratus posterior superior muscle.l",
+      "source_object": "Serratus posterior superior muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2759,
+      "triangles": 5518
+    },
+    {
+      "node": "Serratus posterior superior muscle.r",
+      "source_object": "Serratus posterior superior muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2759,
+      "triangles": 5518
+    },
+    {
+      "node": "Seventh rib.l",
+      "source_object": "Seventh rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 4890,
+      "triangles": 9776
+    },
+    {
+      "node": "Seventh rib.r",
+      "source_object": "Seventh rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 4890,
+      "triangles": 9776
+    },
+    {
+      "node": "Sixth rib.l",
+      "source_object": "Sixth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 5078,
+      "triangles": 10132
+    },
+    {
+      "node": "Sixth rib.r",
+      "source_object": "Sixth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 5078,
+      "triangles": 10132
+    },
+    {
+      "node": "Spinal dura",
+      "source_object": "Spinal dura",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 14427,
+      "triangles": 27914,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Spinal ganglion.l",
+      "source_object": "Spinal ganglion.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 672,
+      "triangles": 1280,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Spinal ganglion.r",
+      "source_object": "Spinal ganglion.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 672,
+      "triangles": 1280,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Spinalis thoracis muscle.l",
+      "source_object": "Spinalis thoracis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2695,
+      "triangles": 5359,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Spinalis thoracis muscle.r",
+      "source_object": "Spinalis thoracis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Back",
+        "Erector spinae",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2695,
+      "triangles": 5359,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Subcostal artery.l",
+      "source_object": "Subcostal artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 414,
+      "triangles": 816
+    },
+    {
+      "node": "Subcostal artery.r",
+      "source_object": "Subcostal artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 414,
+      "triangles": 816
+    },
+    {
+      "node": "Supraspinous ligament",
+      "source_object": "Supraspinous ligament",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Abdomen",
+        "Back",
+        "Fibrous joints of vertebral column",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 406,
+      "triangles": 804,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Sympathetic trunk.l",
+      "source_object": "Sympathetic trunk.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Sympathetic trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 1746,
+      "triangles": 3478,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Sympathetic trunk.r",
+      "source_object": "Sympathetic trunk.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Sympathetic trunk",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 1746,
+      "triangles": 3478,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Tenth rib.l",
+      "source_object": "Tenth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 3515,
+      "triangles": 7026
+    },
+    {
+      "node": "Tenth rib.r",
+      "source_object": "Tenth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 3515,
+      "triangles": 7026
+    },
+    {
+      "node": "Third rib.l",
+      "source_object": "Third rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 3492,
+      "triangles": 6980
+    },
+    {
+      "node": "Third rib.r",
+      "source_object": "Third rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 3492,
+      "triangles": 6980
+    },
+    {
+      "node": "Thoracic aorta",
+      "source_object": "Thoracic aorta",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Transverse part of trapezius muscle.l",
+      "source_object": "Transverse part of trapezius muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Accessory nerve (XI)",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Superficial muscles",
+        "Trapezius muscle",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1494,
+      "triangles": 2992,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Transverse part of trapezius muscle.r",
+      "source_object": "Transverse part of trapezius muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Accessory nerve (XI)",
+        "Back",
+        "Hypaxial muscles of back",
+        "Muscles",
+        "Superficial muscles",
+        "Trapezius muscle",
+        "Trunk"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1494,
+      "triangles": 2992,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    },
+    {
+      "node": "Twelfth rib.l",
+      "source_object": "Twelfth rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Floating ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 1503,
+      "triangles": 3002
+    },
+    {
+      "node": "Twelfth rib.r",
+      "source_object": "Twelfth rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "False ribs",
+        "Floating ribs",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 1503,
+      "triangles": 3002
+    },
+    {
+      "node": "Vertebra C7",
+      "source_object": "Vertebra C7",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Cervical vertebrae",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1078,
+      "triangles": 2164
+    },
+    {
+      "node": "Vertebra L1",
+      "source_object": "Vertebra L1",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Abdomen",
+        "Axial skeleton",
+        "Back",
+        "Lumbar vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1581,
+      "triangles": 3162
+    },
+    {
+      "node": "Vertebra T1",
+      "source_object": "Vertebra T1",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 973,
+      "triangles": 1946
+    },
+    {
+      "node": "Vertebra T10",
+      "source_object": "Vertebra T10",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1529,
+      "triangles": 3058
+    },
+    {
+      "node": "Vertebra T11",
+      "source_object": "Vertebra T11",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 899,
+      "triangles": 1798
+    },
+    {
+      "node": "Vertebra T12",
+      "source_object": "Vertebra T12",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1293,
+      "triangles": 2586
+    },
+    {
+      "node": "Vertebra T2",
+      "source_object": "Vertebra T2",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1071,
+      "triangles": 2142
+    },
+    {
+      "node": "Vertebra T3",
+      "source_object": "Vertebra T3",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1172,
+      "triangles": 2344
+    },
+    {
+      "node": "Vertebra T4",
+      "source_object": "Vertebra T4",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1108,
+      "triangles": 2216
+    },
+    {
+      "node": "Vertebra T5",
+      "source_object": "Vertebra T5",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1076,
+      "triangles": 2152
+    },
+    {
+      "node": "Vertebra T6",
+      "source_object": "Vertebra T6",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 890,
+      "triangles": 1780
+    },
+    {
+      "node": "Vertebra T7",
+      "source_object": "Vertebra T7",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1397,
+      "triangles": 2794
+    },
+    {
+      "node": "Vertebra T8",
+      "source_object": "Vertebra T8",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 868,
+      "triangles": 1733
+    },
+    {
+      "node": "Vertebra T9",
+      "source_object": "Vertebra T9",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1489,
+      "triangles": 2978
+    },
+    {
+      "node": "White matter of spinal cord",
+      "source_object": "White matter of spinal cord",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs"
+      ],
+      "source_materials": [
+        "White matter"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 6699,
+      "triangles": 13244,
+      "trimmed_to_blender_z": {
+        "z_min": 1.05,
+        "z_max": 1.468
+      }
+    }
+  ]
+}

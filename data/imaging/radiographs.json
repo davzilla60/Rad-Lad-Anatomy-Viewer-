@@ -10987,6 +10987,161 @@
         "Named reviewer: label positions, and whether the film is normal",
         "Attribution text shown with the image (CC BY-SA 3.0) before any publication"
       ]
+    },
+    {
+      "id": "tspine-xr-lateral-1",
+      "region": "thoracic-spine",
+      "side": "both",
+      "view": "Lateral (from a chest X-ray)",
+      "view_note": "Side view; the front of the chest is on the viewer's left. This is the lateral chest film chest-xr-lateral-1 in Thorax, labelled here for the thoracic spine. The shoulders hide the top three or four vertebrae, as they usually do; a swimmer's view or CT is used for those.",
+      "side_basis": "Both sides overlap on a side view. No side marker is visible.",
+      "review_status": "draft",
+      "provenance": {
+        "supplied_by": "Found by Claude on Wikimedia Commons at the project owner's request (development chat, 13 December 2026); the owner approved the download the same day.",
+        "origin": "Wikimedia Commons",
+        "licence": "CC0 1.0 (public domain dedication)",
+        "rights_status": "cleared (CC0, checked through the Commons API 13 December 2026)",
+        "basis": "Commons file page: own work by Mikael Häggström, M.D., CC0 1.0.",
+        "note": "Downloaded 13 December 2026 from upload.wikimedia.org; SHA-1 matches the Commons record. The local copy is the original file, unchanged. Commons description: a 21-year-old woman with left-sided chest pain after a collision in a soccer game; a normal chest with no sign of injury. The front and side views are the same person. No patient details are visible.",
+        "url": "https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_radiograph_(X-ray).jpg",
+        "author": "Mikael Häggström, M.D. (Wikimedia Commons user, own work)",
+        "attribution": "Not required (CC0). Suggested credit: Mikael Häggström, \"Normal lateral chest radiograph (X-ray).jpg\", Wikimedia Commons, CC0."
+      },
+      "image": {
+        "file": "xray.jpg",
+        "sha256": "d22911286846412a02aa484ffb8140e46cd3f5a2aab4687b63645075fa4e793b",
+        "bytes": 1114909,
+        "width": 1769,
+        "height": 2453,
+        "colour_tinted": false
+      },
+      "labels_note": "Points placed by Claude (AI) from the image on 22 December 2026, in image pixels (x right, y down). Not checked by a radiologist.",
+      "labels": [
+        {
+          "id": "body",
+          "name": "Vertebral body",
+          "concept": null,
+          "point": [
+            1200,
+            1255
+          ],
+          "confidence": "clear",
+          "note": "The level is not numbered: the first rib and the lowest rib cannot both be followed on this film."
+        },
+        {
+          "id": "body-lower",
+          "name": "Vertebral body (lower)",
+          "concept": null,
+          "point": [
+            1130,
+            1790
+          ],
+          "confidence": "clear",
+          "note": "Lower bodies look darker because less soft tissue lies over them. A lower body that looks whiter than the one above can be a sign of disease in the lung in front of it."
+        },
+        {
+          "id": "end-plate-lower",
+          "name": "Lower end plate",
+          "concept": null,
+          "point": [
+            1200,
+            1313
+          ],
+          "confidence": "probable",
+          "note": "The bottom edge of the body above the disc."
+        },
+        {
+          "id": "end-plate-upper",
+          "name": "Upper end plate",
+          "concept": null,
+          "point": [
+            1200,
+            1348
+          ],
+          "confidence": "probable",
+          "note": "The top edge of the body below the disc."
+        },
+        {
+          "id": "disc-space",
+          "name": "Disc space",
+          "concept": null,
+          "point": [
+            1215,
+            1330
+          ],
+          "confidence": "clear",
+          "note": "The disc itself does not show on X-ray, only the gap it fills."
+        },
+        {
+          "id": "foramen",
+          "name": "Intervertebral foramen",
+          "concept": null,
+          "point": [
+            1365,
+            1235
+          ],
+          "confidence": "probable",
+          "note": "The darker gap between two pedicles, where the spinal nerve leaves."
+        },
+        {
+          "id": "pedicle",
+          "name": "Pedicles (overlapping)",
+          "concept": null,
+          "point": [
+            1335,
+            1330
+          ],
+          "confidence": "probable",
+          "note": "The right and left pedicles lie on top of each other."
+        },
+        {
+          "id": "anterior-line",
+          "name": "Front edge of the bodies",
+          "concept": null,
+          "point": [
+            1100,
+            1240
+          ],
+          "confidence": "probable",
+          "note": "A smooth curved line joins the front edges. A step or a wedge-shaped body suggests a fracture."
+        },
+        {
+          "id": "rib-angles",
+          "name": "Posterior ribs (angles)",
+          "concept": null,
+          "point": [
+            1560,
+            1260
+          ],
+          "confidence": "probable",
+          "note": "The ribs curve back behind the spine on each side."
+        },
+        {
+          "id": "scapula",
+          "name": "Edge of the scapula",
+          "concept": "scapula",
+          "point": [
+            1165,
+            800
+          ],
+          "confidence": "probable",
+          "note": "The long straight lines crossing the spine."
+        },
+        {
+          "id": "costophrenic",
+          "name": "Posterior costophrenic angle",
+          "concept": null,
+          "point": [
+            1215,
+            2150
+          ],
+          "confidence": "clear",
+          "note": "The deepest part of the lung base, beside the lowest thoracic vertebrae."
+        }
+      ],
+      "outstanding": [
+        "Named reviewer: label positions"
+      ]
     }
   ]
 }
