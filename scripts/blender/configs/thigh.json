@@ -1,0 +1,45 @@
+{
+  "id": "thigh",
+  "description": "Thigh (femur) regional asset, both sides. Everything is taken by name: the femur with the bones it meets, the front, inner and back thigh muscles, the gluteal muscles and hip flexors that insert on the femur, the fascia lata, iliotibial tract and intermuscular septa, the hip capsule and knee ligaments that attach to the femur, the inguinal ligament, bursae and inguinal and popliteal lymph nodes, and the thigh's arteries, veins and nerves.",
+  "side": "both",
+  "bbox_min": [
+    -0.25,
+    -0.12,
+    0.3
+  ],
+  "bbox_max": [
+    0.25,
+    0.15,
+    1.1
+  ],
+  "center_min": [
+    9,
+    9,
+    9
+  ],
+  "center_max": [
+    9.1,
+    9.1,
+    9.1
+  ],
+  "include_collections": [
+    "1: Skeletal system",
+    "3: Joints",
+    "4: Muscular system",
+    "5: Cardiovascular system",
+    "7: Nervous system & Sense organs"
+  ],
+  "include_name_regex": "^(Hip bone|Femur|Patella|Tibia|Fibula|(Sartorius|Rectus femoris|Vastus (lateralis|medialis|intermedius)|Pectineus|Gracilis|Semitendinosus|Semimembranosus|Iliacus|Quadratus femoris|Popliteus|Piriformis|Gluteus (maximus|medius|minimus)) muscle|Tensor fasciae latae( muscle)?|Adductor (longus|brevis|magnus)|\\(Adductor minimus\\)|(Long|Short) head of biceps femoris|Psoas major|Obturator (externus|internus)|(Medial|Lateral) head of gastrocnemius|Fascia lata|Iliotibial tract|(Medial|Lateral) femoral intermuscular septum|Inguinal ligament|Articular capsule of (hip|knee) joint|(Descending|Transverse) part of iliofemoral ligament|(Pubofemoral|Ischiofemoral) ligament|(Anterior|Posterior) cruciate ligament|Fibular collateral ligament|(Superficial|Deep) part of tibial collateral ligament|(Medial|Lateral) meniscus|Suprapatellar bursa|(Trochanteric|Sciatic) bursa of gluteus maximus muscle|(Proximal|Distal|Intermediate)? ?deep inguinal nodes?|\\((Intermediate|Proximal) deep inguinal node\\)|(Inferior|Superolateral|Superomedial) superficial inguinal nodes|(Deep|Superficial) popliteal nodes|(Femoral|Deep femoral|Popliteal|External iliac|Obturator|Inferior gluteal|(Lateral|Medial) circumflex femoral|(Superior|Inferior) (lateral|medial) genicular|Middle genicular) artery|Descending branch of lateral circumflex femoral artery|Descending genicular artery|Perforating femoral arteries|(Femoral|Deep femoral|Popliteal|External iliac|Great saphenous|Small saphenous) vein|(Lateral|Medial) circumflex femoral veins|Perforating veins|(Femoral|Sciatic|Obturator|Saphenous|Tibial|Common fibular|Lateral femoral cutaneous|Posterior femoral cutaneous) nerve|(Anterior|Posterior) branch of obturator nerve|Anterior cutaneous branches of femoral nerve)\\.[lr]$|^(Sacrum|Coccyx|Pubic symphysis)$",
+  "exclude_collections_any": [
+    "Upper limb"
+  ],
+  "exclude_name_regex": "(?i)(hairs|nail plate)",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+  "rename_objects": {"Descending branch of lateral circumflex femoral artery": "Descending branch of lateral circumflex femoral artery.r"},
+  "max_subsurf_level": 1,
+  "output": "assets/models/regions/thigh.glb",
+  "trim": {
+    "name_regex": "^(Tibia|Fibula|(Medial|Lateral) head of gastrocnemius|Great saphenous vein|Small saphenous vein|Saphenous nerve|Tibial nerve|Common fibular nerve|Popliteus muscle)\\.[lr]$",
+    "z_min": 0.33
+  }
+}

@@ -8313,6 +8313,194 @@
         "The vertebra levels were counted down from T1; confirm the count.",
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
       ]
+    },
+    {
+      "id": "thigh-ct-ts-s1121",
+      "title": "Thigh CT: left thigh with contrast, 30-year-old woman",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s1121",
+      "region": "thigh",
+      "side": "left",
+      "review_status": "draft",
+      "selection": "Ranked by the length of femur in the masks, ten scans show nearly the whole thigh (23 December 2026). Two are labelled 'no_pathology': s0685 (noisy, no contrast in the vessels) and s1121. In s1121 the RIGHT thigh is swollen, with wide veins, in spite of the label, so only the left thigh is used: it looks normal, and the vessels are filled with contrast. Side checked against the liver and spleen.",
+      "meta": {
+        "study_type": "ct angiography pelvis-leg",
+        "age": 30,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom force",
+        "pathology": "no_pathology (dataset label, not a radiologist review). The other thigh, which is not shown, is swollen.",
+        "split": "test"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "c63fc5ce245525be8bc934e13e4dd5b6d2a91c5ecedce5d29875f8d804c98c85",
+          "bytes": 43548772,
+          "shape": [281, 281, 519],
+          "spacing_mm": [1.5, 1.5, 1.5],
+          "affine": [[1.5, 0.0, 0.0, -228.0889], [0.0, 1.5, 0.0, -80.5889], [0.0, 0.0, 1.5, 315.0], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, no scaling)",
+          "start_window": {
+            "width": 400,
+            "centre": 60
+          },
+          "crop": {
+            "voxels": [[15, 134], [92, 192], [57, 332]],
+            "shape": [119, 100, 275],
+            "start_voxel": [63, 61, 133],
+            "start_note": "Opens across the middle of the thigh. Scroll up for the hip and down for the knee.",
+            "note": "Cut to the left thigh. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "af15775269704c4e6b9ca389b97f7b6c5781efcf43a9220002a7fcc16faf1fdb",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "laterality_labels": "ok (liver on the right, spleen on the left)",
+        "field_of_view": "Left thigh from the hip joint to the knee, cropped from a leg CT angiogram.",
+        "contrast": "Arteries and veins are both bright, so they are told apart by position.",
+        "metal": "not checked by a threshold; none seen in the crop",
+        "header_text": "NIfTI descrip empty; no header extensions"
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology, including the swelling of the other thigh",
+        "The borders between the vasti, and the sciatic nerve, are hard to see on this CT; use the MRI for them.",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "thigh-mri-ax-ts-s0990",
+      "title": "Thigh MRI: cross-sections, fat dark, 38-year-old woman",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0990",
+      "region": "thigh",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "Fourteen MRI series showing a whole femur were compared (23 December 2026). s0990 shows the planes between the muscles most clearly in cross-section. s1038 and s1111 show them less clearly, s0856 and s0927 are patchy, and s0969 and s1050 have thick slices.",
+      "meta": {
+        "study_type": "mri whole body",
+        "age": 38,
+        "sex": "f",
+        "manufacturer": "unkown",
+        "scanner_model": "unkown",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "fa3f5ec14a91315085d08d55d7583742af08d9533911fed53376f65d6ad39fac",
+          "bytes": 20222075,
+          "shape": [320, 240, 432],
+          "spacing_mm": [1.2813, 1.2813, 3.0],
+          "affine": [[1.2813, 0.0, 0.0, -197.4175], [0.0, 1.2813, 0.0, -142.5607], [0.0, 0.0, 3.0, -1215.5032], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[160, 306], [45, 185], [50, 206]],
+            "shape": [146, 140, 156],
+            "start_voxel": [85, 87, 68],
+            "start_note": "Opens across the middle of the thigh. Scroll up for the hip and down for the knee.",
+            "note": "Cut to the right thigh. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "5bcaa17998053a188985e39d1628dec31b61a03986f38fed81f9332c71a2f5fc",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "The arteries are bright; the dataset does not say whether contrast was given.",
+        "field_of_view": "Right thigh from the hip joint to the knee, cropped from a whole-body scan.",
+        "signal": "Fat and marrow are dark and muscle is bright: a fat-suppressed picture."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The scan was joined from blocks; brightness steps show at the joins.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "thigh-mri-cor-ts-s1230",
+      "title": "Thigh MRI: three planes, fat bright, adult",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s1230",
+      "region": "thigh",
+      "side": "right",
+      "review_status": "draft",
+      "selection": "Fourteen MRI series showing a whole femur were compared (23 December 2026). s1230 has bright fat and is fine enough in all three planes (1.05 x 1.5 x 1.05 mm) to follow each muscle along its length. Age and sex are not recorded; the femur is adult length (about 43 cm) and its growth plates are closed.",
+      "meta": {
+        "study_type": "unkown",
+        "age": null,
+        "sex": null,
+        "manufacturer": "unkown",
+        "scanner_model": "unkown",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "start_layout": "three",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "0efb7107b5a4f6df191a81db1740545a60a415b4d989f5de6dfa1022312dbba3",
+          "bytes": 125471113,
+          "shape": [528, 230, 1568],
+          "spacing_mm": [1.0484, 1.5, 1.0484],
+          "affine": [[1.0484, 0.0, 0.0, -267.9723], [0.0, 1.5, 0.0, -156.1882], [0.0, 0.0, 1.0484, -1696.895], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[255, 435], [36, 170], [340, 775]],
+            "shape": [180, 134, 435],
+            "start_voxel": [102, 74, 250],
+            "start_note": "Opens at the middle of the thigh. The coronal picture shows the length of the femur; the cross-section shows the compartments.",
+            "note": "Cut to the right thigh. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "ce09697212c2ff0a2c569dd59387bfc58869089878bcb4adc9f8dcfb1f4f79df",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None seen.",
+        "field_of_view": "Right thigh from the hip joint to the knee, cropped from a leg scan.",
+        "signal": "Fat and marrow are bright and muscle is dark."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The scan was joined from blocks; a brightness step shows above the knee.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
     }
   ],
   "annotations": []

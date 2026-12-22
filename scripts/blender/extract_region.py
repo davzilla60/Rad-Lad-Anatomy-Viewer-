@@ -27,6 +27,8 @@ A config can also split a mesh into parts by its atlas materials (key "split_by_
 Key "trim" ({"name_regex", "z_min", "z_max"}, Blender metres) cuts named long structures to the region: the
 atlas has one mesh for each spinal ligament and the spinal cord, running the length of the spine.
 
+Key "rename_objects" ({atlas name: name}) adds a side suffix the atlas forgot; the record keeps the atlas name.
+
 The sidecar is the provenance link between the derived asset and the original atlas.
 """
 from __future__ import annotations
@@ -382,6 +384,10 @@ def main():
     source_sha = hashlib.sha256(source.read_bytes()).hexdigest()
 
     bpy.ops.wm.open_mainfile(filepath=str(source), load_ui=False)
+    for old, new_name in cfg.get("rename_objects", {}).items():
+        bpy.data.objects[old].name = new_name
+        assert bpy.data.objects[new_name], new_name
+    atlas_names = {v: k for k, v in cfg.get("rename_objects", {}).items()}
     objs, restricted = select_objects(cfg)
     cap_subsurf(objs, cfg.get("max_subsurf_level", 1), cfg.get("curve_resolution", 4),
                 cfg.get("curve_bevel_resolution", 1), cfg.get("no_subsurf_name_regex"))
@@ -451,6 +457,8 @@ def main():
         })
         if trimmed:
             records[-1]["trimmed_to_blender_z"] = trimmed
+        if src_name in atlas_names:
+            records[-1]["atlas_name"] = atlas_names[src_name]
         if src_name in cfg.get("concept_names", {}):
             records[-1]["concept_name"] = cfg["concept_names"][src_name]
 

@@ -746,6 +746,18 @@ The image files stay in the git-ignored `local/` folder.
 
 The image files stay in the git-ignored `local/` folder.
 
+## Thigh imaging
+
+| Case | Source | What it is |
+|---|---|---|
+| `thigh-ct-ts-s1121` | TotalSegmentator CT v2.0.1 (CC BY 4.0) | Leg CT angiogram, 30 F, cropped to the left thigh |
+| `thigh-mri-ax-ts-s0990` | TotalSegmentator MRI v3.0.0 | Whole-body MRI, fat-suppressed, 38 F, cropped to the right thigh |
+| `thigh-mri-cor-ts-s1230` | TotalSegmentator MRI v3.0.0 | Leg MRI, fat bright, adult (age and sex not recorded), cropped to the right thigh |
+
+- The scans were chosen by the length of femur in the masks (23 December 2026). The right thigh of s1121 is swollen in spite of its "no pathology" label and is left out.
+
+The image files stay in the git-ignored `local/` folder.
+
 ## Thoracic spine imaging
 
 | Case | Source | What it is |

@@ -769,6 +769,16 @@ The lumbar spine, shoulder, elbow, hip, knee, ankle and foot had models but no g
 - **Viewer fixes, all regions:** the main light now points where the camera looks (close-ups high on the body came out dark). Where the left and right of a structure share data in the file, turning one the right way round no longer spoils the other (this darkened the right elbow). Cut bones are filled solid, so muscle attachments sunk into them no longer show as red patches; this is off in the head and neck group, where the air sinuses lie inside the bones.
 - **Status:** draft. Labels and texts have not been checked by a radiologist.
 
+## Step 44: femur and thigh (23 December 2026)
+
+- **3D:** `thigh.glb` (195 objects, about 484,000 triangles, 9.4 MB), both sides, all taken by name: the femur with the bones it meets, the front, inner and back thigh muscles, the gluteal muscles and hip flexors, the fascia lata, iliotibial tract and septa, the hip and knee ligaments, the groin and popliteal lymph nodes, and the thigh's arteries, veins and nerves. The leg structures are cut just below the knee.
+- **Views:** 26 views (200 labels): the femur (front, back, side, two close-ups), the muscles in layers, the fascia and septa, the femoral triangle, groin nodes, adductor canal, arteries, veins, the femoral, sciatic and obturator nerves, and cross-sections of the upper, middle and lower thigh.
+- **Atlas errors corrected:** the atlas has the names of the medial and lateral supracondylar lines swapped; the views use the right ones. The right descending branch of the lateral circumflex femoral artery has no side in its atlas name; the new `rename_objects` option adds it and the record keeps the atlas name.
+- **CT:** `thigh-ct-ts-s1121`, left thigh with contrast, a 30-year-old woman (55 draft labels). The dataset calls the scan "no pathology", but the right thigh is swollen, so only the left is shown.
+- **MRI:** `thigh-mri-ax-ts-s0990`, right thigh in cross-section, fat dark, a 38-year-old woman (57 labels), and `thigh-mri-cor-ts-s1230`, right thigh in three planes, fat bright (64 labels). The second has no recorded age or sex; the femur is adult length and the growth plates are closed.
+- **Gaps:** no X-ray. The sciatic nerve is not labelled on the CT and is marked probable on the MRI.
+- All labels are AI drafts and have not been checked by a radiologist.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

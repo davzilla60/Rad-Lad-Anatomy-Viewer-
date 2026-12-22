@@ -1,0 +1,2468 @@
+{
+  "case": "thigh-mri-ax-ts-s0990",
+  "grid": {
+    "shape": [
+      146,
+      140,
+      156
+    ],
+    "spacing_mm": [
+      1.2813,
+      1.2813,
+      3.0
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-lgsnqlpkjv",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "femur",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -98.56,
+          -13.76,
+          -627.5
+        ]
+      ],
+      "voxels": [
+        [
+          71.0,
+          77.0,
+          146.0
+        ]
+      ],
+      "text": "Head of femur",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-i533w35ilt",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "sartorius-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -110.09,
+          -61.17,
+          -627.5
+        ]
+      ],
+      "voxels": [
+        [
+          80.0,
+          114.0,
+          146.0
+        ]
+      ],
+      "text": "Sartorius",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-foeixpeka5",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "psoas-major",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -96.0,
+          -49.63,
+          -627.5
+        ]
+      ],
+      "voxels": [
+        [
+          69.0,
+          105.0,
+          146.0
+        ]
+      ],
+      "text": "Iliopsoas",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-n03txzlt9d",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "femoral-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -74.22,
+          -53.48,
+          -627.5
+        ]
+      ],
+      "voxels": [
+        [
+          52.0,
+          108.0,
+          146.0
+        ]
+      ],
+      "text": "Femoral artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-rpaf6jpaj9",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "gluteus-maximus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 9,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -110.09,
+          33.65,
+          -627.5
+        ]
+      ],
+      "voxels": [
+        [
+          80.0,
+          40.0,
+          146.0
+        ]
+      ],
+      "text": "Gluteus maximus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-6oozhdfmo6",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "rectus-femoris-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 17,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -122.91,
+          -50.92,
+          -651.5
+        ]
+      ],
+      "voxels": [
+        [
+          90.0,
+          106.0,
+          138.0
+        ]
+      ],
+      "text": "Rectus femoris",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-jee645q130",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "tensor-fasciae-latae",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 17,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -145.97,
+          -43.23,
+          -651.5
+        ]
+      ],
+      "voxels": [
+        [
+          108.0,
+          100.0,
+          138.0
+        ]
+      ],
+      "text": "Tensor fasciae latae",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-9qdis5ooae",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "pectineus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 17,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -58.84,
+          -41.95,
+          -651.5
+        ]
+      ],
+      "voxels": [
+        [
+          40.0,
+          99.0,
+          138.0
+        ]
+      ],
+      "text": "Pectineus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-sxla68szpd",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "femur",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 17,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -144.69,
+          4.18,
+          -651.5
+        ]
+      ],
+      "voxels": [
+        [
+          107.0,
+          63.0,
+          138.0
+        ]
+      ],
+      "text": "Greater trochanter",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-cev6gpqqk4",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "quadratus-femoris-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 17,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -116.5,
+          19.56,
+          -651.5
+        ]
+      ],
+      "voxels": [
+        [
+          85.0,
+          51.0,
+          138.0
+        ]
+      ],
+      "text": "Quadratus femoris",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-m9ullp3ofi",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "obturator-externus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 17,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -62.69,
+          -20.16,
+          -651.5
+        ]
+      ],
+      "voxels": [
+        [
+          43.0,
+          82.0,
+          138.0
+        ]
+      ],
+      "text": "Obturator externus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-6qvq3117ta",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "hip-bone",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 17,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -87.03,
+          20.84,
+          -651.5
+        ]
+      ],
+      "voxels": [
+        [
+          62.0,
+          50.0,
+          138.0
+        ]
+      ],
+      "text": "Ischial tuberosity",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-lyaeq6aca4",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "femoral-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 27,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -78.06,
+          -45.79,
+          -681.5
+        ]
+      ],
+      "voxels": [
+        [
+          55.0,
+          102.0,
+          128.0
+        ]
+      ],
+      "text": "Femoral artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-uu1tsnzotz",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "deep-femoral-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 27,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -89.59,
+          -35.54,
+          -681.5
+        ]
+      ],
+      "voxels": [
+        [
+          64.0,
+          94.0,
+          128.0
+        ]
+      ],
+      "text": "Deep femoral artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-rgwgvtussq",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "sartorius-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 39,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -76.78,
+          -53.48,
+          -717.5
+        ]
+      ],
+      "voxels": [
+        [
+          54.0,
+          108.0,
+          116.0
+        ]
+      ],
+      "text": "Sartorius",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-qbz9v23xf0",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "rectus-femoris-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 39,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -110.09,
+          -58.6,
+          -717.5
+        ]
+      ],
+      "voxels": [
+        [
+          80.0,
+          112.0,
+          116.0
+        ]
+      ],
+      "text": "Rectus femoris",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-p2valnwo6o",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "vastus-lateralis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 39,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -154.94,
+          -4.79,
+          -717.5
+        ]
+      ],
+      "voxels": [
+        [
+          115.0,
+          70.0,
+          116.0
+        ]
+      ],
+      "text": "Vastus lateralis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-j69cz3uww7",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "adductor-longus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 39,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -58.84,
+          -24.01,
+          -717.5
+        ]
+      ],
+      "voxels": [
+        [
+          40.0,
+          85.0,
+          116.0
+        ]
+      ],
+      "text": "Adductor longus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-p32jkycd5c",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "gracilis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 39,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -38.34,
+          -13.76,
+          -717.5
+        ]
+      ],
+      "voxels": [
+        [
+          24.0,
+          77.0,
+          116.0
+        ]
+      ],
+      "text": "Gracilis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-9h2jbyffnu",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "adductor-magnus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 39,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -78.06,
+          6.74,
+          -717.5
+        ]
+      ],
+      "voxels": [
+        [
+          55.0,
+          61.0,
+          116.0
+        ]
+      ],
+      "text": "Adductor magnus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-iokqb093e2",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "great-saphenous-vein",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 39,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -51.15,
+          -40.67,
+          -717.5
+        ]
+      ],
+      "voxels": [
+        [
+          34.0,
+          98.0,
+          116.0
+        ]
+      ],
+      "text": "Great saphenous vein",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-68edf7f71h",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "sartorius-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -65.25,
+          -32.98,
+          -789.5
+        ]
+      ],
+      "voxels": [
+        [
+          45.0,
+          92.0,
+          92.0
+        ]
+      ],
+      "text": "Sartorius",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-ucdta9p4tq",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "rectus-femoris-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -97.28,
+          -56.04,
+          -789.5
+        ]
+      ],
+      "voxels": [
+        [
+          70.0,
+          110.0,
+          92.0
+        ]
+      ],
+      "text": "Rectus femoris",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-o7e6h9heaj",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "femoral-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -70.37,
+          -18.88,
+          -789.5
+        ]
+      ],
+      "voxels": [
+        [
+          49.0,
+          81.0,
+          92.0
+        ]
+      ],
+      "text": "Femoral artery, in the adductor canal",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-qlsxj8khf6",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "adductor-longus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -65.25,
+          -7.35,
+          -789.5
+        ]
+      ],
+      "voxels": [
+        [
+          45.0,
+          72.0,
+          92.0
+        ]
+      ],
+      "text": "Adductor longus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-5nsl21nkrm",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "perforating-femoral-arteries",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -113.94,
+          -6.07,
+          -789.5
+        ]
+      ],
+      "voxels": [
+        [
+          83.0,
+          71.0,
+          92.0
+        ]
+      ],
+      "text": "Perforating vessel",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-mlju9tjjmp",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "gracilis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -42.19,
+          14.43,
+          -789.5
+        ]
+      ],
+      "voxels": [
+        [
+          27.0,
+          55.0,
+          92.0
+        ]
+      ],
+      "text": "Gracilis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-cvu5mumw1w",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "adductor-magnus",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -71.66,
+          20.84,
+          -789.5
+        ]
+      ],
+      "voxels": [
+        [
+          50.0,
+          50.0,
+          92.0
+        ]
+      ],
+      "text": "Adductor magnus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-zto0chofk8",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "semitendinosus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -101.13,
+          40.06,
+          -789.5
+        ]
+      ],
+      "voxels": [
+        [
+          73.0,
+          35.0,
+          92.0
+        ]
+      ],
+      "text": "Semitendinosus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-w9hk2et3mr",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "long-head-of-biceps-femoris",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -126.75,
+          36.21,
+          -789.5
+        ]
+      ],
+      "voxels": [
+        [
+          93.0,
+          38.0,
+          92.0
+        ]
+      ],
+      "text": "Biceps femoris, long head",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-lvvir5nvc0",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "femur",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 87,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -116.5,
+          -26.57,
+          -861.5
+        ]
+      ],
+      "voxels": [
+        [
+          85.0,
+          87.0,
+          68.0
+        ]
+      ],
+      "text": "Shaft of femur",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-oy4l5lfj53",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "rectus-femoris-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 87,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -97.28,
+          -54.76,
+          -861.5
+        ]
+      ],
+      "voxels": [
+        [
+          70.0,
+          109.0,
+          68.0
+        ]
+      ],
+      "text": "Rectus femoris",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-d488wl3g1s",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "vastus-medialis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 87,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -78.06,
+          -30.41,
+          -861.5
+        ]
+      ],
+      "voxels": [
+        [
+          55.0,
+          90.0,
+          68.0
+        ]
+      ],
+      "text": "Vastus medialis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-javwmnyinn",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "vastus-intermedius-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 87,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -130.6,
+          -44.51,
+          -861.5
+        ]
+      ],
+      "voxels": [
+        [
+          96.0,
+          101.0,
+          68.0
+        ]
+      ],
+      "text": "Vastus intermedius",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-bx3moelrfw",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "vastus-lateralis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 87,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -156.22,
+          -24.01,
+          -861.5
+        ]
+      ],
+      "voxels": [
+        [
+          116.0,
+          85.0,
+          68.0
+        ]
+      ],
+      "text": "Vastus lateralis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-u6wiw3yiph",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "sartorius-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 87,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -61.41,
+          1.62,
+          -861.5
+        ]
+      ],
+      "voxels": [
+        [
+          42.0,
+          65.0,
+          68.0
+        ]
+      ],
+      "text": "Sartorius",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-41fb28z4d8",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "femoral-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 87,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -76.78,
+          2.9,
+          -861.5
+        ]
+      ],
+      "voxels": [
+        [
+          54.0,
+          64.0,
+          68.0
+        ]
+      ],
+      "text": "Femoral artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-s9gn0yuinb",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "gracilis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 87,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -53.72,
+          27.24,
+          -861.5
+        ]
+      ],
+      "voxels": [
+        [
+          36.0,
+          45.0,
+          68.0
+        ]
+      ],
+      "text": "Gracilis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-skcz9dbrmk",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "semimembranosus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 87,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -78.06,
+          40.06,
+          -861.5
+        ]
+      ],
+      "voxels": [
+        [
+          55.0,
+          35.0,
+          68.0
+        ]
+      ],
+      "text": "Semimembranosus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-7x3vazaok1",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "semitendinosus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 87,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -102.41,
+          40.06,
+          -861.5
+        ]
+      ],
+      "voxels": [
+        [
+          74.0,
+          35.0,
+          68.0
+        ]
+      ],
+      "text": "Semitendinosus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-f6if2q7bwi",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "long-head-of-biceps-femoris",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 87,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -122.91,
+          31.09,
+          -861.5
+        ]
+      ],
+      "voxels": [
+        [
+          90.0,
+          42.0,
+          68.0
+        ]
+      ],
+      "text": "Biceps femoris, long head",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-ou7t37mb6g",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "great-saphenous-vein",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 87,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -37.06,
+          -8.63,
+          -861.5
+        ]
+      ],
+      "voxels": [
+        [
+          23.0,
+          73.0,
+          68.0
+        ]
+      ],
+      "text": "Great saphenous vein",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-w6h8tu2uwx",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "vastus-medialis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 111,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -65.25,
+          -21.45,
+          -933.5
+        ]
+      ],
+      "voxels": [
+        [
+          45.0,
+          83.0,
+          44.0
+        ]
+      ],
+      "text": "Vastus medialis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-znxl52cjbd",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "vastus-lateralis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 111,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -138.28,
+          -36.82,
+          -933.5
+        ]
+      ],
+      "voxels": [
+        [
+          102.0,
+          95.0,
+          44.0
+        ]
+      ],
+      "text": "Vastus lateralis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-alqnj6gxm7",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "sartorius-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 111,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -58.84,
+          11.87,
+          -933.5
+        ]
+      ],
+      "voxels": [
+        [
+          40.0,
+          57.0,
+          44.0
+        ]
+      ],
+      "text": "Sartorius",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-tsx1kvolvc",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "gracilis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 111,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -61.41,
+          29.81,
+          -933.5
+        ]
+      ],
+      "voxels": [
+        [
+          42.0,
+          43.0,
+          44.0
+        ]
+      ],
+      "text": "Gracilis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-rpnda123ml",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "semimembranosus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 111,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -84.47,
+          23.4,
+          -933.5
+        ]
+      ],
+      "voxels": [
+        [
+          60.0,
+          48.0,
+          44.0
+        ]
+      ],
+      "text": "Semimembranosus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-83t0adg6o6",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "semitendinosus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 111,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -97.28,
+          40.06,
+          -933.5
+        ]
+      ],
+      "voxels": [
+        [
+          70.0,
+          35.0,
+          44.0
+        ]
+      ],
+      "text": "Semitendinosus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-0bm4d7c6yx",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "long-head-of-biceps-femoris",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 111,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -125.47,
+          31.09,
+          -933.5
+        ]
+      ],
+      "voxels": [
+        [
+          92.0,
+          42.0,
+          44.0
+        ]
+      ],
+      "text": "Biceps femoris, long head",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-wdxwjeybra",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "short-head-of-biceps-femoris",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 111,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -122.91,
+          4.18,
+          -933.5
+        ]
+      ],
+      "voxels": [
+        [
+          90.0,
+          63.0,
+          44.0
+        ]
+      ],
+      "text": "Biceps femoris, short head",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-2xp4yb0c0k",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "vastus-medialis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 125,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -65.25,
+          -17.6,
+          -975.5
+        ]
+      ],
+      "voxels": [
+        [
+          45.0,
+          80.0,
+          30.0
+        ]
+      ],
+      "text": "Vastus medialis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-syglbzuc71",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "semimembranosus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 125,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -90.87,
+          18.27,
+          -975.5
+        ]
+      ],
+      "voxels": [
+        [
+          65.0,
+          52.0,
+          30.0
+        ]
+      ],
+      "text": "Semimembranosus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-oa3dna54e0",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "long-head-of-biceps-femoris",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 125,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -130.6,
+          14.43,
+          -975.5
+        ]
+      ],
+      "voxels": [
+        [
+          96.0,
+          55.0,
+          30.0
+        ]
+      ],
+      "text": "Biceps femoris",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-lwusw2uxv9",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "great-saphenous-vein",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 125,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -26.81,
+          15.71,
+          -975.5
+        ]
+      ],
+      "voxels": [
+        [
+          15.0,
+          54.0,
+          30.0
+        ]
+      ],
+      "text": "Great saphenous vein",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-owf3w623ym",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "patella",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 139,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -94.72,
+          -56.04,
+          -1017.5
+        ]
+      ],
+      "voxels": [
+        [
+          68.0,
+          110.0,
+          16.0
+        ]
+      ],
+      "text": "Patella",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-bz9r9ghtfh",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "medial-head-of-gastrocnemius",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 139,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -78.06,
+          22.12,
+          -1017.5
+        ]
+      ],
+      "voxels": [
+        [
+          55.0,
+          49.0,
+          16.0
+        ]
+      ],
+      "text": "Gastrocnemius, medial head",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-f4ww35xfen",
+      "case": "thigh-mri-ax-ts-s0990",
+      "series": "mri",
+      "concept": "popliteal-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 139,
+      "view": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "points": [
+        [
+          -107.53,
+          13.15,
+          -1017.5
+        ]
+      ],
+      "voxels": [
+        [
+          78.0,
+          56.0,
+          16.0
+        ]
+      ],
+      "text": "Popliteal vessels",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    }
+  ]
+}
