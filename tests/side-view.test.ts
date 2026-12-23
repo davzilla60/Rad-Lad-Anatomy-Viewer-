@@ -25,6 +25,13 @@ describe("guided views on the left side", () => {
     expect(presetForSide(p, "right", () => true)).toBe(p);
   });
 
+  it("changes the side in a label's text along with its structure", () => {
+    const at = { point: [0, 0, 0], review_status: "draft" };
+    const p = { id: "x", name: "x", region: "shoulder", landmarks: [{ name: "Right subclavian artery", structure: "right-subclavian-artery", ...at }, { name: "Right-hand rule", structure: "humerus", ...at }] } as unknown as Preset;
+    const left = new Set(["humerus", "left-subclavian-artery"]);
+    expect(presetForSide(p, "left", (id) => left.has(id)).landmarks!.map((m) => m.name)).toEqual(["Left subclavian artery", "Right-hand rule"]);
+  });
+
   it("every guided view of a one-side-at-a-time region has its structures on both sides", () => {
     const presets: Preset[] = read("data/presets/presets.json").presets;
     const regions = read("data/regions/regions.json").regions as { id: string; viewer?: { asset: string; sides: string[]; both_sides?: boolean } }[];

@@ -802,6 +802,18 @@ The lumbar spine, shoulder, elbow, hip, knee, ankle and foot had models but no g
 - **Still missing:** X-rays for the heart, cervical spine, thigh and lower leg.
 - All labels are AI drafts and have not been checked by a radiologist.
 
+## Step 47: jaw joint, eye and orbit, brachial plexus, sacroiliac joints (23 December 2026)
+
+- **3D:** four new models, each with a right and a left: `tmj.glb` (85 objects), `orbit.glb` (113), `brachial-plexus.glb` (142) and `sacroiliac.glb` (70).
+- **Views:** 70 views: jaw joint 17 (73 labels), eye and orbit 19 (127), brachial plexus 18 (115), sacroiliac joints 16 (77).
+- **Scans:** 12 cases, one CT and two MRIs for each region, with 472 draft labels. Sources, choices and rejected studies are in `provenance/imaging/README.md`. No X-rays.
+- **CT grid:** every CT is now shown on its own voxel planes, as MRI already was. On CTs tilted by a degree or so, labels away from the centre fell outside the slice and did not show. This also fixes the older knee (`s1103`), sinus (`s1406`), upper arm (`s1045`) and cranial nerve (`s1407`) CTs.
+- **Side names:** when a view is mirrored to the left, "Right" in a label's name now changes to "Left" along with the structure.
+- **Atlas corrections:** the two lateral ligaments of the jaw joint were on the wrong sides and are swapped, here and in the dental model. The left retina was about 10% too small, so it is made as the mirror image of the right one (`mirrored_from` in the region config, recorded in the provenance file).
+- **Atlas gaps:** there is no lateral or medial cord of the plexus, no choroid or ciliary body, no fat in the orbit, and no lumbosacral trunk. The optic nerve pokes slightly into the eyeball. The plexus is drawn a little too far back, behind the middle scalene; the views that show this say so. Only the upper slips of multifidus are present.
+- **Label check:** every labelled slice of the 12 scans was looked at. One doubtful condyle label was removed, and ten pins were moved onto the right tissue.
+- All labels are AI drafts and have not been checked by a radiologist.
+
 ## Next steps
 
 1. Review and approve or restrict the three source records, the s0197 CT case, the three MRI cases (s0205, s0145,

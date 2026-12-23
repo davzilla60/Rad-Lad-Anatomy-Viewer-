@@ -162,7 +162,7 @@ async function main() {
     viewer = await CtViewer.create(
       {
         id: rec.id, ctUrl: base + exp.image.file, labelsUrl: base + exp.labels.file, colours, segmentNames, elements, layout,
-        active: startPlane, gridAligned: isMr(exp), acquisitionPlane: acquired, acquiredOnly, imageName: modalityName(exp),
+        active: startPlane, gridAligned: true, /* labels are placed on the voxel grid: a CT tilted by 1 degree lost those far from the centre */ acquisitionPlane: acquired, acquiredOnly, imageName: modalityName(exp),
       },
       (s) => { status.textContent = s; });
   } catch (e) {

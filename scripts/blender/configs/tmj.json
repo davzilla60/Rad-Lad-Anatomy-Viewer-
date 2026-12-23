@@ -1,0 +1,33 @@
+{
+  "id": "tmj",
+  "description": "The temporomandibular joints, both sides: the mandible and temporal bone with the neighbouring skull bones, the articular disc, capsule and ligaments, the chewing muscles, the branches of the mandibular nerve, the facial nerve, and the arteries and veins around the joint. In the atlas the lateral ligament has its side letters the wrong way round; they are corrected here.",
+  "side": "both",
+  "bbox_min": [
+    -0.2,
+    -0.25,
+    1.3
+  ],
+  "bbox_max": [
+    0.2,
+    0.2,
+    1.8
+  ],
+  "include_collections": [],
+  "include_name_regex": "^(Mandible|Temporal bone|Sphenoid bone|Zygomatic bone|Maxilla|Frontal bone|Parietal bone|Occipital bone|Hyoid bone|Articular disc of temporomandibular joint|Articular capsule of temporomandibular joint|Lateral temporomandibular ligament|Sphenomandibular ligament|Stylomandibular ligament|Superficial part of masseter|Deep part of masseter|Masseteric fascia|Temporalis muscle|Medial pterygoid muscle|Superior head of lateral pterygoid muscle|Inferior head of lateral pterygoid muscle|Anterior belly of digastric muscle|Intermediate tendon of digastric muscle|Posterior belly of digastric muscle|Bucinator|Parotid gland|Parotid duct|Trigeminal nerve \\(V\\)|Anterior division of mandibular nerve|Posterior division of mandibular nerve|Buccal nerve|Lingual nerve|Inferior alveolar nerve|Chorda tympani|Facial nerve \\(VII\\)|External carotid artery|Maxillary artery|Superficial temporal artery|Middle meningeal artery|Anterior deep temporal artery|Posterior deep temporal artery|Inferior alveolar artery|Superficial temporal veins|Maxillary veins|Retromandibular vein)(\\.[lr])?$",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea\\b|labyrinth|semicircular|^vestibul(e|ar)|kidney|renal|^white matter of telencephalon)",
+  "max_subsurf_level": 1,
+  "tissue_by_name": {
+    "Trigeminal nerve (V)": "NerveCN5",
+    "Ophthalmic nerve": "NerveCN5V1",
+    "Maxillary nerve": "NerveCN5V2",
+    "Anterior division of mandibular nerve": "NerveCN5V3",
+    "Posterior division of mandibular nerve": "NerveCN5V3",
+    "Buccal nerve": "NerveCN5V3",
+    "Lingual nerve": "NerveCN5V3",
+    "Inferior alveolar nerve": "NerveCN5V3",
+    "Facial nerve (VII)": "NerveCN7",
+    "Chorda tympani": "NerveCN7"
+  },
+  "swapped_sides": "^Lateral temporomandibular ligament\\.",
+  "output": "assets/models/regions/tmj.glb"
+}

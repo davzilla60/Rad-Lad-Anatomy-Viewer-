@@ -18,13 +18,14 @@
     "include_collections": [],
     "include_name_regex": "^(Upper medial incisor|Upper lateral incisor|Upper canine|Upper first premolar|Upper second premolar|Upper first molar tooth|Upper second molar tooth|Lower medial incisor|Lower lateral incisor|Lower canine|Lower first premolar|Lower second premolar|Lower first molar tooth|Lower second molar tooth|Gingiva|Mandible|Maxilla|Palatine bone|Zygomatic bone|Temporal bone|Sphenoid bone|Frontal bone|Nasal bone|Ethmoid bone|Vomer|Inferior nasal concha bone|Lacrimal bone|Occipital bone|Parietal bone|Hyoid bone|Atlas \\(C1\\)|Axis \\(C2\\)|Vertebra C3|Vertebra C4|Articular capsule of temporomandibular joint|Articular disc of temporomandibular joint|Lateral temporomandibular ligament|Sphenomandibular ligament|Stylomandibular ligament|Superficial part of masseter|Deep part of masseter|Temporalis muscle|Medial pterygoid muscle|Superior head of lateral pterygoid muscle|Inferior head of lateral pterygoid muscle|Bucinator|Orbicularis oris muscle|Mentalis muscle|Depressor labii inferioris|Depressor anguli oris|Levator labii superioris|Levator anguli oris|Anterior belly of digastric muscle|Intermediate tendon of digastric muscle|Posterior belly of digastric muscle|Mylohyoid muscle|Geniohyoid muscle|Genioglossus muscle|Hyoglossus muscle|Stylohyoid muscle|Tongue|Soft palate|Uvula of palate|Palatine tonsil|Parotid gland|\\(Accessory parotid gland\\)|Parotid duct|Submandibular gland|Submandibular duct|Sublingual gland|Nasopharynx|Oropharynx|Trigeminal nerve \\(V\\)|Maxillary nerve|Anterior division of mandibular nerve|Posterior division of mandibular nerve|Inferior alveolar nerve|Mental nerve|Lingual nerve|Buccal nerve|Nerve to mylohyoid muscle|Facial nerve \\(VII\\)|Hypoglossal nerve \\(XII\\)|External carotid artery|Maxillary artery|Inferior alveolar artery|Mental branch of inferior alveolar artery|Mylohyoid branch of inferior alveolar artery|Posterior superior alveolar artery|Infra-orbital artery|Descending palatine artery|Greater palatine artery|Buccal artery|Facial artery|Submental artery|Maxillary veins|Retromandibular vein|Facial vein|Lingual vein|Submental vein)(\\.[lr])?$",
     "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea|labyrinth|semicircular|vestibul|kidney|renal)",
+    "swapped_sides": "^Lateral temporomandibular ligament\\.",
     "max_subsurf_level": 1,
     "output": "assets/models/regions/dental.glb"
   },
   "source_file": "Startup.blend",
   "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
   "blender_version": "5.3.0",
-  "output_sha256": "ebc0dc3095094b8da81ed9990f9986f097e67693fecd866e4591f896b3c24ea7",
+  "output_sha256": "b817e489068df985dc5e4da143699dc9bc92b85ac7ab18770f2b26abc4bfb23a",
   "output_bytes": 6779048,
   "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
   "excluded_restricted_matches": [],
@@ -1429,7 +1430,7 @@
       "tissues": [
         "Ligament"
       ],
-      "laterality": "left",
+      "laterality": "right",
       "vertices": 40,
       "triangles": 76
     },
@@ -1448,7 +1449,7 @@
       "tissues": [
         "Ligament"
       ],
-      "laterality": "right",
+      "laterality": "left",
       "vertices": 40,
       "triangles": 76
     },

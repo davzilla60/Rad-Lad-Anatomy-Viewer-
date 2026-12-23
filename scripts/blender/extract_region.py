@@ -42,6 +42,7 @@ from pathlib import Path
 
 import bmesh
 import bpy
+from mathutils import Matrix
 import mathutils
 
 TISSUE_COLOURS = {
@@ -133,6 +134,13 @@ TISSUE_COLOURS = {
     "Pituitary": (0.80, 0.44, 0.62, 1.0),
     "Pineal": (0.60, 0.40, 0.66, 1.0),
     "Eye": (0.93, 0.93, 0.93, 1.0),
+    "EyeCornea": (0.62, 0.80, 0.90, 1.0),
+    "EyeAqueous": (0.70, 0.86, 0.94, 1.0),
+    "EyeIris": (0.36, 0.52, 0.42, 1.0),
+    "EyeLens": (0.95, 0.83, 0.45, 1.0),
+    "EyeVitreous": (0.72, 0.82, 0.90, 1.0),
+    "EyeRetina": (0.85, 0.48, 0.36, 1.0),
+    "EyeLid": (0.86, 0.72, 0.62, 1.0),
     # Cranial nerves: one colour each in the cranial nerve model (the trigeminal divisions are shades of green).
     "NerveCN1": (0.98, 0.80, 0.18, 1.0),
     "NerveCN2": (0.95, 0.55, 0.15, 1.0),
@@ -412,13 +420,18 @@ def main():
     for obj in sorted(objs, key=lambda o: o.name):
         cols = sorted(c.name for c in obj.users_collection)
         src_name = obj.name
-        eo = obj.evaluated_get(dg)
+        # "mirrored_from": {"Retina.l": "Retina.r"} makes a structure as the mirror image of its partner, where the atlas has one side wrong.
+        partner = cfg.get("mirrored_from", {}).get(src_name)
+        shape = (bpy.data.objects.get(partner) or bpy.data.objects[partner + ".__source"]) if partner else obj
+        eo = shape.evaluated_get(dg)
         mesh = bpy.data.meshes.new_from_object(eo, preserve_all_data_layers=False, depsgraph=dg)
         if len(mesh.polygons) == 0:
             bpy.data.meshes.remove(mesh)
             continue
-        mesh.transform(obj.matrix_world)
-        if obj.matrix_world.determinant() < 0:
+        mesh.transform(shape.matrix_world)
+        if partner:
+            mesh.transform(Matrix.Scale(-1, 4, (1, 0, 0)))  # the body's midline is x = 0
+        if (shape.matrix_world.determinant() < 0) != bool(partner):
             mesh.flip_normals()  # the atlas mirrors the right side to make the left, which turns surfaces inside out
         trimmed = trim_mesh(mesh, src_name, cfg.get("trim"))
         if trimmed:
@@ -446,6 +459,9 @@ def main():
         for want, pattern in cfg.get("side_in_name", {}).items():
             if not side and re.search(pattern, src_name):
                 new["laterality"] = want
+        # "swapped_sides": names whose side suffix is the wrong way round in the atlas (the lateral ligament of the TMJ).
+        if side and cfg.get("swapped_sides") and re.search(cfg["swapped_sides"], src_name):
+            new["laterality"] = {"left": "right", "right": "left"}[new["laterality"]]
         new["tissue"] = tissues[0]
         tris = sum(len(p.vertices) - 2 for p in mesh.polygons)
         records.append({
@@ -459,6 +475,8 @@ def main():
             "vertices": len(mesh.vertices),
             "triangles": tris,
         })
+        if partner:
+            records[-1]["mirrored_from"] = partner
         if trimmed:
             records[-1]["trimmed_to_blender_z"] = trimmed
         if src_name in atlas_names:

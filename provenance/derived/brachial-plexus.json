@@ -1,0 +1,3376 @@
+{
+  "asset_output": "assets/models/regions/brachial-plexus.glb",
+  "config_id": "brachial-plexus",
+  "config": {
+    "id": "brachial-plexus",
+    "description": "The brachial plexus, both sides, from the spinal nerve roots to the nerves of the arm: roots, trunks, divisions, posterior cord and branches, with the lower neck vertebrae and discs, spinal cord, clavicle, scapula, upper humerus, first three ribs, the scalene muscles, the pectoral and shoulder muscles it passes, and the subclavian and axillary vessels. Long structures are cut off below the armpit. The atlas has no separate lateral or medial cord.",
+    "side": "both",
+    "bbox_min": [
+      -0.35,
+      -0.3,
+      1.0
+    ],
+    "bbox_max": [
+      0.35,
+      0.3,
+      1.8
+    ],
+    "include_collections": [],
+    "include_name_regex": "^(Roots of brachial plexus|Superior trunk of brachial plexus|Middle trunk of brachial plexus|Inferior trunk of brachial plexus|Anterior division of superior trunk of brachial plexus|Anterior division of middle trunk of brachial plexus|Anterior division of inferior trunk of brachial plexus|Posterior division of superior trunk of brachial plexus|Posterior division of middle trunk of brachial plexus|Posterior division of inferior trunk of brachial plexus|Posterior cord of brachial plexus|Suprascapular nerve|Dorsal scapular nerve|Medial pectoral nerve|Subclavian nerve|Superior subscapular nerve|Inferior subscapular nerve|Muscular branches of axillary nerve|Axillary nerve|Radial nerve|Median nerve|Ulnar nerve|Musculocutaneous nerve|Medial brachial cutaneous nerve|Medial antebrachial cutaneous nerve|Long thoracic nerve|Thoracodorsal nerve|Lateral pectoral nerve|Humerus|Axillary artery|Brachial artery|Axillary vein|Brachial veins|Spinal dura|White matter of spinal cord|Right common carotid artery|Left common carotid artery|Internal jugular vein|Body of sternum|Sternocleidomastoid muscle|Subscapular artery|Coracobrachialis muscle|Subscapularis muscle|Vertebral artery|Pectoralis minor muscle|Clavicular head of pectoralis major muscle|Sternocostal head of pectoralis major muscle|Vertebra C3|Vertebra C4|Vertebra C5|Vertebra C6|Vertebra C7|Vertebra T1|Vertebra T2|Intervertebral disc C3-C4|Intervertebral disc C4-C5|Intervertebral disc C5-C6|Intervertebral disc C6-C7|Intervertebral disc C7-T1|Intervertebral disc T1-T2|First rib|Second rib|Third rib|Manubrium of sternum|Clavicle|Scapula|Scalenus anterior muscle|Scalenus medius muscle|Scalenus posterior muscle|Subclavius muscle|Omohyoid muscle|Supraspinatus muscle|Teres minor muscle|Teres major muscle|Brachiocephalic trunk|Right subclavian artery|Left subclavian artery|Right subclavian vein|Left subclavian vein|Right brachiocephalic vein|Left brachiocephalic vein|Suprascapular artery|Transverse cervical artery|Thyrocervical trunk)(\\.[lr])?$",
+    "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea\\b|labyrinth|semicircular|^vestibul(e|ar)|kidney|renal|^white matter of telencephalon)",
+    "max_subsurf_level": 1,
+    "trim": {
+      "z_min": 1.2,
+      "z_max": 1.52,
+      "name_regex": "^(Axillary nerve|Radial nerve|Median nerve|Ulnar nerve|Musculocutaneous nerve|Medial brachial cutaneous nerve|Medial antebrachial cutaneous nerve|Long thoracic nerve|Thoracodorsal nerve|Lateral pectoral nerve|Humerus|Axillary artery|Brachial artery|Axillary vein|Brachial veins|Spinal dura|White matter of spinal cord|Right common carotid artery|Left common carotid artery|Internal jugular vein|Body of sternum|Sternocleidomastoid muscle|Subscapular artery|Coracobrachialis muscle|Subscapularis muscle|Vertebral artery|Pectoralis minor muscle|Clavicular head of pectoralis major muscle|Sternocostal head of pectoralis major muscle)(\\.[lr])?$"
+    },
+    "side_in_name": {
+      "right": "^(Right |Brachiocephalic trunk$)",
+      "left": "^Left "
+    },
+    "output": "assets/models/regions/brachial-plexus.glb"
+  },
+  "source_file": "Startup.blend",
+  "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+  "blender_version": "5.3.0",
+  "output_sha256": "375a15d05dfa610ee1f4b1bb7644544a475745d3135c3cd7b94c2da5542766c0",
+  "output_bytes": 5166376,
+  "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
+  "excluded_restricted_matches": [],
+  "node_count": 142,
+  "triangles_total": 233610,
+  "nodes": [
+    {
+      "node": "Anterior division of inferior trunk of brachial plexus.l",
+      "source_object": "Anterior division of inferior trunk of brachial plexus.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Inferior trunk of brachial plexus",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Anterior division of inferior trunk of brachial plexus.r",
+      "source_object": "Anterior division of inferior trunk of brachial plexus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Inferior trunk of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Anterior division of middle trunk of brachial plexus.l",
+      "source_object": "Anterior division of middle trunk of brachial plexus.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Middle trunk of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Anterior division of middle trunk of brachial plexus.r",
+      "source_object": "Anterior division of middle trunk of brachial plexus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Middle trunk of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Anterior division of superior trunk of brachial plexus.l",
+      "source_object": "Anterior division of superior trunk of brachial plexus.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system",
+        "Superior trunk of brachial plexus"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Anterior division of superior trunk of brachial plexus.r",
+      "source_object": "Anterior division of superior trunk of brachial plexus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Superior trunk of brachial plexus"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Axillary artery.l",
+      "source_object": "Axillary artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 192,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Axillary artery.r",
+      "source_object": "Axillary artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 192,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Axillary nerve.l",
+      "source_object": "Axillary nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Axillary nerve",
+        "Infraclavicular part of brachial plexus",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 192,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Axillary nerve.r",
+      "source_object": "Axillary nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Axillary nerve",
+        "Infraclavicular part of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 192,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Axillary vein.l",
+      "source_object": "Axillary vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left upper limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 150,
+      "triangles": 288,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Axillary vein.r",
+      "source_object": "Axillary vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 150,
+      "triangles": 288,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Body of sternum",
+      "source_object": "Body of sternum",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Sternum",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-7",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 2240,
+      "triangles": 4466,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Brachial artery.l",
+      "source_object": "Brachial artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left upper limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 144,
+      "triangles": 276,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Brachial artery.r",
+      "source_object": "Brachial artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 144,
+      "triangles": 276,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Brachial veins.l",
+      "source_object": "Brachial veins.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Left upper limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 90,
+      "triangles": 168,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Brachial veins.r",
+      "source_object": "Brachial veins.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Right upper limb",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 90,
+      "triangles": 168,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Brachiocephalic trunk",
+      "source_object": "Brachiocephalic trunk",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Clavicle.l",
+      "source_object": "Clavicle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of pectoral girdle",
+        "Bones of upper limb",
+        "Bonus collection",
+        "Left upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 789,
+      "triangles": 1550
+    },
+    {
+      "node": "Clavicle.r",
+      "source_object": "Clavicle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of pectoral girdle",
+        "Bones of upper limb",
+        "Bonus collection",
+        "Right upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 789,
+      "triangles": 1550
+    },
+    {
+      "node": "Clavicular head of pectoralis major muscle.l",
+      "source_object": "Clavicular head of pectoralis major muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Lateral pectoral nerve",
+        "Muscles",
+        "Pectoralis major muscle",
+        "Superficial muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 425,
+      "triangles": 850,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Clavicular head of pectoralis major muscle.r",
+      "source_object": "Clavicular head of pectoralis major muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Lateral pectoral nerve",
+        "Muscles",
+        "Pectoralis major muscle",
+        "Superficial muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 425,
+      "triangles": 850,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Coracobrachialis muscle.l",
+      "source_object": "Coracobrachialis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of arm",
+        "Left upper limb",
+        "Muscles",
+        "Muscles of upper limb",
+        "Musculocutaneous nerve"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 582,
+      "triangles": 1160,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Coracobrachialis muscle.r",
+      "source_object": "Coracobrachialis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Anterior compartment of arm",
+        "Muscles",
+        "Muscles of upper limb",
+        "Musculocutaneous nerve",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 582,
+      "triangles": 1160,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Dorsal scapular nerve.l",
+      "source_object": "Dorsal scapular nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Dorsal scapular nerve",
+        "Left upper limb",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Supraclavicular branches of brachial plexus",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 222,
+      "triangles": 432
+    },
+    {
+      "node": "Dorsal scapular nerve.r",
+      "source_object": "Dorsal scapular nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Dorsal scapular nerve",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Supraclavicular branches of brachial plexus",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 222,
+      "triangles": 432
+    },
+    {
+      "node": "First rib.l",
+      "source_object": "First rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 1607,
+      "triangles": 3210
+    },
+    {
+      "node": "First rib.r",
+      "source_object": "First rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 1607,
+      "triangles": 3210
+    },
+    {
+      "node": "Humerus.l",
+      "source_object": "Humerus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of upper limb",
+        "Bonus collection",
+        "Left upper limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 1233,
+      "triangles": 2416,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Humerus.r",
+      "source_object": "Humerus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of upper limb",
+        "Bonus collection",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 1233,
+      "triangles": 2416,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Inferior subscapular nerve.l",
+      "source_object": "Inferior subscapular nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Infraclavicular part of brachial plexus",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 180,
+      "triangles": 336
+    },
+    {
+      "node": "Inferior subscapular nerve.r",
+      "source_object": "Inferior subscapular nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Infraclavicular part of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 180,
+      "triangles": 336
+    },
+    {
+      "node": "Inferior trunk of brachial plexus.l",
+      "source_object": "Inferior trunk of brachial plexus.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Inferior trunk of brachial plexus",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Inferior trunk of brachial plexus.r",
+      "source_object": "Inferior trunk of brachial plexus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Inferior trunk of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Internal jugular vein.l",
+      "source_object": "Internal jugular vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Neck",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 144,
+      "triangles": 276,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Internal jugular vein.r",
+      "source_object": "Internal jugular vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Neck",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 144,
+      "triangles": 276,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Intervertebral disc C3-C4",
+      "source_object": "Intervertebral disc C3-C4",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 346,
+      "triangles": 688
+    },
+    {
+      "node": "Intervertebral disc C4-C5",
+      "source_object": "Intervertebral disc C4-C5",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 430,
+      "triangles": 856
+    },
+    {
+      "node": "Intervertebral disc C5-C6",
+      "source_object": "Intervertebral disc C5-C6",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 486,
+      "triangles": 968
+    },
+    {
+      "node": "Intervertebral disc C6-C7",
+      "source_object": "Intervertebral disc C6-C7",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 415,
+      "triangles": 834
+    },
+    {
+      "node": "Intervertebral disc C7-T1",
+      "source_object": "Intervertebral disc C7-T1",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 586,
+      "triangles": 1168
+    },
+    {
+      "node": "Intervertebral disc T1-T2",
+      "source_object": "Intervertebral disc T1-T2",
+      "source_type": "MESH",
+      "source_collections": [
+        "3: Joints",
+        "Back",
+        "Intervertebral disc",
+        "Thorax",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Cartilage"
+      ],
+      "tissues": [
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 628,
+      "triangles": 1252
+    },
+    {
+      "node": "Lateral pectoral nerve.l",
+      "source_object": "Lateral pectoral nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Lateral pectoral nerve",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 630,
+      "triangles": 1200,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Lateral pectoral nerve.r",
+      "source_object": "Lateral pectoral nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Lateral pectoral nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 630,
+      "triangles": 1200,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Left brachiocephalic vein",
+      "source_object": "Left brachiocephalic vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Left common carotid artery",
+      "source_object": "Left common carotid artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Neck",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 192,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Left subclavian artery",
+      "source_object": "Left subclavian artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Left subclavian vein",
+      "source_object": "Left subclavian vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Long thoracic nerve.l",
+      "source_object": "Long thoracic nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Long thoracic nerve",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Supraclavicular branches of brachial plexus",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 342,
+      "triangles": 660,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Long thoracic nerve.r",
+      "source_object": "Long thoracic nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Long thoracic nerve",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Supraclavicular branches of brachial plexus",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 342,
+      "triangles": 660,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Manubrium of sternum",
+      "source_object": "Manubrium of sternum",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bones of pectoral girdle",
+        "Sternum",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1336,
+      "triangles": 2662
+    },
+    {
+      "node": "Medial antebrachial cutaneous nerve.l",
+      "source_object": "Medial antebrachial cutaneous nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Medial antebrachial cutaneous nerve",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 120,
+      "triangles": 228,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Medial antebrachial cutaneous nerve.r",
+      "source_object": "Medial antebrachial cutaneous nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Medial antebrachial cutaneous nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 120,
+      "triangles": 228,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Medial brachial cutaneous nerve.l",
+      "source_object": "Medial brachial cutaneous nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Branches of medial cord of brachial plexus",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-8"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 150,
+      "triangles": 288,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Medial brachial cutaneous nerve.r",
+      "source_object": "Medial brachial cutaneous nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Branches of medial cord of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-8"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 150,
+      "triangles": 288,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Medial pectoral nerve.l",
+      "source_object": "Medial pectoral nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Inferior trunk of brachial plexus",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 180,
+      "triangles": 336
+    },
+    {
+      "node": "Medial pectoral nerve.r",
+      "source_object": "Medial pectoral nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Inferior trunk of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 180,
+      "triangles": 336
+    },
+    {
+      "node": "Median nerve.l",
+      "source_object": "Median nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Median nerve",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 138,
+      "triangles": 264,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Median nerve.r",
+      "source_object": "Median nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Median nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 138,
+      "triangles": 264,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Middle trunk of brachial plexus.l",
+      "source_object": "Middle trunk of brachial plexus.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Middle trunk of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Middle trunk of brachial plexus.r",
+      "source_object": "Middle trunk of brachial plexus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Middle trunk of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Muscular branches of axillary nerve.l",
+      "source_object": "Muscular branches of axillary nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Axillary nerve",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Muscular branches of axillary nerve.r",
+      "source_object": "Muscular branches of axillary nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Axillary nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Musculocutaneous nerve.l",
+      "source_object": "Musculocutaneous nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Musculocutaneous nerve",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 72,
+      "triangles": 132,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Musculocutaneous nerve.r",
+      "source_object": "Musculocutaneous nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Musculocutaneous nerve",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 72,
+      "triangles": 132,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Omohyoid muscle.l",
+      "source_object": "Omohyoid muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1355,
+      "triangles": 2706
+    },
+    {
+      "node": "Omohyoid muscle.r",
+      "source_object": "Omohyoid muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1355,
+      "triangles": 2706
+    },
+    {
+      "node": "Pectoralis minor muscle.l",
+      "source_object": "Pectoralis minor muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 2067,
+      "triangles": 4142,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Pectoralis minor muscle.r",
+      "source_object": "Pectoralis minor muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 2067,
+      "triangles": 4142,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Posterior cord of brachial plexus.l",
+      "source_object": "Posterior cord of brachial plexus.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Infraclavicular part of brachial plexus",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Posterior cord of brachial plexus.r",
+      "source_object": "Posterior cord of brachial plexus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Infraclavicular part of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Posterior division of inferior trunk of brachial plexus.l",
+      "source_object": "Posterior division of inferior trunk of brachial plexus.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Inferior trunk of brachial plexus",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Posterior division of inferior trunk of brachial plexus.r",
+      "source_object": "Posterior division of inferior trunk of brachial plexus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Inferior trunk of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Posterior division of middle trunk of brachial plexus.l",
+      "source_object": "Posterior division of middle trunk of brachial plexus.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Middle trunk of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Posterior division of middle trunk of brachial plexus.r",
+      "source_object": "Posterior division of middle trunk of brachial plexus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Middle trunk of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Posterior division of superior trunk of brachial plexus.l",
+      "source_object": "Posterior division of superior trunk of brachial plexus.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system",
+        "Superior trunk of brachial plexus"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Posterior division of superior trunk of brachial plexus.r",
+      "source_object": "Posterior division of superior trunk of brachial plexus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Superior trunk of brachial plexus"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Radial nerve.l",
+      "source_object": "Radial nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system",
+        "Radial nerve"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 120,
+      "triangles": 228,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Radial nerve.r",
+      "source_object": "Radial nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Peripheral nervous system",
+        "Radial nerve",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 120,
+      "triangles": 228,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Right brachiocephalic vein",
+      "source_object": "Right brachiocephalic vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Right common carotid artery",
+      "source_object": "Right common carotid artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Neck",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 78,
+      "triangles": 144,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Right subclavian artery",
+      "source_object": "Right subclavian artery",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Right subclavian vein",
+      "source_object": "Right subclavian vein",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Roots of brachial plexus.l",
+      "source_object": "Roots of brachial plexus.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Supraclavicular part of brachial plexus",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 426,
+      "triangles": 768
+    },
+    {
+      "node": "Roots of brachial plexus.r",
+      "source_object": "Roots of brachial plexus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Neck",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Supraclavicular part of brachial plexus",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 426,
+      "triangles": 768
+    },
+    {
+      "node": "Scalenus anterior muscle.l",
+      "source_object": "Scalenus anterior muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 700,
+      "triangles": 1386
+    },
+    {
+      "node": "Scalenus anterior muscle.r",
+      "source_object": "Scalenus anterior muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 700,
+      "triangles": 1386
+    },
+    {
+      "node": "Scalenus medius muscle.l",
+      "source_object": "Scalenus medius muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1037,
+      "triangles": 2078
+    },
+    {
+      "node": "Scalenus medius muscle.r",
+      "source_object": "Scalenus medius muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1037,
+      "triangles": 2078
+    },
+    {
+      "node": "Scalenus posterior muscle.l",
+      "source_object": "Scalenus posterior muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 665,
+      "triangles": 1326
+    },
+    {
+      "node": "Scalenus posterior muscle.r",
+      "source_object": "Scalenus posterior muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 665,
+      "triangles": 1326
+    },
+    {
+      "node": "Scapula.l",
+      "source_object": "Scapula.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of pectoral girdle",
+        "Bones of upper limb",
+        "Bonus collection",
+        "Left upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 12690,
+      "triangles": 25326
+    },
+    {
+      "node": "Scapula.r",
+      "source_object": "Scapula.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Appendicular skeleton",
+        "Bones of pectoral girdle",
+        "Bones of upper limb",
+        "Bonus collection",
+        "Right upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 12690,
+      "triangles": 25326
+    },
+    {
+      "node": "Second rib.l",
+      "source_object": "Second rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 2684,
+      "triangles": 5364
+    },
+    {
+      "node": "Second rib.r",
+      "source_object": "Second rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 2684,
+      "triangles": 5364
+    },
+    {
+      "node": "Spinal dura",
+      "source_object": "Spinal dura",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Central nervous system",
+        "Meninges",
+        "Spinal dura",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Fascia"
+      ],
+      "tissues": [
+        "Fascia"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 13548,
+      "triangles": 26038,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Sternocleidomastoid muscle.l",
+      "source_object": "Sternocleidomastoid muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Accessory nerve (XI)",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1892,
+      "triangles": 3682,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Sternocleidomastoid muscle.r",
+      "source_object": "Sternocleidomastoid muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Accessory nerve (XI)",
+        "Muscles",
+        "Muscles of neck",
+        "Neck",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1892,
+      "triangles": 3682,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Sternocostal head of pectoralis major muscle.l",
+      "source_object": "Sternocostal head of pectoralis major muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Lateral pectoral nerve",
+        "Muscles",
+        "Pectoralis major muscle",
+        "Superficial muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1611,
+      "triangles": 3222,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Sternocostal head of pectoralis major muscle.r",
+      "source_object": "Sternocostal head of pectoralis major muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Lateral pectoral nerve",
+        "Muscles",
+        "Pectoralis major muscle",
+        "Superficial muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1611,
+      "triangles": 3222,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Subclavian nerve.l",
+      "source_object": "Subclavian nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system",
+        "Subclavian nerve",
+        "Supraclavicular branches of brachial plexus",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Subclavian nerve.r",
+      "source_object": "Subclavian nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Subclavian nerve",
+        "Supraclavicular branches of brachial plexus",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Subclavius muscle.l",
+      "source_object": "Subclavius muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Subclavian nerve",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 397,
+      "triangles": 794
+    },
+    {
+      "node": "Subclavius muscle.r",
+      "source_object": "Subclavius muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Subclavian nerve",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Depressor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 397,
+      "triangles": 794
+    },
+    {
+      "node": "Subscapular artery.l",
+      "source_object": "Subscapular artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 48,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Subscapular artery.r",
+      "source_object": "Subscapular artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Subscapularis muscle.l",
+      "source_object": "Subscapularis muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left upper limb",
+        "Muscles",
+        "Muscles of upper limb",
+        "Rotator cuff muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1471,
+      "triangles": 2954,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Subscapularis muscle.r",
+      "source_object": "Subscapularis muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of upper limb",
+        "Right upper limb",
+        "Rotator cuff muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1471,
+      "triangles": 2954,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Superior subscapular nerve.l",
+      "source_object": "Superior subscapular nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Infraclavicular part of brachial plexus",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Superior subscapular nerve.r",
+      "source_object": "Superior subscapular nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Infraclavicular part of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Superior trunk of brachial plexus.l",
+      "source_object": "Superior trunk of brachial plexus.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system",
+        "Superior trunk of brachial plexus",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Superior trunk of brachial plexus.r",
+      "source_object": "Superior trunk of brachial plexus.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Superior trunk of brachial plexus",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Suprascapular artery.l",
+      "source_object": "Suprascapular artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 276,
+      "triangles": 528
+    },
+    {
+      "node": "Suprascapular artery.r",
+      "source_object": "Suprascapular artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 276,
+      "triangles": 528
+    },
+    {
+      "node": "Suprascapular nerve.l",
+      "source_object": "Suprascapular nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system",
+        "Supraclavicular branches of brachial plexus",
+        "Suprascapular nerve",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 438,
+      "triangles": 816
+    },
+    {
+      "node": "Suprascapular nerve.r",
+      "source_object": "Suprascapular nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Supraclavicular branches of brachial plexus",
+        "Suprascapular nerve",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 438,
+      "triangles": 816
+    },
+    {
+      "node": "Supraspinatus muscle.l",
+      "source_object": "Supraspinatus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Left upper limb",
+        "Muscles",
+        "Muscles of upper limb",
+        "Rotator cuff muscles",
+        "Suprascapular nerve",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 717,
+      "triangles": 1430
+    },
+    {
+      "node": "Supraspinatus muscle.r",
+      "source_object": "Supraspinatus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of upper limb",
+        "Right upper limb",
+        "Rotator cuff muscles",
+        "Suprascapular nerve",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 717,
+      "triangles": 1430
+    },
+    {
+      "node": "Teres major muscle.l",
+      "source_object": "Teres major muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 577,
+      "triangles": 1154
+    },
+    {
+      "node": "Teres major muscle.r",
+      "source_object": "Teres major muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Muscles",
+        "Muscles of upper limb",
+        "Right upper limb",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 577,
+      "triangles": 1154
+    },
+    {
+      "node": "Teres minor muscle.l",
+      "source_object": "Teres minor muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Axillary nerve",
+        "Left upper limb",
+        "Muscles",
+        "Muscles of upper limb",
+        "Rotator cuff muscles"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 763,
+      "triangles": 1522
+    },
+    {
+      "node": "Teres minor muscle.r",
+      "source_object": "Teres minor muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Axillary nerve",
+        "Muscles",
+        "Muscles of upper limb",
+        "Right upper limb",
+        "Rotator cuff muscles"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 763,
+      "triangles": 1522
+    },
+    {
+      "node": "Third rib.l",
+      "source_object": "Third rib.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "left",
+      "vertices": 3492,
+      "triangles": 6980
+    },
+    {
+      "node": "Third rib.r",
+      "source_object": "Third rib.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Ribs",
+        "Thoracic skeleton",
+        "Thorax",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Bone-1",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "right",
+      "vertices": 3492,
+      "triangles": 6980
+    },
+    {
+      "node": "Thoracodorsal nerve.l",
+      "source_object": "Thoracodorsal nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Infraclavicular part of brachial plexus",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 402,
+      "triangles": 768,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Thoracodorsal nerve.r",
+      "source_object": "Thoracodorsal nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Infraclavicular part of brachial plexus",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb"
+      ],
+      "source_materials": [
+        "Nerve-1"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 402,
+      "triangles": 768,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Thyrocervical trunk.l",
+      "source_object": "Thyrocervical trunk.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Thyrocervical trunk.r",
+      "source_object": "Thyrocervical trunk.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 30,
+      "triangles": 48
+    },
+    {
+      "node": "Transverse cervical artery.l",
+      "source_object": "Transverse cervical artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Neck",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 282,
+      "triangles": 528
+    },
+    {
+      "node": "Transverse cervical artery.r",
+      "source_object": "Transverse cervical artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Neck",
+        "Systemic arteries",
+        "Trunk"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 282,
+      "triangles": 528
+    },
+    {
+      "node": "Ulnar nerve.l",
+      "source_object": "Ulnar nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Left upper limb",
+        "Nerves",
+        "Peripheral nervous system",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 192,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Ulnar nerve.r",
+      "source_object": "Ulnar nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Nerves",
+        "Peripheral nervous system",
+        "Right upper limb",
+        "Ulnar nerve"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 192,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Vertebra C3",
+      "source_object": "Vertebra C3",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Cervical vertebrae",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1216,
+      "triangles": 2440
+    },
+    {
+      "node": "Vertebra C4",
+      "source_object": "Vertebra C4",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Cervical vertebrae",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 972,
+      "triangles": 1940
+    },
+    {
+      "node": "Vertebra C5",
+      "source_object": "Vertebra C5",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Cervical vertebrae",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1164,
+      "triangles": 2336
+    },
+    {
+      "node": "Vertebra C6",
+      "source_object": "Vertebra C6",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Cervical vertebrae",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1148,
+      "triangles": 2304
+    },
+    {
+      "node": "Vertebra C7",
+      "source_object": "Vertebra C7",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Cervical vertebrae",
+        "Neck",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1078,
+      "triangles": 2164
+    },
+    {
+      "node": "Vertebra T1",
+      "source_object": "Vertebra T1",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 973,
+      "triangles": 1946
+    },
+    {
+      "node": "Vertebra T2",
+      "source_object": "Vertebra T2",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Back",
+        "Thoracic skeleton",
+        "Thoracic vertebrae",
+        "Trunk",
+        "Vertebral column"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Cartilage"
+      ],
+      "tissues": [
+        "Bone",
+        "Cartilage"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 1071,
+      "triangles": 2142
+    },
+    {
+      "node": "Vertebral artery.l",
+      "source_object": "Vertebral artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Neck",
+        "Systemic arteries",
+        "Vertebral artery'"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 144,
+      "triangles": 276,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "Vertebral artery.r",
+      "source_object": "Vertebral artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Neck",
+        "Systemic arteries",
+        "Vertebral artery'"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 144,
+      "triangles": 276,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    },
+    {
+      "node": "White matter of spinal cord",
+      "source_object": "White matter of spinal cord",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs"
+      ],
+      "source_materials": [
+        "White matter"
+      ],
+      "tissues": [
+        "Nerve"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 5238,
+      "triangles": 10318,
+      "trimmed_to_blender_z": {
+        "z_min": 1.2,
+        "z_max": 1.52
+      }
+    }
+  ]
+}

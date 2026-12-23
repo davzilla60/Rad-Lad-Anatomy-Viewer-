@@ -8939,6 +8939,747 @@
         "The zones of the prostate are not visible on this scan. The axial and sagittal scans show the prostate better.",
         "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
       ]
+    },
+    {
+      "id": "sij-ct-ts-s0426",
+      "title": "Sacroiliac joint CT: bone, 42-year-old man",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s0426",
+      "region": "sacroiliac",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The adult pelvis and abdomen CTs with no recorded disease were compared (23 December 2026). s0426 shows both joints sharply with even joint spaces. s1137 has a metal hip, s0082 is blurred, and s0443 stops below the joints.",
+      "meta": {
+        "study_type": "ct pelvis",
+        "age": 42,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom definition edge",
+        "pathology": "none recorded (dataset label \"no_pathology\")",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "f47dad2fcc5f896317aedd045acdbe353ef4dca1ebd65eecce8bea95146e5a87",
+          "bytes": 10869721,
+          "shape": [239, 239, 156],
+          "spacing_mm": [1.5, 1.5, 1.5],
+          "affine": [[1.5, 0.0, 0.0, -181.1494], [0.0, 1.5, 0.0, -34.1494], [0.0, 0.0, 1.5, -167.5], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, no scaling)",
+          "start_window": {
+            "width": 1500,
+            "centre": 350
+          },
+          "crop": {
+            "voxels": [[35, 205], [45, 165], [70, 156]],
+            "shape": [170, 120, 86],
+            "start_voxel": [112, 45, 33],
+            "start_note": "Opens on both sacroiliac joints in cross-section. Scroll up for the wings of the sacrum and down for the lower joint.",
+            "note": "Cut to the sacroiliac joints. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "0cb399502ba9dd8e66e4f9c3b63de4b3e9a755468ec5f2f20d429bfdafcc2130",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "metal": "none seen in the crop",
+        "header_text": "NIfTI descrip empty; no header extensions",
+        "field_of_view": "Sacrum, both joints and L5, cropped from a pelvis CT.",
+        "contrast": "not stated; vessels are not bright"
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "CT shows the bone of the joint. Cartilage and ligaments are only seen as gaps; use the MRI for bone marrow swelling.",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "sij-mri-ax-ts-s0390",
+      "title": "Sacroiliac joint MRI: cross-sections, fat bright, 50-year-old woman",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0390",
+      "region": "sacroiliac",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "All six adult studies marked \"mri sacrum-isg\" were compared (23 December 2026). s0390 is a clean fat-bright scan of both joints. s0406 and s0489 show bright, abnormal areas in or behind the sacrum, and s0459 has a dark area in the sacrum.",
+      "meta": {
+        "study_type": "mri sacrum-isg",
+        "age": 50,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "RAS, about 35 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "f2e8e0a582a19049ee520a8f4c02d2679b63b30b42167d779bca86f6af65f2d1",
+          "bytes": 4810706,
+          "shape": [384, 384, 30],
+          "spacing_mm": [0.625, 0.625, 5.2],
+          "affine": [[0.6241, -0.0, 0.2811, -127.7203], [-0.0194, 0.5115, 2.9833, -189.5814], [-0.0277, -0.3591, 4.2498, -75.1785], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[60, 325], [88, 236], [3, 22]],
+            "shape": [265, 148, 19],
+            "start_voxel": [132, 102, 10],
+            "start_note": "Opens across the middle of the sacroiliac joints. The joint is the dark line between the sacrum and the ilium.",
+            "note": "Cut to the sacroiliac joints. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "64590c44c6cfed997d08fecb51810ce8fd6fec1d9e483417d4cf122d4c570e30",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None seen.",
+        "field_of_view": "Sacrum and both joints. The front of the pelvis was blacked out by the scanner on purpose, to stop bowel movement blurring the picture, and is cut away.",
+        "signal": "Fat and fatty bone marrow are bright; the hard outer layer of bone is black."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "sij-mri-cor-ts-s0382",
+      "title": "Sacroiliac joint MRI: coronal along the sacrum, fluid bright, 31-year-old woman",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0382",
+      "region": "sacroiliac",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "Of the six adult studies marked \"mri sacrum-isg\", s0382 is the only one made to show bone swelling along the length of the joints without a large abnormality (23 December 2026).",
+      "meta": {
+        "study_type": "mri sacrum-isg",
+        "age": 31,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "Avanto",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "coronal",
+          "orientation": "RAS, about 44 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "991f52b126af7fc5ab491970fca2b221d152a914bc4e20a02f8a700d7ace3ab3",
+          "bytes": 1215779,
+          "shape": [256, 18, 256],
+          "spacing_mm": [1.0156, 4.4, 1.0156],
+          "affine": [[1.015, 0.1498, 0.0036, -125.9364], [-0.0273, 3.1462, 0.7095, -152.6018], [0.0216, -3.0723, 0.7267, -151.8406], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[20, 236], [1, 16], [55, 245]],
+            "shape": [216, 15, 190],
+            "start_voxel": [111, 6, 95],
+            "start_note": "Opens on both sacroiliac joints. On this type of scan, swelling in the bone next to the joint would be bright; none is labelled here.",
+            "note": "Cut to the sacroiliac joints. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "ad4b26fc2e3726d4758d0451413632040b5b9d808dc2b22eb076d93eebe7e5f8",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None seen.",
+        "field_of_view": "Sacrum, both joints and L5. Slices are 4.4 mm apart.",
+        "signal": "STIR scan: fluid is bright and fat is dark."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "tmj-ct-ts-s1407",
+      "title": "Jaw joint CT: bone, 30-year-old man",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s1407",
+      "region": "tmj",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The adult head and face CTs were compared (23 December 2026). s1407, a skull base CT already used for the cranial nerves, shows both jaw joints and their sockets.",
+      "meta": {
+        "study_type": "ct headbasis-felsenleg",
+        "age": 30,
+        "sex": "m",
+        "manufacturer": "",
+        "scanner_model": "",
+        "pathology": "not stated in the dataset",
+        "split": "test"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 1 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "6c1e309e68c8fc88a874064e21e28ce5a99764db734ab84c53403ccf68c58ed8",
+          "bytes": 984390,
+          "shape": [111, 99, 111],
+          "spacing_mm": [1.5, 1.5, 1.5],
+          "affine": [[1.4996, 0.0325, 0.0, -87.2277], [-0.0331, 1.4996, 0.0, 135.82], [0.0, 0.0, 1.5, 30.6461], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, no scaling)",
+          "start_window": {
+            "width": 2500,
+            "centre": 500
+          },
+          "crop": {
+            "voxels": [[0, 111], [5, 75], [28, 76]],
+            "shape": [111, 70, 48],
+            "start_voxel": [20, 25, 24],
+            "start_note": "Opens on the left jaw joint in three planes. The side view (sagittal) shows the condyle in its socket.",
+            "note": "Cut to the jaw joints. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "5e66e82d10e05d4372b2f31dd70dd52d18127dbafa999f03a3018bf7202b035b",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "metal": "none seen in the crop",
+        "header_text": "NIfTI descrip empty; no header extensions",
+        "field_of_view": "Both jaw joints and the skull base. The mouth is closed. The face is blurred out by the dataset for privacy.",
+        "resolution": "Resampled to 1.5 mm by the dataset; fine bone detail is lost."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The disc cannot be seen on CT. Use the MRI.",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "tmj-mri-ts-s0601",
+      "title": "Jaw joint MRI: three planes, fat bright, 49-year-old woman",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0601",
+      "region": "tmj",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The dataset has no adult study made for the jaw joint, so the fine three-plane head scans were compared (23 December 2026). s0601 shows the condyle, disc and chewing muscles on both sides.",
+      "meta": {
+        "study_type": "mri head",
+        "age": 49,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra_fit",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "start_layout": "three",
+          "orientation": "RAS, about 12 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "86705ffa85d1212f74629013b967d613db3c61102b17406b03e7f27362f429ab",
+          "bytes": 11617329,
+          "shape": [192, 256, 256],
+          "spacing_mm": [1.0, 1.0, 1.0],
+          "affine": [[0.9999, -0.011, 0.0057, -88.3143], [0.0096, 0.9782, 0.2075, -154.1895], [-0.0079, -0.2074, 0.9782, -122.3906], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[15, 180], [88, 192], [48, 142]],
+            "shape": [165, 104, 94],
+            "start_voxel": [131, 46, 49],
+            "start_note": "Opens on the right jaw joint in three planes. In the sagittal picture the disc is the grey arch over the condyle.",
+            "note": "Cut to the jaw joints. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "b6402dcad018683f94b9ce67bb1ebc69b91de93e2ae5a23b694c81929e8703d0",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None seen.",
+        "field_of_view": "Both jaw joints, cropped from a head scan with 1 mm voxels. The mouth is closed. The face is blurred out by the dataset for privacy.",
+        "signal": "Fatty bone marrow in the condyle is bright; hard bone is black."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "This is a head scan, not a jaw joint scan. Disc position cannot be judged from it, and there is no mouth-open picture.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "tmj-mri-cor-ts-s0388",
+      "title": "Chewing muscles MRI: coronal, fluid and fat bright, 75-year-old man",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0388",
+      "region": "tmj",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The adult coronal head scans that reach down to the lower jaw were compared (23 December 2026). s0388 shows the pterygoid muscles with the clearest fat planes.",
+      "meta": {
+        "study_type": "mri head",
+        "age": 75,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Espree",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "coronal",
+          "orientation": "RAS, about 7 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "442b472d341d97c097080b1b71c80cbb2bd07ea1ffa07084deba14d0a2e13880",
+          "bytes": 6698820,
+          "shape": [336, 40, 384],
+          "spacing_mm": [0.599, 3.6, 0.599],
+          "affine": [[0.5973, 0.1716, -0.0337, -103.5651], [-0.0251, 3.5788, 0.0598, -123.0886], [0.0364, -0.3502, 0.595, -136.913], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[60, 280], [27, 38], [60, 175]],
+            "shape": [220, 11, 115],
+            "start_voxel": [155, 6, 50],
+            "start_note": "Opens on the pterygoid muscles, in front of the joints. Scroll back for the condyles.",
+            "note": "Cut to the jaw muscles. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "527d0cdcbfc7028837daa0dc6419a696b2ec2e13811e7f85388f83301b6e61d5",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None seen.",
+        "field_of_view": "Jaw joints and chewing muscles, cropped from a head scan. Slices are 3.6 mm apart. The head is tilted, so the two sides differ slightly."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "orbit-ct-ts-s0289",
+      "title": "Eye and orbit CT: soft tissue, 55-year-old woman",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s0289",
+      "region": "orbit",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The four studies marked \"ct orbita\" were made for injury, bleeding or inflammation; s1177, for example, has a broken orbital floor. The head CTs with no recorded disease were compared instead (23 December 2026). s0289, already used for the head, shows both orbits evenly.",
+      "meta": {
+        "study_type": "ct angiography head",
+        "age": 55,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "somatom definition as+",
+        "pathology": "none recorded (dataset label \"no_pathology\")",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 0 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "36a4a527fe086355c9837d910015267f9d26bb611826d6cb2d44bba82794fd26",
+          "bytes": 6286390,
+          "shape": [145, 145, 233],
+          "spacing_mm": [1.5, 1.5, 1.5],
+          "affine": [[1.5, 0.0, 0.0, -108.7871], [0.0, 1.5, 0.0, 51.7129], [0.0, 0.0, 1.5, -181.1], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, no scaling)",
+          "start_window": {
+            "width": 400,
+            "centre": 40
+          },
+          "crop": {
+            "voxels": [[15, 130], [60, 130], [145, 190]],
+            "shape": [115, 70, 45],
+            "start_voxel": [73, 49, 19],
+            "start_note": "Opens on the right optic nerve in three planes. The coronal picture shows the eye muscles in a ring round the nerve.",
+            "note": "Cut to the orbits. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "a5cb78bde0c29721fbe155d6239a69fa6059d924a10ce7f1e594cf249e6517d0",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "metal": "none seen in the crop",
+        "header_text": "NIfTI descrip empty; no header extensions",
+        "field_of_view": "Both orbits, cropped from a head CT angiogram.",
+        "contrast": "Arterial phase: the brain arteries are bright.",
+        "resolution": "Resampled to 1.5 mm by the dataset; the thin inner wall of the orbit can look broken when it is not."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "orbit-mri-ax-ts-s0611",
+      "title": "Eye and orbit MRI: cross-sections, fluid bright, 58-year-old woman",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0611",
+      "region": "orbit",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The adult head MRIs were compared for the orbits (23 December 2026). s0611 has 0.5 mm detail and shows both lenses, optic nerves and side muscles, with the eyes held still. In several other studies the privacy blurring cuts into the eyes.",
+      "meta": {
+        "study_type": "mri head",
+        "age": 58,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "Skyra",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "axial",
+          "orientation": "RAS, about 5 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "1311fb172a6115ea0fb0f8516a9e69317e9b0bad630cc203c470b995deafcf7d",
+          "bytes": 10062771,
+          "shape": [448, 448, 48],
+          "spacing_mm": [0.5134, 0.5134, 3.0],
+          "affine": [[0.5119, -0.0394, 0.0098, -109.8136], [0.0393, 0.5118, 0.0598, -131.4126], [-0.0025, -0.0101, 2.9994, -39.3748], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[85, 365], [225, 385], [11, 21]],
+            "shape": [280, 160, 10],
+            "start_voxel": [140, 105, 5],
+            "start_note": "Opens at the level of the lenses and optic nerves.",
+            "note": "Cut to the orbits. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "cdc9828e6bd2fdea0a84008034669bf6e49bfcd843296f34bbaf1dcc441044bb",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None seen.",
+        "field_of_view": "Both orbits, cropped from a head scan. Slices are 3 mm apart. The front edge of the eyes is close to the privacy blurring.",
+        "signal": "Fluid in the eye and orbital fat are both bright; muscles, lens and the wall of the eye are dark."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "orbit-mri-cor-ts-s0388",
+      "title": "Eye muscles MRI: coronal, fluid and fat bright, 75-year-old man",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0388",
+      "region": "orbit",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The adult coronal head MRIs were compared (23 December 2026). s0388 shows the optic nerve and all four straight muscles on both sides. s0554 has privacy blurring over the left eye, and s0402 has fluid in the sinuses.",
+      "meta": {
+        "study_type": "mri head",
+        "age": 75,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "Espree",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "coronal",
+          "orientation": "RAS, about 7 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "442b472d341d97c097080b1b71c80cbb2bd07ea1ffa07084deba14d0a2e13880",
+          "bytes": 6698820,
+          "shape": [336, 40, 384],
+          "spacing_mm": [0.599, 3.6, 0.599],
+          "affine": [[0.5973, 0.1716, -0.0337, -103.5651], [-0.0251, 3.5788, 0.0598, -123.0886], [0.0364, -0.3502, 0.595, -136.913], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[80, 260], [33, 40], [130, 235]],
+            "shape": [180, 7, 105],
+            "start_voxel": [95, 5, 55],
+            "start_note": "Opens behind the eyeballs, where the four straight muscles surround the optic nerve.",
+            "note": "Cut to the orbits. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "527d0cdcbfc7028837daa0dc6419a696b2ec2e13811e7f85388f83301b6e61d5",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None seen.",
+        "field_of_view": "Both orbits behind the eyeballs, cropped from a head scan. The eyeballs themselves are in front of the last slice. Slices are 3.6 mm apart."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "plexus-ct-ts-s0326",
+      "title": "Brachial plexus CT: neck and armpit, 56-year-old man",
+      "dataset": "totalsegmentator-ct-v2.0.1",
+      "source_case": "s0326",
+      "region": "brachial-plexus",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The adult neck CTs with both shoulders in view were compared (23 December 2026). s0326 was taken with the arms down and has no recorded disease. The chest CTs were taken with the arms raised, which moves the plexus.",
+      "meta": {
+        "study_type": "ct neck",
+        "age": 56,
+        "sex": "m",
+        "manufacturer": "siemens",
+        "scanner_model": "emotion 16",
+        "pathology": "none recorded (dataset label \"no_pathology\")",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "ct",
+          "modality": "CT",
+          "file": "ct.nii.gz",
+          "orientation": "RAS, about 1 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "1f23ee376e7dde39b310e8a6b985ce1783e27e054eaf6a71238b1e478e4e56f2",
+          "bytes": 9154555,
+          "shape": [217, 168, 217],
+          "spacing_mm": [1.5, 1.5, 1.5],
+          "affine": [[1.4995, 0.02, -0.0328, -163.4063], [-0.0198, 1.4999, -0.0022, 28.5293], [0.0327, 0.0025, 1.4996, 14.4553], [0, 0, 0, 1]],
+          "values": "Hounsfield units (int16, no scaling)",
+          "start_window": {
+            "width": 400,
+            "centre": 60
+          },
+          "crop": {
+            "voxels": [[5, 214], [15, 140], [45, 155]],
+            "shape": [209, 125, 110],
+            "start_voxel": [67, 82, 35],
+            "start_note": "Opens over the left first rib in three planes. The side view (sagittal) shows the vein in front and the artery and plexus behind.",
+            "note": "Cut to the lower neck and shoulders. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (117 binary masks on the CT grid)",
+          "mask_set_sha256": "51f577f4cad198ee4da1e2be413f561fa1bafa9bb53d3b913a3439aaad27bcbb",
+          "alignment": "Shape and affine identical to the CT.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "metal": "none seen in the crop; very dense contrast or calcium in the left-sided vessels",
+        "header_text": "NIfTI descrip empty; no header extensions",
+        "field_of_view": "Lower neck to the armpits, cropped from a neck CT angiogram.",
+        "contrast": "Given; the vessels are moderately bright."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "Nerves are hard to separate from vessels on CT. The plexus labels mark where it lies, not each nerve. Use the MRI for the nerves.",
+        "Rights/privacy sign-off for p2-totalsegmentator-ct-v2.0.1 (manifest)"
+      ]
+    },
+    {
+      "id": "plexus-mri-cor-ts-s0378",
+      "title": "Brachial plexus MRI: coronal, nerves and fluid bright, 47-year-old woman",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0378",
+      "region": "brachial-plexus",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "The only study marked \"mri plexus brachialis\" is of an 8-year-old, and children are not used. The adult neck studies were compared (23 December 2026). s0378 shows the nerve roots and trunks as bright bands on both sides. s0371 shows masses in both parotid glands.",
+      "meta": {
+        "study_type": "mri neck",
+        "age": 47,
+        "sex": "f",
+        "manufacturer": "siemens",
+        "scanner_model": "Avanto",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "acquisition_plane": "coronal",
+          "orientation": "RAS, about 2 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "74fda43488f78b11db4dd9d43d779c47d2ce7ffbfd3140a67935145fd2b0e949",
+          "bytes": 2799874,
+          "shape": [320, 24, 320],
+          "spacing_mm": [0.75, 4.8, 0.75],
+          "affine": [[0.7494, -0.1742, -0.0135, -101.8508], [0.0274, 4.7964, 0.0101, -18.6062], [0.0131, -0.0674, 0.7498, -105.4774], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[0, 320], [2, 12], [3, 190]],
+            "shape": [320, 10, 187],
+            "start_voxel": [158, 3, 112],
+            "start_note": "Opens on the plexus running from the spine down to the first rib. Scroll forward for the jugular veins and collarbones.",
+            "note": "Cut to the lower neck and shoulders. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "9bd64763ddcb3a67af305573bee9fc6c0ce5825f921fca50b46d5ad2e87b589b",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "None seen.",
+        "field_of_view": "Lower neck to the armpits, cropped from a neck scan. Slices are 4.8 mm apart.",
+        "signal": "Fat is meant to be dark, but it stays bright over both shoulders, which hides the outer part of the plexus."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "This is a neck scan, not a plexus scan. Single trunks, divisions and cords cannot be told apart with confidence.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
+    },
+    {
+      "id": "plexus-mri-ts-s0460",
+      "title": "Neck and shoulder vessels MRI: three planes, vessels bright, 59-year-old man",
+      "dataset": "totalsegmentator-mri-v3.0.0",
+      "source_case": "s0460",
+      "region": "brachial-plexus",
+      "side": "both",
+      "review_status": "draft",
+      "selection": "Among the adult head and neck studies, s0460 is the finest scan that reaches both shoulders (0.55 mm in the coronal plane), so it can be viewed in three planes (23 December 2026).",
+      "meta": {
+        "study_type": "mri head-neck",
+        "age": 59,
+        "sex": "m",
+        "manufacturer": "ge",
+        "scanner_model": "DISCOVERY MR750w",
+        "pathology": "unknown (the MRI dataset has no pathology field; routine clinical study)",
+        "split": "train"
+      },
+      "series": [
+        {
+          "id": "mri",
+          "modality": "MR",
+          "file": "mri.nii.gz",
+          "start_layout": "three",
+          "orientation": "RAS, about 2 degrees oblique (sform_code 2, qform_code 0; xyzt_units unset, mm assumed)",
+          "sha256": "b1936e7eb8465df190f2440a06c4351e17ad0f1c799d7aa62c6d9ef1a8330a0a",
+          "bytes": 48036041,
+          "shape": [512, 148, 512],
+          "spacing_mm": [0.5469, 1.2994, 0.5469],
+          "affine": [[0.5466, -0.033, 0.0105, -150.1299], [0.0138, 1.299, -0.0003, -73.1213], [-0.0105, 0.001, 0.5468, -171.0627], [0, 0, 0, 1]],
+          "values": "MR signal, arbitrary units (int16, no scaling). No Hounsfield units.",
+          "crop": {
+            "voxels": [[20, 500], [0, 105], [0, 240]],
+            "shape": [480, 105, 240],
+            "start_voxel": [280, 50, 110],
+            "start_note": "Opens on the scalene muscles in three planes. The plexus comes out between the anterior and middle scalenes.",
+            "note": "Cut to the lower neck and shoulders. Same voxel values and spacing; nothing is resampled."
+          }
+        },
+        {
+          "id": "masks",
+          "modality": "SEG",
+          "file": "segmentations/*.nii.gz (50 binary masks on the MRI grid)",
+          "mask_set_sha256": "a0c510696a6dfade4aad23d7518f54df596ffcc00a0fe1381b4c2e6da975febe",
+          "alignment": "Shape and affine identical to the MRI.",
+          "interpolation_rule": "Nearest-neighbour only when resampling or reslicing masks"
+        }
+      ],
+      "checks": {
+        "side": "Follows the NIfTI orientation; no side marker in the image.",
+        "image_checksum": "SHA-256 matches provenance/sources/totalsegmentator-mri-v3.0.0-cases.csv",
+        "header_text": "NIfTI descrip/aux_file empty; no header extensions",
+        "contrast": "Given: arteries and veins are both bright (judged by eye).",
+        "field_of_view": "Lower neck to the armpits, cropped from a head and neck scan.",
+        "motion": "Slightly blurred by breathing at the bottom."
+      },
+      "outstanding": [
+        "Named reviewer: the draft landmarks, the masks (TotalSegmentator output, model-assisted) and any pathology on the images",
+        "The nerves are not bright on this scan. It shows the muscles and vessels round the plexus; the nerves themselves are not labelled.",
+        "Rights/privacy sign-off for p2-totalsegmentator-mri-v3.0.0 (manifest)"
+      ]
     }
   ],
   "annotations": []

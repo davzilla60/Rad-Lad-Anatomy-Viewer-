@@ -1,0 +1,29 @@
+{
+  "id": "brachial-plexus",
+  "description": "The brachial plexus, both sides, from the spinal nerve roots to the nerves of the arm: roots, trunks, divisions, posterior cord and branches, with the lower neck vertebrae and discs, spinal cord, clavicle, scapula, upper humerus, first three ribs, the scalene muscles, the pectoral and shoulder muscles it passes, and the subclavian and axillary vessels. Long structures are cut off below the armpit. The atlas has no separate lateral or medial cord.",
+  "side": "both",
+  "bbox_min": [
+    -0.35,
+    -0.3,
+    1.0
+  ],
+  "bbox_max": [
+    0.35,
+    0.3,
+    1.8
+  ],
+  "include_collections": [],
+  "include_name_regex": "^(Roots of brachial plexus|Superior trunk of brachial plexus|Middle trunk of brachial plexus|Inferior trunk of brachial plexus|Anterior division of superior trunk of brachial plexus|Anterior division of middle trunk of brachial plexus|Anterior division of inferior trunk of brachial plexus|Posterior division of superior trunk of brachial plexus|Posterior division of middle trunk of brachial plexus|Posterior division of inferior trunk of brachial plexus|Posterior cord of brachial plexus|Suprascapular nerve|Dorsal scapular nerve|Medial pectoral nerve|Subclavian nerve|Superior subscapular nerve|Inferior subscapular nerve|Muscular branches of axillary nerve|Axillary nerve|Radial nerve|Median nerve|Ulnar nerve|Musculocutaneous nerve|Medial brachial cutaneous nerve|Medial antebrachial cutaneous nerve|Long thoracic nerve|Thoracodorsal nerve|Lateral pectoral nerve|Humerus|Axillary artery|Brachial artery|Axillary vein|Brachial veins|Spinal dura|White matter of spinal cord|Right common carotid artery|Left common carotid artery|Internal jugular vein|Body of sternum|Sternocleidomastoid muscle|Subscapular artery|Coracobrachialis muscle|Subscapularis muscle|Vertebral artery|Pectoralis minor muscle|Clavicular head of pectoralis major muscle|Sternocostal head of pectoralis major muscle|Vertebra C3|Vertebra C4|Vertebra C5|Vertebra C6|Vertebra C7|Vertebra T1|Vertebra T2|Intervertebral disc C3-C4|Intervertebral disc C4-C5|Intervertebral disc C5-C6|Intervertebral disc C6-C7|Intervertebral disc C7-T1|Intervertebral disc T1-T2|First rib|Second rib|Third rib|Manubrium of sternum|Clavicle|Scapula|Scalenus anterior muscle|Scalenus medius muscle|Scalenus posterior muscle|Subclavius muscle|Omohyoid muscle|Supraspinatus muscle|Teres minor muscle|Teres major muscle|Brachiocephalic trunk|Right subclavian artery|Left subclavian artery|Right subclavian vein|Left subclavian vein|Right brachiocephalic vein|Left brachiocephalic vein|Suprascapular artery|Transverse cervical artery|Thyrocervical trunk)(\\.[lr])?$",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea\\b|labyrinth|semicircular|^vestibul(e|ar)|kidney|renal|^white matter of telencephalon)",
+  "max_subsurf_level": 1,
+  "trim": {
+    "z_min": 1.2,
+    "z_max": 1.52,
+    "name_regex": "^(Axillary nerve|Radial nerve|Median nerve|Ulnar nerve|Musculocutaneous nerve|Medial brachial cutaneous nerve|Medial antebrachial cutaneous nerve|Long thoracic nerve|Thoracodorsal nerve|Lateral pectoral nerve|Humerus|Axillary artery|Brachial artery|Axillary vein|Brachial veins|Spinal dura|White matter of spinal cord|Right common carotid artery|Left common carotid artery|Internal jugular vein|Body of sternum|Sternocleidomastoid muscle|Subscapular artery|Coracobrachialis muscle|Subscapularis muscle|Vertebral artery|Pectoralis minor muscle|Clavicular head of pectoralis major muscle|Sternocostal head of pectoralis major muscle)(\\.[lr])?$"
+  },
+  "side_in_name": {
+    "right": "^(Right |Brachiocephalic trunk$)",
+    "left": "^Left "
+  },
+  "output": "assets/models/regions/brachial-plexus.glb"
+}

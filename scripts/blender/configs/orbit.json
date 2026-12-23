@@ -1,0 +1,49 @@
+{
+  "id": "orbit",
+  "description": "The eyes and orbits, both sides: the seven orbital bones, the parts of the eyeball, the eye-moving muscles with the common tendinous ring and trochlea, the eyelid plates and orbicularis oculi, the tear gland and ducts, the optic pathway to the optic tracts, cranial nerves III, IV, V1, V2 and VI, and the vessels of the orbit. The atlas has no separate choroid or ciliary body mesh.",
+  "side": "both",
+  "bbox_min": [
+    -0.2,
+    -0.25,
+    1.3
+  ],
+  "bbox_max": [
+    0.2,
+    0.2,
+    1.8
+  ],
+  "include_collections": [],
+  "include_name_regex": "^(Sclera|Cornea|Anterior chamber of eyeball|Iris|Lens|Vitreous body|Retina|Superior tarsus|Inferior tarsus|Lacrimal gland|Lacrimal sac|Lacrimal canaliculus|Ampulla of lacrimal canaliculus|Nasolacrimal duct|Suspensory ligament of eyeball|Optic nerve \\(II\\)|Optic chiasm|Optic tract|Oculomotor nerve \\(III\\)|Trochlear nerve \\(IV\\)|Abducens nerve \\(VI\\)|Trigeminal nerve \\(V\\)|Ophthalmic nerve|Maxillary nerve|Frontal bone|Sphenoid bone|Zygomatic bone|Maxilla|Lacrimal bone|Ethmoid bone|Palatine bone|Nasal bone|Superior rectus muscle|Inferior rectus muscle|Medial rectus muscle|Lateral rectus muscle|Superior oblique muscle|Inferior oblique muscle|Levator palpebrae superioris|Common tendinous ring|Trochlea of superior oblique muscle|Orbital part of orbicularis oculi|Palpebral part of orbicularis oculi|Ophthalmic artery|Central retinal artery|Lacrimal artery|Long posterior ciliary arteries|Short posterior ciliary arteries|Supra-orbital artery|Supratrochlear artery|Anterior ethmoidal artery|Posterior ethmoidal artery|Infra-orbital artery|Internal carotid artery|Superior ophthalmic vein|Inferior ophthalmic vein|Angular vein|Cavernous sinus)(\\.[lr])?$",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea\\b|labyrinth|semicircular|^vestibul(e|ar)|kidney|renal|^white matter of telencephalon)",
+  "max_subsurf_level": 1,
+  "mirrored_from": {
+    "Retina.l": "Retina.r"
+  },
+  "tissue_by_name": {
+    "Sclera": "Eye",
+    "Cornea": "EyeCornea",
+    "Anterior chamber of eyeball": "EyeAqueous",
+    "Iris": "EyeIris",
+    "Lens": "EyeLens",
+    "Vitreous body": "EyeVitreous",
+    "Retina": "EyeRetina",
+    "Superior tarsus": "EyeLid",
+    "Inferior tarsus": "EyeLid",
+    "Lacrimal gland": "SalivaryGland",
+    "Lacrimal sac": "Mucosa",
+    "Lacrimal canaliculus": "Mucosa",
+    "Ampulla of lacrimal canaliculus": "Mucosa",
+    "Nasolacrimal duct": "Mucosa",
+    "Suspensory ligament of eyeball": "Ligament",
+    "Optic nerve (II)": "NerveCN2",
+    "Optic chiasm": "NerveCN2",
+    "Optic tract": "NerveCN2",
+    "Oculomotor nerve (III)": "NerveCN3",
+    "Trochlear nerve (IV)": "NerveCN4",
+    "Abducens nerve (VI)": "NerveCN6",
+    "Trigeminal nerve (V)": "NerveCN5",
+    "Ophthalmic nerve": "NerveCN5V1",
+    "Maxillary nerve": "NerveCN5V2"
+  },
+  "output": "assets/models/regions/orbit.glb"
+}

@@ -1,0 +1,2509 @@
+{
+  "asset_output": "assets/models/regions/orbit.glb",
+  "config_id": "orbit",
+  "config": {
+    "id": "orbit",
+    "description": "The eyes and orbits, both sides: the seven orbital bones, the parts of the eyeball, the eye-moving muscles with the common tendinous ring and trochlea, the eyelid plates and orbicularis oculi, the tear gland and ducts, the optic pathway to the optic tracts, cranial nerves III, IV, V1, V2 and VI, and the vessels of the orbit. The atlas has no separate choroid or ciliary body mesh.",
+    "side": "both",
+    "bbox_min": [
+      -0.2,
+      -0.25,
+      1.3
+    ],
+    "bbox_max": [
+      0.2,
+      0.2,
+      1.8
+    ],
+    "include_collections": [],
+    "include_name_regex": "^(Sclera|Cornea|Anterior chamber of eyeball|Iris|Lens|Vitreous body|Retina|Superior tarsus|Inferior tarsus|Lacrimal gland|Lacrimal sac|Lacrimal canaliculus|Ampulla of lacrimal canaliculus|Nasolacrimal duct|Suspensory ligament of eyeball|Optic nerve \\(II\\)|Optic chiasm|Optic tract|Oculomotor nerve \\(III\\)|Trochlear nerve \\(IV\\)|Abducens nerve \\(VI\\)|Trigeminal nerve \\(V\\)|Ophthalmic nerve|Maxillary nerve|Frontal bone|Sphenoid bone|Zygomatic bone|Maxilla|Lacrimal bone|Ethmoid bone|Palatine bone|Nasal bone|Superior rectus muscle|Inferior rectus muscle|Medial rectus muscle|Lateral rectus muscle|Superior oblique muscle|Inferior oblique muscle|Levator palpebrae superioris|Common tendinous ring|Trochlea of superior oblique muscle|Orbital part of orbicularis oculi|Palpebral part of orbicularis oculi|Ophthalmic artery|Central retinal artery|Lacrimal artery|Long posterior ciliary arteries|Short posterior ciliary arteries|Supra-orbital artery|Supratrochlear artery|Anterior ethmoidal artery|Posterior ethmoidal artery|Infra-orbital artery|Internal carotid artery|Superior ophthalmic vein|Inferior ophthalmic vein|Angular vein|Cavernous sinus)(\\.[lr])?$",
+    "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea\\b|labyrinth|semicircular|^vestibul(e|ar)|kidney|renal|^white matter of telencephalon)",
+    "max_subsurf_level": 1,
+    "mirrored_from": {
+      "Retina.l": "Retina.r"
+    },
+    "tissue_by_name": {
+      "Sclera": "Eye",
+      "Cornea": "EyeCornea",
+      "Anterior chamber of eyeball": "EyeAqueous",
+      "Iris": "EyeIris",
+      "Lens": "EyeLens",
+      "Vitreous body": "EyeVitreous",
+      "Retina": "EyeRetina",
+      "Superior tarsus": "EyeLid",
+      "Inferior tarsus": "EyeLid",
+      "Lacrimal gland": "SalivaryGland",
+      "Lacrimal sac": "Mucosa",
+      "Lacrimal canaliculus": "Mucosa",
+      "Ampulla of lacrimal canaliculus": "Mucosa",
+      "Nasolacrimal duct": "Mucosa",
+      "Suspensory ligament of eyeball": "Ligament",
+      "Optic nerve (II)": "NerveCN2",
+      "Optic chiasm": "NerveCN2",
+      "Optic tract": "NerveCN2",
+      "Oculomotor nerve (III)": "NerveCN3",
+      "Trochlear nerve (IV)": "NerveCN4",
+      "Abducens nerve (VI)": "NerveCN6",
+      "Trigeminal nerve (V)": "NerveCN5",
+      "Ophthalmic nerve": "NerveCN5V1",
+      "Maxillary nerve": "NerveCN5V2"
+    },
+    "output": "assets/models/regions/orbit.glb"
+  },
+  "source_file": "Startup.blend",
+  "source_sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+  "blender_version": "5.3.0",
+  "output_sha256": "fcf123706768f735d998caf0513aabf1f5693421561e48d6ee635c5f0f8d6da9",
+  "output_bytes": 5777004,
+  "coordinate_system": "glTF: metres, +Y superior, +Z anterior, +X subject's left",
+  "excluded_restricted_matches": [],
+  "node_count": 113,
+  "triangles_total": 248308,
+  "nodes": [
+    {
+      "node": "Abducens nerve (VI).l",
+      "source_object": "Abducens nerve (VI).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "NerveCN6"
+      ],
+      "laterality": "left",
+      "vertices": 444,
+      "triangles": 832
+    },
+    {
+      "node": "Abducens nerve (VI).r",
+      "source_object": "Abducens nerve (VI).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-6"
+      ],
+      "tissues": [
+        "NerveCN6"
+      ],
+      "laterality": "right",
+      "vertices": 444,
+      "triangles": 832
+    },
+    {
+      "node": "Ampulla of lacrimal canaliculus.l",
+      "source_object": "Ampulla of lacrimal canaliculus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Eye*",
+        "Head",
+        "Lacrimal apparatus",
+        "Lacrimal canliculus",
+        "Sense organs"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Mucosa"
+      ],
+      "laterality": "left",
+      "vertices": 124,
+      "triangles": 244
+    },
+    {
+      "node": "Ampulla of lacrimal canaliculus.r",
+      "source_object": "Ampulla of lacrimal canaliculus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Eye*",
+        "Head",
+        "Lacrimal apparatus",
+        "Lacrimal canliculus",
+        "Sense organs"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Mucosa"
+      ],
+      "laterality": "right",
+      "vertices": 124,
+      "triangles": 244
+    },
+    {
+      "node": "Angular vein.l",
+      "source_object": "Angular vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 372,
+      "triangles": 720
+    },
+    {
+      "node": "Angular vein.r",
+      "source_object": "Angular vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 372,
+      "triangles": 720
+    },
+    {
+      "node": "Anterior chamber of eyeball.l",
+      "source_object": "Anterior chamber of eyeball.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Cornea"
+      ],
+      "tissues": [
+        "EyeAqueous"
+      ],
+      "laterality": "left",
+      "vertices": 1090,
+      "triangles": 2176
+    },
+    {
+      "node": "Anterior chamber of eyeball.r",
+      "source_object": "Anterior chamber of eyeball.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Cornea"
+      ],
+      "tissues": [
+        "EyeAqueous"
+      ],
+      "laterality": "right",
+      "vertices": 1090,
+      "triangles": 2176
+    },
+    {
+      "node": "Anterior ethmoidal artery.l",
+      "source_object": "Anterior ethmoidal artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 318,
+      "triangles": 624
+    },
+    {
+      "node": "Anterior ethmoidal artery.r",
+      "source_object": "Anterior ethmoidal artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 318,
+      "triangles": 624
+    },
+    {
+      "node": "Cavernous sinus.l",
+      "source_object": "Cavernous sinus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 1266,
+      "triangles": 2432
+    },
+    {
+      "node": "Cavernous sinus.r",
+      "source_object": "Cavernous sinus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 1266,
+      "triangles": 2432
+    },
+    {
+      "node": "Central retinal artery.l",
+      "source_object": "Central retinal artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 17748,
+      "triangles": 34560
+    },
+    {
+      "node": "Central retinal artery.r",
+      "source_object": "Central retinal artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 17748,
+      "triangles": 34560
+    },
+    {
+      "node": "Common tendinous ring.l",
+      "source_object": "Common tendinous ring.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Tendon",
+        "Tendon"
+      ],
+      "tissues": [
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 181,
+      "triangles": 362
+    },
+    {
+      "node": "Common tendinous ring.r",
+      "source_object": "Common tendinous ring.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Tendon",
+        "Tendon"
+      ],
+      "tissues": [
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 181,
+      "triangles": 362
+    },
+    {
+      "node": "Cornea.l",
+      "source_object": "Cornea.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Cornea"
+      ],
+      "tissues": [
+        "EyeCornea"
+      ],
+      "laterality": "left",
+      "vertices": 1346,
+      "triangles": 2688
+    },
+    {
+      "node": "Cornea.r",
+      "source_object": "Cornea.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Cornea"
+      ],
+      "tissues": [
+        "EyeCornea"
+      ],
+      "laterality": "right",
+      "vertices": 1346,
+      "triangles": 2688
+    },
+    {
+      "node": "Ethmoid bone",
+      "source_object": "Ethmoid bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-7",
+        "Suture-3",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 5082,
+      "triangles": 10130
+    },
+    {
+      "node": "Frontal bone",
+      "source_object": "Frontal bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-3",
+        "Suture-1",
+        "Suture-2",
+        "Suture-4",
+        "Suture-6",
+        "Suture-7",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3902,
+      "triangles": 7776
+    },
+    {
+      "node": "Inferior oblique muscle.l",
+      "source_object": "Inferior oblique muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 576,
+      "triangles": 1148
+    },
+    {
+      "node": "Inferior oblique muscle.r",
+      "source_object": "Inferior oblique muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Adductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 576,
+      "triangles": 1148
+    },
+    {
+      "node": "Inferior ophthalmic vein.l",
+      "source_object": "Inferior ophthalmic vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Inferior ophthalmic vein.r",
+      "source_object": "Inferior ophthalmic vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 78,
+      "triangles": 144
+    },
+    {
+      "node": "Inferior rectus muscle.l",
+      "source_object": "Inferior rectus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 870,
+      "triangles": 1736
+    },
+    {
+      "node": "Inferior rectus muscle.r",
+      "source_object": "Inferior rectus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Flexion",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 870,
+      "triangles": 1736
+    },
+    {
+      "node": "Inferior tarsus.l",
+      "source_object": "Inferior tarsus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Cartilage",
+        "Tendon"
+      ],
+      "tissues": [
+        "EyeLid"
+      ],
+      "laterality": "left",
+      "vertices": 56,
+      "triangles": 108
+    },
+    {
+      "node": "Inferior tarsus.r",
+      "source_object": "Inferior tarsus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Cartilage",
+        "Tendon"
+      ],
+      "tissues": [
+        "EyeLid"
+      ],
+      "laterality": "right",
+      "vertices": 56,
+      "triangles": 108
+    },
+    {
+      "node": "Infra-orbital artery.l",
+      "source_object": "Infra-orbital artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Infra-orbital artery.r",
+      "source_object": "Infra-orbital artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Internal carotid artery.l",
+      "source_object": "Internal carotid artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Neck",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 246,
+      "triangles": 480
+    },
+    {
+      "node": "Internal carotid artery.r",
+      "source_object": "Internal carotid artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Neck",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 246,
+      "triangles": 480
+    },
+    {
+      "node": "Iris.l",
+      "source_object": "Iris.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Iris"
+      ],
+      "tissues": [
+        "EyeIris"
+      ],
+      "laterality": "left",
+      "vertices": 1734,
+      "triangles": 3248
+    },
+    {
+      "node": "Iris.r",
+      "source_object": "Iris.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Iris"
+      ],
+      "tissues": [
+        "EyeIris"
+      ],
+      "laterality": "right",
+      "vertices": 1734,
+      "triangles": 3248
+    },
+    {
+      "node": "Lacrimal artery.l",
+      "source_object": "Lacrimal artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 378,
+      "triangles": 720
+    },
+    {
+      "node": "Lacrimal artery.r",
+      "source_object": "Lacrimal artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 378,
+      "triangles": 720
+    },
+    {
+      "node": "Lacrimal bone.l",
+      "source_object": "Lacrimal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Suture-1",
+        "Suture-3",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 296,
+      "triangles": 588
+    },
+    {
+      "node": "Lacrimal bone.r",
+      "source_object": "Lacrimal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-6",
+        "Suture-1",
+        "Suture-3",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 296,
+      "triangles": 588
+    },
+    {
+      "node": "Lacrimal canaliculus.l",
+      "source_object": "Lacrimal canaliculus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Eye*",
+        "Head",
+        "Lacrimal apparatus",
+        "Lacrimal canliculus",
+        "Sense organs"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Mucosa"
+      ],
+      "laterality": "left",
+      "vertices": 210,
+      "triangles": 411
+    },
+    {
+      "node": "Lacrimal canaliculus.r",
+      "source_object": "Lacrimal canaliculus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Eye*",
+        "Head",
+        "Lacrimal apparatus",
+        "Lacrimal canliculus",
+        "Sense organs"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Mucosa"
+      ],
+      "laterality": "right",
+      "vertices": 210,
+      "triangles": 411
+    },
+    {
+      "node": "Lacrimal gland.l",
+      "source_object": "Lacrimal gland.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Eye*",
+        "Head",
+        "Lacrimal apparatus",
+        "Lacrimal gland",
+        "Sense organs"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "left",
+      "vertices": 907,
+      "triangles": 1810
+    },
+    {
+      "node": "Lacrimal gland.r",
+      "source_object": "Lacrimal gland.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Eye*",
+        "Head",
+        "Lacrimal apparatus",
+        "Lacrimal gland",
+        "Sense organs"
+      ],
+      "source_materials": [
+        "Gland"
+      ],
+      "tissues": [
+        "SalivaryGland"
+      ],
+      "laterality": "right",
+      "vertices": 907,
+      "triangles": 1810
+    },
+    {
+      "node": "Lacrimal sac.l",
+      "source_object": "Lacrimal sac.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Eye*",
+        "Head",
+        "Lacrimal apparatus",
+        "Lacrimal sac",
+        "Sense organs"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Mucosa"
+      ],
+      "laterality": "left",
+      "vertices": 194,
+      "triangles": 384
+    },
+    {
+      "node": "Lacrimal sac.r",
+      "source_object": "Lacrimal sac.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Eye*",
+        "Head",
+        "Lacrimal apparatus",
+        "Lacrimal sac",
+        "Sense organs"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Mucosa"
+      ],
+      "laterality": "right",
+      "vertices": 194,
+      "triangles": 384
+    },
+    {
+      "node": "Lateral rectus muscle.l",
+      "source_object": "Lateral rectus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 802,
+      "triangles": 1600
+    },
+    {
+      "node": "Lateral rectus muscle.r",
+      "source_object": "Lateral rectus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "External rotation",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 802,
+      "triangles": 1600
+    },
+    {
+      "node": "Lens.l",
+      "source_object": "Lens.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Cornea"
+      ],
+      "tissues": [
+        "EyeLens"
+      ],
+      "laterality": "left",
+      "vertices": 801,
+      "triangles": 1598
+    },
+    {
+      "node": "Lens.r",
+      "source_object": "Lens.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Cornea"
+      ],
+      "tissues": [
+        "EyeLens"
+      ],
+      "laterality": "right",
+      "vertices": 801,
+      "triangles": 1598
+    },
+    {
+      "node": "Levator palpebrae superioris.l",
+      "source_object": "Levator palpebrae superioris.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1079,
+      "triangles": 2152
+    },
+    {
+      "node": "Levator palpebrae superioris.r",
+      "source_object": "Levator palpebrae superioris.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Levator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1079,
+      "triangles": 2152
+    },
+    {
+      "node": "Long posterior ciliary arteries.l",
+      "source_object": "Long posterior ciliary arteries.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 378,
+      "triangles": 720
+    },
+    {
+      "node": "Long posterior ciliary arteries.r",
+      "source_object": "Long posterior ciliary arteries.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 378,
+      "triangles": 720
+    },
+    {
+      "node": "Maxilla.l",
+      "source_object": "Maxilla.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head",
+        "Right maxilla"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Suture",
+        "Suture-5",
+        "Suture-3",
+        "Suture-4",
+        "Suture-6",
+        "Suture-7",
+        "Suture-2"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 2399,
+      "triangles": 4798
+    },
+    {
+      "node": "Maxilla.r",
+      "source_object": "Maxilla.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head",
+        "Right maxilla"
+      ],
+      "source_materials": [
+        "Bone-5",
+        "Suture",
+        "Suture-5",
+        "Suture-3",
+        "Suture-4",
+        "Suture-6",
+        "Suture-7",
+        "Suture-2"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 2399,
+      "triangles": 4798
+    },
+    {
+      "node": "Maxillary nerve.l",
+      "source_object": "Maxillary nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V2"
+      ],
+      "laterality": "left",
+      "vertices": 738,
+      "triangles": 1336
+    },
+    {
+      "node": "Maxillary nerve.r",
+      "source_object": "Maxillary nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V2"
+      ],
+      "laterality": "right",
+      "vertices": 738,
+      "triangles": 1336
+    },
+    {
+      "node": "Medial rectus muscle.l",
+      "source_object": "Medial rectus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 628,
+      "triangles": 1252
+    },
+    {
+      "node": "Medial rectus muscle.r",
+      "source_object": "Medial rectus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Internal rotator",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 628,
+      "triangles": 1252
+    },
+    {
+      "node": "Nasal bone.l",
+      "source_object": "Nasal bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Suture-4",
+        "Suture-3",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 148,
+      "triangles": 292
+    },
+    {
+      "node": "Nasal bone.r",
+      "source_object": "Nasal bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Suture-4",
+        "Suture-3",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 148,
+      "triangles": 292
+    },
+    {
+      "node": "Nasolacrimal duct.l",
+      "source_object": "Nasolacrimal duct.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Eye*",
+        "Head",
+        "Lacrimal apparatus",
+        "Nasolacrimal duct",
+        "Sense organs"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Mucosa"
+      ],
+      "laterality": "left",
+      "vertices": 224,
+      "triangles": 444
+    },
+    {
+      "node": "Nasolacrimal duct.r",
+      "source_object": "Nasolacrimal duct.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Eye*",
+        "Head",
+        "Lacrimal apparatus",
+        "Nasolacrimal duct",
+        "Sense organs"
+      ],
+      "source_materials": [
+        "Mucosa"
+      ],
+      "tissues": [
+        "Mucosa"
+      ],
+      "laterality": "right",
+      "vertices": 224,
+      "triangles": 444
+    },
+    {
+      "node": "Oculomotor nerve (III).l",
+      "source_object": "Oculomotor nerve (III).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Oculomotor nerve (III)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "NerveCN3"
+      ],
+      "laterality": "left",
+      "vertices": 846,
+      "triangles": 1496
+    },
+    {
+      "node": "Oculomotor nerve (III).r",
+      "source_object": "Oculomotor nerve (III).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Oculomotor nerve (III)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-3"
+      ],
+      "tissues": [
+        "NerveCN3"
+      ],
+      "laterality": "right",
+      "vertices": 846,
+      "triangles": 1496
+    },
+    {
+      "node": "Ophthalmic artery.l",
+      "source_object": "Ophthalmic artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "node": "Ophthalmic artery.r",
+      "source_object": "Ophthalmic artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 150,
+      "triangles": 288
+    },
+    {
+      "node": "Ophthalmic nerve.l",
+      "source_object": "Ophthalmic nerve.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V1"
+      ],
+      "laterality": "left",
+      "vertices": 642,
+      "triangles": 1144
+    },
+    {
+      "node": "Ophthalmic nerve.r",
+      "source_object": "Ophthalmic nerve.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5V1"
+      ],
+      "laterality": "right",
+      "vertices": 642,
+      "triangles": 1144
+    },
+    {
+      "node": "Optic chiasm.l",
+      "source_object": "Optic chiasm.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "left",
+      "vertices": 448,
+      "triangles": 890
+    },
+    {
+      "node": "Optic chiasm.r",
+      "source_object": "Optic chiasm.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "right",
+      "vertices": 448,
+      "triangles": 890
+    },
+    {
+      "node": "Optic nerve (II).l",
+      "source_object": "Optic nerve (II).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Optic nerve (II)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "left",
+      "vertices": 162,
+      "triangles": 296
+    },
+    {
+      "node": "Optic nerve (II).r",
+      "source_object": "Optic nerve (II).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Optic nerve (II)",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-2"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "right",
+      "vertices": 162,
+      "triangles": 296
+    },
+    {
+      "node": "Optic tract.l",
+      "source_object": "Optic tract.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head",
+        "Optic tract"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "left",
+      "vertices": 1168,
+      "triangles": 2332
+    },
+    {
+      "node": "Optic tract.r",
+      "source_object": "Optic tract.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Brain",
+        "Central nervous system",
+        "Cerebrum",
+        "Diencephalon",
+        "Head",
+        "Optic tract"
+      ],
+      "source_materials": [
+        "Nerve"
+      ],
+      "tissues": [
+        "NerveCN2"
+      ],
+      "laterality": "right",
+      "vertices": 1168,
+      "triangles": 2332
+    },
+    {
+      "node": "Orbital part of orbicularis oculi.l",
+      "source_object": "Orbital part of orbicularis oculi.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 1195,
+      "triangles": 2390
+    },
+    {
+      "node": "Orbital part of orbicularis oculi.r",
+      "source_object": "Orbital part of orbicularis oculi.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Superficial muscles"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 1195,
+      "triangles": 2390
+    },
+    {
+      "node": "Palatine bone.l",
+      "source_object": "Palatine bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Suture-2",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 732,
+      "triangles": 1460
+    },
+    {
+      "node": "Palatine bone.r",
+      "source_object": "Palatine bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-2",
+        "Suture-2",
+        "Suture-4",
+        "Suture-5",
+        "Suture-7"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 732,
+      "triangles": 1460
+    },
+    {
+      "node": "Palpebral part of orbicularis oculi.l",
+      "source_object": "Palpebral part of orbicularis oculi.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 415,
+      "triangles": 830
+    },
+    {
+      "node": "Palpebral part of orbicularis oculi.r",
+      "source_object": "Palpebral part of orbicularis oculi.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Facial muscles",
+        "Facial nerve (VII)",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Orbicularis/Constrictor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 415,
+      "triangles": 830
+    },
+    {
+      "node": "Posterior ethmoidal artery.l",
+      "source_object": "Posterior ethmoidal artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Posterior ethmoidal artery.r",
+      "source_object": "Posterior ethmoidal artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 54,
+      "triangles": 96
+    },
+    {
+      "node": "Retina.l",
+      "source_object": "Retina.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Iris"
+      ],
+      "tissues": [
+        "EyeRetina"
+      ],
+      "laterality": "left",
+      "vertices": 3154,
+      "triangles": 6304,
+      "mirrored_from": "Retina.r"
+    },
+    {
+      "node": "Retina.r",
+      "source_object": "Retina.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Iris"
+      ],
+      "tissues": [
+        "EyeRetina"
+      ],
+      "laterality": "right",
+      "vertices": 3154,
+      "triangles": 6304
+    },
+    {
+      "node": "Sclera.l",
+      "source_object": "Sclera.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Eye"
+      ],
+      "tissues": [
+        "Eye"
+      ],
+      "laterality": "left",
+      "vertices": 2305,
+      "triangles": 4544
+    },
+    {
+      "node": "Sclera.r",
+      "source_object": "Sclera.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Eye"
+      ],
+      "tissues": [
+        "Eye"
+      ],
+      "laterality": "right",
+      "vertices": 2305,
+      "triangles": 4544
+    },
+    {
+      "node": "Short posterior ciliary arteries.l",
+      "source_object": "Short posterior ciliary arteries.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 228,
+      "triangles": 432
+    },
+    {
+      "node": "Short posterior ciliary arteries.r",
+      "source_object": "Short posterior ciliary arteries.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 228,
+      "triangles": 432
+    },
+    {
+      "node": "Sphenoid bone",
+      "source_object": "Sphenoid bone",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-4",
+        "Suture-1",
+        "Suture-2",
+        "Suture-3",
+        "Suture-6",
+        "Suture-7",
+        "Suture-8"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "midline_or_unsided",
+      "vertices": 3650,
+      "triangles": 7308
+    },
+    {
+      "node": "Superior oblique muscle.l",
+      "source_object": "Superior oblique muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 877,
+      "triangles": 1750
+    },
+    {
+      "node": "Superior oblique muscle.r",
+      "source_object": "Superior oblique muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Abductor",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 877,
+      "triangles": 1750
+    },
+    {
+      "node": "Superior ophthalmic vein.l",
+      "source_object": "Superior ophthalmic vein.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "left",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Superior ophthalmic vein.r",
+      "source_object": "Superior ophthalmic vein.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Head",
+        "Systemic veins"
+      ],
+      "source_materials": [
+        "Vein"
+      ],
+      "tissues": [
+        "Vein"
+      ],
+      "laterality": "right",
+      "vertices": 102,
+      "triangles": 192
+    },
+    {
+      "node": "Superior rectus muscle.l",
+      "source_object": "Superior rectus muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 644,
+      "triangles": 1284
+    },
+    {
+      "node": "Superior rectus muscle.r",
+      "source_object": "Superior rectus muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Extension",
+        "Tendon"
+      ],
+      "tissues": [
+        "Muscle",
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 644,
+      "triangles": 1284
+    },
+    {
+      "node": "Superior tarsus.l",
+      "source_object": "Superior tarsus.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Cartilage",
+        "Tendon"
+      ],
+      "tissues": [
+        "EyeLid"
+      ],
+      "laterality": "left",
+      "vertices": 91,
+      "triangles": 178
+    },
+    {
+      "node": "Superior tarsus.r",
+      "source_object": "Superior tarsus.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head",
+        "Oculomotor nerve (III)"
+      ],
+      "source_materials": [
+        "Cartilage",
+        "Tendon"
+      ],
+      "tissues": [
+        "EyeLid"
+      ],
+      "laterality": "right",
+      "vertices": 91,
+      "triangles": 178
+    },
+    {
+      "node": "Supra-orbital artery.l",
+      "source_object": "Supra-orbital artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 708,
+      "triangles": 1392
+    },
+    {
+      "node": "Supra-orbital artery.r",
+      "source_object": "Supra-orbital artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 708,
+      "triangles": 1392
+    },
+    {
+      "node": "Supratrochlear artery.l",
+      "source_object": "Supratrochlear artery.l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "left",
+      "vertices": 504,
+      "triangles": 960
+    },
+    {
+      "node": "Supratrochlear artery.r",
+      "source_object": "Supratrochlear artery.r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "5: Cardiovascular system",
+        "Aorta",
+        "Common carotid artery",
+        "Head",
+        "Systemic arteries"
+      ],
+      "source_materials": [
+        "Artery"
+      ],
+      "tissues": [
+        "Artery"
+      ],
+      "laterality": "right",
+      "vertices": 504,
+      "triangles": 960
+    },
+    {
+      "node": "Suspensory ligament of eyeball.l",
+      "source_object": "Suspensory ligament of eyeball.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Accessory visual structures",
+        "Eye*",
+        "Head",
+        "Sense organs"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "left",
+      "vertices": 2755,
+      "triangles": 5502
+    },
+    {
+      "node": "Suspensory ligament of eyeball.r",
+      "source_object": "Suspensory ligament of eyeball.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Accessory visual structures",
+        "Eye*",
+        "Head",
+        "Sense organs"
+      ],
+      "source_materials": [
+        "Ligament"
+      ],
+      "tissues": [
+        "Ligament"
+      ],
+      "laterality": "right",
+      "vertices": 2755,
+      "triangles": 5502
+    },
+    {
+      "node": "Trigeminal nerve (V).l",
+      "source_object": "Trigeminal nerve (V).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5"
+      ],
+      "laterality": "left",
+      "vertices": 228,
+      "triangles": 400
+    },
+    {
+      "node": "Trigeminal nerve (V).r",
+      "source_object": "Trigeminal nerve (V).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system",
+        "Trigeminal nerve (V)"
+      ],
+      "source_materials": [
+        "Nerve-5"
+      ],
+      "tissues": [
+        "NerveCN5"
+      ],
+      "laterality": "right",
+      "vertices": 228,
+      "triangles": 400
+    },
+    {
+      "node": "Trochlea of superior oblique muscle.l",
+      "source_object": "Trochlea of superior oblique muscle.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Tendon",
+        "Tendon"
+      ],
+      "tissues": [
+        "Tendon"
+      ],
+      "laterality": "left",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Trochlea of superior oblique muscle.r",
+      "source_object": "Trochlea of superior oblique muscle.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "4: Muscular system",
+        "Head",
+        "Muscles",
+        "Muscles of head"
+      ],
+      "source_materials": [
+        "Tendon",
+        "Tendon"
+      ],
+      "tissues": [
+        "Tendon"
+      ],
+      "laterality": "right",
+      "vertices": 98,
+      "triangles": 192
+    },
+    {
+      "node": "Trochlear nerve (IV).l",
+      "source_object": "Trochlear nerve (IV).l",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "NerveCN4"
+      ],
+      "laterality": "left",
+      "vertices": 330,
+      "triangles": 632
+    },
+    {
+      "node": "Trochlear nerve (IV).r",
+      "source_object": "Trochlear nerve (IV).r",
+      "source_type": "CURVE",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Cranial nerves",
+        "Head",
+        "Nerves",
+        "Peripheral nervous system"
+      ],
+      "source_materials": [
+        "Nerve-4"
+      ],
+      "tissues": [
+        "NerveCN4"
+      ],
+      "laterality": "right",
+      "vertices": 330,
+      "triangles": 632
+    },
+    {
+      "node": "Vitreous body.l",
+      "source_object": "Vitreous body.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Cornea"
+      ],
+      "tissues": [
+        "EyeVitreous"
+      ],
+      "laterality": "left",
+      "vertices": 2775,
+      "triangles": 5436
+    },
+    {
+      "node": "Vitreous body.r",
+      "source_object": "Vitreous body.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "7: Nervous system & Sense organs",
+        "Head"
+      ],
+      "source_materials": [
+        "Cornea"
+      ],
+      "tissues": [
+        "EyeVitreous"
+      ],
+      "laterality": "right",
+      "vertices": 2775,
+      "triangles": 5436
+    },
+    {
+      "node": "Zygomatic bone.l",
+      "source_object": "Zygomatic bone.l",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-8",
+        "Suture-1",
+        "Suture-3",
+        "Suture-4",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "left",
+      "vertices": 666,
+      "triangles": 1328
+    },
+    {
+      "node": "Zygomatic bone.r",
+      "source_object": "Zygomatic bone.r",
+      "source_type": "MESH",
+      "source_collections": [
+        "1: Skeletal system",
+        "Axial skeleton",
+        "Bonus collection",
+        "Cranium",
+        "Head"
+      ],
+      "source_materials": [
+        "Bone-8",
+        "Suture-1",
+        "Suture-3",
+        "Suture-4",
+        "Suture-5"
+      ],
+      "tissues": [
+        "Bone"
+      ],
+      "laterality": "right",
+      "vertices": 666,
+      "triangles": 1328
+    }
+  ]
+}

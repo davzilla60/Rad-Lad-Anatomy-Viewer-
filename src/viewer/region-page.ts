@@ -350,7 +350,7 @@ export class RegionPage {
     const presetsTitle = this.region.viewer?.presets_title;
     const presetPanel = presets.length ? h("section", { class: "panel" }, h("h2", {}, presetsTitle ?? "Presets"),
       h("div", { class: "chip-row" },
-        presetsTitle ? h("button", { type: "button", class: "chip", "data-preset": "", onclick: () => this.resetAll() }, `Whole ${this.region.name.split(" ").map((w) => (/^[A-Z]{2,}$/.test(w) ? w : w.toLowerCase())).join(" ")}`) : "",
+        presetsTitle ? h("button", { type: "button", class: "chip", "data-preset": "", onclick: () => this.resetAll() }, `Whole ${this.region.name.split(" ").map((w) => (/[A-Z]{2,}/.test(w) ? w : w.toLowerCase())).join(" ")}`) : "",
         presets.map((p) => h("button", { type: "button", class: "chip", "data-preset": p.id, title: p.description ?? p.name, onclick: () => this.applyPreset(p.id) }, p.name)))) : null;
 
     this.els.dissection = h("section", { class: "panel", id: "dissection-panel" }, h("h2", {}, "Virtual dissection"),

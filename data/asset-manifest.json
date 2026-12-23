@@ -372,6 +372,226 @@
       "publication_status": "preview-only"
     },
     {
+      "id": "rl-model-tmj",
+      "title": "Rad-Lad jaw joint (TMJ) regional model (GLB)",
+      "type": "derived-3d-model",
+      "role": "derived",
+      "distributed": true,
+      "author": "Rad-Lad (derived from Z-Anatomy / BodyParts3D)",
+      "copyright_holder": "Z-Anatomy contributors and DBCLS; Rad-Lad modifications",
+      "source_url": null,
+      "repository": "this repository",
+      "version": "0.1.0",
+      "doi": null,
+      "licence": "CC-BY-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "Derived from Z-Anatomy (CC BY-SA 4.0) and BodyParts3D (DBCLS, CC BY-SA 2.1 JP). Modified by Rad-Lad. Distributed under CC BY-SA 4.0.",
+      "required_attribution": "Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0; BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan; modified by Rad-Lad",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution",
+        "ShareAlike (this file and any adaptation stay CC BY-SA 4.0)",
+        "Indicate changes"
+      ],
+      "modifications": [
+        "Selected 85 structures (both sides) for the jaw joints: the mandible, temporal bone and neighbouring skull bones, the articular disc, capsule and ligaments, the chewing muscles, the branches of the mandibular nerve, and the vessels round the joint (scripts/blender/configs/tmj.json), all by name",
+        "Modifiers evaluated (subdivision capped at level 1; curve resolution reduced) and world transforms baked",
+        "Original materials replaced with simple tissue colours",
+        "The side letters of the lateral temporomandibular ligament are the wrong way round in the atlas; the two sides are swapped back",
+        "Exported to GLB (Y-up)"
+      ],
+      "evidence": [
+        "provenance/derived/tmj.json",
+        "scripts/blender/extract_region.py"
+      ],
+      "files": [
+        {
+          "path": "assets/models/regions/tmj.glb",
+          "sha256": "SEE_SIDECAR"
+        }
+      ],
+      "derived_from": [
+        "src-zanatomy-template",
+        "src-bodyparts3d"
+      ],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-23",
+        "reviewer": null,
+        "notes": "No restricted (Dundee inner ear / Cowley kidney) structures in selection. Anatomy, laterality and naming review pending. Both sides."
+      },
+      "publication_status": "preview-only"
+    },
+    {
+      "id": "rl-model-orbit",
+      "title": "Rad-Lad eye and orbit regional model (GLB)",
+      "type": "derived-3d-model",
+      "role": "derived",
+      "distributed": true,
+      "author": "Rad-Lad (derived from Z-Anatomy / BodyParts3D)",
+      "copyright_holder": "Z-Anatomy contributors and DBCLS; Rad-Lad modifications",
+      "source_url": null,
+      "repository": "this repository",
+      "version": "0.1.0",
+      "doi": null,
+      "licence": "CC-BY-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "Derived from Z-Anatomy (CC BY-SA 4.0) and BodyParts3D (DBCLS, CC BY-SA 2.1 JP). Modified by Rad-Lad. Distributed under CC BY-SA 4.0.",
+      "required_attribution": "Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0; BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan; modified by Rad-Lad",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution",
+        "ShareAlike (this file and any adaptation stay CC BY-SA 4.0)",
+        "Indicate changes"
+      ],
+      "modifications": [
+        "Selected 113 structures (both sides) for the eyes and orbits: the orbital bones, the parts of the eyeball, the eye-moving muscles, eyelids, tear gland and ducts, the optic pathway, cranial nerves III, IV, V1, V2 and VI, and the orbital vessels (scripts/blender/configs/orbit.json), all by name",
+        "Modifiers evaluated (subdivision capped at level 1; curve resolution reduced) and world transforms baked",
+        "Original materials replaced with simple tissue colours",
+        "The parts of the eye have their own colours",
+        "Exported to GLB (Y-up)"
+      ],
+      "evidence": [
+        "provenance/derived/orbit.json",
+        "scripts/blender/extract_region.py"
+      ],
+      "files": [
+        {
+          "path": "assets/models/regions/orbit.glb",
+          "sha256": "SEE_SIDECAR"
+        }
+      ],
+      "derived_from": [
+        "src-zanatomy-template",
+        "src-bodyparts3d"
+      ],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-23",
+        "reviewer": null,
+        "notes": "No restricted (Dundee inner ear / Cowley kidney) structures in selection. Anatomy, laterality and naming review pending. Both sides."
+      },
+      "publication_status": "preview-only"
+    },
+    {
+      "id": "rl-model-brachial-plexus",
+      "title": "Rad-Lad brachial plexus regional model (GLB)",
+      "type": "derived-3d-model",
+      "role": "derived",
+      "distributed": true,
+      "author": "Rad-Lad (derived from Z-Anatomy / BodyParts3D)",
+      "copyright_holder": "Z-Anatomy contributors and DBCLS; Rad-Lad modifications",
+      "source_url": null,
+      "repository": "this repository",
+      "version": "0.1.0",
+      "doi": null,
+      "licence": "CC-BY-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "Derived from Z-Anatomy (CC BY-SA 4.0) and BodyParts3D (DBCLS, CC BY-SA 2.1 JP). Modified by Rad-Lad. Distributed under CC BY-SA 4.0.",
+      "required_attribution": "Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0; BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan; modified by Rad-Lad",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution",
+        "ShareAlike (this file and any adaptation stay CC BY-SA 4.0)",
+        "Indicate changes"
+      ],
+      "modifications": [
+        "Selected 142 structures (both sides) for the brachial plexus: roots, trunks, divisions, posterior cord and branches, with the lower neck vertebrae, spinal cord, clavicle, scapula, ribs, scalene and shoulder muscles, and the subclavian and axillary vessels (scripts/blender/configs/brachial-plexus.json), all by name",
+        "Modifiers evaluated (subdivision capped at level 1; curve resolution reduced) and world transforms baked",
+        "Original materials replaced with simple tissue colours",
+        "Long nerves, vessels, bones and muscles cut below the armpit and high in the neck (Blender z 1.20 and 1.52 m)",
+        "Exported to GLB (Y-up)"
+      ],
+      "evidence": [
+        "provenance/derived/brachial-plexus.json",
+        "scripts/blender/extract_region.py"
+      ],
+      "files": [
+        {
+          "path": "assets/models/regions/brachial-plexus.glb",
+          "sha256": "SEE_SIDECAR"
+        }
+      ],
+      "derived_from": [
+        "src-zanatomy-template",
+        "src-bodyparts3d"
+      ],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-23",
+        "reviewer": null,
+        "notes": "No restricted (Dundee inner ear / Cowley kidney) structures in selection. Anatomy, laterality and naming review pending. Both sides."
+      },
+      "publication_status": "preview-only"
+    },
+    {
+      "id": "rl-model-sacroiliac",
+      "title": "Rad-Lad sacroiliac joint regional model (GLB)",
+      "type": "derived-3d-model",
+      "role": "derived",
+      "distributed": true,
+      "author": "Rad-Lad (derived from Z-Anatomy / BodyParts3D)",
+      "copyright_holder": "Z-Anatomy contributors and DBCLS; Rad-Lad modifications",
+      "source_url": null,
+      "repository": "this repository",
+      "version": "0.1.0",
+      "doi": null,
+      "licence": "CC-BY-SA-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "copyright_notice": "Derived from Z-Anatomy (CC BY-SA 4.0) and BodyParts3D (DBCLS, CC BY-SA 2.1 JP). Modified by Rad-Lad. Distributed under CC BY-SA 4.0.",
+      "required_attribution": "Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0; BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan; modified by Rad-Lad",
+      "permissions": {
+        "commercial": "yes",
+        "redistribution": "yes",
+        "adaptation": "yes"
+      },
+      "obligations": [
+        "Attribution",
+        "ShareAlike (this file and any adaptation stay CC BY-SA 4.0)",
+        "Indicate changes"
+      ],
+      "modifications": [
+        "Selected 70 structures (both sides) for the sacroiliac joints: the sacrum, coccyx, hip bones and L4-L5, the ligaments, and the muscles, nerves and vessels in front of and behind the joints (scripts/blender/configs/sacroiliac.json), all by name",
+        "Modifiers evaluated (subdivision capped at level 1; curve resolution reduced) and world transforms baked",
+        "Original materials replaced with simple tissue colours",
+        "Psoas, multifidus, gluteus maximus and the sciatic, femoral and obturator nerves cut outside Blender z 0.76 to 1.09 m",
+        "Exported to GLB (Y-up)"
+      ],
+      "evidence": [
+        "provenance/derived/sacroiliac.json",
+        "scripts/blender/extract_region.py"
+      ],
+      "files": [
+        {
+          "path": "assets/models/regions/sacroiliac.glb",
+          "sha256": "SEE_SIDECAR"
+        }
+      ],
+      "derived_from": [
+        "src-zanatomy-template",
+        "src-bodyparts3d"
+      ],
+      "verification": {
+        "status": "Under review",
+        "date": "2026-12-23",
+        "reviewer": null,
+        "notes": "No restricted (Dundee inner ear / Cowley kidney) structures in selection. Anatomy, laterality and naming review pending. Both sides."
+      },
+      "publication_status": "preview-only"
+    },
+    {
       "id": "rl-model-lower-leg",
       "title": "Rad-Lad lower leg regional model (GLB)",
       "type": "derived-3d-model",

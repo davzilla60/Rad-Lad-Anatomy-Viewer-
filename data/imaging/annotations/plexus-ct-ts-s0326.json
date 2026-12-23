@@ -1,0 +1,2855 @@
+{
+  "case": "plexus-ct-ts-s0326",
+  "grid": {
+    "shape": [
+      209,
+      125,
+      110
+    ],
+    "spacing_mm": [
+      1.5,
+      1.5,
+      1.5
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-w5wlr8uqoq",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "scapula",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 55,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          -110.79,
+          -129.67,
+          163.12
+        ]
+      ],
+      "voxels": [
+        [
+          179.0,
+          55.0,
+          50.0
+        ]
+      ],
+      "text": "Shoulder blade",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-3ewde4r23z",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "scapula",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 55,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          108.07,
+          -132.57,
+          155.34
+        ]
+      ],
+      "voxels": [
+        [
+          33.0,
+          55.0,
+          48.0
+        ]
+      ],
+      "text": "Shoulder blade",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-hxvinrbmyh",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "vertebra-t1",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 55,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          -13.68,
+          -130.98,
+          144.5
+        ]
+      ],
+      "voxels": [
+        [
+          114.0,
+          55.0,
+          39.0
+        ]
+      ],
+      "text": "Vertebral body (upper thoracic)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-pjt3djkv4r",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "superior-lobe-of-right-lung",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 55,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          -33.77,
+          -130.76,
+          117.93
+        ]
+      ],
+      "voxels": [
+        [
+          127.0,
+          55.0,
+          21.0
+        ]
+      ],
+      "text": "Top of the lung",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-n3f6jcdgjt",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "first-rib",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 63,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          52.04,
+          -143.86,
+          138.58
+        ]
+      ],
+      "voxels": [
+        [
+          70.0,
+          63.0,
+          36.0
+        ]
+      ],
+      "text": "First rib",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-immwej1weu",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "scalenus-medius-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 63,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          -50.81,
+          -142.45,
+          169.33
+        ]
+      ],
+      "voxels": [
+        [
+          139.0,
+          63.0,
+          55.0
+        ]
+      ],
+      "text": "Scalene muscles",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-4n4v9imzzb",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "scalenus-medius-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 63,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          30.3,
+          -143.51,
+          173.56
+        ]
+      ],
+      "voxels": [
+        [
+          85.0,
+          63.0,
+          59.0
+        ]
+      ],
+      "text": "Scalene muscles",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-s295gzzear",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "scapula",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 63,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          134.67,
+          -144.94,
+          144.27
+        ]
+      ],
+      "voxels": [
+        [
+          15.0,
+          63.0,
+          41.0
+        ]
+      ],
+      "text": "Shoulder blade",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-dcmrtifmis",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "first-rib",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 69,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          -80.47,
+          -151.14,
+          121.98
+        ]
+      ],
+      "voxels": [
+        [
+          158.0,
+          69.0,
+          23.0
+        ]
+      ],
+      "text": "First rib",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-87y4gyjepb",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "first-rib",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 69,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          54.75,
+          -152.91,
+          131.03
+        ]
+      ],
+      "voxels": [
+        [
+          68.0,
+          69.0,
+          31.0
+        ]
+      ],
+      "text": "First rib",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-183fy2mz9c",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "scalenus-medius-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 69,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          -52.75,
+          -151.45,
+          154.38
+        ]
+      ],
+      "voxels": [
+        [
+          140.0,
+          69.0,
+          45.0
+        ]
+      ],
+      "text": "Scalene muscles",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-8c4cc607j7",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "scalenus-medius-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 69,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          25.32,
+          -152.47,
+          157.18
+        ]
+      ],
+      "voxels": [
+        [
+          88.0,
+          69.0,
+          48.0
+        ]
+      ],
+      "text": "Scalene muscles",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-7qhwwhhxzu",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "clavicle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 69,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          129.51,
+          -153.79,
+          187.91
+        ]
+      ],
+      "voxels": [
+        [
+          19.0,
+          69.0,
+          70.0
+        ]
+      ],
+      "text": "Collarbone",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-2m0kcn5de4",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "scapula",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 69,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          131.69,
+          -153.89,
+          150.35
+        ]
+      ],
+      "voxels": [
+        [
+          17.0,
+          69.0,
+          45.0
+        ]
+      ],
+      "text": "Shoulder blade",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-l3alozs63p",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "clavicle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 75,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          118.79,
+          -162.66,
+          183.65
+        ]
+      ],
+      "voxels": [
+        [
+          26.0,
+          75.0,
+          67.0
+        ]
+      ],
+      "text": "Collarbone",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-8kmowxq4gc",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "clavicle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 75,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          -127.33,
+          -159.42,
+          180.03
+        ]
+      ],
+      "voxels": [
+        [
+          190.0,
+          75.0,
+          61.0
+        ]
+      ],
+      "text": "Collarbone",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-prw1twlch9",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "left-subclavian-artery",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 75,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          16.92,
+          -161.42,
+          121.36
+        ]
+      ],
+      "voxels": [
+        [
+          93.0,
+          75.0,
+          24.0
+        ]
+      ],
+      "text": "Left subclavian artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-b3cjzo7twl",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "right-subclavian-artery",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 75,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          -68.43,
+          -160.29,
+          129.23
+        ]
+      ],
+      "voxels": [
+        [
+          150.0,
+          75.0,
+          28.0
+        ]
+      ],
+      "text": "Right subclavian vessels",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-pi5yft7h0j",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "first-rib",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 75,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          -80.72,
+          -160.15,
+          115.99
+        ]
+      ],
+      "voxels": [
+        [
+          158.0,
+          75.0,
+          19.0
+        ]
+      ],
+      "text": "First rib",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-os0ze52b6n",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "first-rib",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 75,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          53.0,
+          -161.89,
+          125.08
+        ]
+      ],
+      "voxels": [
+        [
+          69.0,
+          75.0,
+          27.0
+        ]
+      ],
+      "text": "First rib",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-707utqzg0c",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "scalenus-anterior-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 75,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          -51.28,
+          -160.46,
+          158.86
+        ]
+      ],
+      "voxels": [
+        [
+          139.0,
+          75.0,
+          48.0
+        ]
+      ],
+      "text": "Anterior scalene",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-hh8v70qi5w",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "scalenus-anterior-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 75,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          31.33,
+          -161.54,
+          163.06
+        ]
+      ],
+      "voxels": [
+        [
+          84.0,
+          75.0,
+          52.0
+        ]
+      ],
+      "text": "Anterior scalene",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-06ovjfeic4",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "trachea",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "coronal",
+      "slice": 75,
+      "view": {
+        "normal": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          -13.11,
+          -161.03,
+          120.52
+        ]
+      ],
+      "voxels": [
+        [
+          113.0,
+          75.0,
+          23.0
+        ]
+      ],
+      "text": "Windpipe",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-2h7vzmu89d",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "clavicle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          -79.32,
+          -194.64,
+          132.51
+        ]
+      ],
+      "voxels": [
+        [
+          157.0,
+          98.0,
+          30.0
+        ]
+      ],
+      "text": "Collarbone",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-8pdur46fdy",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "clavicle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          30.11,
+          -199.09,
+          130.13
+        ]
+      ],
+      "voxels": [
+        [
+          84.0,
+          100.0,
+          30.0
+        ]
+      ],
+      "text": "Collarbone",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-wspefd83gb",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "trachea",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          -12.96,
+          -167.01,
+          131.03
+        ]
+      ],
+      "voxels": [
+        [
+          113.0,
+          79.0,
+          30.0
+        ]
+      ],
+      "text": "Windpipe",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-mir5s8j7si",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "left-subclavian-vein",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          51.36,
+          -179.87,
+          129.64
+        ]
+      ],
+      "voxels": [
+        [
+          70.0,
+          87.0,
+          30.0
+        ]
+      ],
+      "text": "Left subclavian vein",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-6jsh308ki1",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "subscapularis-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          -123.54,
+          -137.05,
+          133.4
+        ]
+      ],
+      "voxels": [
+        [
+          187.0,
+          60.0,
+          30.0
+        ]
+      ],
+      "text": "Subscapularis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-ypvkisdmc3",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "subscapularis-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          107.36,
+          -141.6,
+          128.36
+        ]
+      ],
+      "voxels": [
+        [
+          33.0,
+          61.0,
+          30.0
+        ]
+      ],
+      "text": "Subscapularis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-lkb9jfahs8",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "superior-lobe-of-right-lung",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          -53.03,
+          -134.98,
+          131.86
+        ]
+      ],
+      "voxels": [
+        [
+          140.0,
+          58.0,
+          30.0
+        ]
+      ],
+      "text": "Top of the lung",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-iogwoq5r7l",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "superior-lobe-of-left-lung",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          41.5,
+          -131.73,
+          129.79
+        ]
+      ],
+      "voxels": [
+        [
+          77.0,
+          55.0,
+          30.0
+        ]
+      ],
+      "text": "Top of the lung",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-8cw3mxdbt0",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "first-rib",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 79,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          53.18,
+          -155.89,
+          129.57
+        ]
+      ],
+      "voxels": [
+        [
+          69.0,
+          71.0,
+          30.0
+        ]
+      ],
+      "text": "First rib",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-08lymyxfqy",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "trachea",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 66,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          -6.69,
+          -179.06,
+          150.41
+        ]
+      ],
+      "voxels": [
+        [
+          109.0,
+          87.0,
+          43.0
+        ]
+      ],
+      "text": "Windpipe",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-f0tmjo6bac",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "clavicle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 66,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          -98.24,
+          -183.85,
+          152.42
+        ]
+      ],
+      "voxels": [
+        [
+          170.0,
+          91.0,
+          43.0
+        ]
+      ],
+      "text": "Collarbone",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-ptucx77kpy",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "clavicle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 66,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          59.08,
+          -194.94,
+          148.99
+        ]
+      ],
+      "voxels": [
+        [
+          65.0,
+          97.0,
+          43.0
+        ]
+      ],
+      "text": "Collarbone",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-se9458whi4",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "scalenus-anterior-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 66,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          -63.38,
+          -155.81,
+          151.62
+        ]
+      ],
+      "voxels": [
+        [
+          147.0,
+          72.0,
+          43.0
+        ]
+      ],
+      "text": "Scalene muscles and plexus roots",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-4axoihgzii",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "scalenus-anterior-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 66,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          31.09,
+          -157.06,
+          149.55
+        ]
+      ],
+      "voxels": [
+        [
+          84.0,
+          72.0,
+          43.0
+        ]
+      ],
+      "text": "Scalene muscles and plexus roots",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-9dr46lsmlj",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "first-rib",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 66,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          26.93,
+          -131.51,
+          149.61
+        ]
+      ],
+      "voxels": [
+        [
+          87.0,
+          55.0,
+          43.0
+        ]
+      ],
+      "text": "First rib",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-nu38vywgv8",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "internal-jugular-vein",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 66,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          -47.22,
+          -181.53,
+          151.3
+        ]
+      ],
+      "voxels": [
+        [
+          136.0,
+          89.0,
+          43.0
+        ]
+      ],
+      "text": "Jugular vein and carotid artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-shk1nhwhoq",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "clavicle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 56,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          -111.25,
+          -171.66,
+          167.69
+        ]
+      ],
+      "voxels": [
+        [
+          179.0,
+          83.0,
+          53.0
+        ]
+      ],
+      "text": "Collarbone",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-ivluz0fdax",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "clavicle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 56,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          76.07,
+          -183.13,
+          163.61
+        ]
+      ],
+      "voxels": [
+        [
+          54.0,
+          89.0,
+          53.0
+        ]
+      ],
+      "text": "Collarbone",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-gvqjovwyqb",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "vertebra-c7",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 56,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          -17.86,
+          -141.39,
+          165.61
+        ]
+      ],
+      "voxels": [
+        [
+          117.0,
+          62.0,
+          53.0
+        ]
+      ],
+      "text": "Lower neck vertebra",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-ttn7awm553",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "scalenus-medius-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 56,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          -47.89,
+          -143.99,
+          166.27
+        ]
+      ],
+      "voxels": [
+        [
+          137.0,
+          64.0,
+          53.0
+        ]
+      ],
+      "text": "Scalene muscles",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-9qs9lcw838",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "scalenus-medius-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 56,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          22.54,
+          -147.92,
+          164.73
+        ]
+      ],
+      "voxels": [
+        [
+          90.0,
+          66.0,
+          53.0
+        ]
+      ],
+      "text": "Scalene muscles",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-31jxl98t00",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "supraspinatus-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 56,
+      "view": {
+        "normal": [
+          -0.0218,
+          -0.0014,
+          -0.9998
+        ],
+        "up": [
+          -0.0133,
+          -0.9999,
+          0.0017
+        ]
+      },
+      "points": [
+        [
+          100.66,
+          -138.45,
+          163.01
+        ]
+      ],
+      "voxels": [
+        [
+          38.0,
+          59.0,
+          53.0
+        ]
+      ],
+      "text": "Supraspinatus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-aina0dmypq",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "clavicle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 153,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          74.51,
+          -184.62,
+          162.15
+        ]
+      ],
+      "voxels": [
+        [
+          55.0,
+          90.0,
+          52.0
+        ]
+      ],
+      "text": "Collarbone",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-xpmzvl664u",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "axillary-vein",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 153,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          73.82,
+          -180.17,
+          127.65
+        ]
+      ],
+      "voxels": [
+        [
+          55.0,
+          87.0,
+          29.0
+        ]
+      ],
+      "text": "Axillary vein",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-jtc71nu2p2",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "axillary-artery",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 153,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          74.05,
+          -172.66,
+          133.63
+        ]
+      ],
+      "voxels": [
+        [
+          55.0,
+          82.0,
+          33.0
+        ]
+      ],
+      "text": "Axillary artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-tsim4qekv3",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "posterior-cord-of-brachial-plexus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 153,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          74.29,
+          -169.64,
+          142.63
+        ]
+      ],
+      "voxels": [
+        [
+          55.0,
+          80.0,
+          39.0
+        ]
+      ],
+      "text": "Cords of the brachial plexus, above and behind the artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-4qi8dnak4b",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "subscapularis-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 153,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          74.77,
+          -141.14,
+          147.08
+        ]
+      ],
+      "voxels": [
+        [
+          55.0,
+          61.0,
+          42.0
+        ]
+      ],
+      "text": "Subscapularis",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-pyvtpbzzd7",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "scapula",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 153,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          75.51,
+          -97.63,
+          154.5
+        ]
+      ],
+      "voxels": [
+        [
+          55.0,
+          32.0,
+          47.0
+        ]
+      ],
+      "text": "Shoulder blade",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-kjjck6giih",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "clavicular-head-of-pectoralis-major-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 153,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          73.56,
+          -199.66,
+          127.68
+        ]
+      ],
+      "voxels": [
+        [
+          55.0,
+          100.0,
+          29.0
+        ]
+      ],
+      "text": "Pectoralis major",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-5pe0fg12lb",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "clavicle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 141,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          55.99,
+          -194.9,
+          144.56
+        ]
+      ],
+      "voxels": [
+        [
+          67.0,
+          97.0,
+          40.0
+        ]
+      ],
+      "text": "Collarbone",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-1hno6gpvl0",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "left-subclavian-vein",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 141,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          55.83,
+          -179.93,
+          128.04
+        ]
+      ],
+      "voxels": [
+        [
+          67.0,
+          87.0,
+          29.0
+        ]
+      ],
+      "text": "Left subclavian vein",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-w34yeyxdbw",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "first-rib",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 141,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          56.05,
+          -160.43,
+          126.51
+        ]
+      ],
+      "voxels": [
+        [
+          67.0,
+          74.0,
+          28.0
+        ]
+      ],
+      "text": "First rib",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-pxr0q62iow",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "superior-trunk-of-brachial-plexus",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 141,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          56.45,
+          -164.9,
+          147.51
+        ]
+      ],
+      "voxels": [
+        [
+          67.0,
+          77.0,
+          42.0
+        ]
+      ],
+      "text": "Plexus, above and behind the vessels",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-do2obh7pon",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "serratus-anterior-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 141,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          56.96,
+          -131.9,
+          150.46
+        ]
+      ],
+      "voxels": [
+        [
+          67.0,
+          55.0,
+          44.0
+        ]
+      ],
+      "text": "Serratus anterior",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-3y1nju593g",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "clavicle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 129,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          37.67,
+          -199.18,
+          132.96
+        ]
+      ],
+      "voxels": [
+        [
+          79.0,
+          100.0,
+          32.0
+        ]
+      ],
+      "text": "Collarbone",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-gnkyor2yj9",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "left-subclavian-vein",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 129,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          37.84,
+          -181.19,
+          129.94
+        ]
+      ],
+      "voxels": [
+        [
+          79.0,
+          88.0,
+          30.0
+        ]
+      ],
+      "text": "Left subclavian vein",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-ajnw2hb3k9",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "first-rib",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 129,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          37.17,
+          -194.72,
+          107.46
+        ]
+      ],
+      "voxels": [
+        [
+          79.0,
+          97.0,
+          15.0
+        ]
+      ],
+      "text": "First rib, front end",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-qwkq6k8yei",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "first-rib",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 129,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          38.96,
+          -131.66,
+          150.85
+        ]
+      ],
+      "voxels": [
+        [
+          79.0,
+          55.0,
+          44.0
+        ]
+      ],
+      "text": "First rib, back end",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-imyzkee4sp",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "left-subclavian-artery",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 129,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          38.43,
+          -157.17,
+          141.89
+        ]
+      ],
+      "voxels": [
+        [
+          79.0,
+          72.0,
+          38.0
+        ]
+      ],
+      "text": "Left subclavian artery",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-42y2dlz4hz",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "clavicle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          -61.61,
+          -199.39,
+          121.63
+        ]
+      ],
+      "voxels": [
+        [
+          145.0,
+          101.0,
+          23.0
+        ]
+      ],
+      "text": "Collarbone",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-w01tdvtc0x",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "right-subclavian-vein",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          -61.46,
+          -182.9,
+          118.6
+        ]
+      ],
+      "voxels": [
+        [
+          145.0,
+          90.0,
+          21.0
+        ]
+      ],
+      "text": "Right subclavian vein",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-63wxi63j5u",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "first-rib",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          -62.02,
+          -190.43,
+          97.62
+        ]
+      ],
+      "voxels": [
+        [
+          145.0,
+          95.0,
+          7.0
+        ]
+      ],
+      "text": "First rib, front end",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-6peghl55dc",
+      "case": "plexus-ct-ts-s0326",
+      "series": "ct",
+      "concept": "sternocleidomastoid-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "sagittal",
+      "slice": 63,
+      "view": {
+        "normal": [
+          0.9997,
+          -0.0132,
+          -0.0218
+        ],
+        "up": [
+          0.0218,
+          0.0014,
+          0.9998
+        ]
+      },
+      "points": [
+        [
+          -59.32,
+          -160.28,
+          202.55
+        ]
+      ],
+      "voxels": [
+        [
+          145.0,
+          75.0,
+          77.0
+        ]
+      ],
+      "text": "Sternocleidomastoid",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    }
+  ]
+}

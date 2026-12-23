@@ -765,6 +765,30 @@ The image files stay in the git-ignored `local/` folder.
 
 The image files stay in the git-ignored `local/` folder.
 
+## Jaw joint, orbit, brachial plexus and sacroiliac imaging
+
+| Case | Source | What it is |
+|---|---|---|
+| `tmj-ct-ts-s1407` | TotalSegmentator CT v2.0.1 (CC BY 4.0) | Skull base CT, 30 M; same scan as `cn-ct-ts-s1407` |
+| `tmj-mri-ts-s0601` | TotalSegmentator MRI v3.0.0 | Three-plane head MRI, fat bright, 49 F |
+| `tmj-mri-cor-ts-s0388` | TotalSegmentator MRI v3.0.0 | Coronal head MRI, 75 M, cut to the chewing muscles |
+| `orbit-ct-ts-s0289` | TotalSegmentator CT v2.0.1 | Head CT angiogram, "no pathology", 55 F |
+| `orbit-mri-ax-ts-s0611` | TotalSegmentator MRI v3.0.0 | Head MRI in cross-section, fluid bright, 58 F |
+| `orbit-mri-cor-ts-s0388` | TotalSegmentator MRI v3.0.0 | The same scan as the jaw one above, cut to the orbits |
+| `plexus-ct-ts-s0326` | TotalSegmentator CT v2.0.1 | Neck CT with the arms down, "no pathology", 56 M |
+| `plexus-mri-cor-ts-s0378` | TotalSegmentator MRI v3.0.0 | Coronal neck MRI, nerves and fluid bright, 47 F |
+| `plexus-mri-ts-s0460` | TotalSegmentator MRI v3.0.0 | Head and neck MRI, vessels bright, 59 M |
+| `sij-ct-ts-s0426` | TotalSegmentator CT v2.0.1 | Pelvis CT, "no pathology", 42 M |
+| `sij-mri-ax-ts-s0390` | TotalSegmentator MRI v3.0.0 | Sacroiliac MRI in cross-section, fat bright, 50 F |
+| `sij-mri-cor-ts-s0382` | TotalSegmentator MRI v3.0.0 | Sacroiliac MRI, coronal, fluid bright, 31 F |
+
+- **Jaw joint:** the MRI dataset has no adult study made for this joint, so head scans are used. There is no open-mouth scan. s0116 was left out because of a jaw mass.
+- **Orbit:** the studies marked "ct orbita" were made for injury, bleeding or inflammation (s1177 has a broken orbital floor), so a head CT is used.
+- **Brachial plexus:** the only study marked "mri plexus brachialis" (s0991) is of an 8-year-old, and children are not used. s0371 has masses in both parotid glands.
+- **Sacroiliac joints:** s0406 and s0489 show abnormal areas in or behind the sacrum, and s0459 has a dark area in the sacrum.
+
+The image files stay in the git-ignored `local/` folder.
+
 ## Lower leg imaging
 
 | Case | Source | What it is |

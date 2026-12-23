@@ -1,0 +1,25 @@
+{
+  "id": "sacroiliac",
+  "description": "The sacroiliac joints, both sides: sacrum, coccyx, hip bones and the last two lumbar vertebrae, the sacroiliac, iliolumbar, sacrospinous and sacrotuberous ligaments, the muscles around the joints, and the iliac and gluteal vessels and nerves that pass in front of and behind them. The hip bones are whole; psoas and multifidus are cut above L4.",
+  "side": "both",
+  "bbox_min": [
+    -0.3,
+    -0.3,
+    0.6
+  ],
+  "bbox_max": [
+    0.3,
+    0.3,
+    1.2
+  ],
+  "include_collections": [],
+  "include_name_regex": "^(Sacrum|Coccyx|Hip bone|Vertebra L4|Vertebra L5|Intervertebral disc L4-L5|Intervertebral disc L5-S1|Pubic symphysis|Anterior sacro-iliac ligament|Interosseous sacro-iliac ligament|Posterior sacro-iliac ligament|Iliolumbar ligament|Sacrospinous ligament|Sacrotuberous ligament|Piriformis muscle|Iliacus muscle|Psoas major|Gluteus maximus muscle|Gluteus medius muscle|Multifidus lumborum muscle|Common iliac artery|External iliac artery|Internal iliac artery|Superior gluteal artery|Inferior gluteal artery|Iliolumbar artery|Median sacral artery|Common iliac vein|External iliac vein|Internal iliac vein|Superior gluteal veins|Inferior gluteal veins|Iliolumbar vein|Lateral sacral veins|Sciatic nerve|Superior gluteal nerve|Obturator nerve|Femoral nerve|Pudendal nerve)(\\.[lr])?$",
+  "excluded_restricted_sources_regex": "(?i)(inner ear|cochlea\\b|labyrinth|semicircular|^vestibul(e|ar)|kidney|renal|^white matter of telencephalon)",
+  "max_subsurf_level": 1,
+  "trim": {
+    "z_min": 0.76,
+    "z_max": 1.09,
+    "name_regex": "^(Psoas major|Multifidus lumborum muscle|Sciatic nerve|Femoral nerve|Obturator nerve|Gluteus maximus muscle)(\\.[lr])?$"
+  },
+  "output": "assets/models/regions/sacroiliac.glb"
+}

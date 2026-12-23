@@ -1,0 +1,1307 @@
+{
+  "case": "orbit-mri-ax-ts-s0611",
+  "grid": {
+    "shape": [
+      280,
+      160,
+      10
+    ],
+    "spacing_mm": [
+      0.5134,
+      0.5134,
+      3.0
+    ]
+  },
+  "annotations": [
+    {
+      "id": "a-8hvu0mutwy",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "vitreous-body",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          -21.99,
+          -52.01,
+          -1.45
+        ]
+      ],
+      "voxels": [
+        [
+          198.0,
+          110.0,
+          3.0
+        ]
+      ],
+      "text": "Vitreous body",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-9l9oc7plc4",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "vitreous-body",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          40.62,
+          -49.25,
+          -1.19
+        ]
+      ],
+      "voxels": [
+        [
+          76.0,
+          114.0,
+          3.0
+        ]
+      ],
+      "text": "Vitreous body",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-1owv2pksyy",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "lateral-rectus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          -24.47,
+          -33.15,
+          -1.08
+        ]
+      ],
+      "voxels": [
+        [
+          200.0,
+          73.0,
+          3.0
+        ]
+      ],
+      "text": "Lateral rectus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-kate4uxkck",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "lateral-rectus-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          40.85,
+          -32.25,
+          -0.85
+        ]
+      ],
+      "voxels": [
+        [
+          73.0,
+          81.0,
+          3.0
+        ]
+      ],
+      "text": "Lateral rectus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-6vjrcvbix6",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "middle-ethmoid-air-cells",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 6,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          6.83,
+          -45.16,
+          -1.22
+        ]
+      ],
+      "voxels": [
+        [
+          141.0,
+          101.0,
+          3.0
+        ]
+      ],
+      "text": "Ethmoid air cells",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-9ml31w1sik",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "vitreous-body",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          -22.0,
+          -52.07,
+          1.55
+        ]
+      ],
+      "voxels": [
+        [
+          198.0,
+          110.0,
+          4.0
+        ]
+      ],
+      "text": "Vitreous body",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-kux6ip5ytd",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "vitreous-body",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          40.53,
+          -48.29,
+          1.83
+        ]
+      ],
+      "voxels": [
+        [
+          76.0,
+          112.0,
+          4.0
+        ]
+      ],
+      "text": "Vitreous body",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-qk0ymwtt1u",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "lens",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          -22.39,
+          -60.33,
+          1.38
+        ]
+      ],
+      "voxels": [
+        [
+          200.0,
+          126.0,
+          4.0
+        ]
+      ],
+      "text": "Lens, lower edge",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-ws42nafzlg",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "medial-rectus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          -7.0,
+          -46.28,
+          1.71
+        ]
+      ],
+      "voxels": [
+        [
+          168.0,
+          101.0,
+          4.0
+        ]
+      ],
+      "text": "Medial rectus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-dof9m5bey3",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "medial-rectus-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          23.2,
+          -43.96,
+          1.86
+        ]
+      ],
+      "voxels": [
+        [
+          109.0,
+          101.0,
+          4.0
+        ]
+      ],
+      "text": "Medial rectus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-yo052hw9fx",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "lateral-rectus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          -29.91,
+          -36.2,
+          1.84
+        ]
+      ],
+      "voxels": [
+        [
+          211.0,
+          78.0,
+          4.0
+        ]
+      ],
+      "text": "Lateral rectus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-fjvscfpe7n",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "lateral-rectus-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          44.47,
+          -32.54,
+          2.15
+        ]
+      ],
+      "voxels": [
+        [
+          66.0,
+          82.0,
+          4.0
+        ]
+      ],
+      "text": "Lateral rectus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-f10x5n16eu",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "anterior-pituitary",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 5,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          5.13,
+          -3.13,
+          2.61
+        ]
+      ],
+      "voxels": [
+        [
+          138.0,
+          19.0,
+          4.0
+        ]
+      ],
+      "text": "Pituitary gland",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-04efwpsvve",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "lens",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 4,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          -22.92,
+          -60.43,
+          4.38
+        ]
+      ],
+      "voxels": [
+        [
+          201.0,
+          126.0,
+          5.0
+        ]
+      ],
+      "text": "Lens",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-g2ohnucnzo",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "lens",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 4,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          40.68,
+          -57.09,
+          4.65
+        ]
+      ],
+      "voxels": [
+        [
+          77.0,
+          129.0,
+          5.0
+        ]
+      ],
+      "text": "Lens",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-kwu0sq8t61",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "vitreous-body",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 4,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          -22.05,
+          -51.61,
+          4.56
+        ]
+      ],
+      "voxels": [
+        [
+          198.0,
+          109.0,
+          5.0
+        ]
+      ],
+      "text": "Vitreous body",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-d18fxtoa3i",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "vitreous-body",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 4,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          39.93,
+          -47.36,
+          4.84
+        ]
+      ],
+      "voxels": [
+        [
+          77.0,
+          110.0,
+          5.0
+        ]
+      ],
+      "text": "Vitreous body",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-sq70ctkktt",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "medial-rectus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 4,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          -7.44,
+          -40.71,
+          4.82
+        ]
+      ],
+      "voxels": [
+        [
+          168.0,
+          90.0,
+          5.0
+        ]
+      ],
+      "text": "Medial rectus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-teydmhm260",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "medial-rectus-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 4,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          22.76,
+          -38.39,
+          4.97
+        ]
+      ],
+      "voxels": [
+        [
+          109.0,
+          90.0,
+          5.0
+        ]
+      ],
+      "text": "Medial rectus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-znrfx560l4",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "optic-nerve-ii",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 4,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          -14.69,
+          -33.54,
+          4.94
+        ]
+      ],
+      "voxels": [
+        [
+          181.0,
+          75.0,
+          5.0
+        ]
+      ],
+      "text": "Optic nerve",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-emz8v4g8we",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "optic-nerve-ii",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 4,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          31.58,
+          -32.56,
+          5.11
+        ]
+      ],
+      "voxels": [
+        [
+          91.0,
+          80.0,
+          5.0
+        ]
+      ],
+      "text": "Optic nerve",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-gs8ws4yhmr",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "lateral-rectus-muscle",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 4,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          -30.99,
+          -35.83,
+          4.84
+        ]
+      ],
+      "voxels": [
+        [
+          213.0,
+          77.0,
+          5.0
+        ]
+      ],
+      "text": "Lateral rectus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-chs0h2c25x",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "lateral-rectus-muscle",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 4,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          47.41,
+          -30.83,
+          5.2
+        ]
+      ],
+      "voxels": [
+        [
+          60.0,
+          79.0,
+          5.0
+        ]
+      ],
+      "text": "Lateral rectus",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-ff0ddaz65e",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "sclera",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 4,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          -23.82,
+          -41.97,
+          4.74
+        ]
+      ],
+      "voxels": [
+        [
+          200.0,
+          90.0,
+          5.0
+        ]
+      ],
+      "text": "Back wall of the eye (retina, choroid and sclera together)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-k45h8vwta5",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "sclera",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 4,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          39.26,
+          -38.66,
+          5.02
+        ]
+      ],
+      "voxels": [
+        [
+          77.0,
+          93.0,
+          5.0
+        ]
+      ],
+      "text": "Back wall of the eye (retina, choroid and sclera together)",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-jvvdvcohe9",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "lens",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          -22.92,
+          -60.49,
+          7.38
+        ]
+      ],
+      "voxels": [
+        [
+          201.0,
+          126.0,
+          6.0
+        ]
+      ],
+      "text": "Lens",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-d7c80d4hi8",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "lens",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          40.67,
+          -57.15,
+          7.65
+        ]
+      ],
+      "voxels": [
+        [
+          77.0,
+          129.0,
+          6.0
+        ]
+      ],
+      "text": "Lens",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-ejpnqquv9s",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "vitreous-body",
+      "side": "right",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          -22.06,
+          -51.67,
+          7.56
+        ]
+      ],
+      "voxels": [
+        [
+          198.0,
+          109.0,
+          6.0
+        ]
+      ],
+      "text": "Vitreous body",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-zehgsiytyg",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "vitreous-body",
+      "side": "left",
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          39.92,
+          -47.42,
+          7.84
+        ]
+      ],
+      "voxels": [
+        [
+          77.0,
+          110.0,
+          6.0
+        ]
+      ],
+      "text": "Vitreous body",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "a-grloux7jlx",
+      "case": "orbit-mri-ax-ts-s0611",
+      "series": "mri",
+      "concept": "middle-ethmoid-air-cells",
+      "side": null,
+      "kind": "landmark",
+      "coordinate_space": "patient-lps-mm",
+      "plane": "axial",
+      "slice": 3,
+      "view": {
+        "normal": [
+          0.0033,
+          0.0199,
+          -0.9998
+        ],
+        "up": [
+          0.0767,
+          -0.9969,
+          -0.0196
+        ]
+      },
+      "points": [
+        [
+          8.85,
+          -58.56,
+          7.52
+        ]
+      ],
+      "voxels": [
+        [
+          139.0,
+          127.0,
+          6.0
+        ]
+      ],
+      "text": "Ethmoid air cells",
+      "review_status": "unreviewed",
+      "author": "Claude (AI draft)",
+      "notes": "Draft landmark placed by Claude (AI) from the images; not checked by a radiologist. Approve or correct before teaching use. Probable: small or indistinct on this scan.",
+      "created": "2026-12-23T00:00:00Z",
+      "modified": "2026-12-23T00:00:00Z"
+    }
+  ]
+}

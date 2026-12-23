@@ -29,7 +29,7 @@ export function classify(node) {
   const t = node.tissues;
   // Brain, eye and air sinuses: by the tissue the config gives them (the atlas files the right half of the brain incompletely).
   if (t.includes("AirCell")) return { kind: "air-sinus", system: "respiratory" };
-  if (t.includes("Eye")) return { kind: "eye-part", system: "sensory" };
+  if (t.some((x) => /^Eye/.test(x))) return { kind: "eye-part", system: "sensory" };
   if (t.includes("Ventricle")) return { kind: "ventricle", system: "nervous-central" };
   if (t.includes("Dura")) return { kind: "membrane", system: "nervous-central" };
   if (t.some((x) => /^(Brain|Cerebellum$|ChoroidPlexus$)/.test(x))) {
@@ -53,6 +53,8 @@ export function classify(node) {
     if (t.includes("Vein") || /vein|venous/.test(name)) return { kind: "vein", system: "cardiovascular-venous" };
     return { kind: "artery", system: "cardiovascular-arterial" };
   }
+  if (/^(lacrimal (sac|canaliculus)|nasolacrimal duct|ampulla of lacrimal canaliculus)$/.test(name)) return { kind: "duct", system: "sensory" };
+  if (name === "suspensory ligament of eyeball") return { kind: "ligament", system: "sensory" };
   if (name === "lacrimal gland") return { kind: "organ", system: "sensory" };
   if (cols.includes("7: Nervous system")) return { kind: "nerve", system: "nervous-peripheral" };
   if (cols.includes("4: Muscular system")) {

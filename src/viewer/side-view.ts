@@ -16,6 +16,10 @@ export function mirrorClip<T extends Pick<ClipState, "plane" | "position" | "fli
 export const otherSideId = (id: string) =>
   id.replace(/(^|-)(right|left)(?=-|$)/, (_, dash: string, s: string) => dash + (s === "right" ? "left" : "right"));
 
+/** The same for a label's text: "Right subclavian artery" -> "Left subclavian artery". */
+const otherSideText = (t: string) =>
+  t.replace(/\b(right|left)\b/i, (w) => { const o = w.toLowerCase() === "right" ? "left" : "right"; return w[0] === w[0].toUpperCase() ? o[0].toUpperCase() + o.slice(1) : o; });
+
 /**
  * A guided view as it applies to `side`. `has` tells whether a structure is in the side being shown: one whose side is
  * part of its name (the subclavian vessels) is swapped for its partner.
@@ -31,7 +35,7 @@ export function presetForSide(p: Preset, side: Side, has: (id: string) => boolea
     focus: list(p.focus),
     label_structures: list(p.label_structures),
     opacity: p.opacity && Object.fromEntries(Object.entries(p.opacity).map(([id, o]) => [own(id), o])),
-    landmarks: p.landmarks?.map((m) => ({ ...m, structure: own(m.structure) })),
+    landmarks: p.landmarks?.map((m) => (own(m.structure) === m.structure ? m : { ...m, structure: own(m.structure), name: otherSideText(m.name) })),
     selected: p.selected && own(p.selected),
     view: p.view && mirrorView(p.view),
     clipping: p.clipping && mirrorClip({ ...p.clipping, flip: !!p.clipping.flip }),
